@@ -146,7 +146,7 @@ Set `ADMIN_EMAIL=svlmachines2226@gmail.com` **only** in Render backend environme
 4. Copy the Render URL (e.g. `https://svl-machines-backend.onrender.com`) to use as `VITE_API_BASE_URL` and `BACKEND_PUBLIC_URL`.
 
 ### 2. Frontend & Admin Portal on Vercel (`svlmachines.com` + `adminsree.svlmachines.com`)
-1. Connect GitHub repository `Sree6301/SVL` to **one** Vercel project:
+1. Connect GitHub repository `svlsree/SVL` to **one** Vercel project:
    - **Root Directory:** `./` (repo root)
    - **Build Command:** `npm run build`
    - **Output Directory:** `dist`

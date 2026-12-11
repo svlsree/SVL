@@ -13,16 +13,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Sree6301/SVL.git"
+    "url": "git+https://github.com/svlsree/SVL.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Sree6301/SVL/issues"
+    "url": "https://github.com/svlsree/SVL/issues"
   },
-  "homepage": "https://github.com/Sree6301/SVL#readme",
+  "homepage": "https://github.com/svlsree/SVL#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
     "cobe": "^2.1.0",
