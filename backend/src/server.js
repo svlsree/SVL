@@ -80,6 +80,15 @@ function createApp() {
     next();
   });
 
+  app.get('/', (_req, res) => {
+    res.json({
+      ok: true,
+      service: 'svl-machines-backend',
+      status: 'running',
+      health: '/api/health'
+    });
+  });
+
   app.use('/api/health', healthRoutes);
   app.use('/api/auth', authRoutes);
   app.use('/api', catalogRoutes);

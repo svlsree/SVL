@@ -17,6 +17,20 @@ function startTestServer() {
   });
 }
 
+test('GET / returns backend service info without exposing secrets', async () => {
+  const { server, baseUrl } = await startTestServer();
+  try {
+    const res = await fetch(`${baseUrl}/`);
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.ok, true);
+    assert.equal(body.service, 'svl-machines-backend');
+    assert.equal(body.health, '/api/health');
+  } finally {
+    server.close();
+  }
+});
+
 test('GET /api/health returns service status without exposing secrets', async () => {
   const { server, baseUrl } = await startTestServer();
   try {
