@@ -37,6 +37,16 @@ function createApp() {
         if (env.allowedOrigins.length === 0 || env.allowedOrigins.includes(origin)) {
           return callback(null, true);
         }
+        const vercelOrigins = [
+          process.env.VERCEL_URL,
+          process.env.VERCEL_BRANCH_URL,
+          process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ]
+          .filter(Boolean)
+          .map((host) => `https://${String(host).replace(/^https?:\/\//, '').replace(/\/+$/, '')}`);
+        if (vercelOrigins.includes(origin)) {
+          return callback(null, true);
+        }
         return callback(new Error('Origin not allowed by CORS policy.'));
       },
       credentials: true,
@@ -97,9 +107,11 @@ function createApp() {
   return app;
 }
 
+const app = createApp();
+app.createApp = createApp;
+
 if (require.main === module) {
   validateStartupEnv(logger);
-  const app = createApp();
   app.listen(env.port, '0.0.0.0', () => {
     logger.info('server_listening', {
       port: env.port,
@@ -108,4 +120,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { createApp };
+module.exports = app;

@@ -5,33 +5,36 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const DIST = path.join(ROOT, "dist");
 
 function readEnvLocalPublicOnly() {
-  const envPath = path.join(ROOT, ".env.local");
   const out = {};
-  if (!fs.existsSync(envPath)) return out;
-  const lines = fs.readFileSync(envPath, "utf8").split(/\r?\n/);
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith("#")) continue;
-    const eq = trimmed.indexOf("=");
-    if (eq <= 0) continue;
-    const k = trimmed.slice(0, eq).trim();
-    const v = trimmed.slice(eq + 1).trim();
-    // STRICT ALLOWLIST: never read secret keys or ADMIN_EMAIL into frontend builds
-    if (
-      [
-        "VITE_SUPABASE_URL",
-        "VITE_SUPABASE_ANON_KEY",
-        "VITE_API_BASE_URL",
-        "VITE_GOOGLE_CLIENT_ID",
-        "VITE_GOOGLE_PICKER_API_KEY",
-        "VITE_CUSTOMER_SITE_URL",
-        "VITE_ADMIN_SITE_URL",
-        "SUPABASE_URL",
-        "SUPABASE_PUBLISHABLE_KEY",
-        "SUPABASE_ANON_KEY"
-      ].includes(k)
-    ) {
-      out[k] = v;
+  for (const filename of [".env", ".env.local"]) {
+    const envPath = path.join(ROOT, filename);
+    if (!fs.existsSync(envPath)) continue;
+    const lines = fs.readFileSync(envPath, "utf8").split(/\r?\n/);
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith("#")) continue;
+      const eq = trimmed.indexOf("=");
+      if (eq <= 0) continue;
+      const k = trimmed.slice(0, eq).trim();
+      const v = trimmed.slice(eq + 1).trim();
+      // STRICT ALLOWLIST: never read secret keys or ADMIN_EMAIL into frontend builds
+      if (
+        [
+          "VITE_SUPABASE_URL",
+          "VITE_SUPABASE_ANON_KEY",
+          "VITE_SUPABASE_PUBLISHABLE_KEY",
+          "VITE_API_BASE_URL",
+          "VITE_GOOGLE_CLIENT_ID",
+          "VITE_GOOGLE_PICKER_API_KEY",
+          "VITE_CUSTOMER_SITE_URL",
+          "VITE_ADMIN_SITE_URL",
+          "SUPABASE_URL",
+          "SUPABASE_PUBLISHABLE_KEY",
+          "SUPABASE_ANON_KEY"
+        ].includes(k)
+      ) {
+        out[k] = v;
+      }
     }
   }
   return out;

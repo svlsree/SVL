@@ -10,7 +10,14 @@
 
 # Admin subdomain routing (if custom domain adminsree.svlmachines.com is attached)
 [[redirects]]
-  from = "/*"
+  from = "/"
+  to = "/admin.html"
+  status = 200
+  force = true
+  conditions = {Host = ["adminsree.svlmachines.com", "admin.svlmachines.com", "adminsree.svlmachines.netlify.app"]}
+
+[[redirects]]
+  from = "/admin"
   to = "/admin.html"
   status = 200
   force = true

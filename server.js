@@ -1,15 +1,21 @@
 const http = require('http');
+const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.resolve(__dirname);
-const API_PROXY_TARGET = (process.env.API_PROXY_TARGET || 'http://127.0.0.1:4000').replace(/\/+$/, '');
+const API_PROXY_TARGET = (
+  process.env.API_PROXY_TARGET ||
+  process.env.BACKEND_URL ||
+  'http://127.0.0.1:4000'
+).replace(/\/+$/, '');
 
 function loadPublicEnv() {
   const out = {};
-  const envPath = path.join(PUBLIC_DIR, '.env.local');
-  if (fs.existsSync(envPath)) {
+  for (const filename of ['.env', '.env.local']) {
+    const envPath = path.join(PUBLIC_DIR, filename);
+    if (!fs.existsSync(envPath)) continue;
     const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
     for (const line of lines) {
       const trimmed = line.trim();
@@ -22,6 +28,7 @@ function loadPublicEnv() {
         [
           'VITE_SUPABASE_URL',
           'VITE_SUPABASE_ANON_KEY',
+          'VITE_SUPABASE_PUBLISHABLE_KEY',
           'VITE_API_BASE_URL',
           'VITE_GOOGLE_CLIENT_ID',
           'VITE_GOOGLE_PICKER_API_KEY',
@@ -101,7 +108,8 @@ const CATEGORY_ROUTE_ALIASES = new Set([
 
 function proxyToBackend(req, res) {
   const target = new URL(req.url, API_PROXY_TARGET);
-  const proxyReq = http.request(
+  const client = target.protocol === 'https:' ? https : http;
+  const proxyReq = client.request(
     target,
     {
       method: req.method,
@@ -118,7 +126,7 @@ function proxyToBackend(req, res) {
   proxyReq.on('error', () => {
     if (!res.headersSent) {
       res.writeHead(502, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify({ ok: false, error: 'Local backend API is not running on ' + API_PROXY_TARGET }));
+      res.end(JSON.stringify({ ok: false, error: 'Backend API is unavailable at ' + API_PROXY_TARGET }));
     }
   });
   req.pipe(proxyReq);
@@ -148,7 +156,7 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  const hostLower = (req.headers.host || '').toLowerCase();
+  const hostLower = String(req.headers['x-forwarded-host'] || req.headers.host || '').toLowerCase();
   if ((hostLower.startsWith('adminsree.') || hostLower.startsWith('admin.')) && (reqPath === '/' || reqPath === '')) {
     reqPath = '/admin.html';
   } else if (reqPath === '/' || reqPath === '') {
@@ -208,6 +216,11 @@ const server = http.createServer((req, res) => {
   });
 });
 
-server.listen(PORT, '0.0.0.0', () => {
-  process.stdout.write(`Frontend server running at http://localhost:${PORT}/ (proxying /api/* to ${API_PROXY_TARGET})\n`);
-});
+if (require.main === module) {
+  server.listen(PORT, '0.0.0.0', () => {
+    process.stdout.write(`Frontend server running at http://localhost:${PORT}/ (proxying /api/* to ${API_PROXY_TARGET})\n`);
+  });
+}
+
+module.exports = (req, res) => server.emit('request', req, res);
+module.exports.server = server;

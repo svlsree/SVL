@@ -1,10 +1,27 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "cleanUrls": false,
-  "trailingSlash": false,
+  "services": {
+    "app": {
+      "root": ".",
+      "runtime": "node",
+      "entrypoint": "server.js",
+      "buildCommand": "npm run build:stack",
+      "bindings": [
+        {
+          "type": "service",
+          "service": "svl-machines-backend",
+          "format": "url",
+          "env": "API_PROXY_TARGET"
+        }
+      ]
+    },
+    "svl-machines-backend": {
+      "root": "backend",
+      "framework": "express",
+      "entrypoint": "src/server.js",
+      "buildCommand": "npm install"
+    }
+  },
   "redirects": [
     {
       "source": "/admin",
@@ -53,29 +70,17 @@
   ],
   "rewrites": [
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "(admin|adminsree)\\..*"
-        }
-      ],
-      "destination": "/admin.html"
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "svl-machines-backend"
+      }
     },
     {
-      "source": "/admin",
-      "destination": "/admin.html"
-    },
-    { "source": "/agricultural.html", "destination": "/category.html" },
-    { "source": "/construction.html", "destination": "/category.html" },
-    { "source": "/industrial.html", "destination": "/category.html" },
-    { "source": "/food-processing.html", "destination": "/category.html" },
-    { "source": "/printing-machinery.html", "destination": "/category.html" },
-    { "source": "/medical-cleaning.html", "destination": "/category.html" },
-    { "source": "/recycling-waste.html", "destination": "/category.html" },
-    { "source": "/commercial-vehicles.html", "destination": "/category.html" },
-    { "source": "/power-tools.html", "destination": "/category.html" },
-    { "source": "/components-parts.html", "destination": "/category.html" }
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
+    }
   ],
   "headers": [
     {

@@ -2,15 +2,19 @@ const fs = require('node:fs');
 const path = require('node:path');
 const dotenv = require('dotenv');
 
-// Load backend/.env first, then root .env.local as fallback for local development
+// Load backend/.env first, then root .env.local and root .env as fallbacks for local development
 const backendEnvPath = path.resolve(__dirname, '../../.env');
 const rootEnvLocalPath = path.resolve(__dirname, '../../../.env.local');
+const rootEnvPath = path.resolve(__dirname, '../../../.env');
 
 if (fs.existsSync(backendEnvPath)) {
   dotenv.config({ path: backendEnvPath });
 }
 if (fs.existsSync(rootEnvLocalPath)) {
   dotenv.config({ path: rootEnvLocalPath, override: false });
+}
+if (fs.existsSync(rootEnvPath)) {
+  dotenv.config({ path: rootEnvPath, override: false });
 }
 
 function splitOrigins(raw) {
@@ -25,6 +29,12 @@ const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
 
   supabaseUrl: (process.env.SUPABASE_URL || '').trim(),
+  supabaseJwksUrl: (
+    process.env.SUPABASE_JWKS_URL ||
+    (process.env.SUPABASE_URL
+      ? `${process.env.SUPABASE_URL.trim().replace(/\/+$/, '')}/auth/v1/.well-known/jwks.json`
+      : '')
+  ).trim(),
   supabaseAnonKey: (
     process.env.SUPABASE_ANON_KEY ||
     process.env.SUPABASE_PUBLISHABLE_KEY ||
