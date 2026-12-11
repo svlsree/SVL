@@ -1,149 +1,69 @@
 import { escapeHtml } from "./shared-shell.js";
 import {
-  REQUEST_STATUSES,
-  addAdminNoteToRequest,
-  addProductToCategory,
-  compressImageFile,
-  deleteProductsInCategory,
-  deleteQuoteRequest,
-  exportStoreSnapshot,
-  getCatalogStats,
-  getLiveCategories,
-  getLiveCategoryBySlug,
-  getLiveLeadershipProfiles,
-  getQuoteRequests,
-  importStoreSnapshot,
-  resetCatalogOverrides,
-  resetLeadershipProfiles,
-  saveLeadershipProfile,
-  subscribeStoreChanges,
-  updateCategoryMeta,
-  updateProductInCategory,
-  updateQuoteRequestStatus
-} from "./svl-store.js";
-
-// Authorized admin credentials (tab-ephemeral session only; password verified via SHA-256 hex)
-const ADMIN_EMAIL = "svlmachines@gmail.com";
-const ADMIN_PW_HASH = "054233d47fdb0a491df81c1ed47aa652dcc84e5828e3a6e403bad77d000bd9f5";
-const TAB_SESSION_KEY = "svl_admin_tab_session_v1";
+  apiFetch,
+  getCustomerPortalUrl,
+  getSupabaseClient,
+  isAdminSubdomainHost,
+  openGoogleDrivePicker,
+  resolveMediaUrl
+} from "./svl-api.js";
+import { REQUEST_STATUSES, notifyStoreChange } from "./svl-store.js";
 
 // ============================================================================
-// PURE-JS SHA-256 FALLBACK (FOR HTTP / NON-LOCALHOST CONTEXTS WITHOUT SUBTLE)
-// ============================================================================
-function sha256FallbackHex(ascii) {
-  const rightRotate = (value, amount) => (value >>> amount) | (value << (32 - amount));
-  const maxWord = Math.pow(2, 32);
-  let result = "";
-  const words = [];
-  const asciiBitLength = ascii.length * 8;
-  let hash = sha256FallbackHex.h || [];
-  let k = sha256FallbackHex.k || [];
-  let primeCounter = k.length;
-  const isComposite = {};
-
-  for (let candidate = 2; primeCounter < 64; candidate++) {
-    if (!isComposite[candidate]) {
-      for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
-      hash[primeCounter] = (Math.pow(candidate, 0.5) * maxWord) | 0;
-      k[primeCounter++] = (Math.pow(candidate, 1 / 3) * maxWord) | 0;
-    }
-  }
-  sha256FallbackHex.h = hash;
-  sha256FallbackHex.k = k;
-  hash = hash.slice(0);
-
-  ascii += "\x80";
-  while ((ascii.length % 64) - 56) ascii += "\x00";
-  for (let i = 0; i < ascii.length; i++) {
-    const j = ascii.charCodeAt(i);
-    words[i >> 2] |= j << (((3 - i) % 4) * 8);
-  }
-  words[words.length] = (asciiBitLength / maxWord) | 0;
-  words[words.length] = asciiBitLength;
-
-  for (let j = 0; j < words.length; ) {
-    const w = words.slice(j, (j += 16));
-    const oldHash = hash.slice(0);
-    for (let i = 0; i < 64; i++) {
-      const w15 = w[i - 15];
-      const w2 = w[i - 2];
-      const a = hash[0];
-      const e = hash[4];
-      const temp1 =
-        hash[7] +
-        (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25)) +
-        ((e & hash[5]) ^ (~e & hash[6])) +
-        k[i] +
-        (w[i] =
-          i < 16
-            ? w[i]
-            : (w[i - 16] +
-                (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) +
-                w[i - 7] +
-                (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) |
-              0);
-      const temp2 =
-        (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) +
-        ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
-      hash = [(temp1 + temp2) | 0].concat(hash);
-      hash[4] = (hash[4] + temp1) | 0;
-      hash.length = 8;
-    }
-    for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
-  }
-
-  for (let i = 0; i < 8; i++) {
-    for (let j = 3; j + 1; j--) {
-      const b = (hash[i] >> (j * 8)) & 255;
-      result += (b < 16 ? "0" : "") + b.toString(16);
-    }
-  }
-  return result;
-}
-
-async function computeSha256Hex(text) {
-  const bytes = new TextEncoder().encode(text);
-  if (window.crypto?.subtle) {
-    const digest = await window.crypto.subtle.digest("SHA-256", bytes);
-    return Array.from(new Uint8Array(digest))
-      .map((b) => b.toString(16).padStart(2, "0"))
-      .join("");
-  }
-  const binary = Array.from(bytes, (b) => String.fromCharCode(b)).join("");
-  return sha256FallbackHex(binary);
-}
-
-// ============================================================================
-// ADMIN APPLICATION STATE
+// STATE
 // ============================================================================
 const uiState = {
-  activeTab: "catalog",
+  admin: null,
+  activeTab: "dashboard",
+  dashboard: null,
+  syncOperations: [],
+  categories: [],
+  products: [],
+  profiles: [],
+  galleryItems: [],
+  requests: [],
+  driveFolderMap: null,
   selectedCategorySlug: "agricultural",
   productSearchQuery: "",
+  productStatusFilter: "all",
   selectedProductIds: new Set(),
-  pendingAddImages: [],
-  editingProduct: null, // { slug, id, gallery: [] }
-  quickReplaceTarget: null, // { slug, id }
+  pendingAddImages: [], // [{ fileId, url, fileName }]
+  editingProduct: null, // { dbId, slug, categorySlug, gallery: [{ fileId, url }] }
+  quickReplaceTarget: null, // { dbId, slug, categorySlug }
+  pendingGalleryAsset: null, // { fileId, url, fileName }
+  drivePickerCallback: null,
+  drivePickerContext: {},
   reqSearchQuery: "",
   reqStatusFilter: "all",
   reqCategoryFilter: "all",
   reqSourceFilter: "all",
   reqSortField: "date",
-  reqSortDir: "desc",
-  activeDetailRequestId: null
+  reqSortDir: "desc"
 };
 
 // ============================================================================
-// DOM REFS & HELPERS
+// DOM HELPERS
 // ============================================================================
 const authScreen = document.getElementById("admin-auth-screen");
 const workspaceEl = document.getElementById("admin-workspace");
 const loginForm = document.getElementById("admin-login-form");
+const resetPwForm = document.getElementById("admin-reset-pw-form");
 const loginIdInput = document.getElementById("admin-login-id");
 const loginPwInput = document.getElementById("admin-login-password");
 const loginErrEl = document.getElementById("admin-auth-error");
+const loginInfoEl = document.getElementById("admin-auth-info");
 const pwToggleBtn = document.getElementById("admin-pw-toggle");
 const toastEl = document.getElementById("admin-toast");
+
+const hostBadge = document.getElementById("admin-host-badge");
+if (hostBadge && window.location.host) {
+  hostBadge.textContent = window.location.host;
+}
+
+const customerPortalUrl = getCustomerPortalUrl();
+document.querySelectorAll("[data-storefront-link]").forEach((lnk) => {
+  lnk.setAttribute("href", customerPortalUrl);
+});
 
 let toastTimer = null;
 function showToast(msg, isError = false) {
@@ -154,13 +74,21 @@ function showToast(msg, isError = false) {
   toastEl.classList.toggle("is-error", isError);
   toastTimer = window.setTimeout(() => {
     toastEl.hidden = true;
-  }, 3800);
+  }, 4200);
 }
 
-function formatBytesKB(bytes) {
-  if (!bytes) return "0 KB";
-  const kb = bytes / 1024;
-  return kb >= 1024 ? `${(kb / 1024).toFixed(2)} MB` : `${Math.round(kb)} KB`;
+function showAuthError(msg) {
+  if (loginInfoEl) loginInfoEl.hidden = true;
+  if (!loginErrEl) return;
+  loginErrEl.hidden = !msg;
+  loginErrEl.textContent = msg || "";
+}
+
+function showAuthInfo(msg) {
+  if (loginErrEl) loginErrEl.hidden = true;
+  if (!loginInfoEl) return;
+  loginInfoEl.hidden = !msg;
+  loginInfoEl.textContent = msg || "";
 }
 
 function formatDateTime(iso) {
@@ -175,110 +103,196 @@ function formatDateTime(iso) {
   }
 }
 
+function bindImageFallbacks(container) {
+  if (!container) return;
+  container.querySelectorAll("img").forEach((img) => {
+    if (img.dataset.boundErr === "1") return;
+    img.dataset.boundErr = "1";
+    img.addEventListener("error", () => {
+      if (img.dataset.errDone === "1") return;
+      img.dataset.errDone = "1";
+      img.src = "assets/favicon.png";
+    });
+  });
+}
+
 // ============================================================================
-// EPHEMERAL TAB SESSION AUTHENTICATION
+// SUPABASE + BACKEND ADMIN AUTHENTICATION
 // ============================================================================
-function hasActiveTabSession() {
+async function verifyAndEnterWorkspace() {
+  const sb = getSupabaseClient();
+  if (!sb) {
+    showAuthError(
+      "Supabase frontend configuration is missing. Check VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY."
+    );
+    return false;
+  }
+
+  const { data } = await sb.auth.getSession();
+  if (!data?.session) {
+    uiState.admin = null;
+    if (authScreen) authScreen.hidden = false;
+    if (workspaceEl) workspaceEl.hidden = true;
+    return false;
+  }
+
   try {
-    return Boolean(window.sessionStorage.getItem(TAB_SESSION_KEY));
-  } catch {
+    const verified = await apiFetch("/api/auth/verify", { auth: true });
+    uiState.admin = verified.admin;
+    const emailEl = document.getElementById("admin-session-email");
+    if (emailEl) {
+      emailEl.textContent = `${verified.admin.email} (${verified.admin.role})`;
+    }
+    if (authScreen) authScreen.hidden = true;
+    if (workspaceEl) workspaceEl.hidden = false;
+    await loadAllAdminData();
+    return true;
+  } catch (err) {
+    await sb.auth.signOut();
+    uiState.admin = null;
+    if (authScreen) authScreen.hidden = false;
+    if (workspaceEl) workspaceEl.hidden = true;
+    showAuthError(err.message || "Your account is not authorized for administrator access.");
     return false;
   }
 }
 
-function createTabSessionToken() {
-  const bytes = new Uint8Array(16);
-  if (window.crypto?.getRandomValues) {
-    window.crypto.getRandomValues(bytes);
+async function logoutAdmin() {
+  const sb = getSupabaseClient();
+  if (sb) {
+    await sb.auth.signOut();
   }
-  return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("") || String(Date.now());
-}
-
-function syncAuthView() {
-  const authed = hasActiveTabSession();
-  if (authScreen) authScreen.hidden = authed;
-  if (workspaceEl) workspaceEl.hidden = !authed;
-  if (authed) {
-    renderAllSections();
-  }
-}
-
-function lockAndLogout() {
-  try {
-    window.sessionStorage.removeItem(TAB_SESSION_KEY);
-  } catch {
-    // Ignore storage removal errors
-  }
+  uiState.admin = null;
   if (loginForm) loginForm.reset();
-  if (loginIdInput) loginIdInput.value = "";
-  if (loginPwInput) loginPwInput.value = "";
-  if (loginErrEl) loginErrEl.hidden = true;
-  syncAuthView();
+  if (authScreen) authScreen.hidden = false;
+  if (workspaceEl) workspaceEl.hidden = true;
+  showAuthInfo("Signed out cleanly.");
 }
 
-if (pwToggleBtn && loginPwInput) {
-  pwToggleBtn.addEventListener("click", () => {
-    const show = loginPwInput.type === "password";
-    loginPwInput.type = show ? "text" : "password";
-    pwToggleBtn.setAttribute("aria-label", show ? "Hide password" : "Show password");
-    pwToggleBtn.innerHTML = `<i class="fas fa-${show ? "eye-slash" : "eye"}" aria-hidden="true"></i>`;
-  });
-}
+pwToggleBtn?.addEventListener("click", () => {
+  if (!loginPwInput) return;
+  const show = loginPwInput.type === "password";
+  loginPwInput.type = show ? "text" : "password";
+  pwToggleBtn.setAttribute("aria-label", show ? "Hide password" : "Show password");
+  pwToggleBtn.innerHTML = `<i class="fas fa-${show ? "eye-slash" : "eye"}" aria-hidden="true"></i>`;
+});
 
-if (loginForm) {
-  loginForm.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const enteredId = (loginIdInput?.value || "").trim().toLowerCase();
-    const enteredPw = loginPwInput?.value || "";
+loginForm?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  showAuthError("");
+  const sb = getSupabaseClient();
+  if (!sb) {
+    return showAuthError("Supabase client is not configured.");
+  }
 
-    if (!enteredId || !enteredPw) {
-      if (loginErrEl) {
-        loginErrEl.hidden = false;
-        loginErrEl.textContent = "Please enter both Admin Login ID and Password.";
-      }
+  const email = (loginIdInput?.value || "").trim().toLowerCase();
+  const password = loginPwInput?.value || "";
+  if (!email || !password) {
+    return showAuthError("Please enter both Administrator Email and Password.");
+  }
+
+  const submitBtn = document.getElementById("admin-login-submit");
+  if (submitBtn) submitBtn.disabled = true;
+
+  try {
+    const { error } = await sb.auth.signInWithPassword({ email, password });
+    if (error) {
+      showAuthError(error.message || "Invalid email or password.");
       return;
     }
+    await verifyAndEnterWorkspace();
+  } catch (err) {
+    showAuthError(err.message || "Sign-in failed.");
+  } finally {
+    if (submitBtn) submitBtn.disabled = false;
+  }
+});
 
-    const enteredHash = await computeSha256Hex(enteredPw);
-    if (enteredId !== ADMIN_EMAIL || enteredHash !== ADMIN_PW_HASH) {
-      if (loginErrEl) {
-        loginErrEl.hidden = false;
-        loginErrEl.textContent = "Invalid Admin ID or Password. Please verify your credentials.";
-      }
-      return;
-    }
+document.getElementById("admin-forgot-pw-btn")?.addEventListener("click", async () => {
+  const sb = getSupabaseClient();
+  if (!sb) return showAuthError("Supabase client is not configured.");
+  const email = (loginIdInput?.value || "").trim().toLowerCase();
+  if (!email) {
+    return showAuthError("Enter your administrator email address above, then click Reset password.");
+  }
+  try {
+    const resetRedirectTo = isAdminSubdomainHost()
+      ? `${window.location.origin}/`
+      : `${window.location.origin}/admin.html`;
+    const { error } = await sb.auth.resetPasswordForEmail(email, {
+      redirectTo: resetRedirectTo
+    });
+    if (error) throw error;
+    showAuthInfo(`Password reset link sent to ${email} if it is registered.`);
+  } catch (err) {
+    showAuthError(err.message || "Could not send password reset email.");
+  }
+});
 
-    if (loginErrEl) loginErrEl.hidden = true;
-    try {
-      window.sessionStorage.setItem(TAB_SESSION_KEY, createTabSessionToken());
-    } catch {
-      // Fallback for restricted storage
-    }
-    if (loginIdInput) loginIdInput.value = "";
-    if (loginPwInput) loginPwInput.value = "";
-    syncAuthView();
-  });
-}
+resetPwForm?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const sb = getSupabaseClient();
+  const newPw = document.getElementById("admin-new-password")?.value || "";
+  if (newPw.length < 10) {
+    return showAuthError("Password must be at least 10 characters.");
+  }
+  try {
+    const { error } = await sb.auth.updateUser({ password: newPw });
+    if (error) throw error;
+    resetPwForm.hidden = true;
+    loginForm.hidden = false;
+    showAuthInfo("Password updated. Entering Admin Portal...");
+    await verifyAndEnterWorkspace();
+  } catch (err) {
+    showAuthError(err.message || "Failed to update password.");
+  }
+});
 
-document.getElementById("admin-logout-btn")?.addEventListener("click", lockAndLogout);
-document.getElementById("admin-topbar-logout-btn")?.addEventListener("click", lockAndLogout);
+document.getElementById("admin-logout-btn")?.addEventListener("click", logoutAdmin);
+document.getElementById("admin-topbar-logout-btn")?.addEventListener("click", logoutAdmin);
 
 // ============================================================================
-// NAVIGATION & TOPBAR SWITCHING
+// DATA LOADING
+// ============================================================================
+async function loadAllAdminData() {
+  const [dashRes, catRes, prodRes, profRes, galRes, reqRes, opsRes] = await Promise.allSettled([
+    apiFetch("/api/admin/dashboard", { auth: true }),
+    apiFetch("/api/categories?includeInactive=true", { auth: true }),
+    apiFetch("/api/products?includeDrafts=true", { auth: true }),
+    apiFetch("/api/leadership"),
+    apiFetch("/api/admin/gallery", { auth: true }),
+    apiFetch("/api/quotations", { auth: true }),
+    apiFetch("/api/admin/sync-operations", { auth: true })
+  ]);
+
+  if (dashRes.status === "fulfilled") uiState.dashboard = dashRes.value;
+  if (catRes.status === "fulfilled") uiState.categories = catRes.value.categories || [];
+  if (prodRes.status === "fulfilled") uiState.products = prodRes.value.products || [];
+  if (profRes.status === "fulfilled") uiState.profiles = profRes.value.profiles || [];
+  if (galRes.status === "fulfilled") uiState.galleryItems = galRes.value.items || [];
+  if (reqRes.status === "fulfilled") uiState.requests = reqRes.value.requests || [];
+  if (opsRes.status === "fulfilled") uiState.syncOperations = opsRes.value.operations || [];
+
+  if (
+    uiState.categories.length &&
+    !uiState.categories.some((c) => c.slug === uiState.selectedCategorySlug)
+  ) {
+    uiState.selectedCategorySlug = uiState.categories[0].slug;
+  }
+
+  renderAllSections();
+  notifyStoreChange("remote-invalidate");
+}
+
+// ============================================================================
+// NAVIGATION & TOPBAR
 // ============================================================================
 const TAB_TITLES = {
-  catalog: {
-    kicker: "SECTION 01 • CATALOG MANAGEMENT",
-    title: "Categories & Products Manager"
-  },
-  profiles: {
-    kicker: "SECTION 02 • HOMEPAGE LEADERSHIP",
-    title: "3 Permanent Profile Cards"
-  },
-  requests: {
-    kicker: "SECTION 03 • CUSTOMER QUOTATIONS",
-    title: "Quote Requests Portal"
-  }
+  dashboard: { kicker: "OVERVIEW • PLATFORM STATUS", title: "CMS Dashboard & Health" },
+  catalog: { kicker: "SECTION 01 • CATALOG MANAGEMENT", title: "Categories & Products Manager" },
+  profiles: { kicker: "SECTION 02 • HOMEPAGE LEADERSHIP", title: "3 Permanent Leadership Profiles" },
+  gallery: { kicker: "SECTION 03 • GOOGLE DRIVE GALLERY", title: "Website Gallery Manager" },
+  requests: { kicker: "SECTION 04 • CUSTOMER QUOTATIONS", title: "Quote Requests & Email Portal" }
 };
 
 function switchAdminTab(tabName) {
@@ -291,64 +305,401 @@ function switchAdminTab(tabName) {
     sec.hidden = !active;
     sec.classList.toggle("is-active", active);
   });
-  const meta = TAB_TITLES[tabName] || TAB_TITLES.catalog;
-  const kickerEl = document.getElementById("admin-topbar-kicker");
-  const titleEl = document.getElementById("admin-topbar-title");
-  if (kickerEl) kickerEl.textContent = meta.kicker;
-  if (titleEl) titleEl.textContent = meta.title;
+  const meta = TAB_TITLES[tabName] || TAB_TITLES.dashboard;
+  document.getElementById("admin-topbar-kicker").textContent = meta.kicker;
+  document.getElementById("admin-topbar-title").textContent = meta.title;
   document.getElementById("admin-sidebar")?.classList.remove("is-open");
 }
 
 document.querySelectorAll(".admin-nav-btn").forEach((btn) => {
   btn.addEventListener("click", () => switchAdminTab(btn.dataset.adminTab));
 });
-
 document.getElementById("admin-mobile-menu-btn")?.addEventListener("click", () => {
   document.getElementById("admin-sidebar")?.classList.toggle("is-open");
 });
 
 // ============================================================================
-// SECTION 1: CATEGORIES & PRODUCTS CRUD
+// DASHBOARD & HEALTH
 // ============================================================================
-function renderStatsAndBadges() {
-  const stats = getCatalogStats();
-  const requests = getQuoteRequests();
+function statusBadgeHtml(val) {
+  const txt = String(val || "unknown");
+  const isOk = txt.includes("connected") || txt.includes("online") || txt.includes("configured");
+  const isWarn = txt.includes("not_configured");
+  const cls = isOk ? "is-ok" : isWarn ? "is-warn" : "is-err";
+  return `<span class="admin-status-badge ${cls}">${escapeHtml(txt)}</span>`;
+}
 
-  const navProd = document.getElementById("nav-badge-products");
-  const navReq = document.getElementById("nav-badge-requests");
-  const storageEl = document.getElementById("admin-storage-used");
-  if (navProd) navProd.textContent = String(stats.totalProducts);
-  if (navReq) navReq.textContent = String(requests.length);
-  if (storageEl) storageEl.textContent = formatBytesKB(stats.storageBytesUsed);
+function renderDashboardSection() {
+  const dash = uiState.dashboard;
+  const m = dash?.metrics || {};
+  document.getElementById("nav-badge-products").textContent = String(
+    m.totalProducts ?? uiState.products.length
+  );
+  document.getElementById("nav-badge-gallery").textContent = String(uiState.galleryItems.length);
+  document.getElementById("nav-badge-requests").textContent = String(
+    m.totalQuotations ?? uiState.requests.length
+  );
 
-  const totalEl = document.getElementById("stat-total-products");
-  const addedEl = document.getElementById("stat-custom-added");
-  const editedEl = document.getElementById("stat-edited-count");
-  const renamedEl = document.getElementById("stat-renamed-cats");
-  const deletedEl = document.getElementById("stat-deleted-count");
-  if (totalEl) totalEl.textContent = String(stats.totalProducts);
-  if (addedEl) addedEl.textContent = `${stats.customAddedCount} custom added`;
-  if (editedEl) editedEl.textContent = String(stats.editedCount);
-  if (renamedEl) renamedEl.textContent = `${stats.renamedCatsCount} categories renamed`;
-  if (deletedEl) deletedEl.textContent = String(stats.deletedCount);
+  document.getElementById("dash-total-products").textContent = String(
+    m.totalProducts ?? uiState.products.length
+  );
+  document.getElementById("dash-draft-products").textContent = `${m.draftProducts ?? 0} draft(s)`;
+  document.getElementById("dash-total-categories").textContent = String(
+    m.totalCategories ?? uiState.categories.length
+  );
+  document.getElementById("dash-total-images").textContent = String(m.totalDriveImages ?? 0);
+  document.getElementById("dash-total-quotes").textContent = String(
+    m.totalQuotations ?? uiState.requests.length
+  );
+  document.getElementById("dash-leadership-count").textContent = `${m.leadershipProfiles ?? 3} Leadership profiles`;
+  document.getElementById("dash-pending-ops-count").textContent = String(
+    m.pendingSyncOperations ?? 0
+  );
+
+  const ints = dash?.integrations || {};
+  const sidebarPill = document.getElementById("sidebar-health-pill");
+  if (sidebarPill) {
+    sidebarPill.textContent = ints.googleDrive === "configured" ? "All Ready" : "Partial Setup";
+  }
+
+  const healthList = document.getElementById("dash-health-list");
+  if (healthList) {
+    healthList.innerHTML = [
+      ["Render Backend API", ints.backend || "online"],
+      ["Supabase PostgreSQL & Auth", ints.supabase || "connected"],
+      ["Google Drive OAuth Storage", ints.googleDrive || "not_configured"],
+      ["Google Picker API", ints.googlePicker || "not_configured"],
+      ["Quotation Email Service", ints.email || "not_configured"]
+    ]
+      .map(
+        ([label, val]) => `
+        <div class="admin-health-row">
+          <span>${escapeHtml(label)}</span>
+          ${statusBadgeHtml(val)}
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  const recentEl = document.getElementById("dash-recent-updates");
+  if (recentEl) {
+    const prods = dash?.recentUpdates?.products || [];
+    const quotes = dash?.recentUpdates?.quotations || [];
+    const items = [
+      ...quotes.map((q) => ({
+        title: `Quote ${q.request_code}: ${q.customer_name}`,
+        meta: `${q.product} • Email: ${q.email_status}`,
+        date: q.created_at
+      })),
+      ...prods.map((p) => ({
+        title: `Product: ${p.title}`,
+        meta: `Status: ${p.status}`,
+        date: p.updated_at
+      }))
+    ]
+      .sort((a, b) => new Date(b.date) - new Date(a.date))
+      .slice(0, 6);
+
+    recentEl.innerHTML = items.length
+      ? items
+          .map(
+            (it) => `
+          <div class="admin-recent-row">
+            <div>
+              <strong style="display:block;color:#fff;">${escapeHtml(it.title)}</strong>
+              <span style="font-size:12px;color:var(--text-muted);">${escapeHtml(it.meta)}</span>
+            </div>
+            <span class="tabular-nums" style="font-size:11.5px;color:var(--text-muted);">${escapeHtml(formatDateTime(it.date))}</span>
+          </div>
+        `
+          )
+          .join("")
+      : `<div class="admin-empty-box">No recent activity yet.</div>`;
+  }
+
+  const opsEl = document.getElementById("dash-sync-ops-list");
+  if (opsEl) {
+    const ops = uiState.syncOperations.slice(0, 10);
+    opsEl.innerHTML = ops.length
+      ? ops
+          .map(
+            (op) => `
+          <div class="admin-recent-row" style="margin-bottom:8px;">
+            <div>
+              <strong style="color:#fff;">${escapeHtml(op.operation_type)} (${escapeHtml(op.target_id)})</strong>
+              <div style="font-size:12px;color:var(--text-muted);">${escapeHtml(op.last_error || "Queued")} • Attempts: ${op.attempts}</div>
+            </div>
+            ${statusBadgeHtml(op.status === "completed" ? "connected" : op.status === "pending" ? "not_configured" : "error")}
+          </div>
+        `
+          )
+          .join("")
+      : `<div style="font-size:13px;color:var(--text-muted);">No pending Google Drive cleanups or email retries.</div>`;
+  }
+}
+
+document.getElementById("dash-refresh-btn")?.addEventListener("click", async () => {
+  await loadAllAdminData();
+  showToast("Dashboard status refreshed.");
+});
+
+async function handleSyncFolders() {
+  try {
+    const res = await apiFetch("/api/drive/folders/sync", { method: "POST", auth: true });
+    uiState.driveFolderMap = res.folderMap;
+    showToast("SVL Machines Google Drive folder hierarchy verified and synced.");
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
+}
+
+async function handleReconcile() {
+  try {
+    const res = await apiFetch("/api/admin/reconcile", { method: "POST", auth: true });
+    showToast(
+      `Reconciliation complete: ${res.summary.succeeded} succeeded, ${res.summary.failed} failed.`
+    );
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
+}
+
+document.getElementById("admin-sync-folders-btn")?.addEventListener("click", handleSyncFolders);
+document.getElementById("admin-reconcile-btn")?.addEventListener("click", handleReconcile);
+document.getElementById("dash-run-reconcile-btn")?.addEventListener("click", handleReconcile);
+
+// ============================================================================
+// GOOGLE DRIVE UPLOAD & PICKER HELPERS
+// ============================================================================
+async function uploadFileToDriveEndpoint(file, { categorySlug = "", folderKey = "" } = {}) {
+  const formData = new FormData();
+  formData.append("image", file);
+  if (categorySlug) formData.append("categorySlug", categorySlug);
+  if (folderKey) formData.append("folderKey", folderKey);
+
+  const res = await apiFetch("/api/drive/upload", {
+    method: "POST",
+    auth: true,
+    body: formData
+  });
+  return {
+    fileId: res.asset.fileId,
+    url: resolveMediaUrl(res.asset.imageUrl),
+    fileName: res.asset.fileName
+  };
+}
+
+const driveBrowserModal = document.getElementById("admin-drive-browser-modal");
+const driveFolderSelect = document.getElementById("drive-browser-folder-select");
+const driveSearchInput = document.getElementById("drive-browser-search");
+const driveBrowserGrid = document.getElementById("drive-browser-grid");
+const driveBrowserStatus = document.getElementById("drive-browser-status");
+
+async function loadDriveBrowserImages() {
+  if (!driveBrowserGrid) return;
+  driveBrowserStatus.textContent = "Loading images from SVL Machines Google Drive...";
+  driveBrowserGrid.innerHTML = "";
+
+  try {
+    const params = new URLSearchParams();
+    const selVal = driveFolderSelect?.value || "";
+    if (selVal.startsWith("cat:")) {
+      params.set("categorySlug", selVal.slice(4));
+    } else if (selVal) {
+      params.set("folderKey", selVal);
+    }
+    const q = (driveSearchInput?.value || "").trim();
+    if (q) params.set("query", q);
+
+    const res = await apiFetch(`/api/drive/images?${params.toString()}`, { auth: true });
+    uiState.driveFolderMap = res.folderMap || uiState.driveFolderMap;
+    const files = res.files || [];
+
+    driveBrowserStatus.textContent = files.length
+      ? `${files.length} image(s) found in Google Drive. Click any image to attach without re-uploading.`
+      : "No images found in this Drive folder yet.";
+
+    driveBrowserGrid.innerHTML = files
+      .map(
+        (f) => `
+        <article class="admin-prod-card">
+          <div class="admin-prod-card-top">
+            <img src="${escapeHtml(resolveMediaUrl(f.imageUrl))}" alt="${escapeHtml(f.fileName)}" loading="lazy">
+          </div>
+          <div class="admin-prod-card-body">
+            <h4 class="admin-prod-name">${escapeHtml(f.fileName)}</h4>
+            <div class="admin-prod-actions">
+              <button type="button" class="admin-btn-primary admin-btn-sm" style="width:100%;" data-pick-drive-id="${escapeHtml(f.fileId)}" data-pick-drive-url="${escapeHtml(resolveMediaUrl(f.imageUrl))}" data-pick-drive-name="${escapeHtml(f.fileName)}">
+                Select Image
+              </button>
+            </div>
+          </div>
+        </article>
+      `
+      )
+      .join("");
+
+    bindImageFallbacks(driveBrowserGrid);
+    driveBrowserGrid.querySelectorAll("[data-pick-drive-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const picked = {
+          fileId: btn.dataset.pickDriveId,
+          url: btn.dataset.pickDriveUrl,
+          fileName: btn.dataset.pickDriveName
+        };
+        const cb = uiState.drivePickerCallback;
+        closeDriveBrowserModal();
+        if (typeof cb === "function") cb(picked);
+      });
+    });
+  } catch (err) {
+    driveBrowserStatus.textContent = err.message || "Failed to browse Google Drive.";
+  }
+}
+
+function populateDriveFolderSelect(defaultCategorySlug = "") {
+  if (!driveFolderSelect) return;
+  const catOpts = uiState.categories
+    .map(
+      (c) =>
+        `<option value="cat:${escapeHtml(c.slug)}" ${c.slug === defaultCategorySlug ? "selected" : ""}>${escapeHtml(c.driveFolderName || c.name)}</option>`
+    )
+    .join("");
+
+  driveFolderSelect.innerHTML = `
+    <option value="">All SVL Machines Folders</option>
+    ${catOpts}
+    <option value="leadership_director">Leadership Profiles / Director</option>
+    <option value="leadership_managing_director">Leadership Profiles / Managing Director</option>
+    <option value="leadership_third_profile">Leadership Profiles / Third Leadership Profile</option>
+    <option value="website_gallery">Website Gallery</option>
+    <option value="other_images">Other Images</option>
+  `;
+}
+
+function openDriveBrowserModal(context = {}, onSelect) {
+  uiState.drivePickerCallback = onSelect;
+  uiState.drivePickerContext = context;
+  populateDriveFolderSelect(context.categorySlug || "");
+  if (context.folderKey && driveFolderSelect) {
+    driveFolderSelect.value = context.folderKey;
+  }
+  if (driveSearchInput) driveSearchInput.value = "";
+  if (driveBrowserModal) driveBrowserModal.hidden = false;
+  loadDriveBrowserImages();
+}
+
+function closeDriveBrowserModal() {
+  if (driveBrowserModal) driveBrowserModal.hidden = true;
+  uiState.drivePickerCallback = null;
+}
+
+document.getElementById("drive-browser-close")?.addEventListener("click", closeDriveBrowserModal);
+driveBrowserModal?.addEventListener("click", (e) => {
+  if (e.target === driveBrowserModal) closeDriveBrowserModal();
+});
+driveFolderSelect?.addEventListener("change", loadDriveBrowserImages);
+driveSearchInput?.addEventListener("input", loadDriveBrowserImages);
+
+document.getElementById("drive-open-google-picker-btn")?.addEventListener("click", async () => {
+  try {
+    const tokenInfo = await apiFetch("/api/drive/picker-token", { auth: true });
+    const ctx = uiState.drivePickerContext || {};
+    const targetFolderId =
+      (ctx.categorySlug && tokenInfo.folderMap?.categories?.[ctx.categorySlug]) ||
+      (ctx.folderKey && tokenInfo.folderMap?.leadership?.[ctx.folderKey]) ||
+      tokenInfo.rootFolderId;
+
+    await openGoogleDrivePicker({
+      accessToken: tokenInfo.accessToken,
+      pickerApiKey: tokenInfo.pickerApiKey,
+      rootFolderId: tokenInfo.rootFolderId,
+      folderId: targetFolderId,
+      onPicked: async (doc) => {
+        try {
+          const registered = await apiFetch("/api/drive/picker/select", {
+            method: "POST",
+            auth: true,
+            body: {
+              fileId: doc.id,
+              folderKey: ctx.categorySlug ? `category:${ctx.categorySlug}` : ctx.folderKey || "picker_selected"
+            }
+          });
+          const picked = {
+            fileId: registered.asset.fileId,
+            url: resolveMediaUrl(registered.asset.imageUrl),
+            fileName: registered.asset.fileName
+          };
+          const cb = uiState.drivePickerCallback;
+          closeDriveBrowserModal();
+          if (typeof cb === "function") cb(picked);
+        } catch (err) {
+          showToast(err.message, true);
+        }
+      }
+    });
+  } catch (err) {
+    showToast(err.message || "Google Picker could not be opened. You can still select images directly in this Drive Browser.", true);
+  }
+});
+
+// ============================================================================
+// CATEGORIES & PRODUCTS MANAGEMENT
+// ============================================================================
+function getSelectedCategory() {
+  return (
+    uiState.categories.find((c) => c.slug === uiState.selectedCategorySlug) ||
+    uiState.categories[0] ||
+    null
+  );
+}
+
+function populateCategoryDropdowns() {
+  const opts = uiState.categories
+    .map(
+      (c) =>
+        `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.name)}${c.isActive ? "" : " (Hidden)"}</option>`
+    )
+    .join("");
+
+  const addSel = document.getElementById("new-prod-category");
+  if (addSel) {
+    addSel.innerHTML = opts;
+    if (uiState.selectedCategorySlug) addSel.value = uiState.selectedCategorySlug;
+  }
+
+  const editSel = document.getElementById("edit-prod-category");
+  if (editSel) editSel.innerHTML = opts;
+
+  const galSel = document.getElementById("gal-category");
+  if (galSel) {
+    galSel.innerHTML = `<option value="">General Website Gallery</option>` +
+      uiState.categories
+        .map((c) => `<option value="${escapeHtml(String(c.id))}">${escapeHtml(c.name)}</option>`)
+        .join("");
+  }
 }
 
 function renderCategoryRail() {
   const listEl = document.getElementById("admin-cat-list");
   if (!listEl) return;
-  const cats = getLiveCategories();
-  listEl.innerHTML = cats
-    .map(
-      (c) => `
-      <button type="button" class="admin-cat-btn ${c.slug === uiState.selectedCategorySlug ? "is-active" : ""}" data-cat-slug="${escapeHtml(c.slug)}">
-        <div>
-          <span class="admin-cat-btn-code">CATEGORY ${escapeHtml(c.code)}</span>
-          <span class="admin-cat-btn-title">${escapeHtml(c.title)}</span>
-        </div>
-        <span class="admin-cat-btn-count">${c.models.length}</span>
-      </button>
-    `
-    )
+
+  listEl.innerHTML = uiState.categories
+    .map((c) => {
+      const count = uiState.products.filter((p) => p.categoryId === c.id).length;
+      return `
+        <button type="button" class="admin-cat-btn ${c.slug === uiState.selectedCategorySlug ? "is-active" : ""}" data-cat-slug="${escapeHtml(c.slug)}">
+          <div>
+            <span class="admin-cat-btn-code">CAT ${escapeHtml(c.code)}${c.isActive ? "" : " • INACTIVE"}</span>
+            <span class="admin-cat-btn-title">${escapeHtml(c.name)}</span>
+          </div>
+          <span class="admin-cat-btn-count">${count}</span>
+        </button>
+      `;
+    })
     .join("");
 
   listEl.querySelectorAll(".admin-cat-btn").forEach((btn) => {
@@ -372,15 +723,16 @@ function renderPendingAddPreviews() {
   }
   strip.innerHTML = uiState.pendingAddImages
     .map(
-      (src, idx) => `
-      <div class="admin-thumb-chip ${idx === 0 ? "is-primary" : ""}" title="${idx === 0 ? "Primary Product Image" : "Gallery Image"}">
-        <img src="${escapeHtml(src)}" alt="Preview ${idx + 1}">
+      (img, idx) => `
+      <div class="admin-thumb-chip ${idx === 0 ? "is-primary" : ""}" title="${idx === 0 ? "Primary Image" : "Gallery Image"}">
+        <img src="${escapeHtml(resolveMediaUrl(img.url))}" alt="Preview ${idx + 1}">
         <button type="button" class="admin-thumb-remove" data-remove-idx="${idx}" aria-label="Remove image">&times;</button>
       </div>
     `
     )
     .join("");
 
+  bindImageFallbacks(strip);
   strip.querySelectorAll(".admin-thumb-remove").forEach((btn) => {
     btn.addEventListener("click", () => {
       const idx = Number(btn.dataset.removeIdx);
@@ -392,20 +744,15 @@ function renderPendingAddPreviews() {
 
 function updateSelectionUi(visibleModels) {
   const count = uiState.selectedProductIds.size;
-  const bulkBtn = document.getElementById("admin-bulk-delete-btn");
-  const clearBtn = document.getElementById("admin-clear-sel-btn");
-  const selSpan = document.getElementById("admin-sel-count");
-  const selInlineSpan = document.getElementById("admin-sel-count-inline");
-
-  if (selSpan) selSpan.textContent = String(count);
-  if (selInlineSpan) selInlineSpan.textContent = String(count);
-  if (bulkBtn) bulkBtn.disabled = count === 0;
-  if (clearBtn) clearBtn.hidden = count === 0;
+  document.getElementById("admin-sel-count").textContent = String(count);
+  document.getElementById("admin-sel-count-inline").textContent = String(count);
+  document.getElementById("admin-bulk-delete-btn").disabled = count === 0;
+  document.getElementById("admin-clear-sel-btn").hidden = count === 0;
 
   const selectAllBtn = document.getElementById("admin-select-all-btn");
   if (selectAllBtn && visibleModels) {
     const allSelected =
-      visibleModels.length > 0 && visibleModels.every((m) => uiState.selectedProductIds.has(m.id));
+      visibleModels.length > 0 && visibleModels.every((m) => uiState.selectedProductIds.has(m.slug));
     selectAllBtn.querySelector("span").textContent = allSelected
       ? "Unselect All Visible"
       : "Select All Visible";
@@ -413,66 +760,75 @@ function updateSelectionUi(visibleModels) {
 }
 
 function renderCatalogSection() {
-  renderStatsAndBadges();
+  populateCategoryDropdowns();
   renderCategoryRail();
 
-  const activeCat = getLiveCategoryBySlug(uiState.selectedCategorySlug);
-  const codeEl = document.getElementById("active-cat-code");
-  const titleInput = document.getElementById("cat-edit-title");
-  const taglineInput = document.getElementById("cat-edit-tagline");
-  const targetPill = document.getElementById("add-prod-target-cat");
+  const activeCat = getSelectedCategory();
+  if (!activeCat) return;
 
-  if (codeEl) codeEl.textContent = `PRODUCT CATEGORY ${activeCat.code}`;
-  if (titleInput) titleInput.value = activeCat.title;
-  if (taglineInput) taglineInput.value = activeCat.tagline || "";
-  if (targetPill) targetPill.textContent = activeCat.title;
+  document.getElementById("active-cat-code").textContent = `PRODUCT CATEGORY ${activeCat.code}`;
+  document.getElementById("active-cat-drive-badge").textContent = activeCat.googleDriveFolderId
+    ? `Drive ID: ${activeCat.googleDriveFolderId.slice(0, 12)}…`
+    : "Drive folder not yet synced";
+  document.getElementById("cat-edit-title").value = activeCat.name;
+  document.getElementById("cat-edit-tagline").value = activeCat.tagline || "";
+  document.getElementById("cat-edit-description").value = activeCat.description || "";
+  document.getElementById("cat-edit-order").value = String(activeCat.displayOrder ?? 0);
+  document.getElementById("cat-edit-active").checked = Boolean(activeCat.isActive);
+  document.getElementById("add-prod-target-cat").textContent = activeCat.name;
 
   const q = uiState.productSearchQuery.trim().toLowerCase();
-  const visible = activeCat.models.filter((m) =>
-    !q || m.name.toLowerCase().includes(q) || (m.description || "").toLowerCase().includes(q)
-  );
+  const statusF = uiState.productStatusFilter;
 
-  const countLabel = document.getElementById("admin-prod-count-label");
-  if (countLabel) {
-    countLabel.textContent = `Showing ${visible.length} of ${activeCat.models.length} products in ${activeCat.title}`;
-  }
+  const catProducts = uiState.products.filter((p) => p.categoryId === activeCat.id);
+  const visible = catProducts.filter((p) => {
+    if (statusF !== "all" && p.status !== statusF) return false;
+    if (q && !`${p.title} ${p.description}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  document.getElementById("admin-prod-count-label").textContent =
+    `Showing ${visible.length} of ${catProducts.length} products in ${activeCat.name}`;
 
   const grid = document.getElementById("admin-product-grid");
   if (!grid) return;
 
   if (!visible.length) {
-    grid.innerHTML = `<div class="admin-empty-box" style="grid-column:1/-1;">No products matched "${escapeHtml(q)}" in this category. Add a new product above or clear your search filter.</div>`;
+    grid.innerHTML = `<div class="admin-empty-box" style="grid-column:1/-1;">No products matched in ${escapeHtml(activeCat.name)}.</div>`;
     updateSelectionUi(visible);
     return;
   }
 
   grid.innerHTML = visible
     .map((m) => {
-      const checked = uiState.selectedProductIds.has(m.id);
-      const imgCount = (m.galleryImages || []).length || 1;
-      const badge = m._isCustom ? "CUSTOM" : m._isEdited ? "EDITED" : `${imgCount} IMG`;
+      const checked = uiState.selectedProductIds.has(m.slug);
+      const badge = m.status === "draft" ? "DRAFT" : m.googleDriveFileId ? "DRIVE" : "CATALOG";
+      const thumb = resolveMediaUrl(m.mainImage || activeCat.fallbackHeroImage || "assets/favicon.png");
       return `
-        <article class="admin-prod-card ${checked ? "is-selected" : ""}" data-prod-id="${escapeHtml(m.id)}">
+        <article class="admin-prod-card ${checked ? "is-selected" : ""}" data-prod-slug="${escapeHtml(m.slug)}">
           <div class="admin-prod-card-top">
             <label class="admin-prod-checkbox-label" title="Select product">
-              <input type="checkbox" class="admin-prod-check" data-prod-id="${escapeHtml(m.id)}" ${checked ? "checked" : ""}>
+              <input type="checkbox" class="admin-prod-check" data-prod-slug="${escapeHtml(m.slug)}" ${checked ? "checked" : ""}>
             </label>
             <span class="admin-prod-flag">${escapeHtml(badge)}</span>
-            <img src="${escapeHtml(m.mainImage || activeCat.fallbackHeroImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
+            <img src="${escapeHtml(thumb)}" alt="${escapeHtml(m.title)}" loading="lazy">
           </div>
           <div class="admin-prod-card-body">
-            <h4 class="admin-prod-name">${escapeHtml(m.name)}</h4>
-            <div class="admin-prod-sub">${escapeHtml(m.price || "Price on Request")}</div>
+            <h4 class="admin-prod-name">${escapeHtml(m.title)}</h4>
+            <div class="admin-prod-sub">${escapeHtml(m.priceLabel || "Price on Request")} &bull; Order #${m.displayOrder ?? 0}</div>
             <div class="admin-prod-actions">
-              <button type="button" class="admin-icon-action" data-action="quick-img" data-prod-id="${escapeHtml(m.id)}" title="Replace Primary Image">
+              <button type="button" class="admin-icon-action" data-action="quick-img" data-prod-slug="${escapeHtml(m.slug)}" title="Replace Primary Image">
                 <i class="fas fa-image" aria-hidden="true"></i>
                 <span>Replace Img</span>
               </button>
-              <button type="button" class="admin-icon-action" data-action="edit" data-prod-id="${escapeHtml(m.id)}" title="Edit Name & Gallery">
+              <button type="button" class="admin-icon-action" data-action="toggle-pub" data-prod-slug="${escapeHtml(m.slug)}" title="${m.status === "published" ? "Unpublish to Draft" : "Publish"}">
+                <i class="fas fa-${m.status === "published" ? "eye-slash" : "globe"}" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="admin-icon-action" data-action="edit" data-prod-slug="${escapeHtml(m.slug)}" title="Edit Product">
                 <i class="fas fa-pen" aria-hidden="true"></i>
                 <span>Edit</span>
               </button>
-              <button type="button" class="admin-icon-action is-delete" data-action="delete" data-prod-id="${escapeHtml(m.id)}" title="Delete Product">
+              <button type="button" class="admin-icon-action is-delete" data-action="delete" data-prod-slug="${escapeHtml(m.slug)}" title="Delete Product">
                 <i class="fas fa-trash" aria-hidden="true"></i>
               </button>
             </div>
@@ -482,37 +838,63 @@ function renderCatalogSection() {
     })
     .join("");
 
+  bindImageFallbacks(grid);
+
   grid.querySelectorAll(".admin-prod-check").forEach((cb) => {
     cb.addEventListener("change", () => {
-      const pid = cb.dataset.prodId;
-      if (cb.checked) uiState.selectedProductIds.add(pid);
-      else uiState.selectedProductIds.delete(pid);
+      const slug = cb.dataset.prodSlug;
+      if (cb.checked) uiState.selectedProductIds.add(slug);
+      else uiState.selectedProductIds.delete(slug);
       cb.closest(".admin-prod-card")?.classList.toggle("is-selected", cb.checked);
       updateSelectionUi(visible);
     });
   });
 
   grid.querySelectorAll("[data-action]").forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", async () => {
       const action = btn.dataset.action;
-      const pid = btn.dataset.prodId;
+      const slug = btn.dataset.prodSlug;
+      const prod = uiState.products.find((p) => p.slug === slug);
+      if (!prod) return;
+
       if (action === "edit") {
-        openEditProductModal(activeCat.slug, pid);
+        openEditProductModal(prod);
       } else if (action === "quick-img") {
-        uiState.quickReplaceTarget = { slug: activeCat.slug, id: pid };
+        uiState.quickReplaceTarget = prod;
         const quickInput = document.getElementById("quick-replace-image-input");
         if (quickInput) {
           quickInput.value = "";
           quickInput.click();
         }
+      } else if (action === "toggle-pub") {
+        const nextStatus = prod.status === "published" ? "draft" : "published";
+        try {
+          await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
+            method: "PATCH",
+            auth: true,
+            body: { status: nextStatus }
+          });
+          showToast(`Product "${prod.title}" marked as ${nextStatus}.`);
+          await loadAllAdminData();
+        } catch (err) {
+          showToast(err.message, true);
+        }
       } else if (action === "delete") {
-        const target = activeCat.models.find((item) => item.id === pid);
-        const ok = window.confirm(`Delete "${target?.name || pid}" from ${activeCat.title}?`);
+        const ok = window.confirm(
+          `Delete "${prod.title}"? Its Google Drive image will also be removed if no other product or profile uses it.`
+        );
         if (!ok) return;
-        deleteProductsInCategory(activeCat.slug, [pid]);
-        uiState.selectedProductIds.delete(pid);
-        showToast(`Deleted "${target?.name || "product"}" from ${activeCat.title}.`);
-        renderCatalogSection();
+        try {
+          await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
+            method: "DELETE",
+            auth: true
+          });
+          uiState.selectedProductIds.delete(prod.slug);
+          showToast(`Deleted "${prod.title}".`);
+          await loadAllAdminData();
+        } catch (err) {
+          showToast(err.message, true);
+        }
       }
     });
   });
@@ -520,137 +902,281 @@ function renderCatalogSection() {
   updateSelectionUi(visible);
 }
 
-// Rename Category Form
-document.getElementById("admin-cat-rename-form")?.addEventListener("submit", (e) => {
+// Create Category
+document.getElementById("admin-new-cat-toggle")?.addEventListener("click", () => {
+  const form = document.getElementById("admin-create-cat-form");
+  if (form) form.hidden = !form.hidden;
+});
+document.getElementById("admin-new-cat-cancel")?.addEventListener("click", () => {
+  const form = document.getElementById("admin-create-cat-form");
+  if (form) form.hidden = true;
+});
+document.getElementById("admin-create-cat-form")?.addEventListener("submit", async (e) => {
   e.preventDefault();
-  const titleVal = document.getElementById("cat-edit-title")?.value.trim();
-  const taglineVal = document.getElementById("cat-edit-tagline")?.value.trim();
+  const name = document.getElementById("new-cat-name")?.value.trim();
+  const tagline = document.getElementById("new-cat-tagline")?.value.trim();
   try {
-    updateCategoryMeta(uiState.selectedCategorySlug, {
-      title: titleVal,
-      tagline: taglineVal
+    const res = await apiFetch("/api/categories", {
+      method: "POST",
+      auth: true,
+      body: { name, tagline, isActive: true }
     });
-    showToast(`Category renamed to "${titleVal}". Storefront updated.`);
-    renderCatalogSection();
-    renderRequestFilters();
+    e.target.reset();
+    e.target.hidden = true;
+    uiState.selectedCategorySlug = res.category.slug;
+    showToast(`Created category "${res.category.name}" and linked Google Drive folder.`);
+    await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
   }
 });
 
-// Add Product Form + Image Upload
+// Edit Category
+document.getElementById("admin-cat-rename-form")?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const activeCat = getSelectedCategory();
+  if (!activeCat) return;
+  try {
+    await apiFetch(`/api/categories/${encodeURIComponent(activeCat.slug)}`, {
+      method: "PATCH",
+      auth: true,
+      body: {
+        name: document.getElementById("cat-edit-title")?.value.trim(),
+        tagline: document.getElementById("cat-edit-tagline")?.value.trim(),
+        description: document.getElementById("cat-edit-description")?.value.trim(),
+        displayOrder: Number(document.getElementById("cat-edit-order")?.value || 0),
+        isActive: Boolean(document.getElementById("cat-edit-active")?.checked)
+      }
+    });
+    showToast("Category saved.");
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
+});
+
+document.getElementById("cat-sync-drive-btn")?.addEventListener("click", async () => {
+  const activeCat = getSelectedCategory();
+  if (!activeCat) return;
+  try {
+    await apiFetch(`/api/categories/${encodeURIComponent(activeCat.slug)}`, {
+      method: "PATCH",
+      auth: true,
+      body: { syncDriveFolder: true }
+    });
+    showToast(`Verified Google Drive folder for ${activeCat.name}.`);
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
+});
+
+// Add Product Image Upload (uploads directly to target category's Drive folder)
+document.getElementById("new-prod-category")?.addEventListener("change", (e) => {
+  const chosen = uiState.categories.find((c) => c.slug === e.target.value);
+  if (chosen) {
+    document.getElementById("add-prod-target-cat").textContent = chosen.name;
+  }
+});
+
 document.getElementById("new-prod-images")?.addEventListener("change", async (e) => {
   const files = Array.from(e.target.files || []);
   if (!files.length) return;
+  const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
+  const progEl = document.getElementById("new-prod-upload-progress");
+
   try {
-    for (const file of files) {
-      const dataUrl = await compressImageFile(file, { maxSide: 850, quality: 0.8 });
-      uiState.pendingAddImages.push(dataUrl);
+    for (let i = 0; i < files.length; i++) {
+      if (progEl) {
+        progEl.hidden = false;
+        progEl.textContent = `Uploading image ${i + 1} of ${files.length} to SVL Machines/${catSlug}...`;
+      }
+      const asset = await uploadFileToDriveEndpoint(files[i], { categorySlug: catSlug });
+      uiState.pendingAddImages.push(asset);
+      renderPendingAddPreviews();
     }
-    renderPendingAddPreviews();
+    showToast(`Uploaded ${files.length} image(s) to Google Drive.`);
   } catch (err) {
     showToast(err.message, true);
+  } finally {
+    if (progEl) progEl.hidden = true;
+    e.target.value = "";
   }
-  e.target.value = "";
 });
 
-document.getElementById("admin-add-product-form")?.addEventListener("submit", (e) => {
+document.getElementById("new-prod-pick-drive-btn")?.addEventListener("click", () => {
+  const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
+  openDriveBrowserModal({ categorySlug: catSlug }, (picked) => {
+    uiState.pendingAddImages.push(picked);
+    renderPendingAddPreviews();
+    showToast(`Attached "${picked.fileName}" from Google Drive.`);
+  });
+});
+
+document.getElementById("new-prod-preview-btn")?.addEventListener("click", () => {
+  const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
+  const cat = uiState.categories.find((c) => c.slug === catSlug);
+  openPreviewModal({
+    title: document.getElementById("new-prod-name")?.value.trim() || "Untitled Product",
+    categoryTitle: cat?.name || catSlug,
+    priceLabel: document.getElementById("new-prod-price")?.value.trim() || "Price on Request",
+    description: document.getElementById("new-prod-desc")?.value.trim() || "",
+    status: document.getElementById("new-prod-status")?.value || "published",
+    imageUrl: uiState.pendingAddImages[0]?.url || cat?.fallbackHeroImage || "assets/favicon.png"
+  });
+});
+
+document.getElementById("admin-add-product-form")?.addEventListener("submit", async (e) => {
   e.preventDefault();
-  const name = document.getElementById("new-prod-name")?.value.trim();
-  const price = document.getElementById("new-prod-price")?.value.trim();
-  const description = document.getElementById("new-prod-desc")?.value.trim();
+  const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
+  const title = document.getElementById("new-prod-name")?.value.trim();
+  const priceLabel = document.getElementById("new-prod-price")?.value.trim() || "Price on Request";
+  const status = document.getElementById("new-prod-status")?.value || "published";
+  const description = document.getElementById("new-prod-desc")?.value.trim() || "";
+
+  if (!uiState.pendingAddImages.length) {
+    return showToast("Please upload a product image or choose an existing one from Google Drive.", true);
+  }
+
+  const submitBtn = document.getElementById("new-prod-submit-btn");
+  if (submitBtn) submitBtn.disabled = true;
 
   try {
-    const added = addProductToCategory(uiState.selectedCategorySlug, {
-      name,
-      price,
-      description,
-      galleryImages: [...uiState.pendingAddImages]
+    await apiFetch("/api/products/create", {
+      method: "POST",
+      auth: true,
+      body: {
+        categorySlug: catSlug,
+        title,
+        priceLabel,
+        description,
+        status,
+        googleDriveFileId: uiState.pendingAddImages[0].fileId || null,
+        imageUrl: uiState.pendingAddImages[0].url,
+        galleryImages: uiState.pendingAddImages.map((img) => ({
+          fileId: img.fileId || null,
+          url: img.url
+        })),
+        cleanupOnFail: true
+      }
     });
     e.target.reset();
     uiState.pendingAddImages = [];
     renderPendingAddPreviews();
-    showToast(`Added "${added.name}" cleanly into catalog.`);
-    renderCatalogSection();
+    uiState.selectedCategorySlug = catSlug;
+    showToast(`Saved "${title}" (${status}) in Supabase & Google Drive.`);
+    await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
+  } finally {
+    if (submitBtn) submitBtn.disabled = false;
   }
 });
 
-// Search, Select All, Clear Selection, Multi-Select Delete
+// Product Filter / Search / Bulk Delete
 document.getElementById("admin-prod-search")?.addEventListener("input", (e) => {
   uiState.productSearchQuery = e.target.value;
   renderCatalogSection();
 });
-
-document.getElementById("admin-select-all-btn")?.addEventListener("click", () => {
-  const activeCat = getLiveCategoryBySlug(uiState.selectedCategorySlug);
-  const q = uiState.productSearchQuery.trim().toLowerCase();
-  const visible = activeCat.models.filter((m) =>
-    !q || m.name.toLowerCase().includes(q) || (m.description || "").toLowerCase().includes(q)
-  );
-  const allSelected =
-    visible.length > 0 && visible.every((m) => uiState.selectedProductIds.has(m.id));
-  if (allSelected) {
-    visible.forEach((m) => uiState.selectedProductIds.delete(m.id));
-  } else {
-    visible.forEach((m) => uiState.selectedProductIds.add(m.id));
-  }
+document.getElementById("admin-prod-status-filter")?.addEventListener("change", (e) => {
+  uiState.productStatusFilter = e.target.value;
   renderCatalogSection();
 });
-
+document.getElementById("admin-select-all-btn")?.addEventListener("click", () => {
+  const activeCat = getSelectedCategory();
+  if (!activeCat) return;
+  const q = uiState.productSearchQuery.trim().toLowerCase();
+  const visible = uiState.products.filter(
+    (p) =>
+      p.categoryId === activeCat.id &&
+      (uiState.productStatusFilter === "all" || p.status === uiState.productStatusFilter) &&
+      (!q || `${p.title} ${p.description}`.toLowerCase().includes(q))
+  );
+  const allSelected =
+    visible.length > 0 && visible.every((m) => uiState.selectedProductIds.has(m.slug));
+  if (allSelected) visible.forEach((m) => uiState.selectedProductIds.delete(m.slug));
+  else visible.forEach((m) => uiState.selectedProductIds.add(m.slug));
+  renderCatalogSection();
+});
 document.getElementById("admin-clear-sel-btn")?.addEventListener("click", () => {
   uiState.selectedProductIds.clear();
   renderCatalogSection();
 });
-
-document.getElementById("admin-bulk-delete-btn")?.addEventListener("click", () => {
+document.getElementById("admin-bulk-delete-btn")?.addEventListener("click", async () => {
   const ids = Array.from(uiState.selectedProductIds);
   if (!ids.length) return;
-  const activeCat = getLiveCategoryBySlug(uiState.selectedCategorySlug);
-  const ok = window.confirm(
-    `Delete ${ids.length} selected product(s) from "${activeCat.title}"? This updates the live storefront.`
-  );
-  if (!ok) return;
-  const deleted = deleteProductsInCategory(activeCat.slug, ids);
-  uiState.selectedProductIds.clear();
-  showToast(`Deleted ${deleted} product(s) from ${activeCat.title}.`);
-  renderCatalogSection();
+  if (!window.confirm(`Delete ${ids.length} selected product(s)?`)) return;
+  try {
+    const res = await apiFetch("/api/products/bulk-delete", {
+      method: "POST",
+      auth: true,
+      body: { ids }
+    });
+    uiState.selectedProductIds.clear();
+    showToast(`Deleted ${res.deletedCount} product(s).`);
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
 });
 
-// One-Click Quick Image Replacement on Any Product Card
+// Quick Replace Primary Image
 document.getElementById("quick-replace-image-input")?.addEventListener("change", async (e) => {
   const file = e.target.files?.[0];
   const target = uiState.quickReplaceTarget;
   uiState.quickReplaceTarget = null;
+  e.target.value = "";
   if (!file || !target) return;
 
   try {
-    const dataUrl = await compressImageFile(file, { maxSide: 850, quality: 0.82 });
-    updateProductInCategory(target.slug, target.id, { mainImage: dataUrl });
-    showToast("Product image replaced and synced to storefront.");
-    renderCatalogSection();
+    const cat = uiState.categories.find((c) => c.id === target.categoryId);
+    const asset = await uploadFileToDriveEndpoint(file, {
+      categorySlug: cat?.slug || uiState.selectedCategorySlug
+    });
+    await apiFetch(`/api/products/${encodeURIComponent(target.slug)}`, {
+      method: "PATCH",
+      auth: true,
+      body: {
+        googleDriveFileId: asset.fileId,
+        imageUrl: asset.url
+      }
+    });
+    showToast(`Replaced primary image for "${target.title}".`);
+    await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
   }
-  e.target.value = "";
-});
-
-document.getElementById("admin-reset-catalog-btn")?.addEventListener("click", () => {
-  if (!window.confirm("Reset all category renames, custom added products, and deleted products back to factory catalog defaults?")) {
-    return;
-  }
-  resetCatalogOverrides();
-  uiState.selectedProductIds.clear();
-  showToast("Catalog reset to factory defaults.");
-  renderCatalogSection();
-  renderRequestFilters();
 });
 
 // ============================================================================
-// EDIT PRODUCT MODAL (NAME + GALLERY REPLACEMENT)
+// EDIT PRODUCT MODAL & PREVIEW
 // ============================================================================
 const editProdModal = document.getElementById("admin-edit-product-modal");
+const previewModal = document.getElementById("admin-preview-modal");
+
+function openPreviewModal({ title, categoryTitle, priceLabel, description, status, imageUrl }) {
+  const body = document.getElementById("preview-modal-body");
+  if (!body || !previewModal) return;
+  body.innerHTML = `
+    <div style="display:grid;grid-template-columns:minmax(180px,240px) 1fr;gap:18px;align-items:start;">
+      <div style="border-radius:12px;overflow:hidden;border:1px solid var(--line-strong);background:#08162a;">
+        <img src="${escapeHtml(resolveMediaUrl(imageUrl))}" alt="${escapeHtml(title)}" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;">
+      </div>
+      <div>
+        <span class="admin-kicker">${escapeHtml(categoryTitle)} &bull; ${escapeHtml(String(status).toUpperCase())}</span>
+        <h3 style="margin:6px 0;color:#fff;">${escapeHtml(title)}</h3>
+        <div style="color:var(--cyan);font-weight:700;margin-bottom:10px;">${escapeHtml(priceLabel || "Price on Request")}</div>
+        <p style="font-size:13.5px;line-height:1.55;color:var(--text-body);">${escapeHtml(description || "No description provided.")}</p>
+      </div>
+    </div>
+  `;
+  bindImageFallbacks(body);
+  previewModal.hidden = false;
+}
+
+document.getElementById("preview-modal-close")?.addEventListener("click", () => {
+  if (previewModal) previewModal.hidden = true;
+});
 
 function renderEditProductGallery() {
   const grid = document.getElementById("edit-prod-gallery-grid");
@@ -658,9 +1184,9 @@ function renderEditProductGallery() {
   const gallery = uiState.editingProduct.gallery;
   grid.innerHTML = gallery
     .map(
-      (src, idx) => `
+      (item, idx) => `
       <div class="admin-edit-gal-item ${idx === 0 ? "is-primary" : ""}">
-        <img src="${escapeHtml(src)}" alt="Gallery ${idx + 1}" title="${idx === 0 ? "Primary image" : "Click to set primary"}" data-set-primary="${idx}">
+        <img src="${escapeHtml(resolveMediaUrl(item.url))}" alt="Gallery ${idx + 1}" title="${idx === 0 ? "Primary image" : "Click to set primary"}" data-set-primary="${idx}">
         ${
           gallery.length > 1
             ? `<button type="button" class="admin-thumb-remove" data-remove-gal="${idx}" aria-label="Remove image">&times;</button>`
@@ -671,6 +1197,7 @@ function renderEditProductGallery() {
     )
     .join("");
 
+  bindImageFallbacks(grid);
   grid.querySelectorAll("[data-set-primary]").forEach((img) => {
     img.addEventListener("click", () => {
       const idx = Number(img.dataset.setPrimary);
@@ -692,19 +1219,25 @@ function renderEditProductGallery() {
   });
 }
 
-function openEditProductModal(slug, prodId) {
-  const cat = getLiveCategoryBySlug(slug);
-  const prod = cat.models.find((m) => m.id === prodId);
-  if (!prod) return;
+function openEditProductModal(prod) {
+  const cat = uiState.categories.find((c) => c.id === prod.categoryId);
+  const gallery = Array.isArray(prod.galleryEntries) && prod.galleryEntries.length
+    ? prod.galleryEntries.map((g) => ({ fileId: g.fileId || null, url: g.url }))
+    : [{ fileId: prod.googleDriveFileId || null, url: prod.mainImage || cat?.fallbackHeroImage || "" }];
 
-  const gallery = prod.galleryImages?.length
-    ? [...prod.galleryImages]
-    : [prod.mainImage || cat.fallbackHeroImage];
+  uiState.editingProduct = {
+    dbId: prod.dbId,
+    slug: prod.slug,
+    categorySlug: cat?.slug || uiState.selectedCategorySlug,
+    gallery
+  };
 
-  uiState.editingProduct = { slug, id: prodId, gallery };
-  document.getElementById("edit-prod-modal-kicker").textContent = `EDIT PRODUCT • ${cat.title}`;
-  document.getElementById("edit-prod-name").value = prod.name;
-  document.getElementById("edit-prod-price").value = prod.price || "Price on Request";
+  document.getElementById("edit-prod-modal-kicker").textContent = `EDIT PRODUCT • ${cat?.name || ""}`;
+  document.getElementById("edit-prod-name").value = prod.title;
+  document.getElementById("edit-prod-category").value = cat?.slug || "";
+  document.getElementById("edit-prod-price").value = prod.priceLabel || "Price on Request";
+  document.getElementById("edit-prod-status").value = prod.status || "published";
+  document.getElementById("edit-prod-order").value = String(prod.displayOrder ?? 0);
   document.getElementById("edit-prod-desc").value = prod.description || "";
   renderEditProductGallery();
   if (editProdModal) editProdModal.hidden = false;
@@ -723,254 +1256,290 @@ editProdModal?.addEventListener("click", (e) => {
 
 document.getElementById("edit-prod-replace-primary")?.addEventListener("change", async (e) => {
   const file = e.target.files?.[0];
+  e.target.value = "";
   if (!file || !uiState.editingProduct) return;
+  const catSlug = document.getElementById("edit-prod-category")?.value || uiState.editingProduct.categorySlug;
   try {
-    const dataUrl = await compressImageFile(file, { maxSide: 850, quality: 0.82 });
+    const asset = await uploadFileToDriveEndpoint(file, { categorySlug: catSlug });
     const rest = uiState.editingProduct.gallery.slice(1);
-    uiState.editingProduct.gallery = [dataUrl, ...rest];
+    uiState.editingProduct.gallery = [asset, ...rest];
     renderEditProductGallery();
+    showToast("Replacement image uploaded to Google Drive.");
   } catch (err) {
     showToast(err.message, true);
   }
-  e.target.value = "";
 });
 
 document.getElementById("edit-prod-add-gallery")?.addEventListener("change", async (e) => {
   const files = Array.from(e.target.files || []);
+  e.target.value = "";
   if (!files.length || !uiState.editingProduct) return;
+  const catSlug = document.getElementById("edit-prod-category")?.value || uiState.editingProduct.categorySlug;
   try {
     for (const file of files) {
-      const dataUrl = await compressImageFile(file, { maxSide: 850, quality: 0.8 });
-      uiState.editingProduct.gallery.push(dataUrl);
+      const asset = await uploadFileToDriveEndpoint(file, { categorySlug: catSlug });
+      uiState.editingProduct.gallery.push(asset);
     }
     renderEditProductGallery();
+    showToast(`Added ${files.length} gallery image(s) to Google Drive.`);
   } catch (err) {
     showToast(err.message, true);
   }
-  e.target.value = "";
 });
 
-document.getElementById("admin-edit-product-form")?.addEventListener("submit", (e) => {
+document.getElementById("edit-prod-pick-drive-btn")?.addEventListener("click", () => {
+  if (!uiState.editingProduct) return;
+  const catSlug = document.getElementById("edit-prod-category")?.value || uiState.editingProduct.categorySlug;
+  openDriveBrowserModal({ categorySlug: catSlug }, (picked) => {
+    uiState.editingProduct.gallery.unshift(picked);
+    renderEditProductGallery();
+    showToast(`Set "${picked.fileName}" as primary product image.`);
+  });
+});
+
+document.getElementById("edit-prod-preview-btn")?.addEventListener("click", () => {
+  if (!uiState.editingProduct) return;
+  const catSlug = document.getElementById("edit-prod-category")?.value;
+  const cat = uiState.categories.find((c) => c.slug === catSlug);
+  openPreviewModal({
+    title: document.getElementById("edit-prod-name")?.value.trim() || "Product",
+    categoryTitle: cat?.name || catSlug,
+    priceLabel: document.getElementById("edit-prod-price")?.value.trim() || "Price on Request",
+    description: document.getElementById("edit-prod-desc")?.value.trim() || "",
+    status: document.getElementById("edit-prod-status")?.value || "published",
+    imageUrl: uiState.editingProduct.gallery[0]?.url || "assets/favicon.png"
+  });
+});
+
+document.getElementById("admin-edit-product-form")?.addEventListener("submit", async (e) => {
   e.preventDefault();
   if (!uiState.editingProduct) return;
-  const { slug, id, gallery } = uiState.editingProduct;
-  const name = document.getElementById("edit-prod-name")?.value.trim();
-  const price = document.getElementById("edit-prod-price")?.value.trim();
-  const description = document.getElementById("edit-prod-desc")?.value.trim();
+
+  const { slug, gallery } = uiState.editingProduct;
+  const primary = gallery[0] || {};
+  const nextCategorySlug = document.getElementById("edit-prod-category")?.value;
 
   try {
-    updateProductInCategory(slug, id, {
-      name,
-      price,
-      description,
-      mainImage: gallery[0],
-      galleryImages: gallery
+    await apiFetch(`/api/products/${encodeURIComponent(slug)}`, {
+      method: "PATCH",
+      auth: true,
+      body: {
+        title: document.getElementById("edit-prod-name")?.value.trim(),
+        categorySlug: nextCategorySlug,
+        priceLabel: document.getElementById("edit-prod-price")?.value.trim() || "Price on Request",
+        status: document.getElementById("edit-prod-status")?.value || "published",
+        displayOrder: Number(document.getElementById("edit-prod-order")?.value || 0),
+        description: document.getElementById("edit-prod-desc")?.value.trim() || "",
+        googleDriveFileId: primary.fileId || null,
+        imageUrl: primary.url || "",
+        galleryImages: gallery.map((g) => ({ fileId: g.fileId || null, url: g.url }))
+      }
     });
     closeEditProductModal();
-    showToast(`Updated "${name}" successfully.`);
-    renderCatalogSection();
+    showToast("Product updated in Supabase & Google Drive.");
+    await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
   }
 });
 
 // ============================================================================
-// SECTION 2: 3 PERMANENT HOMEPAGE PROFILE CARDS
+// SECTION 2: 3 PERMANENT LEADERSHIP PROFILES
 // ============================================================================
+const FOLDER_KEY_BY_SLOT = {
+  1: "leadership_director",
+  2: "leadership_managing_director",
+  3: "leadership_third_profile"
+};
+
 function renderProfilesSection() {
   const grid = document.getElementById("admin-profiles-grid");
   if (!grid) return;
-  const profiles = getLiveLeadershipProfiles();
 
-  grid.innerHTML = profiles
-    .map(
-      (p, idx) => `
-      <form class="admin-profile-editor" data-profile-slot="${idx}">
-        <div class="admin-card-head" style="margin-bottom:4px;">
-          <div>
-            <span class="admin-kicker">PERMANENT CARD 0${idx + 1}</span>
-            <h3>Profile Card ${idx + 1}</h3>
+  grid.innerHTML = uiState.profiles
+    .map((p) => {
+      const slot = p.slot;
+      const imgUrl = resolveMediaUrl(p.image || p.imageUrl || "");
+      return `
+        <form class="admin-profile-editor" data-profile-slot="${slot}">
+          <div class="admin-card-head" style="margin-bottom:4px;">
+            <div>
+              <span class="admin-kicker">PERMANENT CARD 0${slot} (${escapeHtml(p.profileType)})</span>
+              <h3>Profile Card ${slot}</h3>
+            </div>
+            <span class="admin-permanent-note">Permanent</span>
           </div>
-          <span class="admin-permanent-note">Permanent</span>
-        </div>
 
-        <div class="admin-profile-photo-preview">
-          ${
-            p.image
-              ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}">`
-              : `<div class="admin-profile-empty-photo"><i class="fas fa-user-tie" aria-hidden="true"></i><span>No photo uploaded (empty card frame)</span></div>`
-          }
-          <span class="admin-profile-pill-preview">${escapeHtml(p.pill)}</span>
-        </div>
+          <div class="admin-profile-photo-preview">
+            ${
+              imgUrl
+                ? `<img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(p.name)}">`
+                : `<div class="admin-profile-empty-photo"><i class="fas fa-user-tie" aria-hidden="true"></i><span>No photo set</span></div>`
+            }
+            <span class="admin-profile-pill-preview">${escapeHtml(p.pill)}</span>
+          </div>
 
-        <div class="admin-profile-photo-actions">
-          <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
-            <i class="fas fa-camera" aria-hidden="true"></i>
-            <span>${p.image ? "Replace Photo" : "Add Photo"}</span>
-            <input type="file" accept="image/*" data-prof-photo-input="${idx}" hidden>
+          <div class="admin-profile-photo-actions" style="flex-wrap:wrap;">
+            <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
+              <i class="fas fa-camera" aria-hidden="true"></i>
+              <span>Upload Photo</span>
+              <input type="file" accept="image/png,image/jpeg,image/webp" data-prof-photo-input="${slot}" hidden>
+            </label>
+            <button type="button" class="admin-btn-ghost admin-btn-sm" data-prof-pick-drive="${slot}">
+              <i class="fab fa-google-drive" aria-hidden="true"></i>
+              <span>From Drive</span>
+            </button>
+            <button type="button" class="admin-btn-danger admin-btn-sm" data-prof-clear-photo="${slot}" ${imgUrl ? "" : "disabled"}>
+              <i class="fas fa-ban" aria-hidden="true"></i>
+              <span>Remove</span>
+            </button>
+          </div>
+
+          <label class="admin-toggle-line">
+            <input type="checkbox" data-prof-director="${slot}" ${p.isDirector ? "checked" : ""}>
+            <span>Highlight card with Gold Director border</span>
           </label>
-          <button type="button" class="admin-btn-danger admin-btn-sm" data-prof-clear-photo="${idx}" ${p.image ? "" : "disabled"}>
-            <i class="fas fa-ban" aria-hidden="true"></i>
-            <span>Remove Photo</span>
+
+          <div class="admin-form-grid-2">
+            <div class="admin-field">
+              <label for="prof-pill-${slot}">Role Pill</label>
+              <input type="text" id="prof-pill-${slot}" value="${escapeHtml(p.pill)}" required>
+            </div>
+            <div class="admin-field">
+              <label for="prof-order-${slot}">Display Order</label>
+              <input type="number" id="prof-order-${slot}" min="1" max="10" value="${escapeHtml(String(p.displayOrder ?? slot))}">
+            </div>
+          </div>
+
+          <div class="admin-field">
+            <label for="prof-name-${slot}">Full Name</label>
+            <input type="text" id="prof-name-${slot}" value="${escapeHtml(p.name)}" required>
+          </div>
+
+          <div class="admin-field">
+            <label for="prof-desig-${slot}">Designation</label>
+            <input type="text" id="prof-desig-${slot}" value="${escapeHtml(p.designation)}">
+          </div>
+
+          <div class="admin-field">
+            <label for="prof-desc-${slot}">Description</label>
+            <textarea id="prof-desc-${slot}" rows="2">${escapeHtml(p.description)}</textarea>
+          </div>
+
+          <div class="admin-field">
+            <label for="prof-tags-${slot}">Tags (comma-separated)</label>
+            <input type="text" id="prof-tags-${slot}" value="${escapeHtml((p.tags || []).join(", "))}">
+          </div>
+
+          <button type="submit" class="admin-btn-primary admin-btn-full">
+            <i class="fas fa-floppy-disk" aria-hidden="true"></i>
+            <span>Save Profile ${slot}</span>
           </button>
-        </div>
-
-        <label class="admin-toggle-line">
-          <input type="checkbox" data-prof-director="${idx}" ${p.isDirector ? "checked" : ""}>
-          <span>Highlight card with Gold Managing Director border &amp; accent</span>
-        </label>
-
-        <div class="admin-field">
-          <label for="prof-pill-${idx}">Top Badge Pill</label>
-          <input type="text" id="prof-pill-${idx}" value="${escapeHtml(p.pill)}" required>
-        </div>
-
-        <div class="admin-field">
-          <label for="prof-name-${idx}">Full Name / Card Title</label>
-          <input type="text" id="prof-name-${idx}" value="${escapeHtml(p.name)}" required>
-        </div>
-
-        <div class="admin-field">
-          <label for="prof-desig-${idx}">Designation / Subtitle</label>
-          <input type="text" id="prof-desig-${idx}" value="${escapeHtml(p.designation)}">
-        </div>
-
-        <div class="admin-field">
-          <label for="prof-desc-${idx}">Description (Optional)</label>
-          <textarea id="prof-desc-${idx}" rows="2" placeholder="Optional brief profile summary shown on homepage...">${escapeHtml(p.description)}</textarea>
-        </div>
-
-        <div class="admin-field">
-          <label>Tags (${p.tags.length})</label>
-          <div class="admin-tags-box" id="prof-tags-box-${idx}">
-            ${p.tags
-              .map(
-                (tag, tIdx) => `
-                <span class="admin-tag-chip">
-                  <span>${escapeHtml(tag)}</span>
-                  <button type="button" data-prof-del-tag="${idx}" data-tag-idx="${tIdx}" aria-label="Remove tag">&times;</button>
-                </span>`
-              )
-              .join("")}
-          </div>
-          <div class="admin-tag-add-row">
-            <input type="text" id="prof-new-tag-${idx}" placeholder="Add tag...">
-            <button type="button" class="admin-btn-ghost admin-btn-sm" data-prof-add-tag="${idx}">Add Tag</button>
-          </div>
-        </div>
-
-        <button type="submit" class="admin-btn-primary admin-btn-full">
-          <i class="fas fa-floppy-disk" aria-hidden="true"></i>
-          <span>Save Card ${idx + 1}</span>
-        </button>
-      </form>
-    `
-    )
+        </form>
+      `;
+    })
     .join("");
 
-  const readProfileDraft = (slotIdx) => ({
-    pill: document.getElementById(`prof-pill-${slotIdx}`)?.value.trim(),
-    name: document.getElementById(`prof-name-${slotIdx}`)?.value.trim(),
-    designation: document.getElementById(`prof-desig-${slotIdx}`)?.value.trim(),
-    description: document.getElementById(`prof-desc-${slotIdx}`)?.value.trim(),
-    isDirector: Boolean(grid.querySelector(`[data-prof-director="${slotIdx}"]`)?.checked)
+  bindImageFallbacks(grid);
+
+  const readProfileFields = (slot) => ({
+    slot,
+    pill: document.getElementById(`prof-pill-${slot}`)?.value.trim(),
+    displayOrder: Number(document.getElementById(`prof-order-${slot}`)?.value || slot),
+    name: document.getElementById(`prof-name-${slot}`)?.value.trim(),
+    designation: document.getElementById(`prof-desig-${slot}`)?.value.trim(),
+    description: document.getElementById(`prof-desc-${slot}`)?.value.trim(),
+    isDirector: Boolean(grid.querySelector(`[data-prof-director="${slot}"]`)?.checked),
+    tags: (document.getElementById(`prof-tags-${slot}`)?.value || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean)
   });
 
-  // Bind photo upload & clear (preserve unsaved text fields in the same card)
-  grid.querySelectorAll("[data-prof-photo-input]").forEach((input) => {
-    input.addEventListener("change", async () => {
-      const slotIdx = Number(input.dataset.profPhotoInput);
-      const file = input.files?.[0];
+  grid.querySelectorAll("[data-prof-photo-input]").forEach((inp) => {
+    inp.addEventListener("change", async () => {
+      const slot = Number(inp.dataset.profPhotoInput);
+      const file = inp.files?.[0];
+      inp.value = "";
       if (!file) return;
       try {
-        const draft = readProfileDraft(slotIdx);
-        const dataUrl = await compressImageFile(file, { maxSide: 720, quality: 0.84 });
-        saveLeadershipProfile(slotIdx, { ...draft, image: dataUrl });
-        showToast(`Profile Card ${slotIdx + 1} photo updated.`);
-        renderProfilesSection();
+        const asset = await uploadFileToDriveEndpoint(file, {
+          folderKey: FOLDER_KEY_BY_SLOT[slot]
+        });
+        await apiFetch(`/api/leadership/${slot}`, {
+          method: "PATCH",
+          auth: true,
+          body: {
+            ...readProfileFields(slot),
+            googleDriveFileId: asset.fileId,
+            imageUrl: asset.url
+          }
+        });
+        showToast(`Uploaded photo for Leadership Profile ${slot} to Google Drive.`);
+        await loadAllAdminData();
       } catch (err) {
         showToast(err.message, true);
       }
-      input.value = "";
+    });
+  });
+
+  grid.querySelectorAll("[data-prof-pick-drive]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slot = Number(btn.dataset.profPickDrive);
+      openDriveBrowserModal({ folderKey: FOLDER_KEY_BY_SLOT[slot] }, async (picked) => {
+        try {
+          await apiFetch(`/api/leadership/${slot}`, {
+            method: "PATCH",
+            auth: true,
+            body: {
+              ...readProfileFields(slot),
+              googleDriveFileId: picked.fileId,
+              imageUrl: picked.url
+            }
+          });
+          showToast(`Updated Leadership Profile ${slot} photo from Google Drive.`);
+          await loadAllAdminData();
+        } catch (err) {
+          showToast(err.message, true);
+        }
+      });
     });
   });
 
   grid.querySelectorAll("[data-prof-clear-photo]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const slotIdx = Number(btn.dataset.profClearPhoto);
-      saveLeadershipProfile(slotIdx, { ...readProfileDraft(slotIdx), image: "" });
-      showToast(`Removed photo from Profile Card ${slotIdx + 1}.`);
-      renderProfilesSection();
-    });
-  });
-
-  // Bind tag add & remove (preserve unsaved text fields + Enter key support)
-  grid.querySelectorAll("[data-prof-del-tag]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const slotIdx = Number(btn.dataset.profDelTag);
-      const tagIdx = Number(btn.dataset.tagIdx);
-      const card = getLiveLeadershipProfiles()[slotIdx];
-      const nextTags = card.tags.filter((_, i) => i !== tagIdx);
-      saveLeadershipProfile(slotIdx, { ...readProfileDraft(slotIdx), tags: nextTags });
-      renderProfilesSection();
-    });
-  });
-
-  const handleAddTag = (slotIdx) => {
-    const inp = document.getElementById(`prof-new-tag-${slotIdx}`);
-    const val = inp?.value.trim();
-    if (!val) return;
-    const card = getLiveLeadershipProfiles()[slotIdx];
-    const draft = readProfileDraft(slotIdx);
-    const nextTags = card.tags.includes(val) ? card.tags : [...card.tags, val];
-    saveLeadershipProfile(slotIdx, { ...draft, tags: nextTags });
-    renderProfilesSection();
-  };
-
-  grid.querySelectorAll("[data-prof-add-tag]").forEach((btn) => {
-    btn.addEventListener("click", () => handleAddTag(Number(btn.dataset.profAddTag)));
-  });
-
-  grid.querySelectorAll("[id^='prof-new-tag-']").forEach((inp) => {
-    inp.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        const slotIdx = Number(inp.id.replace("prof-new-tag-", ""));
-        handleAddTag(slotIdx);
+    btn.addEventListener("click", async () => {
+      const slot = Number(btn.dataset.profClearPhoto);
+      if (!window.confirm(`Remove photo from Profile Card ${slot}?`)) return;
+      try {
+        await apiFetch(`/api/leadership/${slot}`, {
+          method: "PATCH",
+          auth: true,
+          body: {
+            ...readProfileFields(slot),
+            googleDriveFileId: null,
+            imageUrl: ""
+          }
+        });
+        showToast(`Removed photo from Profile Card ${slot}.`);
+        await loadAllAdminData();
+      } catch (err) {
+        showToast(err.message, true);
       }
     });
   });
 
-  // Bind Save Profile Form
   grid.querySelectorAll("[data-profile-slot]").forEach((form) => {
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const slotIdx = Number(form.dataset.profileSlot);
-      const pill = document.getElementById(`prof-pill-${slotIdx}`)?.value.trim();
-      const name = document.getElementById(`prof-name-${slotIdx}`)?.value.trim();
-      const designation = document.getElementById(`prof-desig-${slotIdx}`)?.value.trim();
-      const description = document.getElementById(`prof-desc-${slotIdx}`)?.value.trim();
-      const pendingTag = document.getElementById(`prof-new-tag-${slotIdx}`)?.value.trim();
-      const isDirector = Boolean(
-        form.querySelector(`[data-prof-director="${slotIdx}"]`)?.checked
-      );
-      const currentTags = getLiveLeadershipProfiles()[slotIdx].tags || [];
-      const nextTags =
-        pendingTag && !currentTags.includes(pendingTag)
-          ? [...currentTags, pendingTag]
-          : currentTags;
-
+      const slot = Number(form.dataset.profileSlot);
       try {
-        saveLeadershipProfile(slotIdx, {
-          pill,
-          name,
-          designation,
-          description,
-          isDirector,
-          tags: nextTags
+        await apiFetch(`/api/leadership/${slot}`, {
+          method: "PATCH",
+          auth: true,
+          body: readProfileFields(slot)
         });
-        showToast(`Saved Profile Card ${slotIdx + 1}. Homepage updated.`);
-        renderProfilesSection();
+        showToast(`Saved Leadership Profile ${slot}.`);
+        await loadAllAdminData();
       } catch (err) {
         showToast(err.message, true);
       }
@@ -978,15 +1547,108 @@ function renderProfilesSection() {
   });
 }
 
-document.getElementById("admin-reset-profiles-btn")?.addEventListener("click", () => {
-  if (!window.confirm("Reset all 3 permanent homepage profile cards back to default values?")) return;
-  resetLeadershipProfiles();
-  showToast("Homepage profile cards reset to defaults.");
-  renderProfilesSection();
+// ============================================================================
+// SECTION 3: WEBSITE GALLERY
+// ============================================================================
+function renderGallerySection() {
+  const grid = document.getElementById("admin-gallery-grid");
+  if (!grid) return;
+  if (!uiState.galleryItems.length) {
+    grid.innerHTML = `<div class="admin-empty-box" style="grid-column:1/-1;">No Website Gallery items added yet.</div>`;
+    return;
+  }
+
+  grid.innerHTML = uiState.galleryItems
+    .map(
+      (item) => `
+      <article class="admin-prod-card">
+        <div class="admin-prod-card-top">
+          <span class="admin-prod-flag">GALLERY</span>
+          <img src="${escapeHtml(resolveMediaUrl(item.image_url))}" alt="${escapeHtml(item.title)}" loading="lazy">
+        </div>
+        <div class="admin-prod-card-body">
+          <h4 class="admin-prod-name">${escapeHtml(item.title)}</h4>
+          <div class="admin-prod-sub">${escapeHtml(item.description || "Website Gallery")}</div>
+          <div class="admin-prod-actions">
+            <button type="button" class="admin-icon-action is-delete" data-del-gal="${item.id}" style="width:100%;">
+              <i class="fas fa-trash" aria-hidden="true"></i>
+              <span>Delete</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+
+  bindImageFallbacks(grid);
+  grid.querySelectorAll("[data-del-gal]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      if (!window.confirm("Remove this Website Gallery item?")) return;
+      try {
+        await apiFetch(`/api/admin/gallery/${btn.dataset.delGal}`, {
+          method: "DELETE",
+          auth: true
+        });
+        showToast("Gallery item removed.");
+        await loadAllAdminData();
+      } catch (err) {
+        showToast(err.message, true);
+      }
+    });
+  });
+}
+
+document.getElementById("gal-file-input")?.addEventListener("change", async (e) => {
+  const file = e.target.files?.[0];
+  e.target.value = "";
+  if (!file) return;
+  try {
+    const asset = await uploadFileToDriveEndpoint(file, { folderKey: "website_gallery" });
+    uiState.pendingGalleryAsset = asset;
+    document.getElementById("gal-selected-label").textContent = `Uploaded: ${asset.fileName}`;
+    showToast("Image uploaded to Website Gallery Drive folder.");
+  } catch (err) {
+    showToast(err.message, true);
+  }
+});
+
+document.getElementById("gal-pick-drive-btn")?.addEventListener("click", () => {
+  openDriveBrowserModal({ folderKey: "website_gallery" }, (picked) => {
+    uiState.pendingGalleryAsset = picked;
+    document.getElementById("gal-selected-label").textContent = `Selected: ${picked.fileName}`;
+  });
+});
+
+document.getElementById("admin-add-gallery-form")?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (!uiState.pendingGalleryAsset?.fileId) {
+    return showToast("Please upload or choose an image from Google Drive first.", true);
+  }
+  const catVal = document.getElementById("gal-category")?.value;
+  try {
+    await apiFetch("/api/admin/gallery", {
+      method: "POST",
+      auth: true,
+      body: {
+        title: document.getElementById("gal-title")?.value.trim(),
+        description: document.getElementById("gal-desc")?.value.trim() || "",
+        categoryId: catVal ? Number(catVal) : null,
+        googleDriveFileId: uiState.pendingGalleryAsset.fileId
+      }
+    });
+    e.target.reset();
+    uiState.pendingGalleryAsset = null;
+    document.getElementById("gal-selected-label").textContent = "No image selected";
+    showToast("Website Gallery item saved.");
+    await loadAllAdminData();
+  } catch (err) {
+    showToast(err.message, true);
+  }
 });
 
 // ============================================================================
-// SECTION 3: CUSTOMER QUOTE REQUESTS PORTAL & ASC/DESC SORT DROPDOWN
+// SECTION 4: QUOTE REQUESTS PORTAL
 // ============================================================================
 const SORT_LABELS = {
   date: "Date Requested",
@@ -999,53 +1661,40 @@ const SORT_LABELS = {
 function renderRequestFilters() {
   const catSel = document.getElementById("req-filter-category");
   if (!catSel) return;
-  const currentVal = uiState.reqCategoryFilter;
-  const cats = getLiveCategories();
+  const prev = uiState.reqCategoryFilter;
   catSel.innerHTML =
     `<option value="all">All Categories</option>` +
-    cats.map((c) => `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.title)}</option>`).join("");
-  catSel.value = currentVal;
+    uiState.categories
+      .map((c) => `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.name)}</option>`)
+      .join("");
+  catSel.value = prev;
 }
 
 function syncSortDropdownUi() {
   const fieldLabel = SORT_LABELS[uiState.reqSortField] || "Date Requested";
   const dirWord = uiState.reqSortDir === "asc" ? "Asc" : "Desc";
   const arrow = uiState.reqSortDir === "asc" ? "↑" : "↓";
-
-  const triggerLabel = document.getElementById("req-sort-label");
-  const summaryEl = document.getElementById("req-sort-summary");
-  const iconEl = document.getElementById("req-sort-icon");
-  if (triggerLabel) triggerLabel.textContent = `Sort: ${fieldLabel} (${arrow} ${dirWord})`;
-  if (summaryEl) {
-    summaryEl.textContent = `Sorted by ${fieldLabel} (${uiState.reqSortDir === "asc" ? "Ascending" : "Descending"})`;
-  }
-  if (iconEl) {
-    iconEl.className = `fas ${uiState.reqSortDir === "asc" ? "fa-arrow-down-short-wide" : "fa-arrow-up-wide-short"}`;
-  }
+  document.getElementById("req-sort-label").textContent = `Sort: ${fieldLabel} (${arrow} ${dirWord})`;
+  document.getElementById("req-sort-summary").textContent = `Sorted by ${fieldLabel} (${uiState.reqSortDir === "asc" ? "Ascending" : "Descending"})`;
+  document.getElementById("req-sort-icon").className =
+    `fas ${uiState.reqSortDir === "asc" ? "fa-arrow-down-short-wide" : "fa-arrow-up-wide-short"}`;
 
   document.querySelectorAll(".admin-sort-option").forEach((opt) => {
-    const f = opt.dataset.sortField;
-    const isActive = f === uiState.reqSortField;
+    const isActive = opt.dataset.sortField === uiState.reqSortField;
     opt.classList.toggle("is-active", isActive);
     const badge = opt.querySelector("[data-dir-badge]");
-    if (badge) {
-      badge.textContent = isActive ? `${arrow} ${dirWord}` : "Asc / Desc";
-    }
+    if (badge) badge.textContent = isActive ? `${arrow} ${dirWord}` : "Asc / Desc";
   });
 }
 
 function getFilteredSortedRequests() {
-  const all = getQuoteRequests();
   const q = uiState.reqSearchQuery.trim().toLowerCase();
-
-  const filtered = all.filter((req) => {
+  const filtered = uiState.requests.filter((req) => {
     if (uiState.reqStatusFilter !== "all" && req.status !== uiState.reqStatusFilter) return false;
-    if (uiState.reqCategoryFilter !== "all" && req.productCategorySlug !== uiState.reqCategoryFilter) {
-      return false;
-    }
+    if (uiState.reqCategoryFilter !== "all" && req.productCategorySlug !== uiState.reqCategoryFilter) return false;
     if (uiState.reqSourceFilter !== "all" && req.source !== uiState.reqSourceFilter) return false;
     if (q) {
-      const hay = `${req.id} ${req.customerName} ${req.email} ${req.phone} ${req.company} ${req.location} ${req.productName} ${req.productCategory} ${req.description}`.toLowerCase();
+      const hay = `${req.id} ${req.customerName} ${req.email} ${req.phone} ${req.companyName} ${req.productName} ${req.productCategory} ${req.message}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1054,70 +1703,59 @@ function getFilteredSortedRequests() {
   const factor = uiState.reqSortDir === "asc" ? 1 : -1;
   return [...filtered].sort((a, b) => {
     let cmp = 0;
-    switch (uiState.reqSortField) {
-      case "date":
-        cmp = new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
-        break;
-      case "customerName":
-        cmp = (a.customerName || "").localeCompare(b.customerName || "");
-        break;
-      case "productName":
-        cmp = (a.productName || "").localeCompare(b.productName || "");
-        break;
-      case "productCategory":
-        cmp = (a.productCategory || "").localeCompare(b.productCategory || "");
-        break;
-      case "status":
-        cmp = (a.status || "").localeCompare(b.status || "");
-        break;
-      default:
-        cmp = 0;
+    if (uiState.reqSortField === "date") {
+      cmp = new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+    } else if (uiState.reqSortField === "customerName") {
+      cmp = (a.customerName || "").localeCompare(b.customerName || "");
+    } else if (uiState.reqSortField === "productName") {
+      cmp = (a.productName || "").localeCompare(b.productName || "");
+    } else if (uiState.reqSortField === "productCategory") {
+      cmp = (a.productCategory || "").localeCompare(b.productCategory || "");
+    } else if (uiState.reqSortField === "status") {
+      cmp = (a.status || "").localeCompare(b.status || "");
     }
     return cmp * factor;
   });
 }
 
 function renderRequestsSection() {
-  renderStatsAndBadges();
   renderRequestFilters();
   syncSortDropdownUi();
 
-  const all = getQuoteRequests();
+  const all = uiState.requests;
   const statsStrip = document.getElementById("requests-stats-strip");
   if (statsStrip) {
     const newCount = all.filter((r) => r.status === "New").length;
-    const reviewCount = all.filter((r) => r.status === "In Review").length;
+    const failedEmailCount = all.filter((r) => r.emailStatus === "failed").length;
     const quotedCount = all.filter((r) => r.status === "Quoted" || r.status === "Closed").length;
 
     statsStrip.innerHTML = `
       <article class="admin-stat-card">
-        <span class="admin-stat-label">Total Quote Requests</span>
+        <span class="admin-stat-label">Total Quotations</span>
         <strong class="admin-stat-value tabular-nums">${all.length}</strong>
-        <span class="admin-stat-sub">Synced live from storefront forms</span>
+        <span class="admin-stat-sub">Stored in Supabase</span>
       </article>
       <article class="admin-stat-card">
         <span class="admin-stat-label">New Inquiries</span>
         <strong class="admin-stat-value tabular-nums" style="color:var(--gold);">${newCount}</strong>
-        <span class="admin-stat-sub">Awaiting engineering review</span>
+        <span class="admin-stat-sub">Awaiting review</span>
       </article>
       <article class="admin-stat-card">
-        <span class="admin-stat-label">In Review</span>
-        <strong class="admin-stat-value tabular-nums" style="color:var(--cyan);">${reviewCount}</strong>
-        <span class="admin-stat-sub">Active sourcing &amp; pricing</span>
+        <span class="admin-stat-label">Email Delivery Failures</span>
+        <strong class="admin-stat-value tabular-nums" style="color:${failedEmailCount ? "#FCA5A5" : "#4ADE80"};">${failedEmailCount}</strong>
+        <span class="admin-stat-sub">Retryable from details view</span>
       </article>
       <article class="admin-stat-card">
         <span class="admin-stat-label">Quoted / Closed</span>
         <strong class="admin-stat-value tabular-nums" style="color:#4ADE80;">${quotedCount}</strong>
-        <span class="admin-stat-sub">Quotations dispatched</span>
+        <span class="admin-stat-sub">Completed inquiries</span>
       </article>
     `;
   }
 
   const sorted = getFilteredSortedRequests();
-  const countEl = document.getElementById("req-visible-count");
-  if (countEl) {
-    countEl.textContent = `Showing ${sorted.length} of ${all.length} Quote Request(s)`;
-  }
+  document.getElementById("req-visible-count").textContent =
+    `Showing ${sorted.length} of ${all.length} Quote Request(s)`;
 
   const listEl = document.getElementById("admin-requests-list");
   if (!listEl) return;
@@ -1131,22 +1769,28 @@ function renderRequestsSection() {
     .map((req) => {
       const statusCls = `status-${String(req.status || "New").toLowerCase().replace(/\s+/g, "-")}`;
       const msgCount = (req.messages || []).length || 1;
-      const thumbSrc = req.productImage || "assets/favicon.png";
+      const thumbSrc = resolveMediaUrl(req.productImage || "assets/favicon.png");
+      const emailBadge =
+        req.emailStatus === "sent"
+          ? `<span class="admin-status-badge is-ok">Email Sent</span>`
+          : req.emailStatus === "failed"
+            ? `<span class="admin-status-badge is-err">Email Failed</span>`
+            : `<span class="admin-status-badge is-warn">Email Pending</span>`;
       return `
         <article class="admin-request-row" data-req-id="${escapeHtml(req.id)}">
           <div class="admin-req-customer-col">
             <div class="admin-req-top-meta">
               <span class="admin-req-id">${escapeHtml(req.id)}</span>
               <span class="admin-req-status-pill ${statusCls}">${escapeHtml(req.status)}</span>
-              <span class="admin-req-date">${escapeHtml(req.source || "Storefront Quote")}</span>
+              ${emailBadge}
+              <span class="admin-req-date">${escapeHtml(req.source || "Website Quote Form")}</span>
             </div>
-            <h4>${escapeHtml(req.customerName)}</h4>
+            <h4>${escapeHtml(req.customerName)} ${req.companyName ? `— ${escapeHtml(req.companyName)}` : ""}</h4>
             <div class="admin-req-contact-line">
               <span><i class="fas fa-envelope" aria-hidden="true"></i> ${escapeHtml(req.email || "—")}</span>
               <span><i class="fas fa-phone" aria-hidden="true"></i> ${escapeHtml(req.phone || "—")}</span>
-              ${req.location ? `<span><i class="fas fa-location-dot" aria-hidden="true"></i> ${escapeHtml(req.location)}</span>` : ""}
             </div>
-            <p class="admin-req-msg-preview">${escapeHtml(req.description || "No description provided.")}</p>
+            <p class="admin-req-msg-preview">${escapeHtml(req.message || "No description provided.")}</p>
           </div>
 
           <div class="admin-req-product-col">
@@ -1163,7 +1807,7 @@ function renderRequestsSection() {
             <span class="admin-req-date tabular-nums">${escapeHtml(formatDateTime(req.createdAt))}</span>
             <button type="button" class="admin-btn-primary admin-btn-sm" data-open-req="${escapeHtml(req.id)}">
               <i class="fas fa-user-check" aria-hidden="true"></i>
-              <span>View Full Details (${msgCount})</span>
+              <span>View Details (${msgCount})</span>
             </button>
           </div>
         </article>
@@ -1171,12 +1815,12 @@ function renderRequestsSection() {
     })
     .join("");
 
+  bindImageFallbacks(listEl);
   listEl.querySelectorAll("[data-open-req]").forEach((btn) => {
     btn.addEventListener("click", () => openRequestDetailModal(btn.dataset.openReq));
   });
 }
 
-// Custom Sort Dropdown (clicking active option toggles Asc <-> Desc cleanly)
 const sortDropdownEl = document.getElementById("req-sort-dropdown");
 const sortTriggerBtn = document.getElementById("req-sort-trigger");
 const sortMenuEl = document.getElementById("req-sort-menu");
@@ -1187,7 +1831,6 @@ sortTriggerBtn?.addEventListener("click", (e) => {
   sortMenuEl.hidden = !nextOpen;
   sortTriggerBtn.setAttribute("aria-expanded", String(nextOpen));
 });
-
 document.querySelectorAll(".admin-sort-option").forEach((opt) => {
   opt.addEventListener("click", () => {
     const field = opt.dataset.sortField;
@@ -1202,7 +1845,6 @@ document.querySelectorAll(".admin-sort-option").forEach((opt) => {
     renderRequestsSection();
   });
 });
-
 document.addEventListener("click", (e) => {
   if (sortDropdownEl && !sortDropdownEl.contains(e.target) && sortMenuEl && !sortMenuEl.hidden) {
     sortMenuEl.hidden = true;
@@ -1227,35 +1869,30 @@ document.getElementById("req-filter-source")?.addEventListener("change", (e) => 
   renderRequestsSection();
 });
 
-// ============================================================================
-// CUSTOMER FULL DETAILS & MESSAGES MODAL
-// ============================================================================
+// Request Detail Modal
 const reqDetailModal = document.getElementById("admin-request-detail-modal");
 
 function openRequestDetailModal(reqId) {
-  const req = getQuoteRequests().find((r) => r.id === reqId);
+  const req = uiState.requests.find((r) => r.id === reqId);
   if (!req || !reqDetailModal) return;
-  uiState.activeDetailRequestId = reqId;
 
-  document.getElementById("req-detail-kicker").textContent = `${req.id} • ${req.source || "Storefront"}`;
-  document.getElementById("req-detail-title").textContent = `${req.customerName} — Full Quote Profile`;
+  document.getElementById("req-detail-kicker").textContent = `${req.id} • ${req.source || "Website"}`;
+  document.getElementById("req-detail-title").textContent = `${req.customerName} — Quote Details`;
 
   const body = document.getElementById("req-detail-body");
-  const msgs = Array.isArray(req.messages) && req.messages.length
-    ? req.messages
-    : [{ id: "init", sender: "customer", author: req.customerName, text: req.description, timestamp: req.createdAt }];
+  const msgs = Array.isArray(req.messages) ? req.messages : [];
 
   body.innerHTML = `
     <div class="admin-detail-grid-2">
       <div class="admin-detail-box">
-        <h4>Customer Profile</h4>
+        <h4>Customer &amp; Email Status</h4>
         <dl class="admin-detail-dl">
           <div><dt>Full Name</dt><dd>${escapeHtml(req.customerName)}</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:${escapeHtml(req.email)}" style="color:var(--cyan);">${escapeHtml(req.email || "—")}</a></dd></div>
-          <div><dt>Phone</dt><dd><a href="tel:${escapeHtml(req.phone)}" style="color:var(--cyan);">${escapeHtml(req.phone || "—")}</a></dd></div>
-          <div><dt>Company</dt><dd>${escapeHtml(req.company || "Not specified")}</dd></div>
-          <div><dt>Location</dt><dd>${escapeHtml(req.location || "See description below")}</dd></div>
+          <div><dt>Company</dt><dd>${escapeHtml(req.companyName || "Not specified")}</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:${escapeHtml(req.email)}" style="color:var(--cyan);">${escapeHtml(req.email)}</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:${escapeHtml(req.phone)}" style="color:var(--cyan);">${escapeHtml(req.phone)}</a></dd></div>
           <div><dt>Received</dt><dd class="tabular-nums">${escapeHtml(formatDateTime(req.createdAt))}</dd></div>
+          <div><dt>Email Status</dt><dd>${escapeHtml(req.emailStatus)} ${req.emailError ? `(${escapeHtml(req.emailError)})` : ""}</dd></div>
           <div>
             <dt>Status</dt>
             <dd>
@@ -1265,42 +1902,38 @@ function openRequestDetailModal(reqId) {
             </dd>
           </div>
         </dl>
+        ${
+          req.emailStatus !== "sent"
+            ? `<button type="button" class="admin-btn-primary admin-btn-sm" id="detail-retry-email-btn" style="margin-top:10px;">
+                <i class="fas fa-envelope-circle-check" aria-hidden="true"></i>
+                <span>Retry Admin Email Notification</span>
+              </button>`
+            : ""
+        }
       </div>
 
       <div class="admin-detail-box">
-        <h4>Requested Product Details</h4>
+        <h4>Requested Equipment</h4>
         <div class="admin-req-product-box" style="margin-bottom:12px;">
-          <img src="${escapeHtml(req.productImage || "assets/favicon.png")}" alt="${escapeHtml(req.productName || "Product")}" style="width:76px;height:76px;">
+          <img src="${escapeHtml(resolveMediaUrl(req.productImage || "assets/favicon.png"))}" alt="${escapeHtml(req.productName)}" style="width:76px;height:76px;">
           <div>
-            <div class="admin-req-prod-name" style="font-size:15px;">${escapeHtml(req.productName || "General Equipment Inquiry")}</div>
+            <div class="admin-req-prod-name" style="font-size:15px;">${escapeHtml(req.productName)}</div>
             <div class="admin-req-prod-cat" style="margin-top:3px;">${escapeHtml(req.productCategory || "Machinery")}</div>
-            <div style="font-size:12px;color:var(--cyan);margin-top:3px;">${escapeHtml(req.productPrice || "Price on Request")}</div>
           </div>
         </div>
-        ${
-          req.productUrl
-            ? `<a href="${escapeHtml(req.productUrl)}" target="_blank" rel="noopener noreferrer" class="admin-btn-ghost admin-btn-sm">
-                <i class="fas fa-up-right-from-square" aria-hidden="true"></i>
-                <span>Open Product Specification Sheet</span>
-              </a>`
-            : ""
-        }
-        <div style="margin-top:12px;">
-          <strong style="font-size:12px;color:var(--text-muted);display:block;margin-bottom:4px;">Submitted Inquiry / Specifications:</strong>
-          <p style="font-size:13.5px;color:var(--white);line-height:1.5;">${escapeHtml(req.description || "No additional notes provided.")}</p>
-        </div>
+        <p style="font-size:13.5px;color:var(--white);line-height:1.5;">${escapeHtml(req.message || "No additional notes.")}</p>
       </div>
     </div>
 
     <div class="admin-detail-box">
-      <h4>Customer Messages &amp; Follow-Up History (${msgs.length})</h4>
+      <h4>Notes &amp; History (${msgs.length})</h4>
       <div class="admin-msg-thread">
         ${msgs
           .map(
             (m) => `
             <div class="admin-msg-bubble ${m.sender === "admin" ? "is-admin" : ""}">
               <div class="admin-msg-meta">
-                <span>${escapeHtml(m.author || (m.sender === "admin" ? "SVL Admin" : req.customerName))}</span>
+                <span>${escapeHtml(m.author || "Admin")}</span>
                 <span class="tabular-nums">${escapeHtml(formatDateTime(m.timestamp))}</span>
               </div>
               <div style="font-size:13.5px;color:var(--text-body);">${escapeHtml(m.text)}</div>
@@ -1311,115 +1944,121 @@ function openRequestDetailModal(reqId) {
       </div>
 
       <form id="detail-add-msg-form" style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;">
-        <input
-          type="text"
-          id="detail-msg-input"
-          placeholder="Add internal follow-up note or quotation response..."
-          style="flex:1 1 260px;background:rgba(8,22,42,0.92);border:1px solid var(--line-strong);border-radius:10px;padding:10px 12px;color:#fff;font-size:13.5px;"
-          required
-        >
-        <button type="submit" class="admin-btn-primary admin-btn-sm">
-          <i class="fas fa-paper-plane" aria-hidden="true"></i>
-          <span>Add Message</span>
-        </button>
+        <input type="text" id="detail-msg-input" placeholder="Add internal follow-up note..." style="flex:1 1 260px;background:rgba(8,22,42,0.92);border:1px solid var(--line-strong);border-radius:10px;padding:10px 12px;color:#fff;font-size:13.5px;" required>
+        <button type="submit" class="admin-btn-primary admin-btn-sm">Add Note</button>
       </form>
     </div>
 
     <div class="admin-modal-footer">
-      <button type="button" class="admin-btn-danger admin-btn-sm" id="detail-delete-req-btn">
-        <i class="fas fa-trash" aria-hidden="true"></i>
-        <span>Delete Request</span>
-      </button>
+      <button type="button" class="admin-btn-danger admin-btn-sm" id="detail-delete-req-btn">Delete Request</button>
       <button type="button" class="admin-btn-primary admin-btn-sm" id="detail-done-btn">Done</button>
     </div>
   `;
 
-  body.querySelector("#detail-status-select")?.addEventListener("change", (e) => {
-    updateQuoteRequestStatus(req.id, e.target.value);
-    showToast(`Status updated to "${e.target.value}".`);
-    renderRequestsSection();
+  bindImageFallbacks(body);
+
+  body.querySelector("#detail-status-select")?.addEventListener("change", async (e) => {
+    try {
+      await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}`, {
+        method: "PATCH",
+        auth: true,
+        body: { status: e.target.value }
+      });
+      showToast(`Status updated to "${e.target.value}".`);
+      await loadAllAdminData();
+    } catch (err) {
+      showToast(err.message, true);
+    }
   });
 
-  body.querySelector("#detail-add-msg-form")?.addEventListener("submit", (e) => {
+  body.querySelector("#detail-retry-email-btn")?.addEventListener("click", async () => {
+    try {
+      await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}/retry-email`, {
+        method: "POST",
+        auth: true
+      });
+      showToast("Notification email sent to configured administrator.");
+      await loadAllAdminData();
+      openRequestDetailModal(req.id);
+    } catch (err) {
+      showToast(err.message, true);
+    }
+  });
+
+  body.querySelector("#detail-add-msg-form")?.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const inp = body.querySelector("#detail-msg-input");
-    if (!inp?.value.trim()) return;
-    addAdminNoteToRequest(req.id, inp.value.trim());
-    openRequestDetailModal(req.id);
-    renderRequestsSection();
+    const note = body.querySelector("#detail-msg-input")?.value.trim();
+    if (!note) return;
+    try {
+      await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}`, {
+        method: "PATCH",
+        auth: true,
+        body: { adminNote: note }
+      });
+      await loadAllAdminData();
+      openRequestDetailModal(req.id);
+    } catch (err) {
+      showToast(err.message, true);
+    }
   });
 
-  body.querySelector("#detail-delete-req-btn")?.addEventListener("click", () => {
-    if (!window.confirm(`Delete quote request ${req.id} from ${req.customerName}?`)) return;
-    deleteQuoteRequest(req.id);
-    closeRequestDetailModal();
-    showToast(`Deleted request ${req.id}.`);
-    renderRequestsSection();
+  body.querySelector("#detail-delete-req-btn")?.addEventListener("click", async () => {
+    if (!window.confirm(`Delete quote request ${req.id}?`)) return;
+    try {
+      await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}`, {
+        method: "DELETE",
+        auth: true
+      });
+      reqDetailModal.hidden = true;
+      showToast(`Deleted request ${req.id}.`);
+      await loadAllAdminData();
+    } catch (err) {
+      showToast(err.message, true);
+    }
   });
 
-  body.querySelector("#detail-done-btn")?.addEventListener("click", closeRequestDetailModal);
+  body.querySelector("#detail-done-btn")?.addEventListener("click", () => {
+    reqDetailModal.hidden = true;
+  });
 
   reqDetailModal.hidden = false;
 }
 
-function closeRequestDetailModal() {
+document.getElementById("req-detail-close")?.addEventListener("click", () => {
   if (reqDetailModal) reqDetailModal.hidden = true;
-  uiState.activeDetailRequestId = null;
-}
-
-document.getElementById("req-detail-close")?.addEventListener("click", closeRequestDetailModal);
-reqDetailModal?.addEventListener("click", (e) => {
-  if (e.target === reqDetailModal) closeRequestDetailModal();
-});
-
-// ============================================================================
-// BACKUP EXPORT / IMPORT SYNC
-// ============================================================================
-document.getElementById("admin-export-json")?.addEventListener("click", () => {
-  const blob = new Blob([exportStoreSnapshot()], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `svl-admin-backup-${new Date().toISOString().slice(0, 10)}.json`;
-  a.click();
-  URL.revokeObjectURL(url);
-  showToast("Exported SVL storefront & requests JSON backup.");
-});
-
-document.getElementById("admin-import-json")?.addEventListener("change", async (e) => {
-  const file = e.target.files?.[0];
-  if (!file) return;
-  try {
-    const text = await file.text();
-    importStoreSnapshot(text);
-    renderAllSections();
-    showToast("Imported SVL sync snapshot cleanly.");
-  } catch (err) {
-    showToast(err.message, true);
-  }
-  e.target.value = "";
 });
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeEditProductModal();
-    closeRequestDetailModal();
+    closeDriveBrowserModal();
+    if (previewModal) previewModal.hidden = true;
+    if (reqDetailModal) reqDetailModal.hidden = true;
   }
 });
 
 // ============================================================================
-// INIT & CROSS-TAB LIVE SYNC
+// INIT
 // ============================================================================
 function renderAllSections() {
+  renderDashboardSection();
   renderCatalogSection();
   renderProfilesSection();
+  renderGallerySection();
   renderRequestsSection();
 }
 
-subscribeStoreChanges(() => {
-  if (hasActiveTabSession()) {
-    renderAllSections();
-  }
-});
+const sb = getSupabaseClient();
+if (sb) {
+  sb.auth.onAuthStateChange((event) => {
+    if (event === "PASSWORD_RECOVERY") {
+      if (authScreen) authScreen.hidden = false;
+      if (workspaceEl) workspaceEl.hidden = true;
+      if (loginForm) loginForm.hidden = true;
+      if (resetPwForm) resetPwForm.hidden = false;
+      showAuthInfo("Set your new administrator password below.");
+    }
+  });
+}
 
-syncAuthView();
+verifyAndEnterWorkspace();

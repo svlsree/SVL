@@ -192,8 +192,8 @@
               <div class="quote-contact-card">
                 <div class="quote-contact-icon"><i class="fas fa-envelope-open-text"></i></div>
                 <div>
-                  <strong>Official Email</strong>
-                  <div style="color:var(--text-secondary);font-size:14px;">svlmachines2226@gmail.com</div>
+                  <strong>Direct Inquiry Desk</strong>
+                  <div style="color:var(--text-secondary);font-size:14px;">Use the quotation form for fast dispatch</div>
                 </div>
               </div>
               <div class="quote-contact-card">
@@ -213,27 +213,38 @@
                 <input type="text" id="quote-name" placeholder="Your full name" required>
               </div>
               <div class="form-field">
-                <label for="quote-email">Business Email</label>
-                <input type="email" id="quote-email" placeholder="procurement@company.com" required>
+                <label for="quote-company">Company Name (Optional)</label>
+                <input type="text" id="quote-company" placeholder="Your company / organization">
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="form-field">
+                <label for="quote-email">Business Email</label>
+                <input type="email" id="quote-email" placeholder="procurement@company.com" required>
+              </div>
+              <div class="form-field">
                 <label for="quote-phone">Phone / WhatsApp</label>
                 <input type="tel" id="quote-phone" placeholder="+91 00000 00000" required>
               </div>
+            </div>
+
+            <div class="form-grid-2">
               <div class="form-field">
                 <label for="quote-category">Product Category</label>
                 <select id="quote-category" required>
                   <option value="" disabled selected>Product Category</option>
                 </select>
               </div>
+              <div class="form-field">
+                <label for="quote-model">Equipment / Model Reference</label>
+                <input type="text" id="quote-model" placeholder="e.g., Agricultural Baler, CNC Machine">
+              </div>
             </div>
 
-            <div class="form-field">
-              <label for="quote-model">Equipment / Model Reference (Price on Request)</label>
-              <input type="text" id="quote-model" placeholder="e.g., Agricultural Baler, All Terrain Cranes, Screw Air Compressor">
+            <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+              <label for="quote-website-hp">Leave this field empty</label>
+              <input type="text" id="quote-website-hp" name="website_hp" tabindex="-1" autocomplete="off">
             </div>
 
             <div class="form-field">
@@ -318,6 +329,7 @@
   <script src="vendor/gsap.min.js"></script>
   <script src="vendor/ScrollTrigger.min.js"></script>
   <script src="vendor/lenis.min.js"></script>
+  <script src="js/runtime-config.js"></script>
   <script type="module" src="js/home-app.bundle.js"></script>
   <script type="module" src="js/app.js"></script>
 </body>

@@ -189,14 +189,19 @@ function ProductQuickModal({ selection, onClose }) {
       : [selection.model.mainImage || selection.cat.fallbackHeroImage];
   const [activeImg, setActiveImg] = useState(images[0]);
   const [buyerName, setBuyerName] = useState("");
+  const [buyerCompany, setBuyerCompany] = useState("");
   const [buyerEmail, setBuyerEmail] = useState("");
   const [buyerPhone, setBuyerPhone] = useState("");
   const [buyerDesc, setBuyerDesc] = useState("");
+  const [websiteHp, setWebsiteHp] = useState("");
+  const [submitting, setSubmitting] = useState(false);
   const [submittedMsg, setSubmittedMsg] = useState("");
+  const [submitErr, setSubmitErr] = useState("");
 
   useEffect(() => {
     setActiveImg(images[0]);
     setSubmittedMsg("");
+    setSubmitErr("");
   }, [selection]);
 
   useEffect(() => {
@@ -207,30 +212,42 @@ function ProductQuickModal({ selection, onClose }) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [onClose]);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    addSavedQuoteItem(selection.model.name);
-    submitQuoteRequest({
-      source: "Homepage Product Quick Modal",
-      customerName: buyerName.trim() || "Buyer",
-      email: buyerEmail.trim(),
-      phone: buyerPhone.trim(),
-      productId: selection.model.id,
-      productName: selection.model.name,
-      productCategory: selection.cat.title,
-      productCategorySlug: selection.cat.slug,
-      productImage: activeImg || selection.model.mainImage || selection.cat.fallbackHeroImage,
-      productPrice: selection.model.price || "Price on Request",
-      productUrl: buildProductUrl(selection.cat.slug, selection.model.id),
-      description: buyerDesc.trim()
-    });
-    setSubmittedMsg(
-      `Quote sent for "${selection.model.name}" (${buyerEmail.trim()}). We will contact ${buyerName.trim() || "you"} shortly.`
-    );
-    setBuyerName("");
-    setBuyerEmail("");
-    setBuyerPhone("");
-    setBuyerDesc("");
+    setSubmitting(true);
+    setSubmittedMsg("");
+    setSubmitErr("");
+    try {
+      addSavedQuoteItem(selection.model.name);
+      const res = await submitQuoteRequest({
+        source: "Homepage Product Quick Modal",
+        customerName: buyerName.trim() || "Buyer",
+        companyName: buyerCompany.trim(),
+        email: buyerEmail.trim(),
+        phone: buyerPhone.trim(),
+        productId: selection.model.dbId,
+        productSlug: selection.model.id,
+        productName: selection.model.name,
+        productCategory: selection.cat.title,
+        productCategorySlug: selection.cat.slug,
+        productImage: activeImg || selection.model.mainImage || selection.cat.fallbackHeroImage,
+        productUrl: buildProductUrl(selection.cat.slug, selection.model.id),
+        message: buyerDesc.trim(),
+        website_hp: websiteHp
+      });
+      setSubmittedMsg(
+        `Quote request (${res.requestCode}) sent for "${selection.model.name}". We will contact ${buyerName.trim() || "you"} shortly.`
+      );
+      setBuyerName("");
+      setBuyerCompany("");
+      setBuyerEmail("");
+      setBuyerPhone("");
+      setBuyerDesc("");
+    } catch (err) {
+      setSubmitErr(err.message || "Failed to send quotation request.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -299,6 +316,17 @@ function ProductQuickModal({ selection, onClose }) {
             </div>
 
             <div className="svl-quick-field">
+              <label htmlFor="svl-q-company">Company (Optional)</label>
+              <input
+                id="svl-q-company"
+                type="text"
+                placeholder="Company / Organization"
+                value={buyerCompany}
+                onChange={(e) => setBuyerCompany(e.target.value)}
+              />
+            </div>
+
+            <div className="svl-quick-field">
               <label htmlFor="svl-q-email">Email</label>
               <input
                 id="svl-q-email"
@@ -334,10 +362,26 @@ function ProductQuickModal({ selection, onClose }) {
               />
             </div>
 
-            <button type="submit" className="svl-quick-quote-submit">
+            <input
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={websiteHp}
+              onChange={(e) => setWebsiteHp(e.target.value)}
+              style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px" }}
+            />
+
+            <button type="submit" className="svl-quick-quote-submit" disabled={submitting}>
               <i className="fas fa-paper-plane" />
-              <span>Send Quote</span>
+              <span>{submitting ? "Sending..." : "Send Quote"}</span>
             </button>
+
+            {submitErr && (
+              <div className="svl-quick-quote-status" role="alert" style={{ color: "#FCA5A5" }}>
+                {submitErr}
+              </div>
+            )}
 
             {submittedMsg && (
               <div className="svl-quick-quote-status" role="status">
@@ -374,12 +418,16 @@ export function EditorialStackSection() {
         </div>
       </div>
 
-      {DIVISION_META.map((meta) => {
-        const cat = liveCats.find((c) => c.slug === meta.slug);
-        if (!cat) return null;
+      {liveCats.map((cat) => {
+        const meta = DIVISION_META.find((m) => m.slug === cat.slug) || {
+          slug: cat.slug,
+          title: cat.title,
+          icon: "fas fa-gears"
+        };
+        if (!cat.models?.length) return null;
         return (
           <DivisionMarqueeRow
-            key={meta.slug}
+            key={cat.slug}
             cat={cat}
             meta={meta}
             isModalOpenRef={isModalOpenRef}

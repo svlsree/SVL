@@ -1624,3 +1624,82 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==========================================================================
+   CMS DASHBOARD, HEALTH STATUS, PROGRESS & PREVIEW ADDITIONS
+   ========================================================================== */
+.admin-auth-info {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(32, 184, 240, 0.12);
+  border: 1px solid rgba(32, 184, 240, 0.35);
+  color: #BAE6FD;
+  font-size: 13px;
+}
+
+.admin-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-health-list,
+.admin-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-health-row,
+.admin-recent-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(8, 22, 42, 0.72);
+  border: 1px solid var(--line-strong);
+  font-size: 13px;
+}
+
+.admin-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.admin-status-badge.is-ok {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86EFAC;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.admin-status-badge.is-warn {
+  background: rgba(244, 179, 35, 0.16);
+  color: #FDE68A;
+  border: 1px solid rgba(244, 179, 35, 0.35);
+}
+
+.admin-status-badge.is-err {
+  background: rgba(239, 68, 68, 0.16);
+  color: #FCA5A5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.admin-progress-text {
+  font-size: 12.5px;
+  color: var(--cyan);
+  margin: 4px 0 8px;
+}
+
+@media (max-width: 900px) {
+  .admin-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,5 +1,6 @@
 import { escapeHtml, initSharedShell } from "./shared-shell.js";
 import {
+  attachImageFallback,
   getLiveCategories,
   getLiveLeadershipProfiles,
   submitQuoteRequest,
@@ -105,6 +106,7 @@ function renderHomeLiveSections() {
         `;
       })
       .join("");
+    attachImageFallback(leadershipGridEl);
   }
 }
 
@@ -112,32 +114,52 @@ renderHomeLiveSections();
 subscribeStoreChanges(renderHomeLiveSections);
 
 if (quoteForm) {
-  quoteForm.addEventListener("submit", (e) => {
+  quoteForm.addEventListener("submit", async (e) => {
     e.preventDefault();
+    const submitBtn = quoteForm.querySelector('button[type="submit"]');
     const name = document.getElementById("quote-name")?.value.trim() || "Partner";
+    const companyName = document.getElementById("quote-company")?.value.trim() || "";
     const email = document.getElementById("quote-email")?.value.trim() || "";
     const phone = document.getElementById("quote-phone")?.value.trim() || "";
     const catSlug = quoteCategorySelect?.value || "";
     const catText = quoteCategorySelect?.options[quoteCategorySelect.selectedIndex]?.text || "Machinery Equipment";
     const modelRef = document.getElementById("quote-model")?.value.trim() || "";
     const notes = document.getElementById("quote-notes")?.value.trim() || "";
+    const websiteHp = document.getElementById("quote-website-hp")?.value || "";
 
-    submitQuoteRequest({
-      source: "Homepage Quote Form",
-      customerName: name,
-      email,
-      phone,
-      productCategorySlug: catSlug,
-      productCategory: catText.replace(/^\d+\.\s*/, ""),
-      productName: modelRef || `${catText.replace(/^\d+\.\s*/, "")} Inquiry`,
-      description: notes
-    });
-
+    if (submitBtn) submitBtn.disabled = true;
     if (quoteStatusMsg) {
       quoteStatusMsg.hidden = false;
-      quoteStatusMsg.textContent = `Quote request submitted for ${name} (${catText}). Call 8618548652 / 07942550642 for immediate priority response.`;
+      quoteStatusMsg.textContent = "Submitting your quotation request...";
     }
-    quoteForm.reset();
+
+    try {
+      const res = await submitQuoteRequest({
+        source: "Homepage Quote Form",
+        customerName: name,
+        companyName,
+        email,
+        phone,
+        productCategorySlug: catSlug,
+        productCategory: catText.replace(/^\d+\.\s*/, ""),
+        productName: modelRef || `${catText.replace(/^\d+\.\s*/, "")} Inquiry`,
+        message: notes,
+        website_hp: websiteHp
+      });
+
+      if (quoteStatusMsg) {
+        quoteStatusMsg.hidden = false;
+        quoteStatusMsg.textContent = `Quotation request (${res.requestCode}) submitted for ${name}. Our engineering desk will respond shortly.`;
+      }
+      quoteForm.reset();
+    } catch (err) {
+      if (quoteStatusMsg) {
+        quoteStatusMsg.hidden = false;
+        quoteStatusMsg.textContent = err.message || "Could not submit quotation request. Please try again or call +91 8618548652.";
+      }
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
   });
 }
 

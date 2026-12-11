@@ -1,0 +1,90 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Admin Portal route on same site
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+# Admin subdomain routing (if custom domain adminsree.svlmachines.com is attached)
+[[redirects]]
+  from = "/*"
+  to = "/admin.html"
+  status = 200
+  force = true
+  conditions = {Host = ["adminsree.svlmachines.com", "admin.svlmachines.com", "adminsree.svlmachines.netlify.app"]}
+
+# Legacy category route aliases
+[[redirects]]
+  from = "/agricultural.html"
+  to = "/category.html?cat=agricultural"
+  status = 200
+
+[[redirects]]
+  from = "/construction.html"
+  to = "/category.html?cat=construction"
+  status = 200
+
+[[redirects]]
+  from = "/industrial.html"
+  to = "/category.html?cat=industrial"
+  status = 200
+
+[[redirects]]
+  from = "/food-processing.html"
+  to = "/category.html?cat=food-processing"
+  status = 200
+
+[[redirects]]
+  from = "/printing-machinery.html"
+  to = "/category.html?cat=printing-machinery"
+  status = 200
+
+[[redirects]]
+  from = "/medical-cleaning.html"
+  to = "/category.html?cat=medical-cleaning"
+  status = 200
+
+[[redirects]]
+  from = "/recycling-waste.html"
+  to = "/category.html?cat=recycling-waste"
+  status = 200
+
+[[redirects]]
+  from = "/commercial-vehicles.html"
+  to = "/category.html?cat=commercial-vehicles"
+  status = 200
+
+[[redirects]]
+  from = "/power-tools.html"
+  to = "/category.html?cat=power-tools"
+  status = 200
+
+[[redirects]]
+  from = "/components-parts.html"
+  to = "/category.html?cat=components-parts"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"

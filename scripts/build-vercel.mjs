@@ -4,6 +4,62 @@ import path from "node:path";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DIST = path.join(ROOT, "dist");
 
+function readEnvLocalPublicOnly() {
+  const envPath = path.join(ROOT, ".env.local");
+  const out = {};
+  if (!fs.existsSync(envPath)) return out;
+  const lines = fs.readFileSync(envPath, "utf8").split(/\r?\n/);
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    const eq = trimmed.indexOf("=");
+    if (eq <= 0) continue;
+    const k = trimmed.slice(0, eq).trim();
+    const v = trimmed.slice(eq + 1).trim();
+    // STRICT ALLOWLIST: never read secret keys or ADMIN_EMAIL into frontend builds
+    if (
+      [
+        "VITE_SUPABASE_URL",
+        "VITE_SUPABASE_ANON_KEY",
+        "VITE_API_BASE_URL",
+        "VITE_GOOGLE_CLIENT_ID",
+        "VITE_GOOGLE_PICKER_API_KEY",
+        "VITE_CUSTOMER_SITE_URL",
+        "VITE_ADMIN_SITE_URL",
+        "SUPABASE_URL",
+        "SUPABASE_PUBLISHABLE_KEY",
+        "SUPABASE_ANON_KEY"
+      ].includes(k)
+    ) {
+      out[k] = v;
+    }
+  }
+  return out;
+}
+
+const localPublic = readEnvLocalPublicOnly();
+const runtimeConfig = {
+  supabaseUrl: process.env.VITE_SUPABASE_URL || process.env.SUPABASE_URL || localPublic.VITE_SUPABASE_URL || localPublic.SUPABASE_URL || "",
+  supabaseAnonKey:
+    process.env.VITE_SUPABASE_ANON_KEY ||
+    process.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
+    localPublic.VITE_SUPABASE_ANON_KEY ||
+    localPublic.SUPABASE_PUBLISHABLE_KEY ||
+    localPublic.SUPABASE_ANON_KEY ||
+    "",
+  apiBaseUrl: (process.env.VITE_API_BASE_URL || localPublic.VITE_API_BASE_URL || "").replace(/\/+$/, ""),
+  googleClientId: process.env.VITE_GOOGLE_CLIENT_ID || localPublic.VITE_GOOGLE_CLIENT_ID || "",
+  googlePickerApiKey: process.env.VITE_GOOGLE_PICKER_API_KEY || localPublic.VITE_GOOGLE_PICKER_API_KEY || "",
+  customerSiteUrl: (process.env.VITE_CUSTOMER_SITE_URL || localPublic.VITE_CUSTOMER_SITE_URL || "").replace(/\/+$/, ""),
+  adminSiteUrl: (process.env.VITE_ADMIN_SITE_URL || localPublic.VITE_ADMIN_SITE_URL || "").replace(/\/+$/, "")
+};
+
+const runtimeConfigJs = `// Auto-generated public runtime configuration (contains NO secret keys)
+window.__SVL_CONFIG__ = Object.freeze(${JSON.stringify(runtimeConfig, null, 2)});
+`;
+
+fs.writeFileSync(path.join(ROOT, "js", "runtime-config.js"), runtimeConfigJs, "utf8");
+
 const HTML_PAGES = [
   "index.html",
   "category.html",
@@ -32,7 +88,7 @@ fs.mkdirSync(DIST, { recursive: true });
 for (const file of [...HTML_PAGES, ...STATIC_ROOT_FILES]) {
   const src = path.join(ROOT, file);
   if (!fs.existsSync(src)) {
-    throw new Error(`Missing required root file for Vercel dist build: ${file}`);
+    throw new Error(`Missing required root file for build: ${file}`);
   }
   fs.copyFileSync(src, path.join(DIST, file));
 }
@@ -40,7 +96,7 @@ for (const file of [...HTML_PAGES, ...STATIC_ROOT_FILES]) {
 for (const dir of STATIC_DIRS) {
   const src = path.join(ROOT, dir);
   if (!fs.existsSync(src)) {
-    throw new Error(`Missing required directory for Vercel dist build: ${dir}`);
+    throw new Error(`Missing required directory for build: ${dir}`);
   }
   fs.cpSync(src, path.join(DIST, dir), { recursive: true });
 }
@@ -53,12 +109,14 @@ const requiredVideos = [
   "assets/bg-videos/medical-equipment.mp4"
 ];
 
-// Sanity verify critical compiled assets in dist
 const requiredInDist = [
   "index.html",
   "admin.html",
   "css/tailwind-hero.bundle.css",
   "js/home-app.bundle.js",
+  "js/supabase-client.bundle.js",
+  "js/runtime-config.js",
+  "js/svl-api.js",
   "js/slv-catalog.js",
   "js/svl-store.js",
   "js/admin-portal.js",
@@ -71,4 +129,4 @@ for (const rel of requiredInDist) {
   }
 }
 
-process.stdout.write(`Vercel dist ready (${HTML_PAGES.length} pages, ${requiredVideos.length} background videos).\n`);
+process.stdout.write(`Frontend dist ready (${HTML_PAGES.length} pages, ${requiredVideos.length} background videos).\n`);

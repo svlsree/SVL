@@ -4,6 +4,7 @@ import {
 } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell } from "./shared-shell.js";
 import {
+  attachImageFallback,
   getLiveCategories,
   getLiveCategoryBySlug,
   subscribeStoreChanges
@@ -138,6 +139,7 @@ function renderProducts() {
       `;
     })
     .join("");
+  attachImageFallback(gridEl);
 }
 
 renderProducts();

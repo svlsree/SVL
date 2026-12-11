@@ -5,13 +5,59 @@
   "outputDirectory": "dist",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/admin",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?svlmachines\\.com"
+        }
+      ],
+      "destination": "https://adminsree.svlmachines.com/",
+      "permanent": false
+    },
+    {
+      "source": "/admin.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?svlmachines\\.com"
+        }
+      ],
+      "destination": "https://adminsree.svlmachines.com/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "adminsree\\.svlmachines\\.com"
+        }
+      ],
+      "destination": "https://svlmachines.com/",
+      "permanent": false
+    },
+    {
+      "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap).html",
+      "has": [
+        {
+          "type": "host",
+          "value": "adminsree\\.svlmachines\\.com"
+        }
+      ],
+      "destination": "https://svlmachines.com/:page.html",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "adminsree\\..*"
+          "value": "(admin|adminsree)\\..*"
         }
       ],
       "destination": "/admin.html"
@@ -19,7 +65,17 @@
     {
       "source": "/admin",
       "destination": "/admin.html"
-    }
+    },
+    { "source": "/agricultural.html", "destination": "/category.html" },
+    { "source": "/construction.html", "destination": "/category.html" },
+    { "source": "/industrial.html", "destination": "/category.html" },
+    { "source": "/food-processing.html", "destination": "/category.html" },
+    { "source": "/printing-machinery.html", "destination": "/category.html" },
+    { "source": "/medical-cleaning.html", "destination": "/category.html" },
+    { "source": "/recycling-waste.html", "destination": "/category.html" },
+    { "source": "/commercial-vehicles.html", "destination": "/category.html" },
+    { "source": "/power-tools.html", "destination": "/category.html" },
+    { "source": "/components-parts.html", "destination": "/category.html" }
   ],
   "headers": [
     {

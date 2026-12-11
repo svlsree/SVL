@@ -7,23 +7,24 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build": "npm run build:stack && node scripts/build-vercel.mjs",
-    "build:stack": "tailwindcss -i src/tailwind-hero.css -o css/tailwind-hero.bundle.css --minify && esbuild src/HomeApp.jsx --bundle --format=esm --jsx=automatic --minify --outfile=js/home-app.bundle.js",
+    "build:stack": "tailwindcss -i src/tailwind-hero.css -o css/tailwind-hero.bundle.css --minify && esbuild src/supabase-browser.js --bundle --format=esm --minify --outfile=js/supabase-client.bundle.js && esbuild src/HomeApp.jsx --bundle --format=esm --jsx=automatic --minify --outfile=js/home-app.bundle.js",
     "sync:catalog": "node scripts/sync-catalog.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sreesrinivas/svlmachines.git"
+    "url": "git+https://github.com/Sree6301/SVL.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/sreesrinivas/svlmachines/issues"
+    "url": "https://github.com/Sree6301/SVL/issues"
   },
-  "homepage": "https://github.com/sreesrinivas/svlmachines#readme",
+  "homepage": "https://github.com/Sree6301/SVL#readme",
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "cobe": "^2.1.0",
     "framer-motion": "^15.0.1",
     "gsap": "^3.15.1",

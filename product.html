@@ -74,17 +74,26 @@
                       <input type="text" id="pdp-q-name" placeholder="Full Name" required>
                     </div>
                     <div class="form-field">
+                      <label for="pdp-q-company">Company (Optional)</label>
+                      <input type="text" id="pdp-q-company" placeholder="Company Name">
+                    </div>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-field">
                       <label for="pdp-q-email">Email</label>
                       <input type="email" id="pdp-q-email" placeholder="you@company.com" required>
                     </div>
-                  </div>
-                  <div class="form-field">
-                    <label for="pdp-q-phone">Phone / WhatsApp</label>
-                    <input type="tel" id="pdp-q-phone" placeholder="+91 00000 00000" required>
+                    <div class="form-field">
+                      <label for="pdp-q-phone">Phone / WhatsApp</label>
+                      <input type="tel" id="pdp-q-phone" placeholder="+91 00000 00000" required>
+                    </div>
                   </div>
                   <div class="form-field">
                     <label for="pdp-q-notes">Quantity &amp; Delivery Location</label>
                     <textarea id="pdp-q-notes" rows="3" placeholder="Specify units needed and city / destination port..." required></textarea>
+                  </div>
+                  <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                    <input type="text" id="pdp-q-website-hp" name="website_hp" tabindex="-1" autocomplete="off">
                   </div>
                   <div class="pdp-cta-row">
                     <button type="submit" class="btn-submit-quote" style="flex:1;">
@@ -124,6 +133,7 @@
     <div id="site-footer-slot"></div>
   </div>
 
+  <script src="js/runtime-config.js"></script>
   <script type="module" src="js/page-product.js"></script>
 </body>
 </html>

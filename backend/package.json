@@ -1,0 +1,29 @@
+{
+  "name": "svl-machines-backend",
+  "version": "1.0.0",
+  "description": "Render Express.js API for SVL Machines CMS, Google Drive Image Library, Supabase, and Quotation Email Delivery",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/scripts/seedSupabase.js",
+    "create-admin": "node src/scripts/createAdmin.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.90.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "googleapis": "^148.0.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^6.10.1",
+    "zod": "^3.24.4"
+  }
+}

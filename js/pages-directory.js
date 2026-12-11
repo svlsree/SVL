@@ -1,6 +1,10 @@
 import { buildCategoryUrl, buildProductUrl } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell } from "./shared-shell.js";
-import { getLiveCategories, subscribeStoreChanges } from "./svl-store.js";
+import {
+  attachImageFallback,
+  getLiveCategories,
+  subscribeStoreChanges
+} from "./svl-store.js";
 
 initSharedShell({ activeNav: "products" });
 
@@ -84,6 +88,7 @@ function renderDirectory(query = "") {
       `;
     })
     .join("");
+  attachImageFallback(gridEl);
 }
 
 renderDirectory();

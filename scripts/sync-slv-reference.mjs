@@ -223,7 +223,7 @@ const COMPANY = {
   natureOfBusiness: "Wholesale Trader, Exporter & Service Provider (Additional: Retail Business)",
   phone: "07942550642",
   mobile: "+91 8618548652",
-  email: "svlmachines2226@gmail.com",
+  email: "sales@svlmachines.com",
   addressBidar: "Shop No. 6, CMC No. 17-4-121/12, Beside DCC Bank, Gumpa Ring Road Corner, Bidar – 585403, Karnataka, India",
   officeMention: "Bidar (Registered Facility) & Pune, Maharashtra (Main Operations Office)",
   bankers: ["Bank of Baroda", "Canara Bank"],

@@ -4,6 +4,54 @@ const path = require('path');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.resolve(__dirname);
+const API_PROXY_TARGET = (process.env.API_PROXY_TARGET || 'http://127.0.0.1:4000').replace(/\/+$/, '');
+
+function loadPublicEnv() {
+  const out = {};
+  const envPath = path.join(PUBLIC_DIR, '.env.local');
+  if (fs.existsSync(envPath)) {
+    const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const idx = trimmed.indexOf('=');
+      if (idx <= 0) continue;
+      const k = trimmed.slice(0, idx).trim();
+      const v = trimmed.slice(idx + 1).trim();
+      if (
+        [
+          'VITE_SUPABASE_URL',
+          'VITE_SUPABASE_ANON_KEY',
+          'VITE_API_BASE_URL',
+          'VITE_GOOGLE_CLIENT_ID',
+          'VITE_GOOGLE_PICKER_API_KEY',
+          'VITE_CUSTOMER_SITE_URL',
+          'VITE_ADMIN_SITE_URL',
+          'SUPABASE_URL',
+          'SUPABASE_PUBLISHABLE_KEY',
+          'SUPABASE_ANON_KEY'
+        ].includes(k)
+      ) {
+        out[k] = v;
+      }
+    }
+  }
+  return {
+    supabaseUrl: process.env.VITE_SUPABASE_URL || process.env.SUPABASE_URL || out.VITE_SUPABASE_URL || out.SUPABASE_URL || '',
+    supabaseAnonKey:
+      process.env.VITE_SUPABASE_ANON_KEY ||
+      process.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
+      out.VITE_SUPABASE_ANON_KEY ||
+      out.SUPABASE_PUBLISHABLE_KEY ||
+      out.SUPABASE_ANON_KEY ||
+      '',
+    apiBaseUrl: (process.env.VITE_API_BASE_URL || out.VITE_API_BASE_URL || '').replace(/\/+$/, ''),
+    googleClientId: process.env.VITE_GOOGLE_CLIENT_ID || out.VITE_GOOGLE_CLIENT_ID || '',
+    googlePickerApiKey: process.env.VITE_GOOGLE_PICKER_API_KEY || out.VITE_GOOGLE_PICKER_API_KEY || '',
+    customerSiteUrl: (process.env.VITE_CUSTOMER_SITE_URL || out.VITE_CUSTOMER_SITE_URL || '').replace(/\/+$/, ''),
+    adminSiteUrl: (process.env.VITE_ADMIN_SITE_URL || out.VITE_ADMIN_SITE_URL || '').replace(/\/+$/, '')
+  };
+}
 
 const BLOCKED_PREFIXES = [
   '.git',
@@ -11,6 +59,8 @@ const BLOCKED_PREFIXES = [
   '.agents',
   'node_modules',
   'scripts',
+  'backend',
+  'supabase',
   'server.js',
   'package.json',
   'package-lock.json',
@@ -49,6 +99,31 @@ const CATEGORY_ROUTE_ALIASES = new Set([
   '/components-parts.html'
 ]);
 
+function proxyToBackend(req, res) {
+  const target = new URL(req.url, API_PROXY_TARGET);
+  const proxyReq = http.request(
+    target,
+    {
+      method: req.method,
+      headers: {
+        ...req.headers,
+        host: target.host
+      }
+    },
+    (proxyRes) => {
+      res.writeHead(proxyRes.statusCode || 502, proxyRes.headers);
+      proxyRes.pipe(res);
+    }
+  );
+  proxyReq.on('error', () => {
+    if (!res.headersSent) {
+      res.writeHead(502, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ ok: false, error: 'Local backend API is not running on ' + API_PROXY_TARGET }));
+    }
+  });
+  req.pipe(proxyReq);
+}
+
 const server = http.createServer((req, res) => {
   let reqPath;
   try {
@@ -59,7 +134,22 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if ((req.headers.host || '').toLowerCase().startsWith('adminsree.') && (reqPath === '/' || reqPath === '')) {
+  if (reqPath.startsWith('/api/')) {
+    return proxyToBackend(req, res);
+  }
+
+  if (reqPath === '/js/runtime-config.js') {
+    const cfg = loadPublicEnv();
+    res.writeHead(200, {
+      'Content-Type': 'text/javascript',
+      'Cache-Control': 'no-cache'
+    });
+    res.end(`window.__SVL_CONFIG__ = Object.freeze(${JSON.stringify(cfg, null, 2)});\n`);
+    return;
+  }
+
+  const hostLower = (req.headers.host || '').toLowerCase();
+  if ((hostLower.startsWith('adminsree.') || hostLower.startsWith('admin.')) && (reqPath === '/' || reqPath === '')) {
     reqPath = '/admin.html';
   } else if (reqPath === '/' || reqPath === '') {
     reqPath = '/index.html';
@@ -119,5 +209,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, '0.0.0.0', () => {
-  process.stdout.write(`Server running at http://localhost:${PORT}/\n`);
+  process.stdout.write(`Frontend server running at http://localhost:${PORT}/ (proxying /api/* to ${API_PROXY_TARGET})\n`);
 });
