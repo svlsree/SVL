@@ -46,7 +46,10 @@ const runtimeConfig = {
   supabaseAnonKey:
     process.env.VITE_SUPABASE_ANON_KEY ||
     process.env.VITE_SUPABASE_PUBLISHABLE_KEY ||
+    process.env.SUPABASE_PUBLISHABLE_KEY ||
+    process.env.SUPABASE_ANON_KEY ||
     localPublic.VITE_SUPABASE_ANON_KEY ||
+    localPublic.VITE_SUPABASE_PUBLISHABLE_KEY ||
     localPublic.SUPABASE_PUBLISHABLE_KEY ||
     localPublic.SUPABASE_ANON_KEY ||
     "",

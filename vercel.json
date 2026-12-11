@@ -3,17 +3,8 @@
   "services": {
     "app": {
       "root": ".",
-      "runtime": "node",
-      "entrypoint": "server.js",
-      "buildCommand": "npm run build:stack",
-      "bindings": [
-        {
-          "type": "service",
-          "service": "svl-machines-backend",
-          "format": "url",
-          "env": "API_PROXY_TARGET"
-        }
-      ]
+      "buildCommand": "npm run build",
+      "outputDirectory": "dist"
     },
     "svl-machines-backend": {
       "root": "backend",
@@ -74,6 +65,66 @@
       "destination": {
         "service": "svl-machines-backend"
       }
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(admin|adminsree)\\..*"
+        }
+      ],
+      "destination": {
+        "service": "app",
+        "path": "/admin.html"
+      }
+    },
+    {
+      "source": "/admin",
+      "destination": {
+        "service": "app",
+        "path": "/admin.html"
+      }
+    },
+    {
+      "source": "/agricultural.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/construction.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/industrial.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/food-processing.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/printing-machinery.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/medical-cleaning.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/recycling-waste.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/commercial-vehicles.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/power-tools.html",
+      "destination": { "service": "app", "path": "/category.html" }
+    },
+    {
+      "source": "/components-parts.html",
+      "destination": { "service": "app", "path": "/category.html" }
     },
     {
       "source": "/(.*)",
