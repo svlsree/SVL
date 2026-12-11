@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PORT = Number(process.env.PORT) || 3000;
-const PUBLIC_DIR = path.resolve(__dirname);
+const PUBLIC_DIR = path.resolve(__dirname, '..');
 const API_PROXY_TARGET = (
   process.env.API_PROXY_TARGET ||
   process.env.BACKEND_URL ||
@@ -89,6 +89,7 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon',
   '.webp': 'image/webp',
   '.avif': 'image/avif',
+  '.mp4': 'video/mp4',
   '.woff': 'font/woff',
   '.woff2': 'font/woff2'
 };

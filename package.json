@@ -2,10 +2,9 @@
   "name": "svl",
   "version": "1.0.0",
   "description": "",
-  "main": "server.js",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
+    "dev": "node scripts/dev-server.js",
+    "serve": "node scripts/dev-server.js",
     "build": "npm run build:stack && node scripts/build-vercel.mjs",
     "build:stack": "tailwindcss -i src/tailwind-hero.css -o css/tailwind-hero.bundle.css --minify && esbuild src/supabase-browser.js --bundle --format=esm --minify --outfile=js/supabase-client.bundle.js && esbuild src/HomeApp.jsx --bundle --format=esm --jsx=automatic --minify --outfile=js/home-app.bundle.js",
     "sync:catalog": "node scripts/sync-catalog.mjs",
