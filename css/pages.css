@@ -618,6 +618,13 @@
   line-height: 1.02;
 }
 
+.pdp-clean-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
 .pdp-quote-heading {
   font-family: var(--font-display);
   font-size: 22px;
@@ -648,6 +655,7 @@
 }
 
 .pdp-main-frame {
+  position: relative;
   width: 100%;
   max-width: 520px;
   aspect-ratio: 1 / 1;

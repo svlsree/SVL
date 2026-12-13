@@ -31,6 +31,7 @@ function renderProductPage() {
   const prodBreadcrumb = document.getElementById("pdp-prod-breadcrumb");
   const catPill = document.getElementById("pdp-category-pill");
   const titleEl = document.getElementById("pdp-title");
+  const descEl = document.getElementById("pdp-description");
   const mainImg = document.getElementById("pdp-main-img");
   const thumbStrip = document.getElementById("pdp-thumb-strip");
   const videoCard = document.getElementById("pdp-video-card");
@@ -47,6 +48,11 @@ function renderProductPage() {
     catPill.href = catUrl;
   }
   if (titleEl) titleEl.textContent = product.name;
+  if (descEl) {
+    const cleanDesc = String(product.description || "").trim();
+    descEl.textContent = cleanDesc;
+    descEl.hidden = !cleanDesc;
+  }
   if (quoteSubtitle) quoteSubtitle.textContent = `Request price & dispatch availability for ${product.name}.`;
 
   currentImages = product.galleryImages?.length ? product.galleryImages : [product.mainImage];

@@ -1,6 +1,13 @@
 import React, { useEffect, useRef, useState } from "react";
+import { buildProductUrl } from "../js/slv-catalog.js";
 import { buildAbsoluteProductUrl } from "../js/svl-api.js";
-import { addSavedQuoteItem, showQuoteSuccessToast } from "../js/shared-shell.js";
+import {
+  addSavedQuoteItem,
+  initImageProtection,
+  lockPageScroll,
+  showQuoteSuccessToast,
+  unlockPageScroll
+} from "../js/shared-shell.js";
 import { getLiveCategories, submitQuoteRequest, subscribeStoreChanges } from "../js/svl-store.js";
 
 const DIVISION_META = [
@@ -203,11 +210,15 @@ function ProductQuickModal({ selection, onClose }) {
   }, [selection]);
 
   useEffect(() => {
+    lockPageScroll();
     const onKeyDown = (e) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      unlockPageScroll();
+    };
   }, [onClose]);
 
   const handleSubmit = async (e) => {
@@ -245,17 +256,31 @@ function ProductQuickModal({ selection, onClose }) {
     }
   };
 
+  const productDetailUrl = buildProductUrl(selection.cat.slug, selection.model.id);
+  const productDescription = String(selection.model.description || "").trim();
+
   return (
     <div
       className="svl-quick-modal-backdrop"
       role="dialog"
       aria-modal="true"
       aria-labelledby="svl-quick-modal-title"
+      data-lenis-prevent=""
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
+      onWheel={(e) => {
+        if (e.target === e.currentTarget) {
+          e.preventDefault();
+        }
+      }}
+      onTouchMove={(e) => {
+        if (e.target === e.currentTarget) {
+          e.preventDefault();
+        }
+      }}
     >
-      <div className="svl-quick-modal-card">
+      <div className="svl-quick-modal-card" data-lenis-prevent="">
         <div className="svl-quick-modal-topbar">
           <span className="svl-quick-modal-kicker">Product Quotation</span>
           <button
@@ -269,10 +294,13 @@ function ProductQuickModal({ selection, onClose }) {
         </div>
 
         <div className="svl-quick-modal-body">
-          {/* Left Column: Product Images & Name */}
+          {/* Left Column: Product Images, Name, Description & Show More */}
           <div className="svl-quick-product-col">
-            <div className="svl-quick-modal-media">
-              <img src={activeImg} alt={selection.model.name} />
+            <div
+              className="svl-quick-modal-media"
+              onContextMenu={(e) => e.preventDefault()}
+            >
+              <img src={activeImg} alt={selection.model.name} draggable={false} />
             </div>
 
             {images.length > 1 && (
@@ -283,17 +311,36 @@ function ProductQuickModal({ selection, onClose }) {
                     key={src + i}
                     className={`svl-quick-thumb-btn ${activeImg === src ? "is-active" : ""}`}
                     onClick={() => setActiveImg(src)}
+                    onContextMenu={(e) => e.preventDefault()}
                     aria-label={`View image ${i + 1}`}
                   >
-                    <img src={src} alt={`${selection.model.name} ${i + 1}`} />
+                    <img src={src} alt={`${selection.model.name} ${i + 1}`} draggable={false} />
                   </button>
                 ))}
               </div>
             )}
 
+            <span className="svl-quick-modal-cat">{selection.cat.title}</span>
+
             <h3 id="svl-quick-modal-title" className="svl-quick-modal-title">
               {selection.model.name}
             </h3>
+
+            {productDescription && (
+              <p className="svl-quick-modal-desc" data-lenis-prevent="">
+                {productDescription}
+              </p>
+            )}
+
+            <a
+              href={productDetailUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="svl-quick-show-more"
+            >
+              <span>Show More</span>
+              <i className="fas fa-arrow-up-right-from-square" aria-hidden="true" />
+            </a>
           </div>
 
           {/* Right Column: Quote Form */}
@@ -389,7 +436,10 @@ export function EditorialStackSection() {
   const [selected, setSelected] = useState(null);
   const isModalOpenRef = useRef(false);
 
-  useEffect(() => subscribeStoreChanges(() => setLiveCats(getLiveCategories())), []);
+  useEffect(() => {
+    initImageProtection();
+    return subscribeStoreChanges(() => setLiveCats(getLiveCategories()));
+  }, []);
 
   useEffect(() => {
     isModalOpenRef.current = selected !== null;

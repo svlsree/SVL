@@ -9,11 +9,13 @@ export default function proxy(request: Request): Response {
     "";
   const host = rawHost.split(",")[0].trim().toLowerCase();
 
-  if (
-    (host.startsWith("adminsree.") || host.startsWith("admin.")) &&
-    (url.pathname === "/" || url.pathname === "")
-  ) {
-    return rewrite(new URL("/admin.html", request.url));
+  if (host.startsWith("adminsree.") || host.startsWith("admin.")) {
+    if (url.pathname === "/" || url.pathname === "") {
+      return rewrite(new URL("/admin.html", request.url));
+    }
+    if (url.pathname === "/admin") {
+      return Response.redirect(new URL("/", request.url), 307);
+    }
   }
 
   if (url.pathname === "/admin") {

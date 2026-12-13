@@ -28,6 +28,10 @@ const lenis = Lenis
     })
   : null;
 
+if (typeof window !== "undefined") {
+  window.__svlLenis = lenis;
+}
+
 if (lenis && ScrollTrigger) {
   lenis.on("scroll", ScrollTrigger.update);
 }

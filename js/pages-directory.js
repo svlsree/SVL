@@ -71,7 +71,10 @@ function renderDirectory(query = "") {
     return;
   }
 
-  const standardCardsHtml = filtered
+  const visibleStandardCats = visibleCats.filter((c) => c.slug !== "other-equipments");
+  const visibleOtherCat = visibleCats.find((c) => c.slug === "other-equipments") || null;
+
+  const standardCardsHtml = visibleStandardCats
     .map((cat) => {
       const topModels = cat.models.slice(0, 3);
       return `
@@ -121,19 +124,19 @@ function renderDirectory(query = "") {
     })
     .join("");
 
-  const otherCardHtml = showOtherCard
+  const otherCardHtml = visibleOtherCat
     ? `
         <article class="dir-cat-card">
           <div class="dir-cat-header">
-            <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(otherCat.code || "11")}</span>
-            <span class="dir-cat-count">${otherCat.models.length} Product${otherCat.models.length > 1 ? "s" : ""}</span>
+            <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(visibleOtherCat.code || "11")}</span>
+            <span class="dir-cat-count">${visibleOtherCat.models.length} Product${visibleOtherCat.models.length > 1 ? "s" : ""}</span>
           </div>
           <div class="dir-cat-heading">
-            <h2 class="dir-cat-title"><a href="${buildCategoryUrl(otherCat.slug)}">${escapeHtml(otherCat.title || "Other Equipments")}</a></h2>
+            <h2 class="dir-cat-title"><a href="${buildCategoryUrl(visibleOtherCat.slug)}">${escapeHtml(visibleOtherCat.title || "Other Equipments")}</a></h2>
             <p class="dir-cat-tagline">Click to see products</p>
           </div>
           <div class="dir-cat-footer">
-            <a href="${buildCategoryUrl(otherCat.slug)}" class="dir-cat-cta">
+            <a href="${buildCategoryUrl(visibleOtherCat.slug)}" class="dir-cat-cta">
               <span>Click to see products</span>
               <i class="fas fa-arrow-right"></i>
             </a>

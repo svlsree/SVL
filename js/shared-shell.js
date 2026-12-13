@@ -16,6 +16,108 @@ export function escapeHtml(str) {
 }
 
 let quoteToastTimer = null;
+export function lockPageScroll() {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  const state = (window.__svlScrollLockState = window.__svlScrollLockState || { count: 0 });
+  state.count += 1;
+  if (state.count === 1) {
+    document.documentElement.classList.add("svl-scroll-locked");
+    document.body.classList.add("svl-scroll-locked");
+    try {
+      window.__svlLenis?.stop();
+    } catch {
+      // Ignore if Lenis is absent
+    }
+  }
+}
+
+export function unlockPageScroll() {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  const state = (window.__svlScrollLockState = window.__svlScrollLockState || { count: 0 });
+  state.count = Math.max(0, state.count - 1);
+  if (state.count === 0) {
+    document.documentElement.classList.remove("svl-scroll-locked");
+    document.body.classList.remove("svl-scroll-locked");
+    try {
+      window.__svlLenis?.start();
+    } catch {
+      // Ignore if Lenis is absent
+    }
+  }
+}
+
+function isPointOverVisibleImage(x, y) {
+  if (typeof document === "undefined") return false;
+  const imgs = document.querySelectorAll("img");
+  for (const img of imgs) {
+    const rect = img.getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) continue;
+    if (x >= rect.left && x <= rect.right && y >= rect.top && y <= rect.bottom) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function hardenImageElement(img) {
+  if (!img || img.nodeType !== 1) return;
+  img.setAttribute("draggable", "false");
+  img.draggable = false;
+}
+
+export function initImageProtection() {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  if (window.__svlImageProtectionActive) return;
+  window.__svlImageProtectionActive = true;
+
+  document.querySelectorAll("img").forEach(hardenImageElement);
+
+  const observer = new MutationObserver((mutations) => {
+    for (const mut of mutations) {
+      for (const node of mut.addedNodes) {
+        if (node.nodeType !== 1) continue;
+        if (node.tagName === "IMG") {
+          hardenImageElement(node);
+        } else if (node.querySelectorAll) {
+          node.querySelectorAll("img").forEach(hardenImageElement);
+        }
+      }
+    }
+  });
+  if (document.body) {
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  document.addEventListener(
+    "dragstart",
+    (e) => {
+      if (
+        e.target?.tagName === "IMG" ||
+        e.target?.closest?.(
+          "img, .product-thumb-box, .dir-cat-thumb, .pdp-main-frame, .pdp-thumb-btn, .svl-marquee-img-box, .svl-quick-modal-media, .svl-quick-thumb-btn, .team-photo-wrap, .search-result-item"
+        )
+      ) {
+        e.preventDefault();
+      }
+    },
+    true
+  );
+
+  document.addEventListener(
+    "contextmenu",
+    (e) => {
+      const target = e.target;
+      const inProtectedMedia = target?.closest?.(
+        "img, .product-thumb-box, .dir-cat-thumb, .pdp-main-frame, .pdp-thumb-btn, .svl-marquee-img-box, .svl-quick-modal-media, .svl-quick-thumb-btn, .team-photo-wrap, .search-result-item img, picture, figure"
+      );
+      if (inProtectedMedia || isPointOverVisibleImage(e.clientX, e.clientY)) {
+        e.preventDefault();
+      }
+    },
+    true
+  );
+}
+
 export function showQuoteSuccessToast(message = "Quote request sent.") {
   if (typeof document === "undefined") return;
   let toast = document.getElementById("svl-floating-toast");
@@ -71,6 +173,7 @@ export function addSavedQuoteItem(name) {
 }
 
 export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {}) {
+  initImageProtection();
   const headerSlot = document.getElementById("site-header-slot");
   const footerSlot = document.getElementById("site-footer-slot");
   const navItems = getNavItems(activeNav);
@@ -242,14 +345,15 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
     searchModal.setAttribute("role", "dialog");
     searchModal.setAttribute("aria-modal", "true");
     searchModal.setAttribute("aria-label", "Search Equipment Catalog");
+    searchModal.setAttribute("data-lenis-prevent", "");
     searchModal.innerHTML = `
-      <div class="search-modal-card">
+      <div class="search-modal-card" data-lenis-prevent>
         <div class="search-modal-top">
           <i class="fas fa-search"></i>
           <input type="search" id="search-modal-input" placeholder="Search any category or product (e.g., Concrete, Baler, CNC)...">
           <button type="button" class="search-close-btn" id="search-close-btn" aria-label="Close Search"><i class="fas fa-xmark"></i></button>
         </div>
-        <div class="search-results" id="search-results"></div>
+        <div class="search-results" id="search-results" data-lenis-prevent></div>
       </div>
     `;
     document.body.appendChild(searchModal);
@@ -378,8 +482,10 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   });
 
   function openSearch() {
+    if (!searchModal.hidden) return;
     lastTrigger = document.activeElement;
     searchModal.hidden = false;
+    lockPageScroll();
     renderSearch("");
     setTimeout(() => searchInput?.focus(), 40);
   }
@@ -387,8 +493,33 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   function closeSearch() {
     if (searchModal.hidden) return;
     searchModal.hidden = true;
+    unlockPageScroll();
     if (lastTrigger && typeof lastTrigger.focus === "function") lastTrigger.focus();
   }
+
+  // Prevent wheel/touch scrolling on backdrop or outside the results list from scrolling the page
+  searchModal.addEventListener(
+    "wheel",
+    (e) => {
+      if (!searchResults || !searchResults.contains(e.target)) {
+        e.preventDefault();
+        return;
+      }
+      if (searchResults.scrollHeight <= searchResults.clientHeight) {
+        e.preventDefault();
+      }
+    },
+    { passive: false }
+  );
+  searchModal.addEventListener(
+    "touchmove",
+    (e) => {
+      if (!searchResults || !searchResults.contains(e.target) || searchResults.scrollHeight <= searchResults.clientHeight) {
+        e.preventDefault();
+      }
+    },
+    { passive: false }
+  );
 
   if (searchOpenBtn) searchOpenBtn.addEventListener("click", openSearch);
   if (searchCloseBtn) searchCloseBtn.addEventListener("click", closeSearch);
