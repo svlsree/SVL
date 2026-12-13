@@ -9,6 +9,7 @@ import {
   getLiveCategoryBySlug,
   subscribeStoreChanges
 } from "./svl-store.js";
+import { scoreWeightedFields } from "./svl-search.js";
 
 const params = new URLSearchParams(window.location.search);
 let slug = params.get("cat");
@@ -102,18 +103,31 @@ if (switchSelect) {
 
 function renderProducts() {
   if (!gridEl) return;
-  const q = (filterInput?.value || "").trim().toLowerCase();
+  const rawQuery = (filterInput?.value || "").trim();
 
   let list = [...activeCat.models];
-  if (q) {
-    list = list.filter((m) => {
-      const specTxt = (m.specs || []).map((s) => `${s.label} ${s.value}`).join(" ");
-      return `${m.name} ${m.description} ${specTxt}`.toLowerCase().includes(q);
-    });
+  if (rawQuery) {
+    list = list
+      .map((m) => {
+        const specTxt = (m.specs || []).map((s) => `${s.label} ${s.value}`).join(" ");
+        const score = scoreWeightedFields(
+          [
+            { text: m.name, weight: 1.8, fuzzy: true },
+            { text: m._catTitle || activeCat.title, weight: 1.1, fuzzy: true },
+            { text: m.description, weight: 0.75, fuzzy: false },
+            { text: specTxt, weight: 0.7, fuzzy: false }
+          ],
+          rawQuery
+        );
+        return { m, score };
+      })
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((entry) => entry.m);
   }
 
   if (!list.length) {
-    gridEl.innerHTML = `<p style="color:var(--text-muted);padding:20px 0;">No products matched "${escapeHtml(q)}" in ${escapeHtml(activeCat.title)}.</p>`;
+    gridEl.innerHTML = `<p style="color:var(--text-muted);padding:20px 0;">No products matched &ldquo;${escapeHtml(rawQuery)}&rdquo; in ${escapeHtml(activeCat.title)}. Please check your spelling or try a different keyword.</p>`;
     return;
   }
 

@@ -328,7 +328,17 @@ function buildSafeAssetFileName(customName, originalFileName, mimeType) {
   return `${safeBase}${ext}`;
 }
 
-async function uploadImageToDrive({ buffer, fileName, mimeType, folderKey, categorySlug, categoryName, customName }) {
+async function uploadImageToDrive({
+  buffer,
+  fileName,
+  mimeType,
+  folderKey,
+  categorySlug,
+  categoryName,
+  customName,
+  targetFolderId,
+  targetFolderKey
+}) {
   const normalizedMime = String(mimeType || '').toLowerCase();
   if (!ALLOWED_IMAGE_MIME_TYPES.has(normalizedMime)) {
     const err = new Error('Only JPG, JPEG, PNG, and WebP images are supported.');
@@ -342,11 +352,19 @@ async function uploadImageToDrive({ buffer, fileName, mimeType, folderKey, categ
   }
 
   const { drive } = getDriveClient();
-  const { folderId, folderKey: resolvedKey } = await resolveTargetFolder({
-    folderKey,
-    categorySlug,
-    categoryName
-  });
+  let folderId = targetFolderId;
+  let resolvedKey = targetFolderKey;
+  if (!folderId) {
+    const resolved = await resolveTargetFolder({
+      folderKey,
+      categorySlug,
+      categoryName
+    });
+    folderId = resolved.folderId;
+    resolvedKey = resolved.folderKey;
+  } else if (!resolvedKey) {
+    resolvedKey = categorySlug ? `category:${categorySlug}` : folderKey || 'other_images';
+  }
 
   const safeName = buildSafeAssetFileName(customName, fileName, normalizedMime);
 

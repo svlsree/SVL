@@ -56,6 +56,7 @@
     import { buildProductUrl } from "./js/slv-catalog.js";
     import { escapeHtml, initSharedShell } from "./js/shared-shell.js";
     import { attachImageFallback, getLiveCategories, getLiveProductsFlat, subscribeStoreChanges } from "./js/svl-store.js";
+    import { scoreWeightedFields } from "./js/svl-search.js";
 
     initSharedShell({ activeNav: "photos" });
 
@@ -64,25 +65,50 @@
     const gridEl = document.getElementById("photos-grid");
 
     function populateCatFilter() {
-      const flat = getLiveProductsFlat();
+      const visibleCats = getLiveCategories().filter((c) => c.slug !== "other-equipments" || c.models.length > 0);
+      const visibleSlugs = new Set(visibleCats.map((c) => c.slug));
+      const flat = getLiveProductsFlat().filter(({ category }) => visibleSlugs.has(category.slug));
       const prev = catFilter.value || "agricultural";
       catFilter.innerHTML =
-        `<option value="all">All 10 Product Categories (${flat.length} Photos)</option>` +
-        getLiveCategories().map((c) => `<option value="${escapeHtml(c.slug)}" ${c.slug === prev ? "selected" : ""}>${escapeHtml(c.code)}. ${escapeHtml(c.title)} (${c.models.length})</option>`).join("");
+        `<option value="all">All ${visibleCats.length} Product Categories (${flat.length} Photos)</option>` +
+        visibleCats.map((c) => `<option value="${escapeHtml(c.slug)}" ${c.slug === prev ? "selected" : ""}>${escapeHtml(c.code)}. ${escapeHtml(c.title)} (${c.models.length})</option>`).join("");
     }
     populateCatFilter();
 
     function renderPhotos() {
-      const flat = getLiveProductsFlat();
+      const visibleSlugs = new Set(
+        getLiveCategories()
+          .filter((c) => c.slug !== "other-equipments" || c.models.length > 0)
+          .map((c) => c.slug)
+      );
+      const flat = getLiveProductsFlat().filter(({ category }) => visibleSlugs.has(category.slug));
       const catSlug = catFilter.value;
-      const q = (searchInput.value || "").trim().toLowerCase();
-      const filtered = flat.filter(({ category, product }) => {
-        if (catSlug !== "all" && category.slug !== catSlug) return false;
-        if (q && !`${product.name} ${category.title} ${product.price}`.toLowerCase().includes(q)) return false;
-        return true;
-      });
+      const rawQuery = (searchInput.value || "").trim();
 
-      const capped = catSlug === "all" && !q ? filtered.slice(0, 120) : filtered;
+      let filtered = flat.filter(({ category }) => catSlug === "all" || category.slug === catSlug);
+      if (rawQuery) {
+        filtered = filtered
+          .map((item) => ({
+            ...item,
+            score: scoreWeightedFields(
+              [
+                { text: item.product.name, weight: 1.8, fuzzy: true },
+                { text: item.category.title, weight: 1.15, fuzzy: true },
+                { text: item.product.price, weight: 0.6, fuzzy: false }
+              ],
+              rawQuery
+            )
+          }))
+          .filter((item) => item.score > 0)
+          .sort((a, b) => b.score - a.score);
+      }
+
+      if (!filtered.length) {
+        gridEl.innerHTML = `<div class="catalog-empty-state" style="grid-column:1 / -1;"><p>No product photos or categories matched &ldquo;${escapeHtml(rawQuery)}&rdquo;. Please check your spelling or try another category or product name.</p></div>`;
+        return;
+      }
+
+      const capped = catSlug === "all" && !rawQuery ? filtered.slice(0, 120) : filtered;
 
       gridEl.innerHTML = capped
         .map(({ category, product }) => {

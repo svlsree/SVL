@@ -84,6 +84,7 @@
     import { buildCategoryUrl, buildProductUrl } from "./js/slv-catalog.js";
     import { escapeHtml, initSharedShell } from "./js/shared-shell.js";
     import { getLiveCategories, getLiveCategoryBySlug, subscribeStoreChanges } from "./js/svl-store.js";
+    import { scoreWeightedFields } from "./js/svl-search.js";
 
     initSharedShell({ activeNav: "sitemap" });
 
@@ -153,15 +154,28 @@
 
     function renderModalProducts(query = "") {
       if (!activeModalCat) return;
-      const q = query.trim().toLowerCase();
-      const filtered = activeModalCat.models
-        .map((m, idx) => ({ m, num: idx + 1 }))
-        .filter(({ m }) => !q || m.name.toLowerCase().includes(q));
+      const rawQuery = query.trim();
+      let filtered = activeModalCat.models.map((m, idx) => ({ m, num: idx + 1, score: 1 }));
+      if (rawQuery) {
+        filtered = filtered
+          .map((item) => ({
+            ...item,
+            score: scoreWeightedFields(
+              [
+                { text: item.m.name, weight: 1.6, fuzzy: true },
+                { text: activeModalCat.title, weight: 1.0, fuzzy: true }
+              ],
+              rawQuery
+            )
+          }))
+          .filter((item) => item.score > 0)
+          .sort((a, b) => b.score - a.score);
+      }
 
       countEl.textContent = `Showing ${filtered.length} of ${activeModalCat.models.length} Products`;
 
       if (!filtered.length) {
-        gridEl.innerHTML = `<p style="color:var(--text-muted);padding:12px;">No instruments matched "${escapeHtml(query)}" in ${escapeHtml(activeModalCat.title)}.</p>`;
+        gridEl.innerHTML = `<p style="color:var(--text-muted);padding:12px;">No instruments or machines matched &ldquo;${escapeHtml(rawQuery)}&rdquo; in ${escapeHtml(activeModalCat.title)}. Please check your spelling or try another term.</p>`;
         return;
       }
 

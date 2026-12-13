@@ -5,6 +5,7 @@ import {
   getLiveCategories,
   subscribeStoreChanges
 } from "./svl-store.js";
+import { scoreWeightedFields } from "./svl-search.js";
 
 initSharedShell({ activeNav: "products" });
 
@@ -13,22 +14,44 @@ const filterInput = document.getElementById("dir-filter-input");
 const countLabel = document.getElementById("dir-count-label");
 
 function renderDirectory(query = "") {
-  const q = query.trim().toLowerCase();
+  const rawQuery = query.trim();
   const liveCats = getLiveCategories();
   const standardCats = liveCats.filter((c) => c.slug !== "other-equipments");
   const otherCat = liveCats.find((c) => c.slug === "other-equipments");
   const hasOtherProducts = Boolean(otherCat && Array.isArray(otherCat.models) && otherCat.models.length > 0);
 
-  const matchesQuery = (cat) => {
-    if (!q) return true;
-    const matchCat = `${cat.title} ${cat.tagline} ${cat.introText}`.toLowerCase().includes(q);
-    const matchModels = (cat.models || []).some((m) => m.name.toLowerCase().includes(q));
-    return matchCat || matchModels;
+  const scoreCategory = (cat) => {
+    if (!rawQuery) return 1;
+    let best = scoreWeightedFields(
+      [
+        { text: cat.title, weight: 1.6, fuzzy: true },
+        { text: cat.slug, weight: 1.3, fuzzy: true },
+        { text: cat.tagline, weight: 1.0, fuzzy: true },
+        { text: cat.introText, weight: 0.75, fuzzy: false }
+      ],
+      rawQuery
+    );
+    for (const m of cat.models || []) {
+      const mScore = scoreWeightedFields(
+        [
+          { text: m.name, weight: 1.4, fuzzy: true },
+          { text: cat.title, weight: 1.0, fuzzy: true }
+        ],
+        rawQuery
+      );
+      if (mScore > best) best = mScore;
+    }
+    return best;
   };
 
-  const filtered = standardCats.filter(matchesQuery);
-  const showOtherCard = hasOtherProducts && matchesQuery(otherCat);
-  const visibleCats = showOtherCard ? [...filtered, otherCat] : filtered;
+  let visibleCats = hasOtherProducts ? [...standardCats, otherCat] : [...standardCats];
+  if (rawQuery) {
+    visibleCats = visibleCats
+      .map((cat) => ({ cat, score: scoreCategory(cat) }))
+      .filter((entry) => entry.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((entry) => entry.cat);
+  }
 
   if (countLabel) {
     const totalListings = visibleCats.reduce((acc, c) => acc + c.models.length, 0);
@@ -37,7 +60,7 @@ function renderDirectory(query = "") {
 
   if (!gridEl) return;
   if (!visibleCats.length) {
-    gridEl.innerHTML = `<div class="catalog-empty-state"><p>No product categories matched "${escapeHtml(query)}".</p><button type="button" class="catalog-reset-btn" id="dir-reset-btn">Clear Filter</button></div>`;
+    gridEl.innerHTML = `<div class="catalog-empty-state"><p>No product categories or machines matched &ldquo;${escapeHtml(rawQuery)}&rdquo;. Please check your spelling or try another search term.</p><button type="button" class="catalog-reset-btn" id="dir-reset-btn">Clear Filter</button></div>`;
     const resetBtn = document.getElementById("dir-reset-btn");
     if (resetBtn && filterInput) {
       resetBtn.addEventListener("click", () => {

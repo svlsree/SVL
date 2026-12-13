@@ -4,6 +4,7 @@ import {
   buildProductUrl
 } from "./slv-catalog.js";
 import { getLiveCategories, subscribeStoreChanges } from "./svl-store.js";
+import { searchCatalog } from "./svl-search.js";
 
 export function escapeHtml(str) {
   return String(str ?? "")
@@ -245,7 +246,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
       <div class="search-modal-card">
         <div class="search-modal-top">
           <i class="fas fa-search"></i>
-          <input type="search" id="search-modal-input" placeholder="Search 80 machines, testing equipment, price, ASTM standards...">
+          <input type="search" id="search-modal-input" placeholder="Search any category or product (e.g., Concrete, Baler, CNC)...">
           <button type="button" class="search-close-btn" id="search-close-btn" aria-label="Close Search"><i class="fas fa-xmark"></i></button>
         </div>
         <div class="search-results" id="search-results"></div>
@@ -310,39 +311,71 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
 
   function renderSearch(query) {
     if (!searchResults) return;
-    const q = (query || "").trim().toLowerCase();
-    const hits = [];
-    for (const cat of getLiveCategories()) {
-      for (const m of cat.models) {
-        const hay = `${m.name} ${cat.title} ${m.price} ${m.description} ${(m.specs || []).map((s) => `${s.label} ${s.value}`).join(" ")}`.toLowerCase();
-        if (!q || hay.includes(q)) {
-          hits.push({ cat, m });
-        }
-        if (hits.length >= 24) break;
-      }
-      if (hits.length >= 24) break;
-    }
+    const rawQuery = (query || "").trim();
+    const { matchedCategories, matchedProducts } = searchCatalog(getLiveCategories(), rawQuery, {
+      categoryLimit: 6,
+      productLimit: 24
+    });
 
-    if (!hits.length) {
-      searchResults.innerHTML = `<p style="padding:14px;color:var(--text-muted);font-size:13.5px;">No matching equipment or services found for "${escapeHtml(query)}".</p>`;
+    if (rawQuery && !matchedCategories.length && !matchedProducts.length) {
+      searchResults.innerHTML = `
+        <div class="search-empty-state">
+          <strong>No matching categories or products found for &ldquo;${escapeHtml(rawQuery)}&rdquo;</strong>
+          <p>Please check your spelling or search for another category or product name (such as Concrete Testing, Power Tools, CNC, or Baler).</p>
+        </div>
+      `;
       return;
     }
 
-    searchResults.innerHTML = hits
-      .map(
-        ({ cat, m }) => `
-        <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="search-result-item">
-          <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
-          <div class="search-result-meta">
-            <div class="search-result-name">${escapeHtml(m.name)}</div>
-            <div class="search-result-sub">${escapeHtml(cat.code)} • ${escapeHtml(cat.title)}</div>
-          </div>
-          <span class="search-result-price">${escapeHtml(m.price)}</span>
-        </a>
-      `
-      )
-      .join("");
+    const sections = [];
+
+    if (matchedCategories.length) {
+      sections.push(`
+        <div class="search-group-label">${rawQuery ? "Matching Categories" : "Browse Categories"}</div>
+        <div class="search-category-list">
+          ${matchedCategories
+            .map(
+              ({ cat }) => `
+              <a href="${buildCategoryUrl(cat.slug)}" class="search-category-chip">
+                <span class="search-category-code">${escapeHtml(cat.code)}</span>
+                <span class="search-category-title">${escapeHtml(cat.title)}</span>
+                <span class="search-category-count">${cat.models.length}</span>
+              </a>
+            `
+            )
+            .join("")}
+        </div>
+      `);
+    }
+
+    if (matchedProducts.length) {
+      sections.push(`
+        <div class="search-group-label">${rawQuery ? "Matching Products" : "Featured Products"}</div>
+        ${matchedProducts
+          .map(
+            ({ cat, m }) => `
+            <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="search-result-item">
+              <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
+              <div class="search-result-meta">
+                <div class="search-result-name">${escapeHtml(m.name)}</div>
+                <div class="search-result-sub">${escapeHtml(cat.code)} • ${escapeHtml(cat.title)}</div>
+              </div>
+              <span class="search-result-price">${escapeHtml(m.price)}</span>
+            </a>
+          `
+          )
+          .join("")}
+      `);
+    }
+
+    searchResults.innerHTML = sections.join("");
   }
+
+  subscribeStoreChanges(() => {
+    if (!searchModal.hidden) {
+      renderSearch(searchInput?.value || "");
+    }
+  });
 
   function openSearch() {
     lastTrigger = document.activeElement;
