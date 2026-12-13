@@ -506,9 +506,7 @@ async function handleCreateProduct(req, res) {
       slug: v.slug ? v.slug : uniqueSlug,
       title,
       price_label: v.priceLabel || v.price || 'Price on Request',
-      description:
-        v.description ||
-        `${title} supplied under SVL Machines' ${category.name} category. Contact SVL Machines for pricing and dispatch availability.`,
+      description: v.description || '',
       specs: v.specs || [],
       standards: v.standards || ['ISO 9001:2015', 'SVL Verified'],
       video_code: v.videoCode || null,

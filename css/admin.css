@@ -630,6 +630,10 @@ textarea:focus-visible {
   padding: 16px;
   position: sticky;
   top: 20px;
+  max-height: calc(100dvh - 40px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 .admin-panel-head {
@@ -659,12 +663,38 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(32, 184, 240, 0.55) rgba(255, 255, 255, 0.06);
+}
+
+.admin-cat-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-cat-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 999px;
+}
+
+.admin-cat-list::-webkit-scrollbar-thumb {
+  background: rgba(32, 184, 240, 0.55);
+  border-radius: 999px;
+}
+
+.admin-cat-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(32, 184, 240, 0.85);
 }
 
 .admin-cat-btn {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-shrink: 0;
   gap: 10px;
   width: 100%;
   padding: 10px 12px;
@@ -1615,10 +1645,14 @@ textarea:focus-visible {
   }
   .admin-cat-rail {
     position: static;
+    max-height: none;
+    overflow: visible;
   }
   .admin-cat-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-y: visible;
+    padding-right: 0;
   }
   .admin-profiles-grid {
     grid-template-columns: 1fr;

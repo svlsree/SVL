@@ -127,7 +127,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Agricultural Baler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -174,7 +174,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Agricultural Borewell Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -220,7 +220,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Agricultural Drone supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -265,7 +265,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Agricultural Packaging Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -310,7 +310,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Air Blast Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -355,7 +355,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Milking Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -400,7 +400,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "BHOOR Mini Cultivator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -446,7 +446,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Battery Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -492,7 +492,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Boom Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -537,7 +537,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bulk Milk Cooler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -584,7 +584,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bund Former supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -629,7 +629,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CP1017 Chisel Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -674,7 +674,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CULTIVATOR DOUBLE SPRING LOADED supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -719,7 +719,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Canal Cleaning Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -764,7 +764,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cattle Weighing Scale supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -809,7 +809,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Centrifugal Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -854,7 +854,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chainsaw supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -901,7 +901,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chisel Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -947,7 +947,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Combine Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -992,7 +992,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Conveyor Belt supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1039,7 +1039,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cotton Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1085,7 +1085,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cultivator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1130,7 +1130,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dal Mill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1175,7 +1175,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diesel Water Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1222,7 +1222,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Disc Harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1268,7 +1268,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Disc Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1314,7 +1314,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Disc Plow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1359,7 +1359,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Driving Disc Plow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1406,7 +1406,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Drone Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1451,7 +1451,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Earth Auger supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1496,7 +1496,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Water Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1541,7 +1541,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Farm Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1587,7 +1587,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Farm Trolley supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1632,7 +1632,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flour Mill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1677,7 +1677,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fogging Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1722,7 +1722,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Folding Cultivator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1767,7 +1767,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Forage Chopper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1812,7 +1812,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Forage Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1859,7 +1859,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1904,7 +1904,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit Pulping Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1950,7 +1950,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Furrow Maker supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -1995,7 +1995,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "GPS Guided Tractor supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2040,7 +2040,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Garlic Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2085,7 +2085,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grain Grading Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2130,7 +2130,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grain Loading Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2175,7 +2175,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grain Transport Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2220,7 +2220,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grass Cutter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2266,7 +2266,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Groundnut Decorticator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2313,7 +2313,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Groundnut Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2358,7 +2358,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Groundnut Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2404,7 +2404,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Gyrovator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2450,7 +2450,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Happy Seeder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2495,7 +2495,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Harvest Transport Vehicle supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2541,7 +2541,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hay Baler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2587,7 +2587,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Tractor Trailer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2632,7 +2632,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Intercultivator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2678,7 +2678,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Jaggery Making Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2724,7 +2724,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Knapsack Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2770,7 +2770,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Land Leveler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2816,7 +2816,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Laser Land Leveler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2861,7 +2861,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Leaf Blower supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2906,7 +2906,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Light Series power harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2951,7 +2951,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Dehusker supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -2997,7 +2997,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3043,7 +3043,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Planter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3088,7 +3088,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Processing Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3133,7 +3133,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Sheller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3179,7 +3179,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Maize Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3224,7 +3224,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Chiller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3269,7 +3269,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Cooling Tank supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3314,7 +3314,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milking Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3360,7 +3360,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Combine Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3405,7 +3405,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Dumper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3450,7 +3450,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Flour Mill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3495,7 +3495,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Power Tiller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3540,7 +3540,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Rice Mill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3586,7 +3586,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Tractor supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3632,7 +3632,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mist Blower supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3677,7 +3677,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mould Board Plough (MB plough) supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3724,7 +3724,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mould Board Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3769,7 +3769,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mounted Heavy-Duty Rotavator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3814,7 +3814,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mounted Offset Disc Harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3862,7 +3862,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi Crop Planter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3908,7 +3908,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi Crop Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3953,7 +3953,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Expeller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -3998,7 +3998,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Extraction Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4044,7 +4044,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Onion Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4089,7 +4089,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Orchard Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4134,7 +4134,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paddy Combine Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4180,7 +4180,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paddy Puddler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4225,7 +4225,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paddy Separator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4271,7 +4271,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paddy Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4319,7 +4319,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paddy Transplanter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4364,7 +4364,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pest Control Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4409,7 +4409,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pipe Laying Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4455,7 +4455,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pneumatic Planter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4500,7 +4500,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Poly Disc Harrow for Soil Cutting supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4545,7 +4545,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Portable Milking Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4590,7 +4590,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Portable Water Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4636,7 +4636,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Potato Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4681,7 +4681,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Disc Harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4726,7 +4726,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Harrow E 120 supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4771,7 +4771,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4817,7 +4817,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4864,7 +4864,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Tiller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4909,7 +4909,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Tiller Trailer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -4955,7 +4955,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Weeder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5000,7 +5000,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Precision Farming Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5047,7 +5047,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Precision Planter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5094,7 +5094,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Reaper Binder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5140,7 +5140,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Reaper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5186,7 +5186,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Reversible Manual Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5233,7 +5233,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Reversible Plough supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5278,7 +5278,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rice Mill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5324,7 +5324,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rice Planter supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5372,7 +5372,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ridger supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5417,7 +5417,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Tiller (Rotavator) supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5462,7 +5462,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Tiller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5507,7 +5507,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Weeder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5552,7 +5552,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotavator Blades supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5597,7 +5597,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotavator Mulcher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5642,7 +5642,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotavator and Rotary tiller supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5687,7 +5687,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Round Baler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5732,7 +5732,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Row Crop Cultivator supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5777,7 +5777,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Seed Cleaner supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5823,7 +5823,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Seed Cum Fertilizer Drill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5869,7 +5869,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Seed Drill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5914,7 +5914,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Self-Propelled Vegetable supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -5959,7 +5959,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Silage Baler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6004,7 +6004,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Solar Water Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6050,7 +6050,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Soybean Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6095,7 +6095,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spice Grinding Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6140,7 +6140,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spraying Drone supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6185,7 +6185,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spring Loaded Harrow-EXTRA HEAVY supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6231,7 +6231,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spring Loaded Harrow supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6276,7 +6276,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sprinkler Irrigation System supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6322,7 +6322,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stone Picker supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6367,7 +6367,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Straw Chopper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6412,7 +6412,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Straw Reaper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6459,7 +6459,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Straw Shredder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6504,7 +6504,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Submersible Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6554,7 +6554,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Subsoiler supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6599,7 +6599,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sugarcane Crusher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6646,7 +6646,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sugarcane Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6691,7 +6691,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sunflower Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6738,7 +6738,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Super Seeder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6783,7 +6783,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Survey Drone supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6830,7 +6830,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tipping Trailer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6875,7 +6875,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor Mounted Mulcher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6920,7 +6920,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor Mounted Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -6966,7 +6966,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor Mounted Weeder supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7012,7 +7012,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor Trailer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7057,7 +7057,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7102,7 +7102,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Turmeric Processing Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7147,7 +7147,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Two wheel Tractor supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7192,7 +7192,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "ULV Sprayer supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7237,7 +7237,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vegetable Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7282,7 +7282,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vegetable Processing Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7327,7 +7327,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical Farming Equipment supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7372,7 +7372,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Walking Tractor supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7417,7 +7417,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Water Filtration System supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7462,7 +7462,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Water Pump supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7508,7 +7508,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Weed Control Machine supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7553,7 +7553,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wheat Combine Harvester supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7598,7 +7598,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wheat Thresher supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7643,7 +7643,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wood Chipper supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7690,7 +7690,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Zero Till Seed Drill supplied under SVL Machines' Agricultural & Farm Equipment category (Precision Soil-to-Harvest Mechanization). Engineered for continuous commercial deployment in agricultural & farm equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO Certified",
           "Pre-Shipment Field QC",
@@ -7751,7 +7751,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Air Compressors supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -7796,7 +7796,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "All Terrain Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -7843,7 +7843,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Articulated Dump Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -7888,7 +7888,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Asphalt Batch Mix Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -7933,7 +7933,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Asphalt Drum Mix Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -7980,7 +7980,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Asphalt Mixing Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8026,7 +8026,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Asphalt Pavers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8071,7 +8071,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Auger Drilling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8116,7 +8116,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Augers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8164,7 +8164,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Backhoe Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8209,7 +8209,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bitumen Sprayer supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8254,7 +8254,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bitumen Sprayers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8299,7 +8299,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Boom Concrete Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8345,7 +8345,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bored Piling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8390,7 +8390,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bucket Wheel Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8436,7 +8436,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bulldozers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8481,7 +8481,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CFA Piling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8526,7 +8526,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chip Spreaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8571,7 +8571,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cold Planers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8617,7 +8617,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Compact Track Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8663,7 +8663,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Batching Plant supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8709,7 +8709,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Batching Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8755,7 +8755,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Crushers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8801,7 +8801,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Mixer Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8847,7 +8847,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Mixers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8894,7 +8894,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Pulverizers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8941,7 +8941,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -8987,7 +8987,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Road Pavers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9032,7 +9032,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cone Crushers (Secondary & Tertiary Crushers) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9078,7 +9078,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Miners supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9123,7 +9123,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Surface Miners supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9168,7 +9168,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Core Drilling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9213,7 +9213,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Crawler Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9261,7 +9261,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Crawler Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9309,7 +9309,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Crawler Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9354,7 +9354,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Demolition Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9399,7 +9399,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Demolition Robots supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9445,7 +9445,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dewatering Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9491,7 +9491,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diaphragm Wall Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9536,7 +9536,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diesel Water Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9582,7 +9582,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Down-the-Hole (DTH) & Top Hammer Drilling Rigs supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9630,7 +9630,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dragline Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9675,7 +9675,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Rope Shovels supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9721,7 +9721,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Excavator Buckets supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9766,7 +9766,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Floor Saw Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9811,7 +9811,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grapples supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9856,7 +9856,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hammer Crushers & Hammer Mills supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9901,7 +9901,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High Pressure Washers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9946,7 +9946,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal Shaft Impact Crushers (HSI) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -9992,7 +9992,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Breakers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10038,7 +10038,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10084,7 +10084,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10129,7 +10129,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Mining Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10174,7 +10174,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Mining Shovels supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10220,7 +10220,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Piling Rigs supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10265,7 +10265,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Shears supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10311,7 +10311,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Jaw Crushers (Primary Rock Crushers) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10356,7 +10356,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Kerb Laying Machine supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10401,7 +10401,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Load Haul Dump Machines (LHD) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10446,7 +10446,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Longwall Shearers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10491,7 +10491,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Low Profile Dump Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10536,7 +10536,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Micro Piling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10581,7 +10581,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mineral Sizers & Feeder Breakers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10627,7 +10627,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10672,7 +10672,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Dumpers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10719,7 +10719,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10765,7 +10765,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mining Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10810,7 +10810,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile Batching Plant supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10855,7 +10855,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile Batching Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10902,7 +10902,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10947,7 +10947,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile Stone Crushers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -10992,7 +10992,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile, Track Mounted & Wheel Mounted Crushers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11040,7 +11040,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Motor Graders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11085,7 +11085,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pick and Carry Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11132,7 +11132,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Piling Rigs supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11178,7 +11178,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pneumatic Tyre Rollers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11223,7 +11223,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Quarry Conveyor Systems & Complete Stone Processing Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11268,7 +11268,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Quarry Dump Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11313,7 +11313,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rebar Cutting Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11361,7 +11361,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rigid Dump Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11407,7 +11407,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rippers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11454,7 +11454,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Road Marking Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11500,7 +11500,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Road Milling Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11545,7 +11545,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Road Roller supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11591,7 +11591,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Road Rollers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11636,7 +11636,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Road Sweepers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11681,7 +11681,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rock Buckets supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11726,7 +11726,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Roll Crushers & Double Roll Crushers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11772,7 +11772,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary & Rotary Blast Hole Drilling Rigs supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11818,7 +11818,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Drilling Rigs supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11864,7 +11864,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rough Terrain Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11909,7 +11909,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sand Making, M-Sand & Sand Washing Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -11956,7 +11956,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Scrapers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12001,7 +12001,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sensor Pavers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12046,7 +12046,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sheet Piling Equipment supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12091,7 +12091,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Side Discharge Loaders (SDL) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12140,7 +12140,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Site Dumpers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12186,7 +12186,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Skeleton Buckets supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12233,7 +12233,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Skid Steer Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12279,7 +12279,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Soil Compactors supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12325,7 +12325,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Soil Stabilizers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12371,7 +12371,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stationary Batching Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12416,7 +12416,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stone Cutting, Rock Splitters & Hydraulic Rock Breakers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12463,7 +12463,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stone Screening & Aggregate Crushing Plants supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12508,7 +12508,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Submersible Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12553,7 +12553,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Surface Miners supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12599,7 +12599,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tandem Rollers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12646,7 +12646,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Telescopic Handlers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12692,7 +12692,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tower Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12737,7 +12737,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trailer Concrete Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12784,7 +12784,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Transit Mixers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12831,7 +12831,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trenchers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12877,7 +12877,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trenching Buckets supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12924,7 +12924,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Truck Mounted Cranes supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -12969,7 +12969,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Underground Drilling Rigs, Long Hole Rigs & Drill Jumbos supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13014,7 +13014,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Underground Dump Trucks supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13059,7 +13059,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Underground Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13104,7 +13104,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Underground Mining Dozers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13149,7 +13149,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Underground Mining Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13194,7 +13194,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical Shaft Impact Crushers (VSI) supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13239,7 +13239,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vibratory Rollers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13284,7 +13284,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vibro Hammers supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13329,7 +13329,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wall Cutting Machines supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13375,7 +13375,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Water Pumps supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13423,7 +13423,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wheel Loaders supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13470,7 +13470,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wheeled Excavators supplied under SVL Machines' Construction & Mining Equipment category (Heavy Earthmoving, Paving & Quarry Fleet). Engineered for continuous commercial deployment in construction & mining equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 9001",
           "CE / Heavy Duty",
@@ -13532,7 +13532,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Air Compressors (Screw, Reciprocating, Centrifugal & Portable) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13578,7 +13578,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic, Semi-Automatic, Pouch & Form supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13625,7 +13625,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Belt & Roller Conveyors (Items 1–2) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13670,7 +13670,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Boilers, Furnaces & Thermal Heaters supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13715,7 +13715,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bottle, Liquid, Powder & Granule Filling supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13760,7 +13760,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Brick, Block & Cement Plant Machinery supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13806,7 +13806,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bucket Elevators & Pneumatic Conveying supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13851,7 +13851,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CNC Routing & Milling Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13896,7 +13896,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CNC Turning & Lathe Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13941,7 +13941,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cables, Busbars & Power Backup supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -13987,7 +13987,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Centrifugal Pumps & Industrial Water Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14033,7 +14033,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ceramic & Tile Manufacturing Equipment supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14078,7 +14078,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chain, Screw & Overhead Conveyors (Items 3, 4, 6) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14123,7 +14123,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chemical Transfer, Dosing & Metering Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14169,7 +14169,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial & Packaging Printing supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14214,7 +14214,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Complete List of Associated Services supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14259,7 +14259,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Compressed Air Systems supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14304,7 +14304,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Control & Power Panels supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14350,7 +14350,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Corrugated Boxes & Cartons supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14396,7 +14396,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "DC Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14441,7 +14441,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diaphragm Pumps & Pneumatic Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14487,7 +14487,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dust Collectors, Bag Filters & Cartridge Systems supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14532,7 +14532,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Edge Banding & Surface Finishing Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14578,7 +14578,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric & Hydraulic Hoists and Winches supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14624,7 +14624,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Explosion-Proof Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14669,7 +14669,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fire Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14716,7 +14716,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Forklifts & Warehouse Stackers supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14762,7 +14762,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fume Extraction, Air Purifiers & Oil Mist Collectors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14807,7 +14807,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Gear Pumps, Screw Pumps & Oil Transfer Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14854,7 +14854,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Geared Motors & Brake Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14900,7 +14900,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Glass Processing Machinery supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14948,7 +14948,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Goods Lifts, Scissor Lifts & Dock Equipment supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -14993,7 +14993,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grinding Machines (Surface & Cylindrical) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15038,7 +15038,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "HVAC, Air Handling & Ventilation supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15083,7 +15083,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Heat Exchangers, Cooling Towers & Chillers supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15128,7 +15128,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High Pressure Pumps, Multistage Pumps & Booster Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15174,7 +15174,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High Voltage & Low Voltage Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15219,7 +15219,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal Machining Centres (HMC) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15265,7 +15265,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial & Wet Scrubbers, Electrostatic Precipitators (ESP) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15311,7 +15311,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Cranes supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15356,7 +15356,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Cyclone Separators supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15402,7 +15402,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Electric Motors & AC Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15447,7 +15447,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Fire Fighting Systems supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15493,7 +15493,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Fuel Storage Tanks supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15539,7 +15539,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Gearboxes (Planetary, Worm, Helical & Bevel) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15585,7 +15585,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Piping Systems supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15630,7 +15630,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Sensors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15675,7 +15675,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Valves & Industrial Pipe Fittings supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15720,7 +15720,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Filtration Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15769,7 +15769,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Overhead Cranes, Hoists & Lifting Tackle supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15815,7 +15815,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pallet Jacks & Industrial Trolleys supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15861,7 +15861,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paper Bags, Cups & Plates supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15906,7 +15906,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Planing, Boring & Mortising Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15951,7 +15951,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pneumatic Actuation & Control (Cylinders, Valves & Fittings) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -15997,7 +15997,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Post-Press Finishing & Recycling supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16042,7 +16042,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Press Brakes & Industrial Presses supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16087,7 +16087,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pulp & Paper Production supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16132,7 +16132,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Punching & Shearing Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16177,7 +16177,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Robotic Welding & CNC Plasma Profile Systems supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16223,7 +16223,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Roll Converting, Slitting & Cutting supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16269,7 +16269,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sawing & Cutting Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16315,7 +16315,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Servo Motors & Stepper Motors supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16361,7 +16361,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Slurry Pumps, Sewage Pumps & Fire Fighting Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16406,7 +16406,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stamping, Forming, Joining & Surface Finishing supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16451,7 +16451,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stone, Marble & Granite Machinery supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16496,7 +16496,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Submersible Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16541,7 +16541,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Switchgear & Panel Components supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16589,7 +16589,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Thermal & Waterjet Cutting Machines supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16635,7 +16635,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum Pumps, Piston Pumps & Hydraulic Pumps supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16681,7 +16681,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum, Shrink, Stretch, Carton & Box Packing supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16726,7 +16726,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Variable Frequency Drives (VFD), Motor Starters, Soft Starters & Industrial Drives supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16771,7 +16771,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical Machining Centres (VMC) supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16816,7 +16816,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Water Filtration, RO Plants & Activated Carbon Filters supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16861,7 +16861,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "image supplied under SVL Machines' Industrial & Manufacturing Equipment category (Automation, Thermal Plants & Process Systems). Engineered for continuous commercial deployment in industrial & manufacturing equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ASME / ISO",
           "50Hz / 60Hz Ready",
@@ -16921,7 +16921,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Aerosol Can Liquid Filling, Valve Crimping & Propellant Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -16966,7 +16966,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Air Cushion & Inflatable Void-Fill Protective Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17011,7 +17011,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Auger Powder Dosing & Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17056,7 +17056,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Aluminium Foil Container Making Presses supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17101,7 +17101,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Band Bundling & Stretch Banding Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17146,7 +17146,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Bottle Bundle Shrink Wrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17191,7 +17191,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Bottle Screw & ROPP Cap Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17237,7 +17237,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Bottle Sticker Labelling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17283,7 +17283,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Bottle Unscrambling & Feeding Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17328,7 +17328,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Box Cellophane Overwrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17373,7 +17373,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Can Filling & Seaming Closing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17418,7 +17418,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Cap Feeding, Sorting & Elevator Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17463,7 +17463,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Carton Erecting & Case Forming Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17508,7 +17508,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Carton Folder-Gluer Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17553,7 +17553,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Carton Taping & Case Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17598,7 +17598,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Front & Back Flat Bottle Labelling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17643,7 +17643,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Layer Palletizers & Depalletizing Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17689,7 +17689,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Linear Liquid Bottle Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17737,7 +17737,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Masala Processing Plants supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17782,7 +17782,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Ointment & Cream Tube Filling and Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17827,7 +17827,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Paint, Adhesive & Grease Pail Filling & Lid Pressing supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17872,7 +17872,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Pallet Stretch Hood Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17917,7 +17917,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Print-and-Apply Tamp Carton Labelling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -17965,7 +17965,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Processing & Concentration Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18011,7 +18011,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic ROPP Cap Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18056,7 +18056,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Spout Pouch Filling & Capping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18101,7 +18101,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Top & Bottom Pouch and Flat Carton Labellers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18146,7 +18146,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Wrap-Around Case Packers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18192,7 +18192,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bakery Cooling Conveyors & Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18238,7 +18238,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bakery, Rotary Rack, Deck & Tunnel Ovens supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18284,7 +18284,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Biscuit, Cookie, Cake & Pastry Depositors supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18330,7 +18330,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Blast Freezers & Blast Chillers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18375,7 +18375,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bottle Shrink Sleeve Applicators & Steam Tunnels supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18422,7 +18422,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bread Making & Slicing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18467,7 +18467,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Buffet Cereal Dispensers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18513,7 +18513,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Buffet Display & Bain Marie Hot Food Counters supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18558,7 +18558,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bulk Rice, Wheat, Flour, Dal & Sugar Bagging & Sewing Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18603,7 +18603,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Butter Making, Churners & Ghee Manufacturing supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18648,7 +18648,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cake Display Counters & Bakery Display Cabinets supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18693,7 +18693,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Carpet Cleaning & Spray Extraction Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18738,7 +18738,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chafing Dishes (Electric & Induction Buffet Warmers) supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18784,7 +18784,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Chocolate Melting, Tempering & Candy Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18830,7 +18830,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cold Food Display Counters & Salad Bars supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18875,7 +18875,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cold Press & Wooden Chekku (Marachekku) Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18920,7 +18920,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cold Storage Plants & Walk-In Cold Rooms supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -18965,7 +18965,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial & Industrial Wet & Dry Vacuum Cleaners supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19010,7 +19010,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Automatic Donut Making Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19055,7 +19055,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Beverage & Cold Juice Dispensers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19100,7 +19100,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Chapati & Roti Making Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19145,7 +19145,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Cling Film Food Tray Wrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19190,7 +19190,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Coconut Scrapers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19235,7 +19235,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Espresso Machines & Coffee Grinders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19280,7 +19280,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Food Serving Trolleys supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19325,7 +19325,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Heavy-Duty & Immersion Hand Blenders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19370,7 +19370,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Idli & Dosa Making Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19415,7 +19415,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Meat Slicers, Bone Saws & Poultry Cutters supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19460,7 +19460,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Pizza & Deck Conveyor Ovens supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19505,7 +19505,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Pot & Utensil Washing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19550,7 +19550,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Rice Washing Machines & Steam Cookers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19595,7 +19595,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Tea Makers & Steam Milk Frothers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19640,7 +19640,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Vegetable Cutters, Slicers & Food Processors supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19685,7 +19685,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Contact Plate Freezers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19730,7 +19730,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Inkjet (CIJ) Batch & Expiry Coding Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19777,7 +19777,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cup & Meal Tray Heat Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19824,7 +19824,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cutting, Dicing, Slicing, Chopping & Shredding supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19869,7 +19869,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dal Mile machine supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19914,7 +19914,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dal Mill 5hp machine supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -19959,7 +19959,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dal mile Processing supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20006,7 +20006,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dough Dividers, Rounders, Sheeters & Moulders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20052,7 +20052,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dough Kneading, Spiral & Planetary Mixers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20097,7 +20097,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Drum & Bulk Container Net-Weight Liquid Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20142,7 +20142,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Duplex Film & Paper Slitter Rewinder Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20187,7 +20187,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electromagnetic Induction Aluminium Foil Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20232,7 +20232,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electronic Component & Battery Tape-and-Reel Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20277,7 +20277,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electronic Tablet & Capsule Counting Bottle Filling Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20323,7 +20323,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fish Cleaning, Filleting, Skinning & Cutting supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20368,7 +20368,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flatwork Ironers & Laundry Press Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20415,7 +20415,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flour Mill, Atta Chakki & Roller Mills supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20460,7 +20460,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flying CO₂ Laser Coding & Marking Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20505,7 +20505,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Dehydrators & Industrial Drying Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20551,7 +20551,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Extrusion Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20597,7 +20597,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Forming Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20642,7 +20642,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Grade Pumps & Sanitary Valves supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20687,7 +20687,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Inspection Systems, Metal Detectors & X-Ray Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20732,7 +20732,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Food Processing Conveyors & Bucket Elevators supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20780,7 +20780,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit & Vegetable Dehydration & Drying Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20828,7 +20828,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit & Vegetable Sorting & Grading Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20876,7 +20876,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit & Vegetable Washing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20923,7 +20923,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit Pulping, Juice Extraction & Citrus Juicers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -20969,7 +20969,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fruit, Potato & Onion Peeling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21014,7 +21014,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Glass Bottle Crown Capping & Corking Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21059,7 +21059,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grain Silos processing supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21104,7 +21104,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Grainding machine supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21149,7 +21149,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hardware, Screw & Fastener Counting Packing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21194,7 +21194,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Heated Food Holding & Banquet Cabinets supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21239,7 +21239,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High Pressure Washers & Steam Cleaning Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21284,7 +21284,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Speed Automatic Paper Cup & Bowl Forming Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21329,7 +21329,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Speed Delta Pick-and-Place Packaging Robots supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21374,7 +21374,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Speed Rotary Wrap-Around Bottle Labelling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21419,7 +21419,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hood Type (Pass-Through) Dishwashers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21465,7 +21465,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal & Vertical Continuous Band Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21510,7 +21510,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal Cartoning & Product Inserting Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21555,7 +21555,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal Form-Fill-Seal (HFFS) Flow-Wrap Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21600,7 +21600,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Horizontal Orbital & Axial Roll Stretch Wrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21645,7 +21645,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Textile & Cotton Bale Press Packing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21690,7 +21690,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ice Cream Manufacturing & Batch Freezers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21735,7 +21735,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Impeller & Pneumatic Valve Bag Filling Machines (Cement & Fertilizer) supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21780,7 +21780,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial & LPG Gas Cylinder Electronic Filling Carousels supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21825,7 +21825,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Boilers, Steam Generators & Water Chillers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21871,7 +21871,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Deep Fryers & Continuous Frying Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21916,7 +21916,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Floor Sweepers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -21962,7 +21962,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Food, Ribbon & Paddle Mixers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22010,7 +22010,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Hammer Mills supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22055,7 +22055,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial RO Water Treatment Plants & Filters supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22100,7 +22100,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "L-Bar Sealers & Heat Shrink Tunnel Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22145,7 +22145,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Labelling, Date Coding & Batch Coding Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22190,7 +22190,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Linen Handling & Housekeeping Trolleys supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22235,7 +22235,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Liquid, Oil, Bottle & Cup Filling & Capping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22280,7 +22280,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Masala Pulverizers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22325,7 +22325,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Meat Bowl Choppers, Mixers & Tenderizers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22371,7 +22371,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Meat Cutting & Slicing Band Saws supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22416,7 +22416,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Meat Marinating Vacuum Tumblers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22461,7 +22461,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Meat Mincing & Industrial Grinders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22506,7 +22506,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Meat Smoking Ovens & Blast Freezing Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22552,7 +22552,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Chilling Units, Bulk Milk Coolers & Storage Tanks supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22597,7 +22597,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Cream Separators supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22642,7 +22642,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Filling & Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22688,7 +22688,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Powder Plants & Dairy CIP Cleaning Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22735,7 +22735,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Milk Processing Plants, Pasteurizers & Homogenizers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22781,7 +22781,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi-Head Weigher Granule Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22826,7 +22826,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi-Lane Stick Pack & Sachet Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22872,7 +22872,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multihead Weighers & Automatic Weighing-Filling Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22917,7 +22917,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Nitrogen-Flushed Snack & Chips Multi-Head Packing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -22962,7 +22962,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Expeller & Seed Extraction Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23009,7 +23009,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Filling & Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23055,7 +23055,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Filter Press Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23101,7 +23101,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil Refining Plants & Storage Tanks supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23146,7 +23146,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Online Thermal Inkjet (TIJ) Cartridge Coders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23191,7 +23191,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Optical Vision & Visual Bottle Inspection Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23236,7 +23236,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paneer & Cheese Making & Press Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23281,7 +23281,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pharmaceutical Blister & Alu-Alu Strip Packaging Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23326,7 +23326,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pneumatic Piston Liquid & Viscous Paste Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23372,7 +23372,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Poultry Processing & Chicken Plucking Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23417,7 +23417,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Powder, Granule & Sachet Auger Packing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23462,7 +23462,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rack Conveyor & Flight Dishwashing Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23509,7 +23509,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rice Milling, Hulling & Paddy Dehusking supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23554,7 +23554,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rice Polishing & Colour Sorting supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23600,7 +23600,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Robotic Case, Bag & Bottle Palletizing Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23645,7 +23645,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary & Tunnel Bottle Washing and Rinsing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23690,7 +23690,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Arm Pallet Stretch Wrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23735,7 +23735,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Dairy, Yogurt, Ghee & Ice Cream Cup Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23780,7 +23780,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Premade Stand-Up & Zipper Pouch Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23826,7 +23826,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Water & Beverage Rinsing-Filling-Capping Monoblocks supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23871,7 +23871,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sausage Filling & Processing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23917,7 +23917,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Seed Cleaning, Roasting & Pre-Processing supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -23962,7 +23962,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Semi-Automatic & Automatic Arch Carton Strapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24008,7 +24008,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Semi-Automatic Tabletop Round Bottle Sticker Labellers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24054,7 +24054,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Shrink Wrapping, Carton Packing & Packaging Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24099,7 +24099,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Single- & Double-Chamber Vacuum Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24144,7 +24144,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Softy & Soft Serve Ice Cream Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24189,7 +24189,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spice Mixing & Ribbon Blender supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24236,7 +24236,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spice Mixing & Ribbon Blenders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24283,7 +24283,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spice Roasting & Drying Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24331,7 +24331,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Spice Sieving, Screening & Destoning supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24376,7 +24376,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stainless Steel Storage & Food Grade Mixing Tanks supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24421,7 +24421,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Steam Cooking Vessels, Kettles & Tilting Pans supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24466,7 +24466,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sterile Ampoule, Vial & Syringe Filling and Sealing Lines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24513,7 +24513,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tabletop & Foot-Pedal Impulse Bag Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24558,7 +24558,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Thermal Transfer Overprinting (TTO) Ribbon Coders supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24603,7 +24603,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Thermoforming Vacuum Skin Packaging (VSP) Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24648,7 +24648,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Three- & Four-Side Seal Liquid & Paste Sachet Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24693,7 +24693,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Top-Load, Side-Load & Robotic Case Packing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24738,7 +24738,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trigger Sprayer & Lotion Pump Dispenser Capping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24783,7 +24783,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tunnel, IQF & Spiral Freezers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24828,7 +24828,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Turntable Pallet Stretch Wrapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24873,7 +24873,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ultrasonic Plastic & Laminated Tube Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24918,7 +24918,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Under Counter Dishwashers & Glass Washers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -24963,7 +24963,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum Cooling & Preservation Systems supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25008,7 +25008,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum Freeze Dryers (Lyophilizers) supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25053,7 +25053,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum Twist-Off Lug Capping & Jar Lid Closing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25098,7 +25098,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum, MAP & Food Tray Sealing Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25143,7 +25143,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical & Horizontal Automatic Pallet Strapping Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25188,7 +25188,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical & Horizontal Form-Fill-Seal supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25233,7 +25233,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical Form-Fill-Seal (VFFS) Collar-Type Pouch Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25278,7 +25278,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vertical Form-Fill-Seal (VFFS) Pouch & Sachet Filling Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25324,7 +25324,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Waffle & Ice Cream Cone Making Machines supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25369,7 +25369,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Walk-Behind Floor Scrubbers & Single-Disc Polishers supplied under SVL Machines' Food Processing & Packaging Machinery category (Sanitary SS-316 Lines & Automated Packaging). Engineered for continuous commercial deployment in food processing & packaging machinery operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Food Grade SS-304/316",
           "CE Compliant",
@@ -25429,7 +25429,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "3D CAD Modelling & Slicing Workstations supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25474,7 +25474,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Aluminium Foil, Pouch & Sachet Rotogravure Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25519,7 +25519,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automated Support Removal & Vapor Smoothing Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25565,7 +25565,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Cosmetic & Pharma Tube Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25610,7 +25610,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Ink Dispensing, Mixing & Viscosity Control Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25655,7 +25655,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Label Inspection & Slitter Rewinder Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25701,7 +25701,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Multi-Clamp Perfect Book Binding Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25746,7 +25746,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Offset Plate Punching & Bending Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25791,7 +25791,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Saddle Stitching Booklet Makers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25836,7 +25836,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Three-Knife Book Trimming Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25881,7 +25881,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automatic Wire-O & Spiral Coil Binding Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25926,7 +25926,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Barcode, QR Code, Thermal Transfer & RFID Label Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -25971,7 +25971,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Binder Jetting & Material Jetting 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26017,7 +26017,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Book Block Thread Sewing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26062,7 +26062,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ceramic & Clay Paste Extrusion 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26108,7 +26108,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Garment Heat Transfer Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26153,7 +26153,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Computer-to-Screen (CTS) Laser & Inkjet Imaging Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26198,7 +26198,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete & Architectural Construction 3D Printing Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26243,7 +26243,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous & Thermal Inkjet Batch & Expiry Coders supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26288,7 +26288,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Carbon-Fibre & Composite 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26334,7 +26334,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Stationery & Computer Forms Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26379,7 +26379,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Corrugated Box Flexo Printer-Slotter-Die-Cutters supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26424,7 +26424,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Culinary & Chocolate Food 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26469,7 +26469,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Curved-Platen Cap & Hat Heat Press Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26515,7 +26515,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cylindrical & Conical Bottle Screen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26560,7 +26560,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "DLP (Digital Light Processing) Resin 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26605,7 +26605,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Decorative Laminates, Paper & Wallpaper Gravure Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26650,7 +26650,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital Ceramic Tile & Glass Inkjet Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26696,7 +26696,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital Photo Lab & Minilab Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26743,7 +26743,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital Production Toner & LED Printing Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26789,7 +26789,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital Roll-to-Roll UV & Inkjet Label Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26834,7 +26834,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Direct-to-Fabric Belt Textile & Pigment Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26879,7 +26879,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Direct-to-Film (DTF) Printers & Powder Shaker Dryers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26925,7 +26925,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Direct-to-Garment (DTG) T-Shirt Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -26971,7 +26971,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Direct-to-Object Rotary Cylindrical UV Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27016,7 +27016,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Directed Energy Deposition (DED) Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27061,7 +27061,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dual-Extruder & Multi-Material 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27106,7 +27106,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dye Sublimation Roll-to-Roll & Rotary Calender Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27152,7 +27152,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electron Beam Melting (EBM) Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27197,7 +27197,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Extra-Wide-Format (3.2m–5m) Flex, Banner & Hoarding Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27242,7 +27242,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fine Art Canvas & Architectural Graphics Plotters supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27287,7 +27287,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flexographic Photopolymer Plate-Making & Washing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27334,7 +27334,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Four-Colour (CMYK) Sheet-Fed Offset Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27380,7 +27380,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fully Automatic Oval & Carousel Textile Screen Printing Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27425,7 +27425,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Gravure & Shrink Sleeve Label Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27470,7 +27470,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Gravure Cylinder Electronic & Laser Engraving Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27516,7 +27516,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Handheld 3D Laser & Structured-Light Scanners supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27562,7 +27562,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hard-Cover Case-Making & Casing-In Lines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27608,7 +27608,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Speed Continuous-Feed Industrial Inkjet Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27653,7 +27653,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hybrid Flatbed & Roll-to-Roll UV Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27700,7 +27700,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Paper Roll Lifters & Reel Handling Trolleys supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27745,7 +27745,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Digital Carpet & Rug Inkjet Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27790,7 +27790,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Fiber & UV Laser Marking Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27836,7 +27836,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Rotary Textile Screen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27881,7 +27881,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial SLA (Stereolithography) Resin 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27926,7 +27926,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Inline Folding Carton Printing & Die-Cutting Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -27971,7 +27971,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Inline Narrow-Web & UV Label Flexographic Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28016,7 +28016,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Jewellery Wax & Castable Resin 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28061,7 +28061,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Laboratory 3D Bioprinting Equipment supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28107,7 +28107,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Large- & Wide-Format Eco-Solvent & Vinyl Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28152,7 +28152,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Large-Format Industrial FDM Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28198,7 +28198,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Letterpress Platen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28243,7 +28243,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Lite3DP Gen 2 supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28289,7 +28289,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Manual Carousel T-Shirt & Garment Screen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28334,7 +28334,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Metal Binder Jetting Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28379,7 +28379,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Metal Powder Handling & Ultrasonic Recovery Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28425,7 +28425,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini & Digital Offset Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28471,7 +28471,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi-Colour Rotogravure Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28516,7 +28516,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Multi-Jet Fusion (MJF) & Polymer Powder Bed Fusion Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28562,7 +28562,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "On-Demand Book Printing & Perfect Binding Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28607,7 +28607,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "PCB & SMT Stencil Screen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28652,7 +28652,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pad & Tampon Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28698,7 +28698,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paper Bag Roll-to-Roll Flexographic Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28743,7 +28743,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Paper Cup & Paper Plate Roll-to-Roll Flexo Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28788,7 +28788,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pellet Extrusion (FGF) Large-Format 3D Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28833,7 +28833,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Semi-Automatic Flatbed Screen Printing Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28878,7 +28878,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Semi-Rotary Offset & In-Mould Label (IML) Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28923,7 +28923,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sheet-Fed Gravure Printing Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -28971,7 +28971,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Single- & Two-Colour Sheet-Fed Offset Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29017,7 +29017,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Stack-Type Multi-Colour Flexographic Printing Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29064,7 +29064,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "UV & Waterless Offset Printing & Curing Units supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29109,7 +29109,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "UV Digital Flatbed & Direct-to-Substrate Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29154,7 +29154,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ultrasonic Anilox Roller & Printing Cylinder Cleaning Machines supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29199,7 +29199,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum Sintering & Heat Treatment Furnaces supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29244,7 +29244,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Vacuum UV Screen Exposure Units & Mesh Stretchers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29292,7 +29292,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Web-Fed Offset, Newspaper & Book Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29338,7 +29338,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wide-Format Latex Wallpaper & Vehicle Wrap Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29384,7 +29384,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wide-Web Plastic Film & Flexible Packaging Presses supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in automated production, bottling & packaging lines, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29429,7 +29429,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wire Arc Additive Manufacturing (WAAM) Systems supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29474,7 +29474,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "double-sided 6 printing supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29519,7 +29519,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "ybrid Flatbed & Roll-to-Roll UV Printers supplied under SVL Machines' Printing Machinery & Equipment category (Rotogravure, Tube Print & Post-Press Converting). Engineered for continuous commercial deployment in printing machinery & equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "CE Certified",
           "Precision Register",
@@ -29579,7 +29579,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Anaesthesia Workstation Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29624,7 +29624,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Auto Refractometers & Keratometers (ARK) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29669,7 +29669,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automated Urine Chemistry Strip Analyzers supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29714,7 +29714,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Automated Visual Field Analyzers (Perimeters) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29761,7 +29761,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Boiler, Condenser & Heat Exchanger Tube Descaling Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29806,7 +29806,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bone Densitometry Machines (DEXA) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29852,7 +29852,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "C-Arm X-Ray & Surgical Fluoroscopy Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29897,7 +29897,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "CPAP & BiPAP Non-Invasive Ventilation Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29943,7 +29943,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cardiac Catheterization (Cath Lab) & Angiography Systems supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -29988,7 +29988,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cardiac Treadmill Stress Test Systems (TMT) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30034,7 +30034,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ceiling-Mounted LED Shadowless Surgical Lights supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30080,7 +30080,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cervical & Lumbar Traction Therapy Tables supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30125,7 +30125,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Channel Resting & Portable ECG Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30170,7 +30170,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Class II Biosafety & Laminar Air Flow Cabinets supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30217,7 +30217,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Carpet, Sofa & Upholstery Spray-Extraction Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30264,7 +30264,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Escalator & Travelator Step Cleaning Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30309,7 +30309,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Continuous Passive Motion (CPM) Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30354,7 +30354,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Defibrillators & Automated External Defibrillators (AED) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30400,7 +30400,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital & Portable X-Ray Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30445,7 +30445,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Digital Mammography Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30491,7 +30491,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric & ICU Hospital Beds supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30537,7 +30537,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Patient Lifting Machines & Hoists supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30584,7 +30584,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Sectional Cable & Rod Drain Cleaning Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30629,7 +30629,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electrosurgical Units (ESU) & Diathermy Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30675,7 +30675,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Folding Electric & Manual Wheelchairs supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30722,7 +30722,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Pressure Washers & Water Jet Cleaners supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30767,7 +30767,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hospital Bedside Lockers & Overbed Tables supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30812,7 +30812,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hospital Bedside Vital Signs Monitors supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30857,7 +30857,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hospital Stretchers & Patient Transfer Trolleys supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30902,7 +30902,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "ICU Multiparameter Patient & ECG Monitors supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30948,7 +30948,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Industrial Sand Blasting Cabinets & Parts Washing Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -30993,7 +30993,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Intra-Aortic Balloon Pumps (IABP) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31038,7 +31038,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Laparoscopy, Endoscopy & Arthroscopy Towers supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31084,7 +31084,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "MRI & CT Scan Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31129,7 +31129,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mechanical & Portable ICU Ventilators supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31174,7 +31174,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Medical Gas Pipeline Systems (MGPS) supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31219,7 +31219,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Medical Instrument Trolleys & Emergency Crash Carts supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31264,7 +31264,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Medical Oxygen Concentrators & Flowmeters supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31309,7 +31309,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "OCT Scanners & Non-Mydriatic Fundus Cameras supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31354,7 +31354,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "OPG Dental Panoramic X-Ray Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31399,7 +31399,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Oil-Free Medical Air Compressors supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31444,7 +31444,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Operating Theatre Ceiling Pendant Systems supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31489,7 +31489,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Operation Theatre (OT) Surgical Tables supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31534,7 +31534,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ophthalmic Refraction Chair & Stand Units supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31579,7 +31579,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "PET, PET-CT & SPECT Nuclear Medicine Scanners supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31625,7 +31625,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Physiotherapy Parallel Bars & Gait Training Systems supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31671,7 +31671,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ride-On & Walk-Behind Scrubber Dryers supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31717,7 +31717,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ride-On Floor Sweeping Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31763,7 +31763,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Scrubbers & Burnishers supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31808,7 +31808,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Slit Lamp Biomicroscopes supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31853,7 +31853,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Surgical & Portable Suction Aspirator Units supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31898,7 +31898,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Surgical Drills, Bone Cutting Saws & Instrument Sets supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31943,7 +31943,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Surgical Instrument Cabinets supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -31988,7 +31988,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Surgical Operating Microscopes supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32033,7 +32033,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Syringe & Volumetric Infusion Pumps supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32078,7 +32078,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trailer- & Truck-Mounted High-Pressure Sewer Jetting Machines supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32123,7 +32123,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ultrasound supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32168,7 +32168,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Washers & Water Jet Cleaners supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32213,7 +32213,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wet & Dry Vacuum Cleaners supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32258,7 +32258,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wet Sand Blasting Cabin supplied under SVL Machines' Medical & Cleaning Equipment category (Clinical Diagnostics, OR Systems & Industrial Descaling). Engineered for continuous commercial deployment in medical & cleaning equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "ISO 13485",
           "CE Medical / Industrial",
@@ -32320,7 +32320,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Agricultural & Biomass Shredders Chippers supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32365,7 +32365,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Biogas & Anaerobic Digestion Plants supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32410,7 +32410,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Biomedical Waste Autoclaves & Shredders supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32456,7 +32456,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Commercial Food Waste Composters (OWCs) supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32504,7 +32504,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Dewatering Screw Presses supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32551,7 +32551,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "E-Waste & PCB Recycling Lines supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32597,7 +32597,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Extrusion & Pelletizing Lines supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32644,7 +32644,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Metal Recycling Machinery supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32689,7 +32689,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "PP PE Film washing recycling line supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32734,7 +32734,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Plastic Resolution plant supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32779,7 +32779,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Plastic washing line supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32827,7 +32827,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Shredders, Granulators & Crushers supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32873,7 +32873,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sorting Screens, Separators & Composting Systems supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32919,7 +32919,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Thermal Sludge Dryers supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -32965,7 +32965,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tire Recycling & Crumb Rubber Lines supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in waste recovery, material reduction & resource recycling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -33011,7 +33011,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wastewater Sludge Dewatering Presses supplied under SVL Machines' Recycling & Waste Management Equipment category (Circular Resource Recovery, Biogas & Shredding). Engineered for continuous commercial deployment in recycling & waste management equipment operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "PCB / Emission Ready",
           "Hardened D2 Cutters",
@@ -33072,7 +33072,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "ATVs, UTVs & Electric Golf Carts supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33119,7 +33119,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Airport Ground Support & Specialized Vehicles supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33167,7 +33167,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ambulance & Mobile Medical Vans supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33214,7 +33214,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Box, Cargo & Refrigerated Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33262,7 +33262,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cargo, Panel, Delivery & Refrigerated Vans supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33307,7 +33307,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "City, Low Floor & Electric CNG bus supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33352,7 +33352,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "City, Low Floor & Electric,CNG Bus supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33398,7 +33398,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Concrete Mixers, Tankers & Utility Fleets supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33446,7 +33446,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Container, Skeletal & Side Wall Trailers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33493,7 +33493,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Crane, Recovery & Utility Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33540,7 +33540,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Double-Decker & Articulated Buses supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33586,7 +33586,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric & Hydrogen Buses supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33632,7 +33632,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Cargo Vans, Passenger Vans & Three-Wheelers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33678,7 +33678,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Heavy, Medium & Light Commercial Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33725,7 +33725,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Fire Fighting & Airport Crash Tenders supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33774,7 +33774,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flatbed, Low Bed & Extendable Trailers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33822,7 +33822,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Flatbed, Low Bed & Heavy Machinery Trailers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33871,7 +33871,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Garbage Compactors & Municipal Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33918,7 +33918,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic Modular & Multi-Axle Heavy Haul Trailers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -33963,7 +33963,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Intercity, Luxury, Sleeper & Tourist Coaches supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34010,7 +34010,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Light Ambulance & Recovery Vehicles supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34060,7 +34060,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Light Tipper, Dump & Flatbed Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34108,7 +34108,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Box, Container & Delivery Vehicles supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34156,7 +34156,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Box, Delivery & Refrigerated Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34202,7 +34202,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini Tipper & Dump Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34250,7 +34250,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mini, Micro & Small Cargo Pickups supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34298,7 +34298,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Mobile Food, Canteen & Workshop Vans supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34346,7 +34346,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Municipal Sanitation, Road Sweeper & Sewer Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34391,7 +34391,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "School, College & Staff Buses supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34441,7 +34441,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Single & Double Cabin Pickup Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34490,7 +34490,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tanker, Refrigerated & Specialty Trailers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34540,7 +34540,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tankers & Bulk Carriers supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34585,7 +34585,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Three-Wheeler Cargo Loaders & Electric Carts supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34631,7 +34631,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tipper & Dump Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34676,7 +34676,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tipper, Dump & Platform Trucks supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34724,7 +34724,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tractor Heads, Prime Movers & Multi-Axle Rigs supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34769,7 +34769,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Transit Buses supplied under SVL Machines' Automobiles & Commercial Vehicles category (Utility Fleets, Logistics Vans & Specialized Transport). Engineered for continuous commercial deployment in automobiles & commercial vehicles operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Emission Verified",
           "RHD / LHD Spec",
@@ -34830,7 +34830,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Alloy Lifting Chains, Hooks & Pulley Blocks supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -34877,7 +34877,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Alternators & Starter Motors supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -34923,7 +34923,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Angle Grinders supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -34970,7 +34970,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Belt Sanders supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35016,7 +35016,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Benchtop Drill Presses supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35062,7 +35062,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Biscuit & Plate Joiners supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35109,7 +35109,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Bolts, Nuts & Washers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35155,7 +35155,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Circular Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35201,7 +35201,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Complete Diesel, Petrol & CNG Engines supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35247,7 +35247,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cordless Impact Drivers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35292,7 +35292,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cordless Impact Wrenches supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35337,7 +35337,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cordless Pop Rivet Guns supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35387,7 +35387,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Cutting & Grinding Power Tools supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35432,7 +35432,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "D-Shackles, Bow Shackles & Connecting Links supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35480,7 +35480,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Demolition, Masonry & Heavy Breakers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35525,7 +35525,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diamond Core Drilling Machines supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35571,7 +35571,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Diesel Generators supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35618,7 +35618,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Drilling & Fastening Tools supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35664,7 +35664,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric & Precision Screwdrivers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35710,7 +35710,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Chainsaws & Pruning Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35757,7 +35757,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Hand Planers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35802,7 +35802,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Heat Guns & Hot Air Blowers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35849,7 +35849,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Electric Leaf Blowers & Garden Air Sweepers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35895,7 +35895,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Heat Guns & Hot Air Blowers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35941,7 +35941,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "High-Pressure Washers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -35987,7 +35987,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Jigsaws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36033,7 +36033,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Marble Cutters & Tile Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36082,7 +36082,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Miter Saws & Chop Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36129,7 +36129,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Plunge Wood Routers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36175,7 +36175,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Portable Generators supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36221,7 +36221,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Portable Metal Band Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36266,7 +36266,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Random Orbital Sanders supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36313,7 +36313,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Reciprocating Saws & Sabre Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36359,7 +36359,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rivets, Circlips, Pins & Clips supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36404,7 +36404,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rotary Polishers & Buffers supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36450,7 +36450,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Sanding, Woodworking & Workshop Tools supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36495,7 +36495,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Screws (Wood, Metal & Drywall) supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36540,7 +36540,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Table Saws & Sliding Panel Saws supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36585,7 +36585,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Turnbuckles & Tensioning Hardware supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36631,7 +36631,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Wall Anchors & Expansion Fixings supplied under SVL Machines' Hardware, Power Tools & Equipments category (Workshop Fabrication, Lifting & Precision Power Tools). Engineered for continuous commercial deployment in hardware, power tools & equipments operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "Proof-Load Tested",
           "110V / 230V Options",
@@ -36692,7 +36692,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Batteries & Wiring Harnesses supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36739,7 +36739,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Brake Discs, Drums & Pads supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36787,7 +36787,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Calipers, Brake Shoes & Air Brake Systems supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36835,7 +36835,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Clutches & Flywheels supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36882,7 +36882,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Differential Assemblies & Axles supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36928,7 +36928,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Drive Shafts, Propeller Shafts & Transfer Cases supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -36976,7 +36976,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Engine Blocks & Cylinder Heads supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37025,7 +37025,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Ground Engaging Tools supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37071,7 +37071,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Harvester, Thresher & Seeder Spare Parts supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37118,7 +37118,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Hydraulic System & Swing Components supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37165,7 +37165,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Irrigation & Crop Sprayer Accessories supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in commercial farming, crop care & post-harvest handling, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37212,7 +37212,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Manual & Automatic Gearboxes supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37259,7 +37259,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Material Handling, CNC Tooling & Fasteners supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37305,7 +37305,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Motors, Pumps & Industrial Gearboxes supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37353,7 +37353,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pistons, Connecting Rods, Crankshafts & Camshafts supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in fleet overhaul, heavy drivetrain maintenance & oem spares, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37400,7 +37400,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Pneumatic, Fluid Power & Process Valves supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37446,7 +37446,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Power Transmission & Motion Control Parts supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37491,7 +37491,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Rock Breaker, Drilling & Crusher Wear Parts supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37536,7 +37536,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Seals, Gaskets, O-Rings & Fasteners supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37583,7 +37583,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Shock Absorbers, Leaf Springs & Coil Springs supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37630,7 +37630,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Steering Systems & Power Steering Pumps supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37677,7 +37677,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Tillage & Soil Preparation Spare Parts supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37722,7 +37722,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Trcator spare part supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37770,7 +37770,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Turbochargers, Fuel Injectors, Radiators & Pumps supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in components, accessories & spare parts operations, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",
@@ -37818,7 +37818,7 @@ export const CATEGORIES = [
             "value": "Price on Request (EXW / FOB / CIF / Road)"
           }
         ],
-        "description": "Undercarriage Parts (Excavators, Dozers & Crawler Cranes supplied under SVL Machines' Components, Accessories & Spare Parts category (Drivetrain, Braking, Electrical & OEM Replacement Units). Engineered for continuous commercial deployment in civil infrastructure, highway paving & quarry sites, each unit undergoes pre-shipment quality verification and capacity configuration matching buyer voltage, throughput, and port requirements. Request a tailored quotation for exact technical sheets, capacity variants, and current factory dispatch pricing.",
+        "description": "",
         "standards": [
           "OEM Cross-Referenced",
           "Tolerance QC",

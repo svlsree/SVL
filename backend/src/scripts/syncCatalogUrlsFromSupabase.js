@@ -60,6 +60,7 @@ async function main() {
       replacedProducts += 1;
       return {
         ...model,
+        description: dbProd.description ?? '',
         mainImage: primaryUrl,
         galleryImages: galleryUrls.length ? galleryUrls : [primaryUrl]
       };
