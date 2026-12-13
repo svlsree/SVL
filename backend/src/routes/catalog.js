@@ -4,7 +4,9 @@ const { attachOptionalAdmin, getSupabaseAdmin, requireAdmin } = require('../lib/
 const {
   buildPublicImageUrl,
   ensureFolderHierarchy,
+  moveDriveFileToCategory,
   queueSyncOperation,
+  renameDriveFile,
   resolveTargetFolder,
   safeDeleteDriveFile
 } = require('../services/driveService');
@@ -209,59 +211,11 @@ router.get('/categories', attachOptionalAdmin, async (req, res) => {
   });
 });
 
-router.post('/categories', requireAdmin, async (req, res) => {
-  const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
-
-  const parsed = createCategorySchema.safeParse(req.body || {});
-  if (!parsed.success) {
-    return res.status(400).json({
-      ok: false,
-      error: parsed.error.issues[0]?.message || 'Invalid category payload.'
-    });
-  }
-
-  const v = parsed.data;
-  const slug = slugify(v.slug || v.name);
-  const { count } = await sb.from('categories').select('id', { count: 'exact', head: true });
-  const nextOrder = v.displayOrder ?? (count || 0) + 1;
-  const code = v.code || String(nextOrder).padStart(2, '0');
-  const driveFolderName = `${Number(code) || nextOrder}) ${v.name}`;
-
-  let googleDriveFolderId = null;
-  try {
-    const resolved = await resolveTargetFolder({
-      categorySlug: slug,
-      categoryName: driveFolderName
-    });
-    googleDriveFolderId = resolved.folderId;
-  } catch (err) {
-    logger.warn('category_drive_folder_create_deferred', { slug, message: err.message });
-  }
-
-  const { data, error } = await sb
-    .from('categories')
-    .insert({
-      code,
-      name: v.name,
-      slug,
-      short_name: v.name.split('&')[0].trim(),
-      tagline: v.tagline,
-      description: v.description,
-      accent: v.accent,
-      drive_folder_name: driveFolderName,
-      google_drive_folder_id: googleDriveFolderId,
-      display_order: nextOrder,
-      is_active: v.isActive
-    })
-    .select()
-    .single();
-
-  if (error) {
-    return res.status(400).json({ ok: false, error: error.message });
-  }
-
-  res.status(201).json({ ok: true, category: formatCategory(data, 0) });
+router.post('/categories', requireAdmin, async (_req, res) => {
+  return res.status(403).json({
+    ok: false,
+    error: 'Creating new categories is disabled; only the 11 SVL product categories are supported.'
+  });
 });
 
 async function handleUpdateCategory(req, res) {
@@ -373,6 +327,58 @@ async function findProductRow(sb, idOrSlug) {
     .eq(isNumeric ? 'id' : 'slug', isNumeric ? Number(idOrSlug) : String(idOrSlug))
     .maybeSingle();
   return data;
+}
+
+async function reorderCategoryProducts(sb, categoryId, movedProductId = null, targetOrder = null) {
+  const { data: rows, error } = await sb
+    .from('products')
+    .select('id, display_order')
+    .eq('category_id', categoryId)
+    .order('display_order', { ascending: true })
+    .order('id', { ascending: true });
+
+  if (error || !Array.isArray(rows) || rows.length === 0) return;
+
+  let ordered = rows.map((r) => ({ id: r.id, prevOrder: r.display_order }));
+  if (movedProductId !== null && movedProductId !== undefined) {
+    const existingItem = ordered.find((r) => r.id === movedProductId) || { id: movedProductId, prevOrder: null };
+    const others = ordered.filter((r) => r.id !== movedProductId);
+    const hasExplicitTarget = Number.isFinite(Number(targetOrder)) && Number(targetOrder) >= 1;
+    const insertIdx = hasExplicitTarget
+      ? Math.max(0, Math.min(others.length, Math.round(Number(targetOrder)) - 1))
+      : others.length;
+    ordered = [...others.slice(0, insertIdx), existingItem, ...others.slice(insertIdx)];
+  }
+
+  const updates = [];
+  for (let idx = 0; idx < ordered.length; idx++) {
+    const nextOrder = idx + 1;
+    if (ordered[idx].prevOrder !== nextOrder) {
+      updates.push(
+        sb.from('products').update({ display_order: nextOrder }).eq('id', ordered[idx].id)
+      );
+    }
+  }
+  const CHUNK = 25;
+  for (let i = 0; i < updates.length; i += CHUNK) {
+    await Promise.all(updates.slice(i, i + CHUNK));
+  }
+}
+
+async function syncProductDriveMetadata(row, category, { movedCategory = false, renamedTitle = false, fileIdsReplaced = false } = {}) {
+  const fileIds = collectProductFileIds(row);
+  if (!fileIds.length) return;
+
+  for (let i = 0; i < fileIds.length; i++) {
+    const fid = fileIds[i];
+    if (movedCategory && category) {
+      await moveDriveFileToCategory(fid, category.slug, category.drive_folder_name || category.name);
+    }
+    if (renamedTitle || fileIdsReplaced) {
+      const targetName = i === 0 ? row.title : `${row.title}-${i + 1}`;
+      await renameDriveFile(fid, targetName);
+    }
+  }
 }
 
 router.get('/products', attachOptionalAdmin, async (req, res) => {
@@ -512,7 +518,16 @@ async function handleCreateProduct(req, res) {
     return res.status(400).json({ ok: false, error: error.message });
   }
 
-  res.status(201).json({ ok: true, product: formatProduct(created, category) });
+  await syncProductDriveMetadata(created, category, { renamedTitle: true });
+  await reorderCategoryProducts(
+    sb,
+    category.id,
+    created.id,
+    v.displayOrder !== undefined && Number(v.displayOrder) >= 1 ? Number(v.displayOrder) : null
+  );
+  const refreshed = (await findProductRow(sb, created.id)) || created;
+
+  res.status(201).json({ ok: true, product: formatProduct(refreshed, category) });
 }
 
 async function handleUpdateProduct(req, res) {
@@ -616,9 +631,29 @@ async function handleUpdateProduct(req, res) {
     .eq('id', updated.category_id)
     .maybeSingle();
 
+  const movedCategory = existing.category_id !== updated.category_id;
+  const renamedTitle = existing.title !== updated.title;
+  const fileIdsReplaced = oldIds.some((id) => !newIdSet.has(id)) || collectProductFileIds(updated).some((id) => !oldIds.includes(id));
+
+  await syncProductDriveMetadata(updated, category, { movedCategory, renamedTitle, fileIdsReplaced });
+
+  if (movedCategory) {
+    await reorderCategoryProducts(sb, existing.category_id, null, null);
+    await reorderCategoryProducts(
+      sb,
+      updated.category_id,
+      updated.id,
+      v.displayOrder !== undefined && Number(v.displayOrder) >= 1 ? Number(v.displayOrder) : null
+    );
+  } else if (v.displayOrder !== undefined && Number(v.displayOrder) >= 1) {
+    await reorderCategoryProducts(sb, updated.category_id, updated.id, Number(v.displayOrder));
+  }
+
+  const refreshed = (await findProductRow(sb, updated.id)) || updated;
+
   res.json({
     ok: true,
-    product: formatProduct(updated, category),
+    product: formatProduct(refreshed, category),
     driveCleanup: cleanupResults
   });
 }
@@ -626,6 +661,7 @@ async function handleUpdateProduct(req, res) {
 async function deleteProductRecords(sb, rows) {
   const deletedSlugs = [];
   const driveCleanup = [];
+  const affectedCategoryIds = new Set();
 
   for (const row of rows) {
     const fileIds = collectProductFileIds(row);
@@ -633,13 +669,62 @@ async function deleteProductRecords(sb, rows) {
     if (error) {
       throw new Error(`Failed to delete product ${row.slug}: ${error.message}`);
     }
+    affectedCategoryIds.add(row.category_id);
     deletedSlugs.push(row.slug);
     for (const fid of fileIds) {
       driveCleanup.push(await safeDeleteDriveFile(fid, { productId: row.id }));
     }
   }
 
+  for (const catId of affectedCategoryIds) {
+    await reorderCategoryProducts(sb, catId, null, null);
+  }
+
   return { deletedSlugs, driveCleanup };
+}
+
+const bulkStatusSchema = z.object({
+  ids: z.array(z.union([z.number(), z.string()])).min(1),
+  status: z.enum(['draft', 'published'])
+});
+
+async function handleBulkStatus(req, res) {
+  const sb = getSupabaseAdmin();
+  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+
+  const parsed = bulkStatusSchema.safeParse(req.body || {});
+  if (!parsed.success) {
+    return res.status(400).json({
+      ok: false,
+      error: parsed.error.issues[0]?.message || 'Invalid bulk status payload.'
+    });
+  }
+
+  const { ids, status } = parsed.data;
+  const foundIds = [];
+  for (const key of ids) {
+    const row = await findProductRow(sb, key);
+    if (row) foundIds.push(row.id);
+  }
+
+  if (!foundIds.length) {
+    return res.status(404).json({ ok: false, error: 'No matching products found.' });
+  }
+
+  const { error } = await sb
+    .from('products')
+    .update({ status, is_active: true })
+    .in('id', foundIds);
+
+  if (error) {
+    return res.status(500).json({ ok: false, error: error.message });
+  }
+
+  res.json({
+    ok: true,
+    updatedCount: foundIds.length,
+    status
+  });
 }
 
 async function handleDeleteProduct(req, res) {
@@ -683,6 +768,7 @@ router.patch('/products/:id', requireAdmin, handleUpdateProduct);
 router.put('/products/:id', requireAdmin, handleUpdateProduct);
 router.delete('/products/delete', requireAdmin, handleDeleteProduct);
 router.post('/products/bulk-delete', requireAdmin, handleDeleteProduct);
+router.post('/products/bulk-status', requireAdmin, handleBulkStatus);
 router.delete('/products/:id', requireAdmin, handleDeleteProduct);
 
 // Utility route to ensure Drive folders match categories

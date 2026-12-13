@@ -61,6 +61,8 @@ test('Protected admin routes reject unauthenticated callers', async () => {
       { method: 'GET', path: '/api/admin/dashboard' },
       { method: 'GET', path: '/api/quotations' },
       { method: 'POST', path: '/api/products/create' },
+      { method: 'POST', path: '/api/products/bulk-status' },
+      { method: 'POST', path: '/api/categories' },
       { method: 'PUT', path: '/api/leadership/update' },
       { method: 'GET', path: '/api/drive/folders' }
     ];
@@ -139,7 +141,7 @@ test('Quotation email uses request code in subject, includes product link, and o
   assert.equal(html.includes('Hardware, Power Tools &amp; Equipments'), true);
   assert.equal(html.includes('Alternators and Starter Motors'), true);
   assert.equal(
-    html.includes(`${env.customerSiteUrl}/product.html?cat=power-tools&amp;id=power-tools-alternators-and-starter-motors`),
+    html.includes(`${env.customerSiteUrl}/product?cat=power-tools&amp;id=power-tools-alternators-and-starter-motors`),
     true
   );
 });

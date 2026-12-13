@@ -38129,9 +38129,9 @@ export function getAllProductsFlat() {
 }
 
 export function buildProductUrl(catSlug, prodId) {
-  return `product.html?cat=${encodeURIComponent(catSlug)}&id=${encodeURIComponent(prodId)}`;
+  return `product?cat=${encodeURIComponent(catSlug)}&id=${encodeURIComponent(prodId)}`;
 }
 
 export function buildCategoryUrl(catSlug) {
-  return `category.html?cat=${encodeURIComponent(catSlug)}`;
+  return `category?cat=${encodeURIComponent(catSlug)}`;
 }

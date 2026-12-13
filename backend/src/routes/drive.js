@@ -115,6 +115,7 @@ router.post('/upload', requireAdmin, (req, res, next) => {
 
     const categorySlug = String(req.body?.categorySlug || '').trim();
     const folderKey = String(req.body?.folderKey || '').trim();
+    const customName = String(req.body?.productName || req.body?.assetName || '').trim();
     let categoryName = String(req.body?.categoryName || '').trim();
 
     if (categorySlug && !categoryName) {
@@ -135,7 +136,8 @@ router.post('/upload', requireAdmin, (req, res, next) => {
       mimeType: req.file.mimetype,
       folderKey,
       categorySlug,
-      categoryName
+      categoryName,
+      customName
     });
 
     res.status(201).json({ ok: true, asset: uploaded });

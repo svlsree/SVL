@@ -305,7 +305,30 @@ async function ensurePublicReadablePermission(drive, fileId) {
   }
 }
 
-async function uploadImageToDrive({ buffer, fileName, mimeType, folderKey, categorySlug, categoryName }) {
+function getImageExtension(fileName, mimeType) {
+  const match = String(fileName || '').match(/\.(jpe?g|png|webp)$/i);
+  if (match) return `.${match[1].toLowerCase().replace('jpeg', 'jpg')}`;
+  const mime = String(mimeType || '').toLowerCase();
+  if (mime === 'image/png') return '.png';
+  if (mime === 'image/webp') return '.webp';
+  return '.jpg';
+}
+
+function buildSafeAssetFileName(customName, originalFileName, mimeType) {
+  const ext = getImageExtension(originalFileName, mimeType);
+  const rawBase = String(customName || '').trim()
+    ? String(customName).trim()
+    : String(originalFileName || `svl-image-${Date.now()}`).replace(/\.[a-z0-9]+$/i, '');
+  const safeBase = rawBase
+    .replace(/[^a-zA-Z0-9._ -]+/g, '-')
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 110) || `svl-image-${Date.now()}`;
+  return `${safeBase}${ext}`;
+}
+
+async function uploadImageToDrive({ buffer, fileName, mimeType, folderKey, categorySlug, categoryName, customName }) {
   const normalizedMime = String(mimeType || '').toLowerCase();
   if (!ALLOWED_IMAGE_MIME_TYPES.has(normalizedMime)) {
     const err = new Error('Only JPG, JPEG, PNG, and WebP images are supported.');
@@ -325,9 +348,7 @@ async function uploadImageToDrive({ buffer, fileName, mimeType, folderKey, categ
     categoryName
   });
 
-  const safeName = String(fileName || `svl-image-${Date.now()}.jpg`)
-    .replace(/[^a-zA-Z0-9._-]+/g, '-')
-    .slice(0, 120);
+  const safeName = buildSafeAssetFileName(customName, fileName, normalizedMime);
 
   const sha256 = crypto.createHash('sha256').update(buffer).digest('hex');
 
@@ -762,6 +783,88 @@ async function safeDeleteDriveFile(fileId, exclude = {}) {
   }
 }
 
+async function renameDriveFile(fileId, newTitle) {
+  const cleanId = String(fileId || '').trim();
+  const cleanTitle = String(newTitle || '').trim();
+  if (!cleanId || !cleanTitle) return { renamed: false, reason: 'missing_params' };
+
+  try {
+    const { drive } = getDriveClient();
+    const meta = await drive.files.get({
+      fileId: cleanId,
+      fields: 'id, name, mimeType, trashed'
+    });
+    if (!meta.data || meta.data.trashed) {
+      return { renamed: false, reason: 'not_found' };
+    }
+    const nextName = buildSafeAssetFileName(cleanTitle, meta.data.name, meta.data.mimeType);
+    if (meta.data.name === nextName) {
+      return { renamed: true, fileId: cleanId, fileName: nextName, unchanged: true };
+    }
+    await drive.files.update({
+      fileId: cleanId,
+      requestBody: { name: nextName },
+      fields: 'id, name'
+    });
+    const sb = getSupabaseAdmin();
+    if (sb) {
+      await sb
+        .from('drive_assets')
+        .update({ file_name: nextName })
+        .eq('google_drive_file_id', cleanId);
+    }
+    return { renamed: true, fileId: cleanId, fileName: nextName };
+  } catch (err) {
+    logger.warn('drive_rename_failed', { fileId: cleanId, message: err.message });
+    return { renamed: false, error: err.message };
+  }
+}
+
+async function moveDriveFileToCategory(fileId, categorySlug, categoryName) {
+  const cleanId = String(fileId || '').trim();
+  if (!cleanId || !categorySlug) return { moved: false, reason: 'missing_params' };
+
+  try {
+    const { drive } = getDriveClient();
+    const { folderId, folderKey } = await resolveTargetFolder({
+      categorySlug,
+      categoryName
+    });
+    const meta = await drive.files.get({
+      fileId: cleanId,
+      fields: 'id, parents, trashed'
+    });
+    if (!meta.data || meta.data.trashed) {
+      return { moved: false, reason: 'not_found' };
+    }
+    const currentParents = meta.data.parents || [];
+    if (currentParents.includes(folderId) && currentParents.length === 1) {
+      return { moved: true, fileId: cleanId, folderId, unchanged: true };
+    }
+    const removeParents = currentParents.filter((p) => p !== folderId).join(',');
+    await drive.files.update({
+      fileId: cleanId,
+      addParents: currentParents.includes(folderId) ? undefined : folderId,
+      ...(removeParents ? { removeParents } : {}),
+      fields: 'id, parents'
+    });
+    const sb = getSupabaseAdmin();
+    if (sb) {
+      await sb
+        .from('drive_assets')
+        .update({
+          folder_key: folderKey,
+          google_drive_folder_id: folderId
+        })
+        .eq('google_drive_file_id', cleanId);
+    }
+    return { moved: true, fileId: cleanId, folderId };
+  } catch (err) {
+    logger.warn('drive_move_failed', { fileId: cleanId, categorySlug, message: err.message });
+    return { moved: false, error: err.message };
+  }
+}
+
 async function getShortLivedPickerToken() {
   const { oauth2Client } = getDriveClient();
   const tokenRes = await oauth2Client.getAccessToken();
@@ -783,9 +886,12 @@ module.exports = {
   CATEGORY_FOLDER_DEFINITIONS,
   LEADERSHIP_SUBFOLDERS,
   buildPublicImageUrl,
+  buildSafeAssetFileName,
   ensureFolderHierarchy,
   resolveTargetFolder,
   uploadImageToDrive,
+  renameDriveFile,
+  moveDriveFileToCategory,
   listDriveImages,
   registerPickerSelection,
   streamApprovedDriveImage,

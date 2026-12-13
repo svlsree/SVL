@@ -157,17 +157,37 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  const CLEAN_PAGE_MAP = new Map([
+    ['/admin', '/admin.html'],
+    ['/category', '/category.html'],
+    ['/product', '/product.html'],
+    ['/products-and-services', '/products-and-services.html'],
+    ['/profile', '/profile.html'],
+    ['/photos', '/photos.html'],
+    ['/corporate-video', '/corporate-video.html'],
+    ['/testimonial', '/testimonial.html'],
+    ['/sitemap', '/sitemap.html'],
+    ['/privacy-policy', '/privacy-policy.html'],
+    ['/terms-of-service', '/terms-of-service.html']
+  ]);
+
+  const queryPart = (req.url || '').includes('?') ? (req.url || '').slice((req.url || '').indexOf('?')) : '';
+  if (reqPath === '/index.html') {
+    res.writeHead(302, { Location: `/${queryPart}` });
+    return;
+  }
+  if (/^\/(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap|privacy-policy|terms-of-service)\.html$/i.test(reqPath)) {
+    res.writeHead(302, { Location: `${reqPath.replace(/\.html$/i, '')}${queryPart}` });
+    return;
+  }
+
   const hostLower = String(req.headers['x-forwarded-host'] || req.headers.host || '').toLowerCase();
   if ((hostLower.startsWith('adminsree.') || hostLower.startsWith('admin.')) && (reqPath === '/' || reqPath === '')) {
     reqPath = '/admin.html';
   } else if (reqPath === '/' || reqPath === '') {
     reqPath = '/index.html';
-  } else if (reqPath === '/admin') {
-    reqPath = '/admin.html';
-  } else if (reqPath === '/privacy-policy') {
-    reqPath = '/privacy-policy.html';
-  } else if (reqPath === '/terms-of-service') {
-    reqPath = '/terms-of-service.html';
+  } else if (CLEAN_PAGE_MAP.has(reqPath)) {
+    reqPath = CLEAN_PAGE_MAP.get(reqPath);
   } else if (CATEGORY_ROUTE_ALIASES.has(reqPath)) {
     reqPath = '/category.html';
   } else if (reqPath === '/enquiry.html') {

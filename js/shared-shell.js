@@ -36,9 +36,9 @@ export function showQuoteSuccessToast(message = "Quote request sent.") {
 
 function getNavItems(activeNav) {
   return [
-    { key: "home", label: "Home", href: "index.html" },
-    { key: "profile", label: "About Us", href: "profile.html" },
-    { key: "products", label: "Products", href: "products-and-services.html" },
+    { key: "home", label: "Home", href: "/" },
+    { key: "profile", label: "About Us", href: "/profile" },
+    { key: "products", label: "Products", href: "/products-and-services" },
     { key: "accessories", label: "Accessories & Attachments", href: buildCategoryUrl("power-tools") },
     { key: "components", label: "Components & Spare Parts", href: buildCategoryUrl("components-parts") },
     { key: "imports-exports", label: "Imports and Exports", isStaticRich: true },
@@ -74,7 +74,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   const footerSlot = document.getElementById("site-footer-slot");
   const navItems = getNavItems(activeNav);
   const itemCount = getSavedQuoteCount();
-  const quoteTargetHref = activeNav === "home" ? "#quote" : "index.html#quote";
+  const quoteTargetHref = activeNav === "home" ? "#quote" : "/#quote";
 
   if (headerSlot) {
     const navLinksHtml = navItems
@@ -106,7 +106,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
               <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="top-social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
               <a href="https://www.google.com/" target="_blank" rel="noopener noreferrer" class="top-social-btn" aria-label="Google"><i class="fab fa-google-plus-g"></i></a>
               <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="top-social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-              <a href="sitemap.html" target="_blank" rel="noopener noreferrer" class="top-social-btn" aria-label="Sitemap Feed"><i class="fas fa-rss"></i></a>
+              <a href="/sitemap" target="_blank" rel="noopener noreferrer" class="top-social-btn" aria-label="Sitemap Feed"><i class="fas fa-rss"></i></a>
             </div>
             <a href="${quoteTargetHref}" class="rfq-pill-btn" id="rfq-pill-btn">
               <i class="fas fa-shopping-cart"></i>
@@ -118,7 +118,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
 
       <header class="site-header">
         <div class="container header-inner">
-          <a href="index.html" class="brand-logo" aria-label="${escapeHtml(COMPANY.legalName)} Home">
+          <a href="/" class="brand-logo" aria-label="${escapeHtml(COMPANY.legalName)} Home">
             <img src="SVL Logo.png" alt="${escapeHtml(COMPANY.brandName)}">
           </a>
 
@@ -202,9 +202,9 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
             <div class="footer-col">
               <h4>Company</h4>
               <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="profile.html">About Us</a></li>
-                <li><a href="products-and-services.html">Products &amp; Services</a></li>
+                <li><a href="/">Home</a></li>
+                <li><a href="/profile">About Us</a></li>
+                <li><a href="/products-and-services">Products &amp; Services</a></li>
                 <li><a href="${buildCategoryUrl("power-tools")}">Accessories &amp; Attachments</a></li>
                 <li><a href="${buildCategoryUrl("components-parts")}">Components &amp; Spare Parts</a></li>
                 <li><a href="${quoteTargetHref}">Request a Quote</a></li>

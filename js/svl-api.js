@@ -27,7 +27,7 @@ export function getCustomerPortalUrl() {
       return "https://www.svlmachines.com/";
     }
   }
-  return "index.html";
+  return "/";
 }
 
 export function buildAbsoluteProductUrl(catSlug, prodId) {
@@ -37,7 +37,7 @@ export function buildAbsoluteProductUrl(catSlug, prodId) {
     base = isAdminSubdomainHost() ? "https://www.svlmachines.com" : window.location.origin;
   }
   base = String(base || "https://www.svlmachines.com").replace(/\/+$/, "");
-  return `${base}/product.html?cat=${encodeURIComponent(catSlug)}&id=${encodeURIComponent(prodId)}`;
+  return `${base}/product?cat=${encodeURIComponent(catSlug)}&id=${encodeURIComponent(prodId)}`;
 }
 
 export function resolveMediaUrl(url) {

@@ -9,6 +9,7 @@
       "root": ".",
       "buildCommand": "npm run build",
       "outputDirectory": "dist",
+      "cleanUrls": true,
       "rewrites": [
         {
           "source": "/",
@@ -20,18 +21,17 @@
           ],
           "destination": "/admin.html"
         },
-        {
-          "source": "/admin",
-          "destination": "/admin.html"
-        },
-        {
-          "source": "/privacy-policy",
-          "destination": "/privacy-policy.html"
-        },
-        {
-          "source": "/terms-of-service",
-          "destination": "/terms-of-service.html"
-        }
+        { "source": "/admin", "destination": "/admin.html" },
+        { "source": "/category", "destination": "/category.html" },
+        { "source": "/product", "destination": "/product.html" },
+        { "source": "/products-and-services", "destination": "/products-and-services.html" },
+        { "source": "/profile", "destination": "/profile.html" },
+        { "source": "/photos", "destination": "/photos.html" },
+        { "source": "/corporate-video", "destination": "/corporate-video.html" },
+        { "source": "/testimonial", "destination": "/testimonial.html" },
+        { "source": "/sitemap", "destination": "/sitemap.html" },
+        { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+        { "source": "/terms-of-service", "destination": "/terms-of-service.html" }
       ]
     },
     "svl-machines-backend": {
@@ -72,7 +72,12 @@
           "value": "adminsree\\.svlmachines\\.com"
         }
       ],
-      "destination": "https://svlmachines.com/",
+      "destination": "https://www.svlmachines.com/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
       "permanent": false
     },
     {
@@ -83,7 +88,12 @@
           "value": "adminsree\\.svlmachines\\.com"
         }
       ],
-      "destination": "https://svlmachines.com/:page.html",
+      "destination": "https://www.svlmachines.com/:page",
+      "permanent": false
+    },
+    {
+      "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap|privacy-policy|terms-of-service).html",
+      "destination": "/:page",
       "permanent": false
     }
   ],

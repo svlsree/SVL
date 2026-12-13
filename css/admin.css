@@ -845,6 +845,56 @@ textarea:focus-visible {
   flex-wrap: wrap;
 }
 
+.admin-drafts-bar {
+  margin-top: 14px;
+  border: 1px solid rgba(244, 179, 35, 0.35);
+  border-radius: 12px;
+  background: rgba(244, 179, 35, 0.06);
+  overflow: hidden;
+}
+
+.admin-drafts-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: transparent;
+  border: 0;
+  color: var(--white);
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.admin-drafts-toggle:hover {
+  background: rgba(244, 179, 35, 0.09);
+}
+
+.admin-drafts-toggle-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--gold);
+}
+
+.admin-drafts-drawer {
+  padding: 14px 16px 16px;
+  border-top: 1px solid rgba(244, 179, 35, 0.22);
+}
+
+.admin-drafts-drawer[hidden] {
+  display: none;
+}
+
+.admin-drafts-hint {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
 .admin-products-meta {
   margin: 12px 0 14px;
   display: flex;
@@ -956,8 +1006,8 @@ textarea:focus-visible {
 .admin-prod-actions {
   margin-top: auto;
   padding-top: 8px;
-  display: grid;
-  grid-template-columns: 1fr auto auto;
+  display: flex;
+  flex-wrap: wrap;
   gap: 6px;
 }
 

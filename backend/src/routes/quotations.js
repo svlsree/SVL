@@ -231,12 +231,13 @@ router.post('/submit', quoteSubmitLimiter, async (req, res) => {
   ];
 
   const rawProductUrl = String(v.productUrl || '').trim();
+  const cleanRelUrl = rawProductUrl.replace(/^\/+/, '').replace(/^product\.html(\?|$)/i, 'product$1');
   const normalizedProductUrl = /^https?:\/\//i.test(rawProductUrl)
-    ? rawProductUrl
-    : rawProductUrl.replace(/^\/+/, '').startsWith('product.html')
-      ? `${env.customerSiteUrl}/${rawProductUrl.replace(/^\/+/, '')}`
+    ? rawProductUrl.replace(/\/product\.html(\?|$)/i, '/product$1')
+    : cleanRelUrl.startsWith('product')
+      ? `${env.customerSiteUrl}/${cleanRelUrl}`
       : productSlug && categorySlug
-        ? `${env.customerSiteUrl}/product.html?cat=${encodeURIComponent(categorySlug)}&id=${encodeURIComponent(productSlug)}`
+        ? `${env.customerSiteUrl}/product?cat=${encodeURIComponent(categorySlug)}&id=${encodeURIComponent(productSlug)}`
         : rawProductUrl;
 
   const { data: inserted, error: insertErr } = await sb

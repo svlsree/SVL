@@ -1,7 +1,7 @@
 const express = require('express');
 const { z } = require('zod');
 const { getSupabaseAdmin, requireAdmin } = require('../lib/supabase');
-const { safeDeleteDriveFile, buildPublicImageUrl } = require('../services/driveService');
+const { safeDeleteDriveFile, buildPublicImageUrl, renameDriveFile } = require('../services/driveService');
 const logger = require('../lib/logger');
 
 const router = express.Router();
@@ -142,6 +142,13 @@ async function handleUpdateLeadership(req, res) {
     driveCleanup = await safeDeleteDriveFile(existing.google_drive_file_id, {
       leadershipSlot: v.slot
     });
+  }
+
+  if (
+    updated.google_drive_file_id &&
+    (existing.name !== updated.name || existing.google_drive_file_id !== updated.google_drive_file_id)
+  ) {
+    await renameDriveFile(updated.google_drive_file_id, updated.name || `leadership-slot-${v.slot}`);
   }
 
   res.json({

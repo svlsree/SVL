@@ -8,6 +8,57 @@
   to = "/admin.html"
   status = 200
 
+# Clean URL rewrites without .html
+[[redirects]]
+  from = "/category"
+  to = "/category.html"
+  status = 200
+
+[[redirects]]
+  from = "/product"
+  to = "/product.html"
+  status = 200
+
+[[redirects]]
+  from = "/products-and-services"
+  to = "/products-and-services.html"
+  status = 200
+
+[[redirects]]
+  from = "/profile"
+  to = "/profile.html"
+  status = 200
+
+[[redirects]]
+  from = "/photos"
+  to = "/photos.html"
+  status = 200
+
+[[redirects]]
+  from = "/corporate-video"
+  to = "/corporate-video.html"
+  status = 200
+
+[[redirects]]
+  from = "/testimonial"
+  to = "/testimonial.html"
+  status = 200
+
+[[redirects]]
+  from = "/sitemap"
+  to = "/sitemap.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms-of-service"
+  to = "/terms-of-service.html"
+  status = 200
+
 [[redirects]]
   from = "/privacy-policy"
   to = "/privacy-policy.html"

@@ -17,16 +17,16 @@ function resolveProductPageUrl(quote) {
   const raw = String(quote?.product_url || '').trim();
 
   if (/^https?:\/\//i.test(raw)) {
-    return raw;
+    return raw.replace(/\/product\.html(\?|$)/i, '/product$1');
   }
   if (raw) {
-    const cleanRel = raw.replace(/^\/+/, '');
-    if (cleanRel.startsWith('product.html')) {
+    const cleanRel = raw.replace(/^\/+/, '').replace(/^product\.html(\?|$)/i, 'product$1');
+    if (cleanRel.startsWith('product')) {
       return `${baseUrl}/${cleanRel}`;
     }
   }
   if (quote?.category_slug && quote?.product_slug) {
-    return `${baseUrl}/product.html?cat=${encodeURIComponent(quote.category_slug)}&id=${encodeURIComponent(quote.product_slug)}`;
+    return `${baseUrl}/product?cat=${encodeURIComponent(quote.category_slug)}&id=${encodeURIComponent(quote.product_slug)}`;
   }
   return '';
 }

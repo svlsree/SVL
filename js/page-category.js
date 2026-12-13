@@ -14,7 +14,7 @@ const params = new URLSearchParams(window.location.search);
 let slug = params.get("cat");
 if (!slug) {
   const pathName = window.location.pathname.replace(/^\/+|\/+$/g, "");
-  if (pathName && pathName !== "category.html") {
+  if (pathName && pathName !== "category.html" && pathName !== "category") {
     slug = pathName.replace(/\.html?$/i, "");
   }
 }
