@@ -1,0 +1,24 @@
+import { next, rewrite } from "@vercel/functions";
+
+export default function proxy(request: Request): Response {
+  const url = new URL(request.url);
+  const rawHost =
+    request.headers.get("x-forwarded-host") ||
+    request.headers.get("host") ||
+    url.hostname ||
+    "";
+  const host = rawHost.split(",")[0].trim().toLowerCase();
+
+  if (
+    (host.startsWith("adminsree.") || host.startsWith("admin.")) &&
+    (url.pathname === "/" || url.pathname === "")
+  ) {
+    return rewrite(new URL("/admin.html", request.url));
+  }
+
+  if (url.pathname === "/admin") {
+    return rewrite(new URL("/admin.html", request.url));
+  }
+
+  return next();
+}

@@ -76,7 +76,22 @@ const HTML_PAGES = [
   "corporate-video.html",
   "testimonial.html",
   "sitemap.html",
-  "admin.html"
+  "admin.html",
+  "privacy-policy.html",
+  "terms-of-service.html"
+];
+
+const CATEGORY_ALIAS_PAGES = [
+  "agricultural.html",
+  "construction.html",
+  "industrial.html",
+  "food-processing.html",
+  "printing-machinery.html",
+  "medical-cleaning.html",
+  "recycling-waste.html",
+  "commercial-vehicles.html",
+  "power-tools.html",
+  "components-parts.html"
 ];
 
 const STATIC_ROOT_FILES = [
@@ -99,6 +114,10 @@ for (const file of [...HTML_PAGES, ...STATIC_ROOT_FILES]) {
   fs.copyFileSync(src, path.join(DIST, file));
 }
 
+for (const alias of CATEGORY_ALIAS_PAGES) {
+  fs.copyFileSync(path.join(ROOT, "category.html"), path.join(DIST, alias));
+}
+
 for (const dir of STATIC_DIRS) {
   const src = path.join(ROOT, dir);
   if (!fs.existsSync(src)) {
@@ -118,6 +137,8 @@ const requiredVideos = [
 const requiredInDist = [
   "index.html",
   "admin.html",
+  "privacy-policy.html",
+  "terms-of-service.html",
   "css/tailwind-hero.bundle.css",
   "js/home-app.bundle.js",
   "js/supabase-client.bundle.js",

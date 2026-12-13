@@ -24,6 +24,7 @@
   "homepage": "https://github.com/svlsree/SVL#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
+    "@vercel/functions": "^4.0.0",
     "cobe": "^2.1.0",
     "framer-motion": "^15.0.1",
     "gsap": "^3.15.1",

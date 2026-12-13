@@ -1,10 +1,38 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "proxy": {
+    "entrypoint": "proxy.ts",
+    "matcher": ["/", "/admin"]
+  },
   "services": {
     "app": {
       "root": ".",
       "buildCommand": "npm run build",
-      "outputDirectory": "dist"
+      "outputDirectory": "dist",
+      "rewrites": [
+        {
+          "source": "/",
+          "has": [
+            {
+              "type": "host",
+              "value": "(admin|adminsree)\\..*"
+            }
+          ],
+          "destination": "/admin.html"
+        },
+        {
+          "source": "/admin",
+          "destination": "/admin.html"
+        },
+        {
+          "source": "/privacy-policy",
+          "destination": "/privacy-policy.html"
+        },
+        {
+          "source": "/terms-of-service",
+          "destination": "/terms-of-service.html"
+        }
+      ]
     },
     "svl-machines-backend": {
       "root": "backend",
@@ -48,7 +76,7 @@
       "permanent": false
     },
     {
-      "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap).html",
+      "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap|privacy-policy|terms-of-service).html",
       "has": [
         {
           "type": "host",
@@ -65,66 +93,6 @@
       "destination": {
         "service": "svl-machines-backend"
       }
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "(admin|adminsree)\\..*"
-        }
-      ],
-      "destination": {
-        "service": "app",
-        "path": "/admin.html"
-      }
-    },
-    {
-      "source": "/admin",
-      "destination": {
-        "service": "app",
-        "path": "/admin.html"
-      }
-    },
-    {
-      "source": "/agricultural.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/construction.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/industrial.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/food-processing.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/printing-machinery.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/medical-cleaning.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/recycling-waste.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/commercial-vehicles.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/power-tools.html",
-      "destination": { "service": "app", "path": "/category.html" }
-    },
-    {
-      "source": "/components-parts.html",
-      "destination": { "service": "app", "path": "/category.html" }
     },
     {
       "source": "/(.*)",

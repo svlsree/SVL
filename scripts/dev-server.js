@@ -164,6 +164,10 @@ const server = http.createServer((req, res) => {
     reqPath = '/index.html';
   } else if (reqPath === '/admin') {
     reqPath = '/admin.html';
+  } else if (reqPath === '/privacy-policy') {
+    reqPath = '/privacy-policy.html';
+  } else if (reqPath === '/terms-of-service') {
+    reqPath = '/terms-of-service.html';
   } else if (CATEGORY_ROUTE_ALIASES.has(reqPath)) {
     reqPath = '/category.html';
   } else if (reqPath === '/enquiry.html') {
