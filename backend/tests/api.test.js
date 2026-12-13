@@ -7,6 +7,7 @@ const {
   buildQuotationEmailHtml,
   buildQuotationEmailSubject
 } = require('../src/services/emailService');
+const { buildPublicImageUrl } = require('../src/services/driveService');
 
 function startTestServer() {
   const app = createApp();
@@ -144,4 +145,10 @@ test('Quotation email uses request code in subject, includes product link, and o
     html.includes(`${env.customerSiteUrl}/product?cat=power-tools&amp;id=power-tools-alternators-and-starter-motors`),
     true
   );
+});
+
+test('buildPublicImageUrl returns same-origin proxy path without exposing backend host', () => {
+  const url = buildPublicImageUrl('1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e');
+  assert.equal(url, '/api/drive/images/1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e');
+  assert.equal(url.includes('onrender.com'), false);
 });

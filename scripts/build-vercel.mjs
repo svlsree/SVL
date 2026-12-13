@@ -41,6 +41,11 @@ function readEnvLocalPublicOnly() {
 }
 
 const localPublic = readEnvLocalPublicOnly();
+const rawApiBase = (process.env.VITE_API_BASE_URL || localPublic.VITE_API_BASE_URL || "").replace(/\/+$/, "");
+const customerSiteUrl = (process.env.VITE_CUSTOMER_SITE_URL || localPublic.VITE_CUSTOMER_SITE_URL || "").replace(/\/+$/, "");
+// Hide Render/remote backend origin in client bundle when running behind same-origin /api proxy
+const apiBaseUrl = /onrender\.com/i.test(rawApiBase) ? "" : rawApiBase;
+
 const runtimeConfig = {
   supabaseUrl: process.env.VITE_SUPABASE_URL || process.env.SUPABASE_URL || localPublic.VITE_SUPABASE_URL || localPublic.SUPABASE_URL || "",
   supabaseAnonKey:
@@ -53,10 +58,10 @@ const runtimeConfig = {
     localPublic.SUPABASE_PUBLISHABLE_KEY ||
     localPublic.SUPABASE_ANON_KEY ||
     "",
-  apiBaseUrl: (process.env.VITE_API_BASE_URL || localPublic.VITE_API_BASE_URL || "").replace(/\/+$/, ""),
+  apiBaseUrl,
   googleClientId: process.env.VITE_GOOGLE_CLIENT_ID || localPublic.VITE_GOOGLE_CLIENT_ID || "",
   googlePickerApiKey: process.env.VITE_GOOGLE_PICKER_API_KEY || localPublic.VITE_GOOGLE_PICKER_API_KEY || "",
-  customerSiteUrl: (process.env.VITE_CUSTOMER_SITE_URL || localPublic.VITE_CUSTOMER_SITE_URL || "").replace(/\/+$/, ""),
+  customerSiteUrl,
   adminSiteUrl: (process.env.VITE_ADMIN_SITE_URL || localPublic.VITE_ADMIN_SITE_URL || "").replace(/\/+$/, "")
 };
 

@@ -148,7 +148,37 @@ const updateCategorySchema = z.object({
   syncDriveFolder: z.boolean().optional()
 });
 
+async function fetchAllProductRows(sb, { includeDrafts = false, categoryId = null } = {}) {
+  const pageSize = 1000;
+  let offset = 0;
+  const all = [];
+  while (true) {
+    let query = sb
+      .from('products')
+      .select('*')
+      .order('display_order', { ascending: true })
+      .order('id', { ascending: true })
+      .range(offset, offset + pageSize - 1);
+
+    if (!includeDrafts) {
+      query = query.eq('is_active', true).eq('status', 'published');
+    }
+    if (categoryId) {
+      query = query.eq('category_id', categoryId);
+    }
+
+    const { data, error } = await query;
+    if (error) throw error;
+    if (!data || !data.length) break;
+    all.push(...data);
+    if (data.length < pageSize) break;
+    offset += pageSize;
+  }
+  return all;
+}
+
 router.get('/categories', attachOptionalAdmin, async (req, res) => {
+  res.setHeader('Cache-Control', 'no-store, max-age=0');
   const sb = getSupabaseAdmin();
   if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
 
@@ -171,18 +201,11 @@ router.get('/categories', attachOptionalAdmin, async (req, res) => {
 
   if (req.query.withProducts === 'true') {
     const includeDrafts = Boolean(req.admin && req.query.includeDrafts === 'true');
-    let prodQuery = sb
-      .from('products')
-      .select('*')
-      .order('display_order', { ascending: true })
-      .order('id', { ascending: true });
-
-    if (!includeDrafts) {
-      prodQuery = prodQuery.eq('is_active', true).eq('status', 'published');
-    }
-
-    const { data: products, error: prodErr } = await prodQuery;
-    if (prodErr) {
+    let products;
+    try {
+      products = await fetchAllProductRows(sb, { includeDrafts });
+    } catch (prodErr) {
+      logger.error('categories_with_products_failed', { message: prodErr.message });
       return res.status(500).json({ ok: false, error: 'Failed to load products.' });
     }
 
@@ -382,6 +405,7 @@ async function syncProductDriveMetadata(row, category, { movedCategory = false, 
 }
 
 router.get('/products', attachOptionalAdmin, async (req, res) => {
+  res.setHeader('Cache-Control', 'no-store, max-age=0');
   const sb = getSupabaseAdmin();
   if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
 
@@ -393,21 +417,13 @@ router.get('/products', attachOptionalAdmin, async (req, res) => {
   const catById = new Map((categories || []).map((c) => [c.id, c]));
   const catBySlug = new Map((categories || []).map((c) => [c.slug, c]));
 
-  let query = sb
-    .from('products')
-    .select('*')
-    .order('display_order', { ascending: true })
-    .order('id', { ascending: true });
+  const targetCategoryId =
+    categorySlug && catBySlug.has(categorySlug) ? catBySlug.get(categorySlug).id : null;
 
-  if (!includeDrafts) {
-    query = query.eq('is_active', true).eq('status', 'published');
-  }
-  if (categorySlug && catBySlug.has(categorySlug)) {
-    query = query.eq('category_id', catBySlug.get(categorySlug).id);
-  }
-
-  const { data: products, error } = await query;
-  if (error) {
+  let products;
+  try {
+    products = await fetchAllProductRows(sb, { includeDrafts, categoryId: targetCategoryId });
+  } catch {
     return res.status(500).json({ ok: false, error: 'Failed to load products.' });
   }
 

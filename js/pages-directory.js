@@ -13,12 +13,61 @@ const gridEl = document.getElementById("directory-grid");
 const filterInput = document.getElementById("dir-filter-input");
 const countLabel = document.getElementById("dir-count-label");
 
+function renderCategoryCard(cat) {
+  const topModels = (cat.models || []).slice(0, 3);
+  const subtitle = cat.tagline || (cat.slug === "other-equipments" ? "Click to see products" : "");
+  return `
+    <article class="dir-cat-card">
+      <div class="dir-cat-header">
+        <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(cat.code || "11")}</span>
+        <span class="dir-cat-count">${cat.models.length} Product${cat.models.length > 1 ? "s" : ""}</span>
+      </div>
+      <div class="dir-cat-heading">
+        <h2 class="dir-cat-title"><a href="${buildCategoryUrl(cat.slug)}">${escapeHtml(cat.title)}</a></h2>
+        <p class="dir-cat-tagline">${escapeHtml(subtitle)}</p>
+      </div>
+      <div class="dir-cat-thumbs">
+        ${topModels
+          .map(
+            (m) => `
+          <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="dir-cat-thumb" title="${escapeHtml(m.name)}">
+            <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
+          </a>
+        `
+          )
+          .join("")}
+      </div>
+      <div class="dir-cat-links">
+        ${topModels
+          .map((m) => {
+            const metaText = m.numericPrice ? m.price : "View Product";
+            return `
+          <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="dir-cat-item-link">
+            <span class="dir-cat-item-name">${escapeHtml(m.name)}</span>
+            <span class="dir-cat-item-meta">${escapeHtml(metaText)} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+          </a>
+        `;
+          })
+          .join("")}
+      </div>
+      <div class="dir-cat-footer">
+        <a href="${buildCategoryUrl(cat.slug)}" class="dir-cat-cta">
+          <span>Explore ${cat.models.length} Product${cat.models.length > 1 ? "s" : ""} in Category</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+  `;
+}
+
 function renderDirectory(query = "") {
   const rawQuery = query.trim();
-  const liveCats = getLiveCategories();
-  const standardCats = liveCats.filter((c) => c.slug !== "other-equipments");
-  const otherCat = liveCats.find((c) => c.slug === "other-equipments");
-  const hasOtherProducts = Boolean(otherCat && Array.isArray(otherCat.models) && otherCat.models.length > 0);
+  const liveCats = getLiveCategories().filter((c) => Array.isArray(c.models) && c.models.length > 0);
+  liveCats.sort((a, b) => {
+    if (a.slug === "other-equipments" && b.slug !== "other-equipments") return 1;
+    if (b.slug === "other-equipments" && a.slug !== "other-equipments") return -1;
+    return Number(a.displayOrder ?? 0) - Number(b.displayOrder ?? 0);
+  });
 
   const scoreCategory = (cat) => {
     if (!rawQuery) return 1;
@@ -44,7 +93,7 @@ function renderDirectory(query = "") {
     return best;
   };
 
-  let visibleCats = hasOtherProducts ? [...standardCats, otherCat] : [...standardCats];
+  let visibleCats = [...liveCats];
   if (rawQuery) {
     visibleCats = visibleCats
       .map((cat) => ({ cat, score: scoreCategory(cat) }))
@@ -71,81 +120,7 @@ function renderDirectory(query = "") {
     return;
   }
 
-  const visibleStandardCats = visibleCats.filter((c) => c.slug !== "other-equipments");
-  const visibleOtherCat = visibleCats.find((c) => c.slug === "other-equipments") || null;
-
-  const standardCardsHtml = visibleStandardCats
-    .map((cat) => {
-      const topModels = cat.models.slice(0, 3);
-      return `
-        <article class="dir-cat-card">
-          <div class="dir-cat-header">
-            <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(cat.code)}</span>
-            <span class="dir-cat-count">${cat.models.length} Product${cat.models.length > 1 ? "s" : ""}</span>
-          </div>
-          <div class="dir-cat-heading">
-            <h2 class="dir-cat-title"><a href="${buildCategoryUrl(cat.slug)}">${escapeHtml(cat.title)}</a></h2>
-            <p class="dir-cat-tagline">${escapeHtml(cat.tagline)}</p>
-          </div>
-          <div class="dir-cat-thumbs">
-            ${topModels
-              .map(
-                (m) => `
-              <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="dir-cat-thumb" title="${escapeHtml(m.name)}">
-                <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
-              </a>
-            `
-              )
-              .join("")}
-          </div>
-          <div class="dir-cat-links">
-            ${topModels
-              .map(
-                (m) => {
-                  const metaText = m.numericPrice ? m.price : "View Product";
-                  return `
-              <a href="${buildProductUrl(cat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="dir-cat-item-link">
-                <span class="dir-cat-item-name">${escapeHtml(m.name)}</span>
-                <span class="dir-cat-item-meta">${escapeHtml(metaText)} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-              </a>
-            `;
-                }
-              )
-              .join("")}
-          </div>
-          <div class="dir-cat-footer">
-            <a href="${buildCategoryUrl(cat.slug)}" class="dir-cat-cta">
-              <span>Explore ${cat.models.length} Products in Category</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </article>
-      `;
-    })
-    .join("");
-
-  const otherCardHtml = visibleOtherCat
-    ? `
-        <article class="dir-cat-card">
-          <div class="dir-cat-header">
-            <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(visibleOtherCat.code || "11")}</span>
-            <span class="dir-cat-count">${visibleOtherCat.models.length} Product${visibleOtherCat.models.length > 1 ? "s" : ""}</span>
-          </div>
-          <div class="dir-cat-heading">
-            <h2 class="dir-cat-title"><a href="${buildCategoryUrl(visibleOtherCat.slug)}">${escapeHtml(visibleOtherCat.title || "Other Equipments")}</a></h2>
-            <p class="dir-cat-tagline">Click to see products</p>
-          </div>
-          <div class="dir-cat-footer">
-            <a href="${buildCategoryUrl(visibleOtherCat.slug)}" class="dir-cat-cta">
-              <span>Click to see products</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </article>
-      `
-    : "";
-
-  gridEl.innerHTML = standardCardsHtml + otherCardHtml;
+  gridEl.innerHTML = visibleCats.map(renderCategoryCard).join("");
   attachImageFallback(gridEl);
 }
 

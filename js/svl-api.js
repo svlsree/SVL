@@ -2,10 +2,15 @@ import { createClient } from "./supabase-client.bundle.js";
 
 export function getRuntimeConfig() {
   const cfg = (typeof window !== "undefined" && window.__SVL_CONFIG__) || {};
+  const rawApiBase = String(cfg.apiBaseUrl || "").trim().replace(/\/+$/, "");
+  const isBrowserProd =
+    typeof window !== "undefined" &&
+    !/^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname || "");
+  const apiBaseUrl = isBrowserProd && /onrender\.com/i.test(rawApiBase) ? "" : rawApiBase;
   return {
     supabaseUrl: String(cfg.supabaseUrl || "").trim().replace(/\/+$/, ""),
     supabaseAnonKey: String(cfg.supabaseAnonKey || "").trim(),
-    apiBaseUrl: String(cfg.apiBaseUrl || "").trim().replace(/\/+$/, ""),
+    apiBaseUrl,
     googleClientId: String(cfg.googleClientId || "").trim(),
     googlePickerApiKey: String(cfg.googlePickerApiKey || "").trim(),
     customerSiteUrl: String(cfg.customerSiteUrl || "").trim().replace(/\/+$/, ""),
@@ -43,8 +48,12 @@ export function buildAbsoluteProductUrl(catSlug, prodId) {
 export function resolveMediaUrl(url) {
   const raw = String(url || "").trim();
   if (!raw) return "";
+  const { apiBaseUrl } = getRuntimeConfig();
+  const renderMatch = raw.match(/^https?:\/\/[^/]*onrender\.com(\/api\/.*)$/i);
+  if (renderMatch) {
+    return apiBaseUrl ? `${apiBaseUrl}${renderMatch[1]}` : renderMatch[1];
+  }
   if (raw.startsWith("/api/")) {
-    const { apiBaseUrl } = getRuntimeConfig();
     return apiBaseUrl ? `${apiBaseUrl}${raw}` : raw;
   }
   return raw;

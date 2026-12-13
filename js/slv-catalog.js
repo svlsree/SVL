@@ -87,7 +87,7 @@ export const CATEGORIES = [
     "introText": "End-to-end mechanized farming fleets engineered for land preparation, high-precision seeding, crop protection drones, harvesting, dairy automation, and post-harvest grain conditioning.",
     "metaDescription": "End-to-end mechanized farming fleets engineered for land preparation, high-precision seeding, crop protection drones, harvesting, dairy automation, and post-harvest grain conditioning.",
     "freightNote": "Ro-Ro / 20ft-40ft Containerized Loading & PTO Compatibility Verification",
-    "fallbackHeroImage": "assets/products/agricultural/agricultural-baler-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e",
     "models": [
       {
         "id": "agricultural-agricultural-baler",
@@ -97,9 +97,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/agricultural-baler-1.jpg",
+        "mainImage": "/api/drive/images/1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e",
         "galleryImages": [
-          "assets/products/agricultural/agricultural-baler-1.jpg"
+          "/api/drive/images/1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e"
         ],
         "specs": [
           {
@@ -142,11 +142,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/agricultural-borewell-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1xjDhCHclc_ErZayo1p3Gwx09vSJ0rCz3",
         "galleryImages": [
-          "assets/products/agricultural/agricultural-borewell-equipment-1.jpg",
-          "assets/products/agricultural/agricultural-borewell-equipment-2.jpg",
-          "assets/products/agricultural/agricultural-borewell-equipment-3.jpg"
+          "/api/drive/images/1xjDhCHclc_ErZayo1p3Gwx09vSJ0rCz3",
+          "/api/drive/images/1D5HMhWJlU7ahl3B-QnaWFGeuCeNDYV8T",
+          "/api/drive/images/1JGDv8CwW9P7WwU1G1CcLeWuZAWqMibnb"
         ],
         "specs": [
           {
@@ -189,10 +189,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/agricultural-drone-1.jpg",
+        "mainImage": "/api/drive/images/1gYW6PIBjvCpfGN7dZXUSbNgFnxN7-SpX",
         "galleryImages": [
-          "assets/products/agricultural/agricultural-drone-1.jpg",
-          "assets/products/agricultural/agricultural-drone-2.jpg"
+          "/api/drive/images/1gYW6PIBjvCpfGN7dZXUSbNgFnxN7-SpX",
+          "/api/drive/images/1WcpTVqBdjXRAb6etzoiRjst1KIXUCKFv"
         ],
         "specs": [
           {
@@ -235,9 +235,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/agricultural-packaging-machine-1.jpg",
+        "mainImage": "/api/drive/images/187c4HoNC-rI4vRSEI8ty7xdojk4cdMHc",
         "galleryImages": [
-          "assets/products/agricultural/agricultural-packaging-machine-1.jpg"
+          "/api/drive/images/187c4HoNC-rI4vRSEI8ty7xdojk4cdMHc"
         ],
         "specs": [
           {
@@ -280,9 +280,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/air-blast-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1Q7FQXT6VmkffGJ7cE9AQ_X47-21_P8ac",
         "galleryImages": [
-          "assets/products/agricultural/air-blast-sprayer-1.jpg"
+          "/api/drive/images/1Q7FQXT6VmkffGJ7cE9AQ_X47-21_P8ac"
         ],
         "specs": [
           {
@@ -325,9 +325,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/automatic-milking-machine-1.jpg",
+        "mainImage": "/api/drive/images/1B5vtRmuv6mXDfgrgoml9C7GBLw1s6w12",
         "galleryImages": [
-          "assets/products/agricultural/automatic-milking-machine-1.jpg"
+          "/api/drive/images/1B5vtRmuv6mXDfgrgoml9C7GBLw1s6w12"
         ],
         "specs": [
           {
@@ -370,9 +370,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/bhoor-mini-cultivator-1.jpg",
+        "mainImage": "/api/drive/images/1PB6ZPALF-eCAb3h1qsNnF1TiWZmGunQs",
         "galleryImages": [
-          "assets/products/agricultural/bhoor-mini-cultivator-1.jpg"
+          "/api/drive/images/1PB6ZPALF-eCAb3h1qsNnF1TiWZmGunQs"
         ],
         "specs": [
           {
@@ -415,10 +415,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/battery-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1spLlIrCwUrRlU63cQTQsNC9JZ0onhk4R",
         "galleryImages": [
-          "assets/products/agricultural/battery-sprayer-1.jpg",
-          "assets/products/agricultural/battery-sprayer-2.jpg"
+          "/api/drive/images/1spLlIrCwUrRlU63cQTQsNC9JZ0onhk4R",
+          "/api/drive/images/1vqL2KeNd6HXMkaICZHozf11GrDAWSLVC"
         ],
         "specs": [
           {
@@ -461,10 +461,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/boom-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1RONBbJaRXM6QM8kI_VQjCNUGzzlnCMAV",
         "galleryImages": [
-          "assets/products/agricultural/boom-sprayer-1.jpg",
-          "assets/products/agricultural/boom-sprayer-2.jpg"
+          "/api/drive/images/1RONBbJaRXM6QM8kI_VQjCNUGzzlnCMAV",
+          "/api/drive/images/1K9kRnDdmKqUgoH3uOOQb73LgCGIJz8pW"
         ],
         "specs": [
           {
@@ -507,9 +507,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/bulk-milk-cooler-1.jpg",
+        "mainImage": "/api/drive/images/1y4lkjKkZ8lJsVVPFyMKaVs8xSCEa1vfE",
         "galleryImages": [
-          "assets/products/agricultural/bulk-milk-cooler-1.jpg"
+          "/api/drive/images/1y4lkjKkZ8lJsVVPFyMKaVs8xSCEa1vfE"
         ],
         "specs": [
           {
@@ -552,11 +552,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/bund-former-1.jpg",
+        "mainImage": "/api/drive/images/1UXBk-ddNno8Cb9MP_UuUpYL7iljF1Wni",
         "galleryImages": [
-          "assets/products/agricultural/bund-former-1.jpg",
-          "assets/products/agricultural/bund-former-2.jpg",
-          "assets/products/agricultural/bund-former-3.jpg"
+          "/api/drive/images/1UXBk-ddNno8Cb9MP_UuUpYL7iljF1Wni",
+          "/api/drive/images/1gLCtN8TNCqHThg5h7l6fbUbVeiqW7znA",
+          "/api/drive/images/1QFj3aU8uqGI6d8wQg0SmXJOWc3ZwZSVa"
         ],
         "specs": [
           {
@@ -599,9 +599,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/cp1017-chisel-plough-1.jpg",
+        "mainImage": "/api/drive/images/1FrvsCjNyNR0SGu061-VPcu62JvWEBGPt",
         "galleryImages": [
-          "assets/products/agricultural/cp1017-chisel-plough-1.jpg"
+          "/api/drive/images/1FrvsCjNyNR0SGu061-VPcu62JvWEBGPt"
         ],
         "specs": [
           {
@@ -644,9 +644,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/cultivator-double-spring-loaded-1.jpg",
+        "mainImage": "/api/drive/images/17G8U59gUifduuRLzcPG1fcNiA_Skku3Q",
         "galleryImages": [
-          "assets/products/agricultural/cultivator-double-spring-loaded-1.jpg"
+          "/api/drive/images/17G8U59gUifduuRLzcPG1fcNiA_Skku3Q"
         ],
         "specs": [
           {
@@ -689,9 +689,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/canal-cleaning-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1kGtYNwrFDXin_s3rVkeRQXfAjSBAEF15",
         "galleryImages": [
-          "assets/products/agricultural/canal-cleaning-equipment-1.jpg"
+          "/api/drive/images/1kGtYNwrFDXin_s3rVkeRQXfAjSBAEF15"
         ],
         "specs": [
           {
@@ -734,9 +734,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/cattle-weighing-scale-1.jpg",
+        "mainImage": "/api/drive/images/1zfbO4BtnCTwJRUP0gXb3atBghwCr9_OL",
         "galleryImages": [
-          "assets/products/agricultural/cattle-weighing-scale-1.jpg"
+          "/api/drive/images/1zfbO4BtnCTwJRUP0gXb3atBghwCr9_OL"
         ],
         "specs": [
           {
@@ -779,9 +779,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/centrifugal-pump-1.jpg",
+        "mainImage": "/api/drive/images/1ZzOXYHexvGlMaRU0Bz5jR3K754_u6r1n",
         "galleryImages": [
-          "assets/products/agricultural/centrifugal-pump-1.jpg"
+          "/api/drive/images/1ZzOXYHexvGlMaRU0Bz5jR3K754_u6r1n"
         ],
         "specs": [
           {
@@ -824,9 +824,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/chainsaw-1.jpg",
+        "mainImage": "/api/drive/images/1eIClGWbg22ad-5_c4GJHnC66aIdhb4iy",
         "galleryImages": [
-          "assets/products/agricultural/chainsaw-1.jpg"
+          "/api/drive/images/1eIClGWbg22ad-5_c4GJHnC66aIdhb4iy"
         ],
         "specs": [
           {
@@ -869,11 +869,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/chisel-plough-1.jpg",
+        "mainImage": "/api/drive/images/1AB7UJSMSRl8970JQdeLG4kaL5E9Y18ve",
         "galleryImages": [
-          "assets/products/agricultural/chisel-plough-1.jpg",
-          "assets/products/agricultural/chisel-plough-2.jpg",
-          "assets/products/agricultural/chisel-plough-3.jpg"
+          "/api/drive/images/1AB7UJSMSRl8970JQdeLG4kaL5E9Y18ve",
+          "/api/drive/images/1VW9PdqbS5yk13eg7njrvA4yBSXo-eDPI",
+          "/api/drive/images/1T7b0Loqq4yoDRcg25fzjUY7Mms_FIZs0"
         ],
         "specs": [
           {
@@ -916,10 +916,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/combine-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1TkHcnRZQ0qFyOZ9NFd5rOUfir-tZ9lu7",
         "galleryImages": [
-          "assets/products/agricultural/combine-harvester-1.jpg",
-          "assets/products/agricultural/combine-harvester-2.jpg"
+          "/api/drive/images/1TkHcnRZQ0qFyOZ9NFd5rOUfir-tZ9lu7",
+          "/api/drive/images/1ulx0QCUUTv_lRDTcWlpI4oCIdJE1OfHP"
         ],
         "specs": [
           {
@@ -962,9 +962,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/conveyor-belt-1.jpg",
+        "mainImage": "/api/drive/images/1p1JOipsElRR67PYmON3OYScq4zJsB1wD",
         "galleryImages": [
-          "assets/products/agricultural/conveyor-belt-1.jpg"
+          "/api/drive/images/1p1JOipsElRR67PYmON3OYScq4zJsB1wD"
         ],
         "specs": [
           {
@@ -1007,11 +1007,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/cotton-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1jOPgBDm59LhVAzeAVGy-2Ohb0oWiblCO",
         "galleryImages": [
-          "assets/products/agricultural/cotton-harvester-1.jpg",
-          "assets/products/agricultural/cotton-harvester-2.jpg",
-          "assets/products/agricultural/cotton-harvester-3.jpg"
+          "/api/drive/images/1jOPgBDm59LhVAzeAVGy-2Ohb0oWiblCO",
+          "/api/drive/images/1eQOzNzNcSUl478IP5ngGZee_8ydEVw0J",
+          "/api/drive/images/198jyRA8Y0Nl1wSZsJtEaNt-CulSVF4ks"
         ],
         "specs": [
           {
@@ -1054,10 +1054,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/cultivator-1.jpg",
+        "mainImage": "/api/drive/images/10GrQuYRVJV4Zms0rP7b_ataWrOJi4YK6",
         "galleryImages": [
-          "assets/products/agricultural/cultivator-1.jpg",
-          "assets/products/agricultural/cultivator-2.jpg"
+          "/api/drive/images/10GrQuYRVJV4Zms0rP7b_ataWrOJi4YK6",
+          "/api/drive/images/1e_UbiCRx1xS4O0ufyA5LV3oloUm94wU8"
         ],
         "specs": [
           {
@@ -1100,9 +1100,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/dal-mill-1.jpg",
+        "mainImage": "/api/drive/images/1XHJX7OToSjTMObLvndrH1eBsfBXcAsG9",
         "galleryImages": [
-          "assets/products/agricultural/dal-mill-1.jpg"
+          "/api/drive/images/1XHJX7OToSjTMObLvndrH1eBsfBXcAsG9"
         ],
         "specs": [
           {
@@ -1145,9 +1145,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/diesel-water-pump-1.jpg",
+        "mainImage": "/api/drive/images/1FjtQPL2PIyX7M3GE6URSQYz9gM1BbexF",
         "galleryImages": [
-          "assets/products/agricultural/diesel-water-pump-1.jpg"
+          "/api/drive/images/1FjtQPL2PIyX7M3GE6URSQYz9gM1BbexF"
         ],
         "specs": [
           {
@@ -1190,11 +1190,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/disc-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1zVcwNfCqwLrjixbxlFDqvRRAWKmXTc2n",
         "galleryImages": [
-          "assets/products/agricultural/disc-harrow-1.jpg",
-          "assets/products/agricultural/disc-harrow-2.jpg",
-          "assets/products/agricultural/disc-harrow-3.jpg"
+          "/api/drive/images/1zVcwNfCqwLrjixbxlFDqvRRAWKmXTc2n",
+          "/api/drive/images/1rWDDEGtG2GLyVQvcDE-hwEWrTOqkCTUb",
+          "/api/drive/images/1CAZllnob6UcW8Q2I6d74YVdyQV5vYihe"
         ],
         "specs": [
           {
@@ -1237,10 +1237,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/disc-plough-1.jpg",
+        "mainImage": "/api/drive/images/1ut-_KWihybhuud9HTaStiFZPC5FhfGK3",
         "galleryImages": [
-          "assets/products/agricultural/disc-plough-1.jpg",
-          "assets/products/agricultural/disc-plough-2.jpg"
+          "/api/drive/images/1ut-_KWihybhuud9HTaStiFZPC5FhfGK3",
+          "/api/drive/images/1-aSQgNjXfCIq5dlPlyGEZ-ps3MBiesU6"
         ],
         "specs": [
           {
@@ -1283,10 +1283,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/disc-plow-1.jpg",
+        "mainImage": "/api/drive/images/1ieFA7DFJ5uL0ZxxBo5cWeyKkSGVtELdj",
         "galleryImages": [
-          "assets/products/agricultural/disc-plow-1.jpg",
-          "assets/products/agricultural/disc-plow-2.jpg"
+          "/api/drive/images/1ieFA7DFJ5uL0ZxxBo5cWeyKkSGVtELdj",
+          "/api/drive/images/1z7jtv5JxSMT7B2Hb2QeFu6zzWt_UeutT"
         ],
         "specs": [
           {
@@ -1329,9 +1329,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/driving-disc-plow-1.jpg",
+        "mainImage": "/api/drive/images/1QA4-uBLsC_qrE0ExKVLQCH7KWG3csYEq",
         "galleryImages": [
-          "assets/products/agricultural/driving-disc-plow-1.jpg"
+          "/api/drive/images/1QA4-uBLsC_qrE0ExKVLQCH7KWG3csYEq"
         ],
         "specs": [
           {
@@ -1374,11 +1374,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/drone-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1sFm8-rnlLV35GurhgvnQ6tt487oXcFFP",
         "galleryImages": [
-          "assets/products/agricultural/drone-sprayer-1.jpg",
-          "assets/products/agricultural/drone-sprayer-2.jpg",
-          "assets/products/agricultural/drone-sprayer-3.jpg"
+          "/api/drive/images/1sFm8-rnlLV35GurhgvnQ6tt487oXcFFP",
+          "/api/drive/images/1K509kG5JXWA2TMYkYH8WYGfQGNPSVJLB",
+          "/api/drive/images/1StxVnL9ziV22ui7t_6ytwH_3hN7mNdnB"
         ],
         "specs": [
           {
@@ -1421,9 +1421,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/earth-auger-1.jpg",
+        "mainImage": "/api/drive/images/1Cuoon7smWXBgFzyI-fAEckGKhCnfqg1u",
         "galleryImages": [
-          "assets/products/agricultural/earth-auger-1.jpg"
+          "/api/drive/images/1Cuoon7smWXBgFzyI-fAEckGKhCnfqg1u"
         ],
         "specs": [
           {
@@ -1466,9 +1466,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/electric-water-pump-1.jpg",
+        "mainImage": "/api/drive/images/1pVlqwvWjJSHw6gkNT5_GUjH2NeuPR6YR",
         "galleryImages": [
-          "assets/products/agricultural/electric-water-pump-1.jpg"
+          "/api/drive/images/1pVlqwvWjJSHw6gkNT5_GUjH2NeuPR6YR"
         ],
         "specs": [
           {
@@ -1511,9 +1511,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/farm-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1spnsLFxj4Yi-jvRESter8tMR4q8P3_eS",
         "galleryImages": [
-          "assets/products/agricultural/farm-equipment-1.jpg"
+          "/api/drive/images/1spnsLFxj4Yi-jvRESter8tMR4q8P3_eS"
         ],
         "specs": [
           {
@@ -1556,10 +1556,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/farm-trolley-1.jpg",
+        "mainImage": "/api/drive/images/1sUQpt8fsVXDFMCekM0kvWx4yBLqlMPYt",
         "galleryImages": [
-          "assets/products/agricultural/farm-trolley-1.jpg",
-          "assets/products/agricultural/farm-trolley-2.jpg"
+          "/api/drive/images/1sUQpt8fsVXDFMCekM0kvWx4yBLqlMPYt",
+          "/api/drive/images/1W_tK3gkuRB5LdnwcjoQPaGq0xnWqklxd"
         ],
         "specs": [
           {
@@ -1602,9 +1602,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/flour-mill-1.jpg",
+        "mainImage": "/api/drive/images/1eLfXsRG1mTYlkmaG5IssCx1FhLMZUgRZ",
         "galleryImages": [
-          "assets/products/agricultural/flour-mill-1.jpg"
+          "/api/drive/images/1eLfXsRG1mTYlkmaG5IssCx1FhLMZUgRZ"
         ],
         "specs": [
           {
@@ -1647,9 +1647,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/fogging-machine-1.jpg",
+        "mainImage": "/api/drive/images/1yF3Sllqzyj9ZB0KYUyA4tArAxV7oHTbp",
         "galleryImages": [
-          "assets/products/agricultural/fogging-machine-1.jpg"
+          "/api/drive/images/1yF3Sllqzyj9ZB0KYUyA4tArAxV7oHTbp"
         ],
         "specs": [
           {
@@ -1692,9 +1692,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/folding-cultivator-1.jpg",
+        "mainImage": "/api/drive/images/147owm25Sxoj7s5skmRGIntWXhVv1Rzc0",
         "galleryImages": [
-          "assets/products/agricultural/folding-cultivator-1.jpg"
+          "/api/drive/images/147owm25Sxoj7s5skmRGIntWXhVv1Rzc0"
         ],
         "specs": [
           {
@@ -1737,9 +1737,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/forage-chopper-1.jpg",
+        "mainImage": "/api/drive/images/1b8VXFUELOrmiY7tPnMqJN7IhfxGMl2Er",
         "galleryImages": [
-          "assets/products/agricultural/forage-chopper-1.jpg"
+          "/api/drive/images/1b8VXFUELOrmiY7tPnMqJN7IhfxGMl2Er"
         ],
         "specs": [
           {
@@ -1782,9 +1782,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/forage-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1v23hEyprYmB8b9iTAAPxGyrZJMayuE2z",
         "galleryImages": [
-          "assets/products/agricultural/forage-harvester-1.jpg"
+          "/api/drive/images/1v23hEyprYmB8b9iTAAPxGyrZJMayuE2z"
         ],
         "specs": [
           {
@@ -1827,11 +1827,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/fruit-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1_VuYcgcHBEIdJyN5kAclz2ndIGwXY5-I",
         "galleryImages": [
-          "assets/products/agricultural/fruit-harvester-1.jpg",
-          "assets/products/agricultural/fruit-harvester-2.jpg",
-          "assets/products/agricultural/fruit-harvester-3.jpg"
+          "/api/drive/images/1_VuYcgcHBEIdJyN5kAclz2ndIGwXY5-I",
+          "/api/drive/images/1xZZ5yWpOVHygbs7xlBKOEM50Aap2Tt6M",
+          "/api/drive/images/1ober_IogpZPO2mfSmO6YVPezrmxSwkL2"
         ],
         "specs": [
           {
@@ -1874,9 +1874,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/fruit-pulping-machine-1.jpg",
+        "mainImage": "/api/drive/images/1L0RW4nHQ1vCajwlTh0Wk0k9gctKiqL4A",
         "galleryImages": [
-          "assets/products/agricultural/fruit-pulping-machine-1.jpg"
+          "/api/drive/images/1L0RW4nHQ1vCajwlTh0Wk0k9gctKiqL4A"
         ],
         "specs": [
           {
@@ -1919,10 +1919,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/furrow-maker-1.jpg",
+        "mainImage": "/api/drive/images/1FCDn7qMGdYNKxVV4iolVdChLI3dLfiPv",
         "galleryImages": [
-          "assets/products/agricultural/furrow-maker-1.jpg",
-          "assets/products/agricultural/furrow-maker-2.jpg"
+          "/api/drive/images/1FCDn7qMGdYNKxVV4iolVdChLI3dLfiPv",
+          "/api/drive/images/1xbaLdyvyLca8HNhc6MbbXv4WSr_la6BP"
         ],
         "specs": [
           {
@@ -1965,9 +1965,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/gps-guided-tractor-1.jpg",
+        "mainImage": "/api/drive/images/1VlA5IhHHgTldvNaLpewGMOQVIF9OxzEx",
         "galleryImages": [
-          "assets/products/agricultural/gps-guided-tractor-1.jpg"
+          "/api/drive/images/1VlA5IhHHgTldvNaLpewGMOQVIF9OxzEx"
         ],
         "specs": [
           {
@@ -2010,9 +2010,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/garlic-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1X8VCKXs0rzyO8AG52m9YY5CqMeYCYP4b",
         "galleryImages": [
-          "assets/products/agricultural/garlic-harvester-1.jpg"
+          "/api/drive/images/1X8VCKXs0rzyO8AG52m9YY5CqMeYCYP4b"
         ],
         "specs": [
           {
@@ -2055,9 +2055,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/grain-grading-machine-1.jpg",
+        "mainImage": "/api/drive/images/1Z3K9_OrpSp6p35sLWvLS5XTVw277kkVK",
         "galleryImages": [
-          "assets/products/agricultural/grain-grading-machine-1.jpg"
+          "/api/drive/images/1Z3K9_OrpSp6p35sLWvLS5XTVw277kkVK"
         ],
         "specs": [
           {
@@ -2100,9 +2100,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/grain-loading-machine-1.jpg",
+        "mainImage": "/api/drive/images/1x-tca5QNuq89tvALu66Z4R3oSdZl-J1f",
         "galleryImages": [
-          "assets/products/agricultural/grain-loading-machine-1.jpg"
+          "/api/drive/images/1x-tca5QNuq89tvALu66Z4R3oSdZl-J1f"
         ],
         "specs": [
           {
@@ -2145,9 +2145,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/grain-transport-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1_rmtaKbwKhjD-DSTeXoGQ9bB9P8g-4bc",
         "galleryImages": [
-          "assets/products/agricultural/grain-transport-equipment-1.jpg"
+          "/api/drive/images/1_rmtaKbwKhjD-DSTeXoGQ9bB9P8g-4bc"
         ],
         "specs": [
           {
@@ -2190,9 +2190,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/grass-cutter-1.jpg",
+        "mainImage": "/api/drive/images/1BIbn19W0RiAiQyNY7rt73HSfCkWtrm_7",
         "galleryImages": [
-          "assets/products/agricultural/grass-cutter-1.jpg"
+          "/api/drive/images/1BIbn19W0RiAiQyNY7rt73HSfCkWtrm_7"
         ],
         "specs": [
           {
@@ -2235,10 +2235,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/groundnut-decorticator-1.jpg",
+        "mainImage": "/api/drive/images/1Gxh5wvKfxeaylDJENuj1pgeT_96VBRNq",
         "galleryImages": [
-          "assets/products/agricultural/groundnut-decorticator-1.jpg",
-          "assets/products/agricultural/groundnut-decorticator-2.jpg"
+          "/api/drive/images/1Gxh5wvKfxeaylDJENuj1pgeT_96VBRNq",
+          "/api/drive/images/1qGfFf6HjRUpxGZ5oc1S1W68Qek8SvmX6"
         ],
         "specs": [
           {
@@ -2281,11 +2281,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/groundnut-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1ga6S50fqHd1L6WAviKKv7WlKPYpQtopD",
         "galleryImages": [
-          "assets/products/agricultural/groundnut-harvester-1.jpg",
-          "assets/products/agricultural/groundnut-harvester-2.jpg",
-          "assets/products/agricultural/groundnut-harvester-3.jpg"
+          "/api/drive/images/1ga6S50fqHd1L6WAviKKv7WlKPYpQtopD",
+          "/api/drive/images/18SCpmNzYut84n5nyNJU-WdbuQdZmLw5J",
+          "/api/drive/images/138t1SF6xdh1PH95Qhy7uQgFaldMRHobj"
         ],
         "specs": [
           {
@@ -2328,9 +2328,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/groundnut-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1rZae0OyVJCqMN-0kMnc8VuI7lWuBSIen",
         "galleryImages": [
-          "assets/products/agricultural/groundnut-thresher-1.jpg"
+          "/api/drive/images/1rZae0OyVJCqMN-0kMnc8VuI7lWuBSIen"
         ],
         "specs": [
           {
@@ -2373,10 +2373,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/gyrovator-1.jpg",
+        "mainImage": "/api/drive/images/1OxlP3DAXQCewy5wwnfYGBn4E0DH1Do9R",
         "galleryImages": [
-          "assets/products/agricultural/gyrovator-1.jpg",
-          "assets/products/agricultural/gyrovator-2.jpg"
+          "/api/drive/images/1OxlP3DAXQCewy5wwnfYGBn4E0DH1Do9R",
+          "/api/drive/images/1LMGHKjHCEK9Zz-yo_JLDEgHHXCaM38Gx"
         ],
         "specs": [
           {
@@ -2419,10 +2419,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/happy-seeder-1.jpg",
+        "mainImage": "/api/drive/images/1HszQnyLZDKuF8j2cuSBhoDhRg6DdxUo8",
         "galleryImages": [
-          "assets/products/agricultural/happy-seeder-1.jpg",
-          "assets/products/agricultural/happy-seeder-2.jpg"
+          "/api/drive/images/1HszQnyLZDKuF8j2cuSBhoDhRg6DdxUo8",
+          "/api/drive/images/1IkfvKDExO55w6ifV_ScEnPD9bdPArG8K"
         ],
         "specs": [
           {
@@ -2465,9 +2465,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/harvest-transport-vehicle-1.jpg",
+        "mainImage": "/api/drive/images/1sU9LWGxdO3jYjUjfUR3CjidW96Da2Mrm",
         "galleryImages": [
-          "assets/products/agricultural/harvest-transport-vehicle-1.jpg"
+          "/api/drive/images/1sU9LWGxdO3jYjUjfUR3CjidW96Da2Mrm"
         ],
         "specs": [
           {
@@ -2510,10 +2510,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/hay-baler-1.jpg",
+        "mainImage": "/api/drive/images/1n0LPbBTTSXYzselR3zlX_7x3pHF8AnIF",
         "galleryImages": [
-          "assets/products/agricultural/hay-baler-1.jpg",
-          "assets/products/agricultural/hay-baler-2.jpg"
+          "/api/drive/images/1n0LPbBTTSXYzselR3zlX_7x3pHF8AnIF",
+          "/api/drive/images/1LkxGvfaK2kWyh26Gr2wHnOB-TyYi4J8Z"
         ],
         "specs": [
           {
@@ -2556,10 +2556,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/hydraulic-tractor-trailer-1.jpg",
+        "mainImage": "/api/drive/images/1HTfUpn6PHHA6IVV9tmF0g5eUa3NgWXAl",
         "galleryImages": [
-          "assets/products/agricultural/hydraulic-tractor-trailer-1.jpg",
-          "assets/products/agricultural/hydraulic-tractor-trailer-2.jpg"
+          "/api/drive/images/1HTfUpn6PHHA6IVV9tmF0g5eUa3NgWXAl",
+          "/api/drive/images/1KKlVkfeQv6v_fuQmHtNds42jR2DSIgDd"
         ],
         "specs": [
           {
@@ -2602,9 +2602,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/intercultivator-1.jpg",
+        "mainImage": "/api/drive/images/10z4-zvyUcZ2oRg0PfpqITNW2-OHhwr8y",
         "galleryImages": [
-          "assets/products/agricultural/intercultivator-1.jpg"
+          "/api/drive/images/10z4-zvyUcZ2oRg0PfpqITNW2-OHhwr8y"
         ],
         "specs": [
           {
@@ -2647,10 +2647,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/jaggery-making-machine-1.jpg",
+        "mainImage": "/api/drive/images/19XugGb1hrwrnOGDdxei92IpbzSeJuc3q",
         "galleryImages": [
-          "assets/products/agricultural/jaggery-making-machine-1.jpg",
-          "assets/products/agricultural/jaggery-making-machine-2.jpg"
+          "/api/drive/images/19XugGb1hrwrnOGDdxei92IpbzSeJuc3q",
+          "/api/drive/images/1CttnUDkZs9oY2QYAFr5byrQfsCN6yE1k"
         ],
         "specs": [
           {
@@ -2693,10 +2693,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/knapsack-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1My2AB448Fdr55yW_AHm-9Jyn--LSIf7V",
         "galleryImages": [
-          "assets/products/agricultural/knapsack-sprayer-1.jpg",
-          "assets/products/agricultural/knapsack-sprayer-2.jpg"
+          "/api/drive/images/1My2AB448Fdr55yW_AHm-9Jyn--LSIf7V",
+          "/api/drive/images/1DJkF-xPN2rXq97EGc6pFSXGm4hHwVJV0"
         ],
         "specs": [
           {
@@ -2739,10 +2739,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/land-leveler-1.jpg",
+        "mainImage": "/api/drive/images/1OYekn6ssPL60v76T0B6VPrnNtPvc7Kkk",
         "galleryImages": [
-          "assets/products/agricultural/land-leveler-1.jpg",
-          "assets/products/agricultural/land-leveler-2.jpg"
+          "/api/drive/images/1OYekn6ssPL60v76T0B6VPrnNtPvc7Kkk",
+          "/api/drive/images/1LkjJ57eCPrJQ24nwNgIMgbhGUXP2fZYj"
         ],
         "specs": [
           {
@@ -2785,10 +2785,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/laser-land-leveler-1.jpg",
+        "mainImage": "/api/drive/images/1p-B2A2TNflDU11-G-aGF5pSphTsHUwzQ",
         "galleryImages": [
-          "assets/products/agricultural/laser-land-leveler-1.jpg",
-          "assets/products/agricultural/laser-land-leveler-2.jpg"
+          "/api/drive/images/1p-B2A2TNflDU11-G-aGF5pSphTsHUwzQ",
+          "/api/drive/images/1xuZQ1NQIXdbxvMSvqX_vogRf7lxlsw9Z"
         ],
         "specs": [
           {
@@ -2831,9 +2831,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/leaf-blower-1.jpg",
+        "mainImage": "/api/drive/images/1_Pa79BB0X9q1EaDynuAscyKajzGSOvaw",
         "galleryImages": [
-          "assets/products/agricultural/leaf-blower-1.jpg"
+          "/api/drive/images/1_Pa79BB0X9q1EaDynuAscyKajzGSOvaw"
         ],
         "specs": [
           {
@@ -2876,9 +2876,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/light-series-power-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1Jpr3pcKL8rmfNktTpooJDH5o6rHsz59I",
         "galleryImages": [
-          "assets/products/agricultural/light-series-power-harrow-1.jpg"
+          "/api/drive/images/1Jpr3pcKL8rmfNktTpooJDH5o6rHsz59I"
         ],
         "specs": [
           {
@@ -2921,9 +2921,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-dehusker-1.jpg",
+        "mainImage": "/api/drive/images/16IniV5Hlo-_QLdF77qJiDJ6yCYQuxwXs",
         "galleryImages": [
-          "assets/products/agricultural/maize-dehusker-1.jpg"
+          "/api/drive/images/16IniV5Hlo-_QLdF77qJiDJ6yCYQuxwXs"
         ],
         "specs": [
           {
@@ -2966,10 +2966,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1A9FgLgi2EVWM-Ro0_Cig_WoixGmRD3et",
         "galleryImages": [
-          "assets/products/agricultural/maize-harvester-1.jpg",
-          "assets/products/agricultural/maize-harvester-2.jpg"
+          "/api/drive/images/1A9FgLgi2EVWM-Ro0_Cig_WoixGmRD3et",
+          "/api/drive/images/1vricsZdqR3XUvcD4D5OydLRV3b22n_92"
         ],
         "specs": [
           {
@@ -3012,10 +3012,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-planter-1.jpg",
+        "mainImage": "/api/drive/images/1o2c9B0fK4k5KxCTxQi7qTS8R2YuXZp9O",
         "galleryImages": [
-          "assets/products/agricultural/maize-planter-1.jpg",
-          "assets/products/agricultural/maize-planter-2.jpg"
+          "/api/drive/images/1o2c9B0fK4k5KxCTxQi7qTS8R2YuXZp9O",
+          "/api/drive/images/1aQDzjFZCkn-TTY1rVBhhI4adh7g6nYD0"
         ],
         "specs": [
           {
@@ -3058,9 +3058,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-processing-machine-1.jpg",
+        "mainImage": "/api/drive/images/1pmk7qjGsRBwpw8z76J7xm1Wnns2SzD05",
         "galleryImages": [
-          "assets/products/agricultural/maize-processing-machine-1.jpg"
+          "/api/drive/images/1pmk7qjGsRBwpw8z76J7xm1Wnns2SzD05"
         ],
         "specs": [
           {
@@ -3103,9 +3103,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-sheller-1.jpg",
+        "mainImage": "/api/drive/images/1Mj7ih7OWVgLmliHww0iMVCgiu9bC2U7m",
         "galleryImages": [
-          "assets/products/agricultural/maize-sheller-1.jpg"
+          "/api/drive/images/1Mj7ih7OWVgLmliHww0iMVCgiu9bC2U7m"
         ],
         "specs": [
           {
@@ -3148,10 +3148,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/maize-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1YQTerL22aZWcE1Dip6iiTh02hXxSq0uz",
         "galleryImages": [
-          "assets/products/agricultural/maize-thresher-1.jpg",
-          "assets/products/agricultural/maize-thresher-2.jpg"
+          "/api/drive/images/1YQTerL22aZWcE1Dip6iiTh02hXxSq0uz",
+          "/api/drive/images/1O9oDHic-0n8TCMiYqd05q88Ezsfx5JQc"
         ],
         "specs": [
           {
@@ -3194,9 +3194,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/milk-chiller-1.jpg",
+        "mainImage": "/api/drive/images/16nPDRhsGCrV5bQSqHGfUTLGxN83iCwAc",
         "galleryImages": [
-          "assets/products/agricultural/milk-chiller-1.jpg"
+          "/api/drive/images/16nPDRhsGCrV5bQSqHGfUTLGxN83iCwAc"
         ],
         "specs": [
           {
@@ -3239,9 +3239,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/milk-cooling-tank-1.jpg",
+        "mainImage": "/api/drive/images/1pSkbI5FY2ihfS_oRSvmujsrcYVQRz4IM",
         "galleryImages": [
-          "assets/products/agricultural/milk-cooling-tank-1.jpg"
+          "/api/drive/images/1pSkbI5FY2ihfS_oRSvmujsrcYVQRz4IM"
         ],
         "specs": [
           {
@@ -3284,9 +3284,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/milking-machine-1.jpg",
+        "mainImage": "/api/drive/images/1L_A6mrRYNF3nEaw48dZjocCaOjDFFEDY",
         "galleryImages": [
-          "assets/products/agricultural/milking-machine-1.jpg"
+          "/api/drive/images/1L_A6mrRYNF3nEaw48dZjocCaOjDFFEDY"
         ],
         "specs": [
           {
@@ -3329,10 +3329,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-combine-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1yoNMFaZtohYSpo5IjBkz8PsK4OplaV_T",
         "galleryImages": [
-          "assets/products/agricultural/mini-combine-harvester-1.jpg",
-          "assets/products/agricultural/mini-combine-harvester-2.jpg"
+          "/api/drive/images/1yoNMFaZtohYSpo5IjBkz8PsK4OplaV_T",
+          "/api/drive/images/1zwbMzQT97zFRLFWEIyQLo0e53gTjZiUp"
         ],
         "specs": [
           {
@@ -3375,9 +3375,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-dumper-1.jpg",
+        "mainImage": "/api/drive/images/1UNVTusEldE12bH-FGY1saTd_E8Jbp2ZL",
         "galleryImages": [
-          "assets/products/agricultural/mini-dumper-1.jpg"
+          "/api/drive/images/1UNVTusEldE12bH-FGY1saTd_E8Jbp2ZL"
         ],
         "specs": [
           {
@@ -3420,9 +3420,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-flour-mill-1.jpg",
+        "mainImage": "/api/drive/images/153UwvETMrAGK8UoST6vF-So8NjARTwGr",
         "galleryImages": [
-          "assets/products/agricultural/mini-flour-mill-1.jpg"
+          "/api/drive/images/153UwvETMrAGK8UoST6vF-So8NjARTwGr"
         ],
         "specs": [
           {
@@ -3465,9 +3465,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-power-tiller-1.jpg",
+        "mainImage": "/api/drive/images/1g6PllRfgS_aPWdWZG31PzG1CZeZpWrA3",
         "galleryImages": [
-          "assets/products/agricultural/mini-power-tiller-1.jpg"
+          "/api/drive/images/1g6PllRfgS_aPWdWZG31PzG1CZeZpWrA3"
         ],
         "specs": [
           {
@@ -3510,9 +3510,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-rice-mill-1.jpg",
+        "mainImage": "/api/drive/images/1VUcYE1RGSvTbY24PR181-WkfMJQU-SEl",
         "galleryImages": [
-          "assets/products/agricultural/mini-rice-mill-1.jpg"
+          "/api/drive/images/1VUcYE1RGSvTbY24PR181-WkfMJQU-SEl"
         ],
         "specs": [
           {
@@ -3555,10 +3555,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mini-tractor-1.jpg",
+        "mainImage": "/api/drive/images/1qqDZFQMKg9uFfADIrSsjoQ8DOAk9VZTU",
         "galleryImages": [
-          "assets/products/agricultural/mini-tractor-1.jpg",
-          "assets/products/agricultural/mini-tractor-2.jpg"
+          "/api/drive/images/1qqDZFQMKg9uFfADIrSsjoQ8DOAk9VZTU",
+          "/api/drive/images/1MPkdJtX7sdapPn05DD99E--XYvdSMZAz"
         ],
         "specs": [
           {
@@ -3601,10 +3601,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mist-blower-1.jpg",
+        "mainImage": "/api/drive/images/1SvUiZQOUliGGhlv91N78AOvlhv4i5tCG",
         "galleryImages": [
-          "assets/products/agricultural/mist-blower-1.jpg",
-          "assets/products/agricultural/mist-blower-2.jpg"
+          "/api/drive/images/1SvUiZQOUliGGhlv91N78AOvlhv4i5tCG",
+          "/api/drive/images/1r0AJzbLMagnf-9YZ0Pv2Q8S1VdiOL4EB"
         ],
         "specs": [
           {
@@ -3647,9 +3647,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mould-board-plough-mb-plough-1.jpg",
+        "mainImage": "/api/drive/images/1LNKprpB5AMBjOWPozFpacOhN4ytRU80q",
         "galleryImages": [
-          "assets/products/agricultural/mould-board-plough-mb-plough-1.jpg"
+          "/api/drive/images/1LNKprpB5AMBjOWPozFpacOhN4ytRU80q"
         ],
         "specs": [
           {
@@ -3692,11 +3692,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mould-board-plough-1.jpg",
+        "mainImage": "/api/drive/images/1v7A539Q5pe8YisBFS1WROTVskKqYdHR4",
         "galleryImages": [
-          "assets/products/agricultural/mould-board-plough-1.jpg",
-          "assets/products/agricultural/mould-board-plough-2.jpg",
-          "assets/products/agricultural/mould-board-plough-3.jpg"
+          "/api/drive/images/1v7A539Q5pe8YisBFS1WROTVskKqYdHR4",
+          "/api/drive/images/13jNzHnPHWhKr36x93Om4vpva96tu7uyl",
+          "/api/drive/images/1ntXyJ2YawGX9QVDNS7PEBcKDYtBGHyMe"
         ],
         "specs": [
           {
@@ -3739,9 +3739,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mounted-heavy-duty-rotavator-1.jpg",
+        "mainImage": "/api/drive/images/10wY_9B0j22OSny9Fp_OWn_2v5HtgMvgc",
         "galleryImages": [
-          "assets/products/agricultural/mounted-heavy-duty-rotavator-1.jpg"
+          "/api/drive/images/10wY_9B0j22OSny9Fp_OWn_2v5HtgMvgc"
         ],
         "specs": [
           {
@@ -3784,9 +3784,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/mounted-offset-disc-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1Bqtl9i8kzxiqreJ4bfQk1KMvMNMuir8w",
         "galleryImages": [
-          "assets/products/agricultural/mounted-offset-disc-harrow-1.jpg"
+          "/api/drive/images/1Bqtl9i8kzxiqreJ4bfQk1KMvMNMuir8w"
         ],
         "specs": [
           {
@@ -3829,12 +3829,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/multi-crop-planter-1.jpg",
+        "mainImage": "/api/drive/images/1X_zC36uo5sCOf3X52FceRa6o2hdWryIZ",
         "galleryImages": [
-          "assets/products/agricultural/multi-crop-planter-1.jpg",
-          "assets/products/agricultural/multi-crop-planter-2.jpg",
-          "assets/products/agricultural/multi-crop-planter-3.jpg",
-          "assets/products/agricultural/multi-crop-planter-4.jpg"
+          "/api/drive/images/1X_zC36uo5sCOf3X52FceRa6o2hdWryIZ",
+          "/api/drive/images/1AlhMqCqoppIx64Ey7Rkks4hJkIWxnSnL",
+          "/api/drive/images/10ijq0RYka8OeOfhpKf4PEuRAfvbQixlu",
+          "/api/drive/images/1Vpam9nXkHDZElSrR8OgAALxUTgSPokTH"
         ],
         "specs": [
           {
@@ -3877,10 +3877,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/multi-crop-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1AXhwwNGrEvUeghzO2OYxce1jrP8pLtYJ",
         "galleryImages": [
-          "assets/products/agricultural/multi-crop-thresher-1.jpg",
-          "assets/products/agricultural/multi-crop-thresher-2.jpg"
+          "/api/drive/images/1AXhwwNGrEvUeghzO2OYxce1jrP8pLtYJ",
+          "/api/drive/images/1aKWJcAUG6T_1WXnNXQT_FkNIPnTn9RG0"
         ],
         "specs": [
           {
@@ -3923,9 +3923,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/oil-expeller-1.jpg",
+        "mainImage": "/api/drive/images/1dCpuwmlHqputJ79GoKMzTT_ygS1nhjZD",
         "galleryImages": [
-          "assets/products/agricultural/oil-expeller-1.jpg"
+          "/api/drive/images/1dCpuwmlHqputJ79GoKMzTT_ygS1nhjZD"
         ],
         "specs": [
           {
@@ -3968,9 +3968,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/oil-extraction-machine-1.jpg",
+        "mainImage": "/api/drive/images/1cE-eo1rPjBmsrln8kkNQv5K7u5oUdpcb",
         "galleryImages": [
-          "assets/products/agricultural/oil-extraction-machine-1.jpg"
+          "/api/drive/images/1cE-eo1rPjBmsrln8kkNQv5K7u5oUdpcb"
         ],
         "specs": [
           {
@@ -4013,10 +4013,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/onion-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1BjC-HxW1yF2n0oJmWTDQvTD1CS1vxK-Z",
         "galleryImages": [
-          "assets/products/agricultural/onion-harvester-1.jpg",
-          "assets/products/agricultural/onion-harvester-2.jpg"
+          "/api/drive/images/1BjC-HxW1yF2n0oJmWTDQvTD1CS1vxK-Z",
+          "/api/drive/images/1kBguV3DV9xOXDLhbAh1e3i-jU9tY22Ep"
         ],
         "specs": [
           {
@@ -4059,9 +4059,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/orchard-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1V2a9COe9N1VWcTjRTU99P6f9Y3bBjrjl",
         "galleryImages": [
-          "assets/products/agricultural/orchard-sprayer-1.jpg"
+          "/api/drive/images/1V2a9COe9N1VWcTjRTU99P6f9Y3bBjrjl"
         ],
         "specs": [
           {
@@ -4104,9 +4104,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/paddy-combine-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1lxoScl3u9efrrwpIRflH3t1LUl22GiHx",
         "galleryImages": [
-          "assets/products/agricultural/paddy-combine-harvester-1.jpg"
+          "/api/drive/images/1lxoScl3u9efrrwpIRflH3t1LUl22GiHx"
         ],
         "specs": [
           {
@@ -4149,10 +4149,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/paddy-puddler-1.jpg",
+        "mainImage": "/api/drive/images/1SWNt4K7exL4SdfJyF7fQmthSyhrr3fL1",
         "galleryImages": [
-          "assets/products/agricultural/paddy-puddler-1.jpg",
-          "assets/products/agricultural/paddy-puddler-2.jpg"
+          "/api/drive/images/1SWNt4K7exL4SdfJyF7fQmthSyhrr3fL1",
+          "/api/drive/images/1j5VtkFk057GCRt2TZlLGHlu4asUdI4ng"
         ],
         "specs": [
           {
@@ -4195,9 +4195,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/paddy-separator-1.jpg",
+        "mainImage": "/api/drive/images/1iTETg9zrnuIHepv_9WtExjC2VcQ2B7Ef",
         "galleryImages": [
-          "assets/products/agricultural/paddy-separator-1.jpg"
+          "/api/drive/images/1iTETg9zrnuIHepv_9WtExjC2VcQ2B7Ef"
         ],
         "specs": [
           {
@@ -4240,10 +4240,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/paddy-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1dtQenMqcOln89hBWjSz2QY0NEOZi-cDz",
         "galleryImages": [
-          "assets/products/agricultural/paddy-thresher-1.jpg",
-          "assets/products/agricultural/paddy-thresher-2.jpg"
+          "/api/drive/images/1dtQenMqcOln89hBWjSz2QY0NEOZi-cDz",
+          "/api/drive/images/1LIx1BUf9hwestlkkLnYvuCbOYUqts-KT"
         ],
         "specs": [
           {
@@ -4286,12 +4286,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/paddy-transplanter-1.jpg",
+        "mainImage": "/api/drive/images/1K5PBMxvOKS1q_TQyBwQB5dKkmoP-Dt0y",
         "galleryImages": [
-          "assets/products/agricultural/paddy-transplanter-1.jpg",
-          "assets/products/agricultural/paddy-transplanter-2.jpg",
-          "assets/products/agricultural/paddy-transplanter-3.jpg",
-          "assets/products/agricultural/paddy-transplanter-4.jpg"
+          "/api/drive/images/1K5PBMxvOKS1q_TQyBwQB5dKkmoP-Dt0y",
+          "/api/drive/images/1Wgj1_TbsK3BHG3as-yUnS44oBCYDrRTA",
+          "/api/drive/images/1bulhdm1asOCIn1BElpzI3eyYxBLcMtc4",
+          "/api/drive/images/1bcjzc9IEiKg1ME_SErPRsBgsoxK41Yju"
         ],
         "specs": [
           {
@@ -4334,9 +4334,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/pest-control-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1Sd7qkdHuxe1Zdmg6Mo2Mq-RJQ7teqff3",
         "galleryImages": [
-          "assets/products/agricultural/pest-control-equipment-1.jpg"
+          "/api/drive/images/1Sd7qkdHuxe1Zdmg6Mo2Mq-RJQ7teqff3"
         ],
         "specs": [
           {
@@ -4379,9 +4379,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/pipe-laying-machine-1.jpg",
+        "mainImage": "/api/drive/images/1OV9CtEag10vUEJ7gRpvblHYRtQVjXWDo",
         "galleryImages": [
-          "assets/products/agricultural/pipe-laying-machine-1.jpg"
+          "/api/drive/images/1OV9CtEag10vUEJ7gRpvblHYRtQVjXWDo"
         ],
         "specs": [
           {
@@ -4424,10 +4424,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/pneumatic-planter-1.jpg",
+        "mainImage": "/api/drive/images/1uSnjlUvUySg7mLdUZffNf5f-HuiiwJ-d",
         "galleryImages": [
-          "assets/products/agricultural/pneumatic-planter-1.jpg",
-          "assets/products/agricultural/pneumatic-planter-2.jpg"
+          "/api/drive/images/1uSnjlUvUySg7mLdUZffNf5f-HuiiwJ-d",
+          "/api/drive/images/1iYDZbq2yipuvRH-4UDQxNdh1nlYqxazF"
         ],
         "specs": [
           {
@@ -4470,9 +4470,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/poly-disc-harrow-for-soil-cutting-1.jpg",
+        "mainImage": "/api/drive/images/1eWnoN4O1vqCaeUAYclJkMT1OTUnyX6TL",
         "galleryImages": [
-          "assets/products/agricultural/poly-disc-harrow-for-soil-cutting-1.jpg"
+          "/api/drive/images/1eWnoN4O1vqCaeUAYclJkMT1OTUnyX6TL"
         ],
         "specs": [
           {
@@ -4515,9 +4515,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/portable-milking-machine-1.jpg",
+        "mainImage": "/api/drive/images/12b9G2w8Qq2h6dwjuY4F39HxDinwB_SyI",
         "galleryImages": [
-          "assets/products/agricultural/portable-milking-machine-1.jpg"
+          "/api/drive/images/12b9G2w8Qq2h6dwjuY4F39HxDinwB_SyI"
         ],
         "specs": [
           {
@@ -4560,9 +4560,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/portable-water-pump-1.jpg",
+        "mainImage": "/api/drive/images/1hQjGPqcBkAnU6-UWyNlMxuwGvwlgnTvx",
         "galleryImages": [
-          "assets/products/agricultural/portable-water-pump-1.jpg"
+          "/api/drive/images/1hQjGPqcBkAnU6-UWyNlMxuwGvwlgnTvx"
         ],
         "specs": [
           {
@@ -4605,10 +4605,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/potato-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1iR0VrHxSeFidMZlG3EZH_ZeUh5bvO4ZZ",
         "galleryImages": [
-          "assets/products/agricultural/potato-harvester-1.jpg",
-          "assets/products/agricultural/potato-harvester-2.jpg"
+          "/api/drive/images/1iR0VrHxSeFidMZlG3EZH_ZeUh5bvO4ZZ",
+          "/api/drive/images/1xeGSQBnIfZJDMcGbmTuiMVFzJdIc3jMn"
         ],
         "specs": [
           {
@@ -4651,9 +4651,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-disc-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1UnWpHOEsv6FxXfe1Wz68PDF9gKISH3Pn",
         "galleryImages": [
-          "assets/products/agricultural/power-disc-harrow-1.jpg"
+          "/api/drive/images/1UnWpHOEsv6FxXfe1Wz68PDF9gKISH3Pn"
         ],
         "specs": [
           {
@@ -4696,9 +4696,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-harrow-e-120-1.jpg",
+        "mainImage": "/api/drive/images/1ZuUyAiF79JXzzGRwukcYmk0D8v2nSj8l",
         "galleryImages": [
-          "assets/products/agricultural/power-harrow-e-120-1.jpg"
+          "/api/drive/images/1ZuUyAiF79JXzzGRwukcYmk0D8v2nSj8l"
         ],
         "specs": [
           {
@@ -4741,9 +4741,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1cAIhDJUzg3XN0W7y442q1Ewja3Kw7CLp",
         "galleryImages": [
-          "assets/products/agricultural/power-harrow-1.jpg"
+          "/api/drive/images/1cAIhDJUzg3XN0W7y442q1Ewja3Kw7CLp"
         ],
         "specs": [
           {
@@ -4786,10 +4786,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1yDWtq9X7cmcn_M0-4XwbnRhX5vVeUqkl",
         "galleryImages": [
-          "assets/products/agricultural/power-sprayer-1.jpg",
-          "assets/products/agricultural/power-sprayer-2.jpg"
+          "/api/drive/images/1yDWtq9X7cmcn_M0-4XwbnRhX5vVeUqkl",
+          "/api/drive/images/1upvjzKp7DeQ1JorrTu2UXzDi1Q7sfshP"
         ],
         "specs": [
           {
@@ -4832,11 +4832,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-tiller-1.jpg",
+        "mainImage": "/api/drive/images/1q3U95x68yarY8xX2vTXFt6Y786EYgU63",
         "galleryImages": [
-          "assets/products/agricultural/power-tiller-1.jpg",
-          "assets/products/agricultural/power-tiller-2.jpg",
-          "assets/products/agricultural/power-tiller-3.jpg"
+          "/api/drive/images/1q3U95x68yarY8xX2vTXFt6Y786EYgU63",
+          "/api/drive/images/18m3I0C01CeYjt2EQmx5aU9cOKt9r3J8X",
+          "/api/drive/images/1ny-XyQXIWigYR43gCCL0UPVN6Xs5Yvcy"
         ],
         "specs": [
           {
@@ -4879,9 +4879,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-tiller-trailer-1.jpg",
+        "mainImage": "/api/drive/images/1wLGshMoGwFfI3l6_mvgrLezLEw-EUiPG",
         "galleryImages": [
-          "assets/products/agricultural/power-tiller-trailer-1.jpg"
+          "/api/drive/images/1wLGshMoGwFfI3l6_mvgrLezLEw-EUiPG"
         ],
         "specs": [
           {
@@ -4924,10 +4924,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/power-weeder-1.jpg",
+        "mainImage": "/api/drive/images/1scEh5nxtYxlWYcvay2hcHp1l7RP8VFfR",
         "galleryImages": [
-          "assets/products/agricultural/power-weeder-1.jpg",
-          "assets/products/agricultural/power-weeder-2.jpg"
+          "/api/drive/images/1scEh5nxtYxlWYcvay2hcHp1l7RP8VFfR",
+          "/api/drive/images/10uqsk1TtRBL0uXLY8xUiYNMPMvMKr4xY"
         ],
         "specs": [
           {
@@ -4970,9 +4970,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/precision-farming-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1kdQln6EmA0ZVBlhFrXP4BP0BV2Ga2C2l",
         "galleryImages": [
-          "assets/products/agricultural/precision-farming-equipment-1.jpg"
+          "/api/drive/images/1kdQln6EmA0ZVBlhFrXP4BP0BV2Ga2C2l"
         ],
         "specs": [
           {
@@ -5015,11 +5015,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/precision-planter-1.jpg",
+        "mainImage": "/api/drive/images/1rvEqDwPNRxKWJOPumcEBQDzIRcrKhp8l",
         "galleryImages": [
-          "assets/products/agricultural/precision-planter-1.jpg",
-          "assets/products/agricultural/precision-planter-2.jpg",
-          "assets/products/agricultural/precision-planter-3.jpg"
+          "/api/drive/images/1rvEqDwPNRxKWJOPumcEBQDzIRcrKhp8l",
+          "/api/drive/images/1rpwe2Jc3otrer8AIBkF79GJPbYuIYViL",
+          "/api/drive/images/1L6VjnDwi3qq6SBu3UYKdNxPqHZJbU_yD"
         ],
         "specs": [
           {
@@ -5062,11 +5062,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/reaper-binder-1.jpg",
+        "mainImage": "/api/drive/images/17D1RqTu2x23Gf9HnICcYngN1a5Zi9awy",
         "galleryImages": [
-          "assets/products/agricultural/reaper-binder-1.jpg",
-          "assets/products/agricultural/reaper-binder-2.jpg",
-          "assets/products/agricultural/reaper-binder-3.jpg"
+          "/api/drive/images/17D1RqTu2x23Gf9HnICcYngN1a5Zi9awy",
+          "/api/drive/images/1eCP34p7EbbPbeJMW2OA4Ba07nbydZkdE",
+          "/api/drive/images/1ftG1ndjN1C6b6RcoYfai6KyTA7SO4GGu"
         ],
         "specs": [
           {
@@ -5109,10 +5109,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/reaper-1.jpg",
+        "mainImage": "/api/drive/images/1ngN4zDnq3YKFqS3qohfQoMXc5GbpbLzq",
         "galleryImages": [
-          "assets/products/agricultural/reaper-1.jpg",
-          "assets/products/agricultural/reaper-2.jpg"
+          "/api/drive/images/1ngN4zDnq3YKFqS3qohfQoMXc5GbpbLzq",
+          "/api/drive/images/1r7syO3GmC-vkZYUyA3idX1ewwlU1vPfP"
         ],
         "specs": [
           {
@@ -5155,10 +5155,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/reversible-manual-plough-1.jpg",
+        "mainImage": "/api/drive/images/1Uo3IcpAq-xLMj0yLZt_wGAdorEmB23b0",
         "galleryImages": [
-          "assets/products/agricultural/reversible-manual-plough-1.jpg",
-          "assets/products/agricultural/reversible-manual-plough-2.jpg"
+          "/api/drive/images/1Uo3IcpAq-xLMj0yLZt_wGAdorEmB23b0",
+          "/api/drive/images/1J-OuL2jnpyvxPeEz2rp0NvSP-USZMOdM"
         ],
         "specs": [
           {
@@ -5201,11 +5201,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/reversible-plough-1.jpg",
+        "mainImage": "/api/drive/images/1QZvR2n_bqBNsh5DJMLF2TQW0HZqgqE67",
         "galleryImages": [
-          "assets/products/agricultural/reversible-plough-1.jpg",
-          "assets/products/agricultural/reversible-plough-2.jpg",
-          "assets/products/agricultural/reversible-plough-3.jpg"
+          "/api/drive/images/1QZvR2n_bqBNsh5DJMLF2TQW0HZqgqE67",
+          "/api/drive/images/1ZIkIiVCS8hm5GGJefGeI-qzk74mD-oZe",
+          "/api/drive/images/1zYlld_CGGMeoiLA4wAL_W-m4miD1YChv"
         ],
         "specs": [
           {
@@ -5248,9 +5248,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rice-mill-1.jpg",
+        "mainImage": "/api/drive/images/1FHFWAW26IDHnIcnkNyBLG3cpRfNwgVlB",
         "galleryImages": [
-          "assets/products/agricultural/rice-mill-1.jpg"
+          "/api/drive/images/1FHFWAW26IDHnIcnkNyBLG3cpRfNwgVlB"
         ],
         "specs": [
           {
@@ -5293,10 +5293,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rice-planter-1.jpg",
+        "mainImage": "/api/drive/images/1ByWRxx6VPhhnv1njSjeqkU5MS6C3cuoc",
         "galleryImages": [
-          "assets/products/agricultural/rice-planter-1.jpg",
-          "assets/products/agricultural/rice-planter-2.jpg"
+          "/api/drive/images/1ByWRxx6VPhhnv1njSjeqkU5MS6C3cuoc",
+          "/api/drive/images/1bhXLhbUOJ1hOsi1MLKuJ3SSSEk70TEyT"
         ],
         "specs": [
           {
@@ -5339,12 +5339,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/ridger-1.jpg",
+        "mainImage": "/api/drive/images/10IVwCXPcXlDQWONuH5b-aWQ0d9_4S9c0",
         "galleryImages": [
-          "assets/products/agricultural/ridger-1.jpg",
-          "assets/products/agricultural/ridger-2.jpg",
-          "assets/products/agricultural/ridger-3.jpg",
-          "assets/products/agricultural/ridger-4.jpg"
+          "/api/drive/images/10IVwCXPcXlDQWONuH5b-aWQ0d9_4S9c0",
+          "/api/drive/images/1kE41kAvGrB4HfZROjP3ge3TSIHsFQpCy",
+          "/api/drive/images/1Y8zkDWVd-1gQ6HONJBp2TczKtGQDMsTP",
+          "/api/drive/images/1zqM7jIz6Ax8aJ02BzHKBOQIhWuM2yWaV"
         ],
         "specs": [
           {
@@ -5387,9 +5387,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotary-tiller-rotavator-1.jpg",
+        "mainImage": "/api/drive/images/1df9cUrjjuPnaof0QPJ31EZto7JJZgMAM",
         "galleryImages": [
-          "assets/products/agricultural/rotary-tiller-rotavator-1.jpg"
+          "/api/drive/images/1df9cUrjjuPnaof0QPJ31EZto7JJZgMAM"
         ],
         "specs": [
           {
@@ -5432,9 +5432,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotary-tiller-1.jpg",
+        "mainImage": "/api/drive/images/1DLNzpkuei8yAT_SvUDjnqNfyWt6i0nZe",
         "galleryImages": [
-          "assets/products/agricultural/rotary-tiller-1.jpg"
+          "/api/drive/images/1DLNzpkuei8yAT_SvUDjnqNfyWt6i0nZe"
         ],
         "specs": [
           {
@@ -5477,9 +5477,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotary-weeder-1.jpg",
+        "mainImage": "/api/drive/images/1L2sjc9qieSoS3jHLl5kG6E46UavphZys",
         "galleryImages": [
-          "assets/products/agricultural/rotary-weeder-1.jpg"
+          "/api/drive/images/1L2sjc9qieSoS3jHLl5kG6E46UavphZys"
         ],
         "specs": [
           {
@@ -5522,9 +5522,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotavator-blades-1.jpg",
+        "mainImage": "/api/drive/images/1EXlOenm82PDzkorvqAKkPaZCEg8T4Otw",
         "galleryImages": [
-          "assets/products/agricultural/rotavator-blades-1.jpg"
+          "/api/drive/images/1EXlOenm82PDzkorvqAKkPaZCEg8T4Otw"
         ],
         "specs": [
           {
@@ -5567,9 +5567,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotavator-mulcher-1.jpg",
+        "mainImage": "/api/drive/images/131W2ZgHG3gEevvNQG5n33AJky-tR0uyb",
         "galleryImages": [
-          "assets/products/agricultural/rotavator-mulcher-1.jpg"
+          "/api/drive/images/131W2ZgHG3gEevvNQG5n33AJky-tR0uyb"
         ],
         "specs": [
           {
@@ -5612,9 +5612,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/rotavator-and-rotary-tiller-1.jpg",
+        "mainImage": "/api/drive/images/1qI84-OXTajdmDHz6bIfHIhKjwzxWUgrm",
         "galleryImages": [
-          "assets/products/agricultural/rotavator-and-rotary-tiller-1.jpg"
+          "/api/drive/images/1qI84-OXTajdmDHz6bIfHIhKjwzxWUgrm"
         ],
         "specs": [
           {
@@ -5657,9 +5657,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/round-baler-1.jpg",
+        "mainImage": "/api/drive/images/1vitgVZLpOs_iBGhfHHdBq8g2uFoGJYHv",
         "galleryImages": [
-          "assets/products/agricultural/round-baler-1.jpg"
+          "/api/drive/images/1vitgVZLpOs_iBGhfHHdBq8g2uFoGJYHv"
         ],
         "specs": [
           {
@@ -5702,9 +5702,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/row-crop-cultivator-1.jpg",
+        "mainImage": "/api/drive/images/1LwlPEONXXQjsCxRB6p-cj8hPf1lyRaD9",
         "galleryImages": [
-          "assets/products/agricultural/row-crop-cultivator-1.jpg"
+          "/api/drive/images/1LwlPEONXXQjsCxRB6p-cj8hPf1lyRaD9"
         ],
         "specs": [
           {
@@ -5747,9 +5747,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/seed-cleaner-1.jpg",
+        "mainImage": "/api/drive/images/1TA6hLDHjobOghxxprSJfzUO0HAuceQ2g",
         "galleryImages": [
-          "assets/products/agricultural/seed-cleaner-1.jpg"
+          "/api/drive/images/1TA6hLDHjobOghxxprSJfzUO0HAuceQ2g"
         ],
         "specs": [
           {
@@ -5792,10 +5792,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/seed-cum-fertilizer-drill-1.jpg",
+        "mainImage": "/api/drive/images/1E2a-k2t3OWa3piYZekEo-jo6S8ytYVnc",
         "galleryImages": [
-          "assets/products/agricultural/seed-cum-fertilizer-drill-1.jpg",
-          "assets/products/agricultural/seed-cum-fertilizer-drill-2.jpg"
+          "/api/drive/images/1E2a-k2t3OWa3piYZekEo-jo6S8ytYVnc",
+          "/api/drive/images/19AlM2bPepI2F5zvBpE58uwexpNW_4iMh"
         ],
         "specs": [
           {
@@ -5838,10 +5838,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/seed-drill-1.jpg",
+        "mainImage": "/api/drive/images/1NKjElzImC8j1An4Sp8lIXw1ABqtNjdoQ",
         "galleryImages": [
-          "assets/products/agricultural/seed-drill-1.jpg",
-          "assets/products/agricultural/seed-drill-2.jpg"
+          "/api/drive/images/1NKjElzImC8j1An4Sp8lIXw1ABqtNjdoQ",
+          "/api/drive/images/1ZxgPrL0wbphl6J00t436Xs1vY1YSg9Zg"
         ],
         "specs": [
           {
@@ -5884,9 +5884,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/self-propelled-vegetable-1.jpg",
+        "mainImage": "/api/drive/images/1DEe4wsyPghkUi3JhrFiqx42jsTcWZkg5",
         "galleryImages": [
-          "assets/products/agricultural/self-propelled-vegetable-1.jpg"
+          "/api/drive/images/1DEe4wsyPghkUi3JhrFiqx42jsTcWZkg5"
         ],
         "specs": [
           {
@@ -5929,9 +5929,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/silage-baler-1.jpg",
+        "mainImage": "/api/drive/images/1RI4SypSQWPlqzgx8jvsg4DRTQ-Ib-mJO",
         "galleryImages": [
-          "assets/products/agricultural/silage-baler-1.jpg"
+          "/api/drive/images/1RI4SypSQWPlqzgx8jvsg4DRTQ-Ib-mJO"
         ],
         "specs": [
           {
@@ -5974,9 +5974,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/solar-water-pump-1.jpg",
+        "mainImage": "/api/drive/images/1QpPV8d356o-g1HbLGoV3vEz-7pdw6Ruc",
         "galleryImages": [
-          "assets/products/agricultural/solar-water-pump-1.jpg"
+          "/api/drive/images/1QpPV8d356o-g1HbLGoV3vEz-7pdw6Ruc"
         ],
         "specs": [
           {
@@ -6019,10 +6019,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/soybean-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1vYXuUjfFbTGP39vJHy9coh2-6rKRMHin",
         "galleryImages": [
-          "assets/products/agricultural/soybean-thresher-1.jpg",
-          "assets/products/agricultural/soybean-thresher-2.jpg"
+          "/api/drive/images/1vYXuUjfFbTGP39vJHy9coh2-6rKRMHin",
+          "/api/drive/images/1juT-VH1_4JhZcSoyx6dltLhP_rj2KWGr"
         ],
         "specs": [
           {
@@ -6065,9 +6065,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/spice-grinding-machine-1.jpg",
+        "mainImage": "/api/drive/images/1ZSXUUmjUTKXZ23hn_il4cjYSEYtiyzwv",
         "galleryImages": [
-          "assets/products/agricultural/spice-grinding-machine-1.jpg"
+          "/api/drive/images/1ZSXUUmjUTKXZ23hn_il4cjYSEYtiyzwv"
         ],
         "specs": [
           {
@@ -6110,9 +6110,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/spraying-drone-1.jpg",
+        "mainImage": "/api/drive/images/1o7fhAKDq78-kfWem0oZ2fjd0CwI04zhL",
         "galleryImages": [
-          "assets/products/agricultural/spraying-drone-1.jpg"
+          "/api/drive/images/1o7fhAKDq78-kfWem0oZ2fjd0CwI04zhL"
         ],
         "specs": [
           {
@@ -6155,9 +6155,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/spring-loaded-harrow-extra-heavy-1.jpg",
+        "mainImage": "/api/drive/images/1CGxKrt3Um03fkywdjpOF-7K7u4rnKdAE",
         "galleryImages": [
-          "assets/products/agricultural/spring-loaded-harrow-extra-heavy-1.jpg"
+          "/api/drive/images/1CGxKrt3Um03fkywdjpOF-7K7u4rnKdAE"
         ],
         "specs": [
           {
@@ -6200,10 +6200,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/spring-loaded-harrow-1.jpg",
+        "mainImage": "/api/drive/images/1YCZTQjjFZVnT8rcVAav4SnLQe4iCuykJ",
         "galleryImages": [
-          "assets/products/agricultural/spring-loaded-harrow-1.jpg",
-          "assets/products/agricultural/spring-loaded-harrow-2.jpg"
+          "/api/drive/images/1YCZTQjjFZVnT8rcVAav4SnLQe4iCuykJ",
+          "/api/drive/images/1pDC_-usftAxCdWk329ZharZHq9zoqX9n"
         ],
         "specs": [
           {
@@ -6246,9 +6246,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/sprinkler-irrigation-system-1.jpg",
+        "mainImage": "/api/drive/images/1BkarzBtJQD7RpdXskYZ068L_PokndC5E",
         "galleryImages": [
-          "assets/products/agricultural/sprinkler-irrigation-system-1.jpg"
+          "/api/drive/images/1BkarzBtJQD7RpdXskYZ068L_PokndC5E"
         ],
         "specs": [
           {
@@ -6291,10 +6291,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/stone-picker-1.jpg",
+        "mainImage": "/api/drive/images/1mb42XnmpibdyxW8Zdg3qMSHy5fgrkKVe",
         "galleryImages": [
-          "assets/products/agricultural/stone-picker-1.jpg",
-          "assets/products/agricultural/stone-picker-2.jpg"
+          "/api/drive/images/1mb42XnmpibdyxW8Zdg3qMSHy5fgrkKVe",
+          "/api/drive/images/1wWZ0kuiisihbIzbbUKn8_93AliwmMSSz"
         ],
         "specs": [
           {
@@ -6337,9 +6337,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/straw-chopper-1.jpg",
+        "mainImage": "/api/drive/images/1waDPpxg3XlbzHGbIAwKl6yaS4yGkm-Y6",
         "galleryImages": [
-          "assets/products/agricultural/straw-chopper-1.jpg"
+          "/api/drive/images/1waDPpxg3XlbzHGbIAwKl6yaS4yGkm-Y6"
         ],
         "specs": [
           {
@@ -6382,9 +6382,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/straw-reaper-1.jpg",
+        "mainImage": "/api/drive/images/1tJypEv8cK6_r58-iajiOkhG3G84DfK00",
         "galleryImages": [
-          "assets/products/agricultural/straw-reaper-1.jpg"
+          "/api/drive/images/1tJypEv8cK6_r58-iajiOkhG3G84DfK00"
         ],
         "specs": [
           {
@@ -6427,11 +6427,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/straw-shredder-1.jpg",
+        "mainImage": "/api/drive/images/1T429wUrpbRJKUis4bqJQDG_EwcoFTGaP",
         "galleryImages": [
-          "assets/products/agricultural/straw-shredder-1.jpg",
-          "assets/products/agricultural/straw-shredder-2.jpg",
-          "assets/products/agricultural/straw-shredder-3.jpg"
+          "/api/drive/images/1T429wUrpbRJKUis4bqJQDG_EwcoFTGaP",
+          "/api/drive/images/1XwGUuCXPvXo0BymS4o9XZL4Wl4NpNf3P",
+          "/api/drive/images/12kO0CXtU7WF60hlzeYh2HCKVhMyu6XQ1"
         ],
         "specs": [
           {
@@ -6474,9 +6474,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/submersible-pump-1.jpg",
+        "mainImage": "/api/drive/images/1OeLJia-KKRtikq6YZJbv6gTm1eoTGTCE",
         "galleryImages": [
-          "assets/products/agricultural/submersible-pump-1.jpg"
+          "/api/drive/images/1OeLJia-KKRtikq6YZJbv6gTm1eoTGTCE"
         ],
         "specs": [
           {
@@ -6519,14 +6519,14 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/subsoiler-1.jpg",
+        "mainImage": "/api/drive/images/11OY4uAWlmoMWvEdXPUyT2vaRrzbDhlbg",
         "galleryImages": [
-          "assets/products/agricultural/subsoiler-1.jpg",
-          "assets/products/agricultural/subsoiler-2.jpg",
-          "assets/products/agricultural/subsoiler-3.jpg",
-          "assets/products/agricultural/subsoiler-4.jpg",
-          "assets/products/agricultural/subsoiler-5.jpg",
-          "assets/products/agricultural/subsoiler-6.jpg"
+          "/api/drive/images/11OY4uAWlmoMWvEdXPUyT2vaRrzbDhlbg",
+          "/api/drive/images/1qJnlBf6UWfwl_5yZjNXClmiAfEs-zpnR",
+          "/api/drive/images/13fgX-cH1Ck2oxYx1pBSmD2L214Nb2fh6",
+          "/api/drive/images/1PaKqO4wpoGaGJKPKsFy6sgG-JdT9cVIV",
+          "/api/drive/images/1uKEBo6pDF_j0idh2Vfux2kLQdlIY-rDu",
+          "/api/drive/images/1EgjW-d5AMTTq-YnoffBly05mexvS-deW"
         ],
         "specs": [
           {
@@ -6569,9 +6569,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/sugarcane-crusher-1.jpg",
+        "mainImage": "/api/drive/images/1f0ul6pPonIGb5p-fFOiHdwHl4CU83T6t",
         "galleryImages": [
-          "assets/products/agricultural/sugarcane-crusher-1.jpg"
+          "/api/drive/images/1f0ul6pPonIGb5p-fFOiHdwHl4CU83T6t"
         ],
         "specs": [
           {
@@ -6614,11 +6614,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/sugarcane-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1s-qsLz6S3sGTqlIpZNAtFaDgOEOBMPQI",
         "galleryImages": [
-          "assets/products/agricultural/sugarcane-harvester-1.jpg",
-          "assets/products/agricultural/sugarcane-harvester-2.jpg",
-          "assets/products/agricultural/sugarcane-harvester-3.jpg"
+          "/api/drive/images/1s-qsLz6S3sGTqlIpZNAtFaDgOEOBMPQI",
+          "/api/drive/images/1_clWkGu40Yvdy47ZUa6L7ORw3uASBchs",
+          "/api/drive/images/1qDtZLFfNaVVH2pmbDyBizom8qZk7rsm9"
         ],
         "specs": [
           {
@@ -6661,9 +6661,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/sunflower-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1wK4U7VUWCcoBmA-iZfXIdL0xIgiaXnyE",
         "galleryImages": [
-          "assets/products/agricultural/sunflower-thresher-1.jpg"
+          "/api/drive/images/1wK4U7VUWCcoBmA-iZfXIdL0xIgiaXnyE"
         ],
         "specs": [
           {
@@ -6706,11 +6706,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/super-seeder-1.jpg",
+        "mainImage": "/api/drive/images/154Pb4mf21dIvw5DSbQJ-uUiUsODoz6D8",
         "galleryImages": [
-          "assets/products/agricultural/super-seeder-1.jpg",
-          "assets/products/agricultural/super-seeder-2.jpg",
-          "assets/products/agricultural/super-seeder-3.jpg"
+          "/api/drive/images/154Pb4mf21dIvw5DSbQJ-uUiUsODoz6D8",
+          "/api/drive/images/1QKAbgUbUNTPCFRQysSgalkQvaSFkOjCS",
+          "/api/drive/images/1egHxGsE0-8XjFf5LiijP0ZoLBdiGGIu1"
         ],
         "specs": [
           {
@@ -6753,9 +6753,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/survey-drone-1.jpg",
+        "mainImage": "/api/drive/images/1ZNPgSjwQL7gINdkfc1BpYvBtpqbP8hOp",
         "galleryImages": [
-          "assets/products/agricultural/survey-drone-1.jpg"
+          "/api/drive/images/1ZNPgSjwQL7gINdkfc1BpYvBtpqbP8hOp"
         ],
         "specs": [
           {
@@ -6798,11 +6798,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tipping-trailer-1.jpg",
+        "mainImage": "/api/drive/images/1sCOZYyHbuf5hkKDP_Ulzel37-pykVFQx",
         "galleryImages": [
-          "assets/products/agricultural/tipping-trailer-1.jpg",
-          "assets/products/agricultural/tipping-trailer-2.jpg",
-          "assets/products/agricultural/tipping-trailer-3.jpg"
+          "/api/drive/images/1sCOZYyHbuf5hkKDP_Ulzel37-pykVFQx",
+          "/api/drive/images/1TAKxb-PCDDNix1vnrFZ3cMOVxtgJvU-_",
+          "/api/drive/images/1iCO-D7WjccBo2TM7qY6BhnIHNnODs3ju"
         ],
         "specs": [
           {
@@ -6845,9 +6845,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tractor-mounted-mulcher-1.jpg",
+        "mainImage": "/api/drive/images/1EoN6ml_Na-NFMzvgPRgw3siFJIwQ75u1",
         "galleryImages": [
-          "assets/products/agricultural/tractor-mounted-mulcher-1.jpg"
+          "/api/drive/images/1EoN6ml_Na-NFMzvgPRgw3siFJIwQ75u1"
         ],
         "specs": [
           {
@@ -6890,9 +6890,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tractor-mounted-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1B-FXA-gdTIw6y4wP4XglTfGfgmoVXMt3",
         "galleryImages": [
-          "assets/products/agricultural/tractor-mounted-sprayer-1.jpg"
+          "/api/drive/images/1B-FXA-gdTIw6y4wP4XglTfGfgmoVXMt3"
         ],
         "specs": [
           {
@@ -6935,10 +6935,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tractor-mounted-weeder-1.jpg",
+        "mainImage": "/api/drive/images/1qIPddX7w6greHeBNHPoyJDWR_ErfrlUl",
         "galleryImages": [
-          "assets/products/agricultural/tractor-mounted-weeder-1.jpg",
-          "assets/products/agricultural/tractor-mounted-weeder-2.jpg"
+          "/api/drive/images/1qIPddX7w6greHeBNHPoyJDWR_ErfrlUl",
+          "/api/drive/images/1jWNZ1P5X1gcXc-marzy0QpCUZJuRmDpN"
         ],
         "specs": [
           {
@@ -6981,10 +6981,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tractor-trailer-1.jpg",
+        "mainImage": "/api/drive/images/16MP9XTMa11jqatFv0Q8RwxCGPmRSjf9g",
         "galleryImages": [
-          "assets/products/agricultural/tractor-trailer-1.jpg",
-          "assets/products/agricultural/tractor-trailer-2.jpg"
+          "/api/drive/images/16MP9XTMa11jqatFv0Q8RwxCGPmRSjf9g",
+          "/api/drive/images/1CBlQ_5d9Pa2V7vaeV-7FPX4fjz2f3n2W"
         ],
         "specs": [
           {
@@ -7027,9 +7027,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/tractor-1.jpg",
+        "mainImage": "/api/drive/images/10SCTnkHVDW4E6KDiGT_MYZagBmsF3i_u",
         "galleryImages": [
-          "assets/products/agricultural/tractor-1.jpg"
+          "/api/drive/images/10SCTnkHVDW4E6KDiGT_MYZagBmsF3i_u"
         ],
         "specs": [
           {
@@ -7072,9 +7072,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/turmeric-processing-machine-1.jpg",
+        "mainImage": "/api/drive/images/1xznv_dWfRcPNxjzHSDwm2gAbbZ3S8LfL",
         "galleryImages": [
-          "assets/products/agricultural/turmeric-processing-machine-1.jpg"
+          "/api/drive/images/1xznv_dWfRcPNxjzHSDwm2gAbbZ3S8LfL"
         ],
         "specs": [
           {
@@ -7117,9 +7117,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/two-wheel-tractor-1.jpg",
+        "mainImage": "/api/drive/images/1ehBM2U10esCLMiorJZipfGWVTl6TmVhs",
         "galleryImages": [
-          "assets/products/agricultural/two-wheel-tractor-1.jpg"
+          "/api/drive/images/1ehBM2U10esCLMiorJZipfGWVTl6TmVhs"
         ],
         "specs": [
           {
@@ -7162,9 +7162,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/ulv-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/1up8GlhbzYxT2WMJZckXA868I-eB5Smbp",
         "galleryImages": [
-          "assets/products/agricultural/ulv-sprayer-1.jpg"
+          "/api/drive/images/1up8GlhbzYxT2WMJZckXA868I-eB5Smbp"
         ],
         "specs": [
           {
@@ -7207,9 +7207,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/vegetable-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1ravogFoFRNSVkV7jkQR8ZRotFeoGxeTj",
         "galleryImages": [
-          "assets/products/agricultural/vegetable-harvester-1.jpg"
+          "/api/drive/images/1ravogFoFRNSVkV7jkQR8ZRotFeoGxeTj"
         ],
         "specs": [
           {
@@ -7252,9 +7252,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/vegetable-processing-machine-1.jpg",
+        "mainImage": "/api/drive/images/1Sg2wBr8Yvzh65WMBgoqcqmkDj5ConZ2j",
         "galleryImages": [
-          "assets/products/agricultural/vegetable-processing-machine-1.jpg"
+          "/api/drive/images/1Sg2wBr8Yvzh65WMBgoqcqmkDj5ConZ2j"
         ],
         "specs": [
           {
@@ -7297,9 +7297,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/vertical-farming-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1zOb8XdFoWLqXyQn5uZrlG4_PiFLKlgUb",
         "galleryImages": [
-          "assets/products/agricultural/vertical-farming-equipment-1.jpg"
+          "/api/drive/images/1zOb8XdFoWLqXyQn5uZrlG4_PiFLKlgUb"
         ],
         "specs": [
           {
@@ -7342,9 +7342,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/walking-tractor-1.jpg",
+        "mainImage": "/api/drive/images/1Lk1OHRsD3hoYG-KA6dN76LwrK41y24g9",
         "galleryImages": [
-          "assets/products/agricultural/walking-tractor-1.jpg"
+          "/api/drive/images/1Lk1OHRsD3hoYG-KA6dN76LwrK41y24g9"
         ],
         "specs": [
           {
@@ -7387,9 +7387,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/water-filtration-system-1.jpg",
+        "mainImage": "/api/drive/images/1bmjyS6B3UJBL1-ZNhHa0C5qdlL9ZAXqC",
         "galleryImages": [
-          "assets/products/agricultural/water-filtration-system-1.jpg"
+          "/api/drive/images/1bmjyS6B3UJBL1-ZNhHa0C5qdlL9ZAXqC"
         ],
         "specs": [
           {
@@ -7432,9 +7432,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/water-pump-1.jpg",
+        "mainImage": "/api/drive/images/1Y3E8dAXw7CDvD5EoVfSncEC8ihJD54sK",
         "galleryImages": [
-          "assets/products/agricultural/water-pump-1.jpg"
+          "/api/drive/images/1Y3E8dAXw7CDvD5EoVfSncEC8ihJD54sK"
         ],
         "specs": [
           {
@@ -7477,10 +7477,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/weed-control-machine-1.jpg",
+        "mainImage": "/api/drive/images/1AnrY8z28C41ywqwhIfjaLzUKg6ZILMoh",
         "galleryImages": [
-          "assets/products/agricultural/weed-control-machine-1.jpg",
-          "assets/products/agricultural/weed-control-machine-2.jpg"
+          "/api/drive/images/1AnrY8z28C41ywqwhIfjaLzUKg6ZILMoh",
+          "/api/drive/images/1j7hFrk29iLUP7eNhbf3uUEYSfy8zhbyE"
         ],
         "specs": [
           {
@@ -7523,9 +7523,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/wheat-combine-harvester-1.jpg",
+        "mainImage": "/api/drive/images/1NjiNw9U7pl-COjKU77RVSU0ua6cENqln",
         "galleryImages": [
-          "assets/products/agricultural/wheat-combine-harvester-1.jpg"
+          "/api/drive/images/1NjiNw9U7pl-COjKU77RVSU0ua6cENqln"
         ],
         "specs": [
           {
@@ -7568,9 +7568,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/wheat-thresher-1.jpg",
+        "mainImage": "/api/drive/images/1Ti8Ax7h_7z7GFI6zHcobdJCxOKkTR5be",
         "galleryImages": [
-          "assets/products/agricultural/wheat-thresher-1.jpg"
+          "/api/drive/images/1Ti8Ax7h_7z7GFI6zHcobdJCxOKkTR5be"
         ],
         "specs": [
           {
@@ -7613,9 +7613,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/wood-chipper-1.jpg",
+        "mainImage": "/api/drive/images/1nCEXaMn9xyjHdvJvzfQah5my8idN_QvT",
         "galleryImages": [
-          "assets/products/agricultural/wood-chipper-1.jpg"
+          "/api/drive/images/1nCEXaMn9xyjHdvJvzfQah5my8idN_QvT"
         ],
         "specs": [
           {
@@ -7658,11 +7658,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/agricultural/zero-till-seed-drill-1.jpg",
+        "mainImage": "/api/drive/images/14ZgWmBOgXImODmWPiPIuH4PKr5a0RkzZ",
         "galleryImages": [
-          "assets/products/agricultural/zero-till-seed-drill-1.jpg",
-          "assets/products/agricultural/zero-till-seed-drill-2.jpg",
-          "assets/products/agricultural/zero-till-seed-drill-3.jpg"
+          "/api/drive/images/14ZgWmBOgXImODmWPiPIuH4PKr5a0RkzZ",
+          "/api/drive/images/1O02sPJ4ENo2cnNA9iVJrDGm9ocD-RVp_",
+          "/api/drive/images/1CLkjVh_nQTz8i8hTcWsbg4Xupx02eIZB"
         ],
         "specs": [
           {
@@ -7710,7 +7710,7 @@ export const CATEGORIES = [
     "introText": "Site-tested earthmoving, piling, concrete batching, asphalt paving, all-terrain lifting cranes, dumpers, and quarry crushing fleets engineered for infrastructure and mining corridors.",
     "metaDescription": "Site-tested earthmoving, piling, concrete batching, asphalt paving, all-terrain lifting cranes, dumpers, and quarry crushing fleets engineered for infrastructure and mining corridors.",
     "freightNote": "Flat-Rack Breakbulk / Ro-Ro Vessel Charter & Undercarriage Inspection",
-    "fallbackHeroImage": "assets/products/construction/air-compressors-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1TVDtNaJCWBFJftM6LExg2c2ZJot9Owsr",
     "models": [
       {
         "id": "construction-air-compressors",
@@ -7720,10 +7720,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/air-compressors-1.jpg",
+        "mainImage": "/api/drive/images/1TVDtNaJCWBFJftM6LExg2c2ZJot9Owsr",
         "galleryImages": [
-          "assets/products/construction/air-compressors-1.jpg",
-          "assets/products/construction/air-compressors-2.jpg"
+          "/api/drive/images/1TVDtNaJCWBFJftM6LExg2c2ZJot9Owsr",
+          "/api/drive/images/1t6uW1n4T-59nWYv8-174bzZ6ugn4ttSV"
         ],
         "specs": [
           {
@@ -7766,9 +7766,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/all-terrain-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1etXUubn_U1jA398K8iIyJaEkzNZnOfdB",
         "galleryImages": [
-          "assets/products/construction/all-terrain-cranes-1.jpg"
+          "/api/drive/images/1etXUubn_U1jA398K8iIyJaEkzNZnOfdB"
         ],
         "specs": [
           {
@@ -7811,11 +7811,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/articulated-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1hP9fbKvfLuLkx_1hLGFxmdBjN0Jk6d8S",
         "galleryImages": [
-          "assets/products/construction/articulated-dump-trucks-1.jpg",
-          "assets/products/construction/articulated-dump-trucks-2.jpg",
-          "assets/products/construction/articulated-dump-trucks-3.jpg"
+          "/api/drive/images/1hP9fbKvfLuLkx_1hLGFxmdBjN0Jk6d8S",
+          "/api/drive/images/1cuyUa8cVT5UNGyw0LJqkmAsDZvGXViK1",
+          "/api/drive/images/1Yrp20pHhhM5t4gedqGSNd7s94UUFZGhB"
         ],
         "specs": [
           {
@@ -7858,9 +7858,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/asphalt-batch-mix-plants-1.jpg",
+        "mainImage": "/api/drive/images/1UOHjrJcbNMZ-i7rpMPd0TU9AOfkVbweV",
         "galleryImages": [
-          "assets/products/construction/asphalt-batch-mix-plants-1.jpg"
+          "/api/drive/images/1UOHjrJcbNMZ-i7rpMPd0TU9AOfkVbweV"
         ],
         "specs": [
           {
@@ -7903,9 +7903,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/asphalt-drum-mix-plants-1.jpg",
+        "mainImage": "/api/drive/images/1s638UKPF6fq8YFdjDCpN6FNYzmjuRTBL",
         "galleryImages": [
-          "assets/products/construction/asphalt-drum-mix-plants-1.jpg"
+          "/api/drive/images/1s638UKPF6fq8YFdjDCpN6FNYzmjuRTBL"
         ],
         "specs": [
           {
@@ -7948,11 +7948,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/asphalt-mixing-plants-1.jpg",
+        "mainImage": "/api/drive/images/1Wn5VBp1JNd5DEiaLWyh0vxgbcR5Z4Dbs",
         "galleryImages": [
-          "assets/products/construction/asphalt-mixing-plants-1.jpg",
-          "assets/products/construction/asphalt-mixing-plants-2.jpg",
-          "assets/products/construction/asphalt-mixing-plants-3.jpg"
+          "/api/drive/images/1Wn5VBp1JNd5DEiaLWyh0vxgbcR5Z4Dbs",
+          "/api/drive/images/1W-LXqzMZbqczbl7X0M-XtX6TVkA5jFfB",
+          "/api/drive/images/11R5hS2gUJ8DnCL-q0cso0YlHK4haT0QQ"
         ],
         "specs": [
           {
@@ -7995,10 +7995,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/asphalt-pavers-1.jpg",
+        "mainImage": "/api/drive/images/1qo3FQFtl8gR_0XaLHmrQyV6yS2chQ8kZ",
         "galleryImages": [
-          "assets/products/construction/asphalt-pavers-1.jpg",
-          "assets/products/construction/asphalt-pavers-2.jpg"
+          "/api/drive/images/1qo3FQFtl8gR_0XaLHmrQyV6yS2chQ8kZ",
+          "/api/drive/images/1nrFTldNPlRT7lh2uEH1O34jeFPfhBUdV"
         ],
         "specs": [
           {
@@ -8041,9 +8041,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/auger-drilling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1qjcd0tMoSrNSK_dz3NPXo5RmuzGRnnMS",
         "galleryImages": [
-          "assets/products/construction/auger-drilling-machines-1.jpg"
+          "/api/drive/images/1qjcd0tMoSrNSK_dz3NPXo5RmuzGRnnMS"
         ],
         "specs": [
           {
@@ -8086,9 +8086,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/augers-1.jpg",
+        "mainImage": "/api/drive/images/1Bs9M04ERt-zuvSWxKixifwf_j35SmksE",
         "galleryImages": [
-          "assets/products/construction/augers-1.jpg"
+          "/api/drive/images/1Bs9M04ERt-zuvSWxKixifwf_j35SmksE"
         ],
         "specs": [
           {
@@ -8131,12 +8131,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/backhoe-loaders-1.jpg",
+        "mainImage": "/api/drive/images/1NrwuRFhY_rSL5-JLET8wSXD9v0NTJIMn",
         "galleryImages": [
-          "assets/products/construction/backhoe-loaders-1.jpg",
-          "assets/products/construction/backhoe-loaders-2.jpg",
-          "assets/products/construction/backhoe-loaders-3.jpg",
-          "assets/products/construction/backhoe-loaders-4.jpg"
+          "/api/drive/images/1NrwuRFhY_rSL5-JLET8wSXD9v0NTJIMn",
+          "/api/drive/images/1gcTJLmMVhhL38ihJ_mgFXfcs47aJprBM",
+          "/api/drive/images/1xG41cdjxOaOcJiYDtNRczWjIOD2sD8w0",
+          "/api/drive/images/1ztfo7OT-OwgFAG26lEI4rD4N2nXISjoo"
         ],
         "specs": [
           {
@@ -8179,9 +8179,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/bitumen-sprayer-1.jpg",
+        "mainImage": "/api/drive/images/168PmaUJ60rMwT78_x44UvdlAO6xVfzjc",
         "galleryImages": [
-          "assets/products/construction/bitumen-sprayer-1.jpg"
+          "/api/drive/images/168PmaUJ60rMwT78_x44UvdlAO6xVfzjc"
         ],
         "specs": [
           {
@@ -8224,9 +8224,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/bitumen-sprayers-1.jpg",
+        "mainImage": "/api/drive/images/1ZM7EZr79RE3D8J70ONzJep0aR2DR17A5",
         "galleryImages": [
-          "assets/products/construction/bitumen-sprayers-1.jpg"
+          "/api/drive/images/1ZM7EZr79RE3D8J70ONzJep0aR2DR17A5"
         ],
         "specs": [
           {
@@ -8269,9 +8269,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/boom-concrete-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1Vd6RpJyUDBt8M1yRc7f6cwfpKPZY3hDG",
         "galleryImages": [
-          "assets/products/construction/boom-concrete-pumps-1.jpg"
+          "/api/drive/images/1Vd6RpJyUDBt8M1yRc7f6cwfpKPZY3hDG"
         ],
         "specs": [
           {
@@ -8314,10 +8314,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/bored-piling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1w4e01P_9DLyJ2LBI_nTusxdMW9HbN4Ic",
         "galleryImages": [
-          "assets/products/construction/bored-piling-machines-1.jpg",
-          "assets/products/construction/bored-piling-machines-2.jpg"
+          "/api/drive/images/1w4e01P_9DLyJ2LBI_nTusxdMW9HbN4Ic",
+          "/api/drive/images/1YU8GUlYFU7Y4-EenNPklHSvllVehJ6jG"
         ],
         "specs": [
           {
@@ -8360,9 +8360,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/bucket-wheel-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1vPxNjyH_laCBxbaZAQ3uaT3TXFIfBX66",
         "galleryImages": [
-          "assets/products/construction/bucket-wheel-excavators-1.jpg"
+          "/api/drive/images/1vPxNjyH_laCBxbaZAQ3uaT3TXFIfBX66"
         ],
         "specs": [
           {
@@ -8405,10 +8405,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/bulldozers-1.jpg",
+        "mainImage": "/api/drive/images/1Hs3QhBYTRyZabsbUYMi4HfhjU9KfxTmj",
         "galleryImages": [
-          "assets/products/construction/bulldozers-1.jpg",
-          "assets/products/construction/bulldozers-2.jpg"
+          "/api/drive/images/1Hs3QhBYTRyZabsbUYMi4HfhjU9KfxTmj",
+          "/api/drive/images/1hKDVfEq3YK6yZ2Zdi1Cj9E986qjExpLD"
         ],
         "specs": [
           {
@@ -8451,9 +8451,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/cfa-piling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1LxLjmj7HT6pbShcfLL48skA7k34Omr3T",
         "galleryImages": [
-          "assets/products/construction/cfa-piling-machines-1.jpg"
+          "/api/drive/images/1LxLjmj7HT6pbShcfLL48skA7k34Omr3T"
         ],
         "specs": [
           {
@@ -8496,9 +8496,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/chip-spreaders-1.jpg",
+        "mainImage": "/api/drive/images/1HUmlCFYx0_27wlYJuUsgrujpGbtSZlWK",
         "galleryImages": [
-          "assets/products/construction/chip-spreaders-1.jpg"
+          "/api/drive/images/1HUmlCFYx0_27wlYJuUsgrujpGbtSZlWK"
         ],
         "specs": [
           {
@@ -8541,9 +8541,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/cold-planers-1.jpg",
+        "mainImage": "/api/drive/images/1oViBLUt9-JBj6RzAsUprk9zrnWZfDyhC",
         "galleryImages": [
-          "assets/products/construction/cold-planers-1.jpg"
+          "/api/drive/images/1oViBLUt9-JBj6RzAsUprk9zrnWZfDyhC"
         ],
         "specs": [
           {
@@ -8586,10 +8586,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/compact-track-loaders-1.jpg",
+        "mainImage": "/api/drive/images/1X-bUkRL1O4ADI4NOo9BJE2libXT5sxVL",
         "galleryImages": [
-          "assets/products/construction/compact-track-loaders-1.jpg",
-          "assets/products/construction/compact-track-loaders-2.jpg"
+          "/api/drive/images/1X-bUkRL1O4ADI4NOo9BJE2libXT5sxVL",
+          "/api/drive/images/14FFy3q6XKqVdvtl270aCUThCxDBJ_wr9"
         ],
         "specs": [
           {
@@ -8632,10 +8632,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-batching-plant-1.jpg",
+        "mainImage": "/api/drive/images/1WhR0wAlhpn1xTxpe4oWpXJ5gM36aRvSH",
         "galleryImages": [
-          "assets/products/construction/concrete-batching-plant-1.jpg",
-          "assets/products/construction/concrete-batching-plant-2.jpg"
+          "/api/drive/images/1WhR0wAlhpn1xTxpe4oWpXJ5gM36aRvSH",
+          "/api/drive/images/1P7fzl47joSQVd6MkV6trHCXkQOYs3QdK"
         ],
         "specs": [
           {
@@ -8678,10 +8678,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-batching-plants-1.jpg",
+        "mainImage": "/api/drive/images/1AKiU5Sey9viAD8ALYIu1qiFcBpBlJBvp",
         "galleryImages": [
-          "assets/products/construction/concrete-batching-plants-1.jpg",
-          "assets/products/construction/concrete-batching-plants-2.jpg"
+          "/api/drive/images/1AKiU5Sey9viAD8ALYIu1qiFcBpBlJBvp",
+          "/api/drive/images/1Tfyuwrwvb_Tp9_5VdhXvGi3ryXwC9Q2o"
         ],
         "specs": [
           {
@@ -8724,10 +8724,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1V3ITr0vpPBYUkYol4GemLvL4-4naVeTB",
         "galleryImages": [
-          "assets/products/construction/concrete-crushers-1.jpg",
-          "assets/products/construction/concrete-crushers-2.jpg"
+          "/api/drive/images/1V3ITr0vpPBYUkYol4GemLvL4-4naVeTB",
+          "/api/drive/images/1DvXFCmpY2G_U6R8ki23n821gGZCAO591"
         ],
         "specs": [
           {
@@ -8770,10 +8770,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-mixer-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1HcDaHGXvF8Y2nmN6eHw_ujhsOoKRF0L0",
         "galleryImages": [
-          "assets/products/construction/concrete-mixer-trucks-1.jpg",
-          "assets/products/construction/concrete-mixer-trucks-2.jpg"
+          "/api/drive/images/1HcDaHGXvF8Y2nmN6eHw_ujhsOoKRF0L0",
+          "/api/drive/images/15z1Ey-KnDhmrBTv9fylIPvQYbGT2hyNI"
         ],
         "specs": [
           {
@@ -8816,10 +8816,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-mixers-1.jpg",
+        "mainImage": "/api/drive/images/1k55MSrfJTt3zedoI_Yhb-KWvKd6BQVrM",
         "galleryImages": [
-          "assets/products/construction/concrete-mixers-1.jpg",
-          "assets/products/construction/concrete-mixers-2.jpg"
+          "/api/drive/images/1k55MSrfJTt3zedoI_Yhb-KWvKd6BQVrM",
+          "/api/drive/images/1vq2bJ-kA6FXtM0z-265_DMXiTALbnFwF"
         ],
         "specs": [
           {
@@ -8862,11 +8862,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-pulverizers-1.jpg",
+        "mainImage": "/api/drive/images/1yWCQvQfvTfXRSHEqgVn7sivSXpelLf6m",
         "galleryImages": [
-          "assets/products/construction/concrete-pulverizers-1.jpg",
-          "assets/products/construction/concrete-pulverizers-2.jpg",
-          "assets/products/construction/concrete-pulverizers-3.jpg"
+          "/api/drive/images/1yWCQvQfvTfXRSHEqgVn7sivSXpelLf6m",
+          "/api/drive/images/1z_yxgnojYWrizI0hEjfXO5DDT_x5qQbB",
+          "/api/drive/images/1_awMCjC9kexqSc2WBTrtJpH9D-ZNr8Q6"
         ],
         "specs": [
           {
@@ -8909,11 +8909,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1Se1E0cW2C3tNYFUvZJzRBLW3VSBcM9rQ",
         "galleryImages": [
-          "assets/products/construction/concrete-pumps-1.jpg",
-          "assets/products/construction/concrete-pumps-2.jpg",
-          "assets/products/construction/concrete-pumps-3.jpg"
+          "/api/drive/images/1Se1E0cW2C3tNYFUvZJzRBLW3VSBcM9rQ",
+          "/api/drive/images/1OlHD-IZwl7GdyKqFp9JmxdFBgft-L_cJ",
+          "/api/drive/images/1Jir7RSSOoIUmSpJFQHR3K2BGOBmydjWu"
         ],
         "specs": [
           {
@@ -8956,10 +8956,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/concrete-road-pavers-1.jpg",
+        "mainImage": "/api/drive/images/1LMsek8xF9ADt8QBMukATyI_QMHfhekgK",
         "galleryImages": [
-          "assets/products/construction/concrete-road-pavers-1.jpg",
-          "assets/products/construction/concrete-road-pavers-2.jpg"
+          "/api/drive/images/1LMsek8xF9ADt8QBMukATyI_QMHfhekgK",
+          "/api/drive/images/1dXQla3BFonQqTR3yn6HP1bX5156e68nc"
         ],
         "specs": [
           {
@@ -9002,9 +9002,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/cone-crushers-secondary-and-tertiary-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1L_ofZlaw_X21Dk93SDFDi-SAxsGLCekv",
         "galleryImages": [
-          "assets/products/construction/cone-crushers-secondary-and-tertiary-crushers-1.jpg"
+          "/api/drive/images/1L_ofZlaw_X21Dk93SDFDi-SAxsGLCekv"
         ],
         "specs": [
           {
@@ -9047,10 +9047,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/continuous-miners-1.jpg",
+        "mainImage": "/api/drive/images/1kkH_mXWyc_MCVtgCmFDBPzOZEvUDQQo3",
         "galleryImages": [
-          "assets/products/construction/continuous-miners-1.jpg",
-          "assets/products/construction/continuous-miners-2.jpg"
+          "/api/drive/images/1kkH_mXWyc_MCVtgCmFDBPzOZEvUDQQo3",
+          "/api/drive/images/1m_HE3oSqODQY9QEd7xzAHscetK3_5uRg"
         ],
         "specs": [
           {
@@ -9093,9 +9093,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/continuous-surface-miners-1.jpg",
+        "mainImage": "/api/drive/images/1Gf7_roD_TFHsHN1dNEdDWRUgLzqUdzsy",
         "galleryImages": [
-          "assets/products/construction/continuous-surface-miners-1.jpg"
+          "/api/drive/images/1Gf7_roD_TFHsHN1dNEdDWRUgLzqUdzsy"
         ],
         "specs": [
           {
@@ -9138,9 +9138,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/core-drilling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ndvPfY1mA2IT_Mlc1GGnrGDoLxJtfAKp",
         "galleryImages": [
-          "assets/products/construction/core-drilling-machines-1.jpg"
+          "/api/drive/images/1ndvPfY1mA2IT_Mlc1GGnrGDoLxJtfAKp"
         ],
         "specs": [
           {
@@ -9183,9 +9183,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/crawler-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1sg1OLNke93st58FReJrzGT8F-EYYbWjI",
         "galleryImages": [
-          "assets/products/construction/crawler-cranes-1.jpg"
+          "/api/drive/images/1sg1OLNke93st58FReJrzGT8F-EYYbWjI"
         ],
         "specs": [
           {
@@ -9228,12 +9228,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/crawler-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1ogxc01ypk22Ho9r2U2VVAryWRqD-3_Mx",
         "galleryImages": [
-          "assets/products/construction/crawler-excavators-1.jpg",
-          "assets/products/construction/crawler-excavators-2.jpg",
-          "assets/products/construction/crawler-excavators-3.jpg",
-          "assets/products/construction/crawler-excavators-4.jpg"
+          "/api/drive/images/1ogxc01ypk22Ho9r2U2VVAryWRqD-3_Mx",
+          "/api/drive/images/1_WlLMa9guNSt42bQ5LyoBWV6osbF3jOs",
+          "/api/drive/images/1AXcqT-MacXn7RpokQ0bqoY66ufCSvIFL",
+          "/api/drive/images/1iR1PqlqGAbgwWJkVYhPdHnohCzbPpdXi"
         ],
         "specs": [
           {
@@ -9276,12 +9276,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/crawler-loaders-1.jpg",
+        "mainImage": "/api/drive/images/15BIqFFkYSBjcvA_MgHqWrt-RQt0JkMYY",
         "galleryImages": [
-          "assets/products/construction/crawler-loaders-1.jpg",
-          "assets/products/construction/crawler-loaders-2.jpg",
-          "assets/products/construction/crawler-loaders-3.jpg",
-          "assets/products/construction/crawler-loaders-4.jpg"
+          "/api/drive/images/15BIqFFkYSBjcvA_MgHqWrt-RQt0JkMYY",
+          "/api/drive/images/1mB5QxdEYkNCJmlgs_Wbm5MYk5wLCYbtZ",
+          "/api/drive/images/1Req8BURyBJBT629AeMBqNfTc_kQ181vN",
+          "/api/drive/images/1-oLWl44cubnlbHpK6IxXQfbh86giCkKy"
         ],
         "specs": [
           {
@@ -9324,9 +9324,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/demolition-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1a-tqPWKIRNC8TZ5dFnUR4E2gaq5oflng",
         "galleryImages": [
-          "assets/products/construction/demolition-excavators-1.jpg"
+          "/api/drive/images/1a-tqPWKIRNC8TZ5dFnUR4E2gaq5oflng"
         ],
         "specs": [
           {
@@ -9369,9 +9369,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/demolition-robots-1.jpg",
+        "mainImage": "/api/drive/images/1e1MmnWB5HceX-gftbMgK_fYJkrpAYVPv",
         "galleryImages": [
-          "assets/products/construction/demolition-robots-1.jpg"
+          "/api/drive/images/1e1MmnWB5HceX-gftbMgK_fYJkrpAYVPv"
         ],
         "specs": [
           {
@@ -9414,10 +9414,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/dewatering-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1RZBbilEpxo8hpHv7c66HVF3Pg_ncoVkt",
         "galleryImages": [
-          "assets/products/construction/dewatering-pumps-1.jpg",
-          "assets/products/construction/dewatering-pumps-2.jpg"
+          "/api/drive/images/1RZBbilEpxo8hpHv7c66HVF3Pg_ncoVkt",
+          "/api/drive/images/1XYAZcu5oxyFb9Ean2Dr1bgDpSMOFja-T"
         ],
         "specs": [
           {
@@ -9460,10 +9460,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/diaphragm-wall-machines-1.jpg",
+        "mainImage": "/api/drive/images/1fWJB08uIOArp4lH8PE7AsLZm25udZXdd",
         "galleryImages": [
-          "assets/products/construction/diaphragm-wall-machines-1.jpg",
-          "assets/products/construction/diaphragm-wall-machines-2.jpg"
+          "/api/drive/images/1fWJB08uIOArp4lH8PE7AsLZm25udZXdd",
+          "/api/drive/images/1P8kSRcPnb4bDfhP9Uy8x9h_J2riw3e4x"
         ],
         "specs": [
           {
@@ -9506,9 +9506,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/diesel-water-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1PogNbAbvg-8EMSwEsUJvEHJYtCrJF6aB",
         "galleryImages": [
-          "assets/products/construction/diesel-water-pumps-1.jpg"
+          "/api/drive/images/1PogNbAbvg-8EMSwEsUJvEHJYtCrJF6aB"
         ],
         "specs": [
           {
@@ -9551,10 +9551,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/down-the-hole-dth-and-top-hammer-drilling-rigs-1.jpg",
+        "mainImage": "/api/drive/images/1Er602cMnC9oSVxv3PPAx6ulrYUnznxOU",
         "galleryImages": [
-          "assets/products/construction/down-the-hole-dth-and-top-hammer-drilling-rigs-1.jpg",
-          "assets/products/construction/down-the-hole-dth-and-top-hammer-drilling-rigs-2.jpg"
+          "/api/drive/images/1Er602cMnC9oSVxv3PPAx6ulrYUnznxOU",
+          "/api/drive/images/1c0Wn8Xmr0dsPRgywZQ0hQVQxjieq1Awo"
         ],
         "specs": [
           {
@@ -9597,12 +9597,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/dragline-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1IHoAI13FuurlrFIgrZmVWvxAKxcHNsvP",
         "galleryImages": [
-          "assets/products/construction/dragline-excavators-1.jpg",
-          "assets/products/construction/dragline-excavators-2.jpg",
-          "assets/products/construction/dragline-excavators-3.jpg",
-          "assets/products/construction/dragline-excavators-4.jpg"
+          "/api/drive/images/1IHoAI13FuurlrFIgrZmVWvxAKxcHNsvP",
+          "/api/drive/images/1RvmBdw7JFrvFM4l11-KwzDqfsJN9nn3h",
+          "/api/drive/images/10cyOkQw0su7m-nDarWqi70IPlzwK4J0a",
+          "/api/drive/images/1yEaOWlRyetlpOnzmKrP7EhFSqiawmKXS"
         ],
         "specs": [
           {
@@ -9645,9 +9645,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/electric-rope-shovels-1.jpg",
+        "mainImage": "/api/drive/images/1HfxM0P8Wu7g6ch6lk-x7fkvxLiYFfdJq",
         "galleryImages": [
-          "assets/products/construction/electric-rope-shovels-1.jpg"
+          "/api/drive/images/1HfxM0P8Wu7g6ch6lk-x7fkvxLiYFfdJq"
         ],
         "specs": [
           {
@@ -9690,10 +9690,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/excavator-buckets-1.jpg",
+        "mainImage": "/api/drive/images/1S5tkn_boERNd8TWt49DfOYSEvSyoaNLj",
         "galleryImages": [
-          "assets/products/construction/excavator-buckets-1.jpg",
-          "assets/products/construction/excavator-buckets-2.jpg"
+          "/api/drive/images/1S5tkn_boERNd8TWt49DfOYSEvSyoaNLj",
+          "/api/drive/images/1aRJ3wrN07q-YgS17HpGDoPUrSAh-yJ46"
         ],
         "specs": [
           {
@@ -9736,9 +9736,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/floor-saw-machines-1.jpg",
+        "mainImage": "/api/drive/images/1bN_5XvMx8HW-k4vUbd1Gkpx1DpFrYeIN",
         "galleryImages": [
-          "assets/products/construction/floor-saw-machines-1.jpg"
+          "/api/drive/images/1bN_5XvMx8HW-k4vUbd1Gkpx1DpFrYeIN"
         ],
         "specs": [
           {
@@ -9781,9 +9781,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/grapples-1.jpg",
+        "mainImage": "/api/drive/images/15X0iZNMgo3Gv5hEN90GH0zsmBAa7Bb3r",
         "galleryImages": [
-          "assets/products/construction/grapples-1.jpg"
+          "/api/drive/images/15X0iZNMgo3Gv5hEN90GH0zsmBAa7Bb3r"
         ],
         "specs": [
           {
@@ -9826,9 +9826,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hammer-crushers-and-hammer-mills-1.jpg",
+        "mainImage": "/api/drive/images/1N-4rAvoW8WoqnlXJPeIl2qKUOe2vgGoK",
         "galleryImages": [
-          "assets/products/construction/hammer-crushers-and-hammer-mills-1.jpg"
+          "/api/drive/images/1N-4rAvoW8WoqnlXJPeIl2qKUOe2vgGoK"
         ],
         "specs": [
           {
@@ -9871,9 +9871,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/high-pressure-washers-1.jpg",
+        "mainImage": "/api/drive/images/1MHLIpeY4q9zpE2DSHDqJczgi_qFBnu3f",
         "galleryImages": [
-          "assets/products/construction/high-pressure-washers-1.jpg"
+          "/api/drive/images/1MHLIpeY4q9zpE2DSHDqJczgi_qFBnu3f"
         ],
         "specs": [
           {
@@ -9916,9 +9916,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/horizontal-shaft-impact-crushers-hsi-1.jpg",
+        "mainImage": "/api/drive/images/1vYHlwkkcHKjUa3T_jhmOFm6cQSHpVQy9",
         "galleryImages": [
-          "assets/products/construction/horizontal-shaft-impact-crushers-hsi-1.jpg"
+          "/api/drive/images/1vYHlwkkcHKjUa3T_jhmOFm6cQSHpVQy9"
         ],
         "specs": [
           {
@@ -9961,10 +9961,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-breakers-1.jpg",
+        "mainImage": "/api/drive/images/1MLQT_K1_ghksQzTsfCvEeuY6c1Qh-NVK",
         "galleryImages": [
-          "assets/products/construction/hydraulic-breakers-1.jpg",
-          "assets/products/construction/hydraulic-breakers-2.jpg"
+          "/api/drive/images/1MLQT_K1_ghksQzTsfCvEeuY6c1Qh-NVK",
+          "/api/drive/images/1Ued4dr8_UMj5bZPL7UnGCfmpOaOEAlji"
         ],
         "specs": [
           {
@@ -10007,10 +10007,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1CppdEJDrcqcbp-dGodpljYizodU3yb_f",
         "galleryImages": [
-          "assets/products/construction/hydraulic-cranes-1.jpg",
-          "assets/products/construction/hydraulic-cranes-2.jpg"
+          "/api/drive/images/1CppdEJDrcqcbp-dGodpljYizodU3yb_f",
+          "/api/drive/images/1e2L4IQjvAei7I3H5A1LYtgCziDuE3tQJ"
         ],
         "specs": [
           {
@@ -10053,10 +10053,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1GKJoG1QClISUiOOfZEJ0ltKQg1105Hz-",
         "galleryImages": [
-          "assets/products/construction/hydraulic-excavators-1.jpg",
-          "assets/products/construction/hydraulic-excavators-2.jpg"
+          "/api/drive/images/1GKJoG1QClISUiOOfZEJ0ltKQg1105Hz-",
+          "/api/drive/images/1sBBsSJdauXAPAiulya4q2QdMcj2qPebr"
         ],
         "specs": [
           {
@@ -10099,9 +10099,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-mining-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1wzShE_q0UCDngDHjnpphTbPucszVCSAT",
         "galleryImages": [
-          "assets/products/construction/hydraulic-mining-excavators-1.jpg"
+          "/api/drive/images/1wzShE_q0UCDngDHjnpphTbPucszVCSAT"
         ],
         "specs": [
           {
@@ -10144,9 +10144,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-mining-shovels-1.jpg",
+        "mainImage": "/api/drive/images/1BF30WV9S5_PoF2yQZRWAaoW9-V_GJxC-",
         "galleryImages": [
-          "assets/products/construction/hydraulic-mining-shovels-1.jpg"
+          "/api/drive/images/1BF30WV9S5_PoF2yQZRWAaoW9-V_GJxC-"
         ],
         "specs": [
           {
@@ -10189,10 +10189,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-piling-rigs-1.jpg",
+        "mainImage": "/api/drive/images/1g-HGLRNWziJMYVmRPjusNIhDZiaPOjqY",
         "galleryImages": [
-          "assets/products/construction/hydraulic-piling-rigs-1.jpg",
-          "assets/products/construction/hydraulic-piling-rigs-2.jpg"
+          "/api/drive/images/1g-HGLRNWziJMYVmRPjusNIhDZiaPOjqY",
+          "/api/drive/images/14GoLd6WNfwpAbgVr0HLYZc6g9y2symQK"
         ],
         "specs": [
           {
@@ -10235,9 +10235,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/hydraulic-shears-1.jpg",
+        "mainImage": "/api/drive/images/1l-5bU0wpp0gKax-IAJvFnImHEZ7p94Wm",
         "galleryImages": [
-          "assets/products/construction/hydraulic-shears-1.jpg"
+          "/api/drive/images/1l-5bU0wpp0gKax-IAJvFnImHEZ7p94Wm"
         ],
         "specs": [
           {
@@ -10280,10 +10280,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/jaw-crushers-primary-rock-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1q5DYsk2-chS5GsP0zeoPOIEVNT2XhV5m",
         "galleryImages": [
-          "assets/products/construction/jaw-crushers-primary-rock-crushers-1.jpg",
-          "assets/products/construction/jaw-crushers-primary-rock-crushers-2.jpg"
+          "/api/drive/images/1q5DYsk2-chS5GsP0zeoPOIEVNT2XhV5m",
+          "/api/drive/images/1y1GYwru7OqZ9v88PIh7Vii8UIpydzABw"
         ],
         "specs": [
           {
@@ -10326,9 +10326,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/kerb-laying-machine-1.jpg",
+        "mainImage": "/api/drive/images/1IB8E2jsI5_TlGD-AFlcUBpjiMoPSw92E",
         "galleryImages": [
-          "assets/products/construction/kerb-laying-machine-1.jpg"
+          "/api/drive/images/1IB8E2jsI5_TlGD-AFlcUBpjiMoPSw92E"
         ],
         "specs": [
           {
@@ -10371,9 +10371,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/load-haul-dump-machines-lhd-1.jpg",
+        "mainImage": "/api/drive/images/1Pt1vmDnTsgh-vz0CnXmKZZ-sIymeFivT",
         "galleryImages": [
-          "assets/products/construction/load-haul-dump-machines-lhd-1.jpg"
+          "/api/drive/images/1Pt1vmDnTsgh-vz0CnXmKZZ-sIymeFivT"
         ],
         "specs": [
           {
@@ -10416,9 +10416,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/longwall-shearers-1.jpg",
+        "mainImage": "/api/drive/images/1GtCtXSxabrOWhgIYx3R00y9bSF_0kTw0",
         "galleryImages": [
-          "assets/products/construction/longwall-shearers-1.jpg"
+          "/api/drive/images/1GtCtXSxabrOWhgIYx3R00y9bSF_0kTw0"
         ],
         "specs": [
           {
@@ -10461,9 +10461,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/low-profile-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/10p564y4A8NkTK7U5BrrxCK-cydg77XjQ",
         "galleryImages": [
-          "assets/products/construction/low-profile-dump-trucks-1.jpg"
+          "/api/drive/images/10p564y4A8NkTK7U5BrrxCK-cydg77XjQ"
         ],
         "specs": [
           {
@@ -10506,9 +10506,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/micro-piling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1c2co4srVMaxZnxdwvfzjgrBzb-bXHOQR",
         "galleryImages": [
-          "assets/products/construction/micro-piling-machines-1.jpg"
+          "/api/drive/images/1c2co4srVMaxZnxdwvfzjgrBzb-bXHOQR"
         ],
         "specs": [
           {
@@ -10551,9 +10551,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mineral-sizers-and-feeder-breakers-1.jpg",
+        "mainImage": "/api/drive/images/1HfJtU7lI-1ubU61bqUPTb2abWCeh_XrU",
         "galleryImages": [
-          "assets/products/construction/mineral-sizers-and-feeder-breakers-1.jpg"
+          "/api/drive/images/1HfJtU7lI-1ubU61bqUPTb2abWCeh_XrU"
         ],
         "specs": [
           {
@@ -10596,10 +10596,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mini-cranes-1.jpg",
+        "mainImage": "/api/drive/images/15M6KcG3s6iDfE8DHC86khN6cBL524P9v",
         "galleryImages": [
-          "assets/products/construction/mini-cranes-1.jpg",
-          "assets/products/construction/mini-cranes-2.jpg"
+          "/api/drive/images/15M6KcG3s6iDfE8DHC86khN6cBL524P9v",
+          "/api/drive/images/1s8FntrPssU4jerxw3wdZYEp6tTqN2CnD"
         ],
         "specs": [
           {
@@ -10642,9 +10642,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mini-dumpers-1.jpg",
+        "mainImage": "/api/drive/images/1kAmJv7eoirfzicIDMuyft6goH2pyMNLs",
         "galleryImages": [
-          "assets/products/construction/mini-dumpers-1.jpg"
+          "/api/drive/images/1kAmJv7eoirfzicIDMuyft6goH2pyMNLs"
         ],
         "specs": [
           {
@@ -10687,11 +10687,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mini-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1WnKgkdtf5iS5CXgEGfdrBpkB-D7d8eEX",
         "galleryImages": [
-          "assets/products/construction/mini-excavators-1.jpg",
-          "assets/products/construction/mini-excavators-2.jpg",
-          "assets/products/construction/mini-excavators-3.jpg"
+          "/api/drive/images/1WnKgkdtf5iS5CXgEGfdrBpkB-D7d8eEX",
+          "/api/drive/images/1KGbKMmo9NA5tAIbtHsU0jbFoc-w5UJPq",
+          "/api/drive/images/1MkJ4ri1hT9ntQC3_RMWlvUrAYvEiikq7"
         ],
         "specs": [
           {
@@ -10734,10 +10734,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mining-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1nftuBNF5-hqogp9U9JFiVFMT55ThV5xd",
         "galleryImages": [
-          "assets/products/construction/mining-excavators-1.jpg",
-          "assets/products/construction/mining-excavators-2.jpg"
+          "/api/drive/images/1nftuBNF5-hqogp9U9JFiVFMT55ThV5xd",
+          "/api/drive/images/1DnXmHllxH0bBGRRyQ5cdqG308pa5s2Ed"
         ],
         "specs": [
           {
@@ -10780,9 +10780,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mobile-batching-plant-1.jpg",
+        "mainImage": "/api/drive/images/1XFs_fiv_9onqBvph1jtRWV1joJT96Bc3",
         "galleryImages": [
-          "assets/products/construction/mobile-batching-plant-1.jpg"
+          "/api/drive/images/1XFs_fiv_9onqBvph1jtRWV1joJT96Bc3"
         ],
         "specs": [
           {
@@ -10825,9 +10825,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mobile-batching-plants-1.jpg",
+        "mainImage": "/api/drive/images/1-Na7Ev_Ng75eGPSs4-k2GWAWZ-PwVROw",
         "galleryImages": [
-          "assets/products/construction/mobile-batching-plants-1.jpg"
+          "/api/drive/images/1-Na7Ev_Ng75eGPSs4-k2GWAWZ-PwVROw"
         ],
         "specs": [
           {
@@ -10870,11 +10870,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mobile-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1KPAjAP-aQU1Uek1bv1sXDai3uAPJ3Cv1",
         "galleryImages": [
-          "assets/products/construction/mobile-cranes-1.jpg",
-          "assets/products/construction/mobile-cranes-2.jpg",
-          "assets/products/construction/mobile-cranes-3.jpg"
+          "/api/drive/images/1KPAjAP-aQU1Uek1bv1sXDai3uAPJ3Cv1",
+          "/api/drive/images/1cFZbP2qSKaGrAMTJ-L5w_v5Bsn3sqDmY",
+          "/api/drive/images/1uhkud8Wg6biiCVDycEf2NkCEmErTVEJg"
         ],
         "specs": [
           {
@@ -10917,9 +10917,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mobile-stone-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1chk3NqZnIkK-JMH4dpqaHNcwjtuNH26m",
         "galleryImages": [
-          "assets/products/construction/mobile-stone-crushers-1.jpg"
+          "/api/drive/images/1chk3NqZnIkK-JMH4dpqaHNcwjtuNH26m"
         ],
         "specs": [
           {
@@ -10962,9 +10962,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/mobile-track-mounted-and-wheel-mounted-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1bVUZHM380VOAYh7bC2GMrq36JCYi1y3M",
         "galleryImages": [
-          "assets/products/construction/mobile-track-mounted-and-wheel-mounted-crushers-1.jpg"
+          "/api/drive/images/1bVUZHM380VOAYh7bC2GMrq36JCYi1y3M"
         ],
         "specs": [
           {
@@ -11007,12 +11007,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/motor-graders-1.jpg",
+        "mainImage": "/api/drive/images/1GTBKdB1SZavmhorfK9lEJJ9k7n1OB_cD",
         "galleryImages": [
-          "assets/products/construction/motor-graders-1.jpg",
-          "assets/products/construction/motor-graders-2.jpg",
-          "assets/products/construction/motor-graders-3.jpg",
-          "assets/products/construction/motor-graders-4.jpg"
+          "/api/drive/images/1GTBKdB1SZavmhorfK9lEJJ9k7n1OB_cD",
+          "/api/drive/images/1rWqpcT7C__wLmqMygYNjzneN6f8cqv1G",
+          "/api/drive/images/198vKN3TvwbsiYSn4vbfSberRVl5V7W-G",
+          "/api/drive/images/15QabA46Tvj-k2vRvyO9mLzzoUX8mIbzz"
         ],
         "specs": [
           {
@@ -11055,9 +11055,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/pick-and-carry-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1yNL-XILaZggRNknvCyKYXrYN3npSUZ6z",
         "galleryImages": [
-          "assets/products/construction/pick-and-carry-cranes-1.jpg"
+          "/api/drive/images/1yNL-XILaZggRNknvCyKYXrYN3npSUZ6z"
         ],
         "specs": [
           {
@@ -11100,11 +11100,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/piling-rigs-1.jpg",
+        "mainImage": "/api/drive/images/14ydSywNqch6KjJi0ViaBsONby-g-_X5g",
         "galleryImages": [
-          "assets/products/construction/piling-rigs-1.jpg",
-          "assets/products/construction/piling-rigs-2.jpg",
-          "assets/products/construction/piling-rigs-3.jpg"
+          "/api/drive/images/14ydSywNqch6KjJi0ViaBsONby-g-_X5g",
+          "/api/drive/images/1142MCmI2mHwGJqOUCLzSRnCypA66KvyS",
+          "/api/drive/images/14SHheminLQnRo2h5U0y2_aetIWdogo1q"
         ],
         "specs": [
           {
@@ -11147,10 +11147,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/pneumatic-tyre-rollers-1.jpg",
+        "mainImage": "/api/drive/images/1LL7b5uzsvdtkq6hvlROmKbQLPAKeG8JR",
         "galleryImages": [
-          "assets/products/construction/pneumatic-tyre-rollers-1.jpg",
-          "assets/products/construction/pneumatic-tyre-rollers-2.jpg"
+          "/api/drive/images/1LL7b5uzsvdtkq6hvlROmKbQLPAKeG8JR",
+          "/api/drive/images/1w0fLGP5ox0PZtmDurd_jUTprKhRk07Ug"
         ],
         "specs": [
           {
@@ -11193,9 +11193,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/quarry-conveyor-systems-and-complete-stone-processing-plants-1.jpg",
+        "mainImage": "/api/drive/images/1rPBdaRLqKvnEIZchd-0JkrS9cVhHpqJp",
         "galleryImages": [
-          "assets/products/construction/quarry-conveyor-systems-and-complete-stone-processing-plants-1.jpg"
+          "/api/drive/images/1rPBdaRLqKvnEIZchd-0JkrS9cVhHpqJp"
         ],
         "specs": [
           {
@@ -11238,9 +11238,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/quarry-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1TkBPjOoTIRhEpm4-2JKf9WxnFR07pEE-",
         "galleryImages": [
-          "assets/products/construction/quarry-dump-trucks-1.jpg"
+          "/api/drive/images/1TkBPjOoTIRhEpm4-2JKf9WxnFR07pEE-"
         ],
         "specs": [
           {
@@ -11283,9 +11283,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rebar-cutting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1a-l1k7jZMBmnufjI3mRFVuJjUe8C2iLh",
         "galleryImages": [
-          "assets/products/construction/rebar-cutting-machines-1.jpg"
+          "/api/drive/images/1a-l1k7jZMBmnufjI3mRFVuJjUe8C2iLh"
         ],
         "specs": [
           {
@@ -11328,12 +11328,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rigid-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1d4mwe0Jc2AYZamjLRn2WBapbLBdov63K",
         "galleryImages": [
-          "assets/products/construction/rigid-dump-trucks-1.jpg",
-          "assets/products/construction/rigid-dump-trucks-2.jpg",
-          "assets/products/construction/rigid-dump-trucks-3.jpg",
-          "assets/products/construction/rigid-dump-trucks-4.jpg"
+          "/api/drive/images/1d4mwe0Jc2AYZamjLRn2WBapbLBdov63K",
+          "/api/drive/images/1blW24UsC15YORL2MbhDMI2ScVzYBIZQG",
+          "/api/drive/images/13NJcFmmR2gq6_fcIWBSl4iF44_VMzO7I",
+          "/api/drive/images/1sa1wY4OY1vwSLFeduKIZvGaWDOkRZF-S"
         ],
         "specs": [
           {
@@ -11376,10 +11376,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rippers-1.jpg",
+        "mainImage": "/api/drive/images/1x1KNST9wMjrCZQAOggFp0hVUs0tWAQbh",
         "galleryImages": [
-          "assets/products/construction/rippers-1.jpg",
-          "assets/products/construction/rippers-2.jpg"
+          "/api/drive/images/1x1KNST9wMjrCZQAOggFp0hVUs0tWAQbh",
+          "/api/drive/images/1mrB3JMW5rSNqhUvBtHFlWGguuH5OWJeP"
         ],
         "specs": [
           {
@@ -11422,11 +11422,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/road-marking-machines-1.jpg",
+        "mainImage": "/api/drive/images/1HMtPGxquBt3_wqvpfKAH92ObkFc1vHzt",
         "galleryImages": [
-          "assets/products/construction/road-marking-machines-1.jpg",
-          "assets/products/construction/road-marking-machines-2.jpg",
-          "assets/products/construction/road-marking-machines-3.jpg"
+          "/api/drive/images/1HMtPGxquBt3_wqvpfKAH92ObkFc1vHzt",
+          "/api/drive/images/1WLNWi7FtmBch5K39iqfQVwBnw7h52XSr",
+          "/api/drive/images/14fgU05YkqOolFjKt4gPojhgtDuLE2950"
         ],
         "specs": [
           {
@@ -11469,10 +11469,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/road-milling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1F1-QI_NMapkeM-GFqRjEJFCi8RlA3iFE",
         "galleryImages": [
-          "assets/products/construction/road-milling-machines-1.jpg",
-          "assets/products/construction/road-milling-machines-2.jpg"
+          "/api/drive/images/1F1-QI_NMapkeM-GFqRjEJFCi8RlA3iFE",
+          "/api/drive/images/1BF_wmnp39oMygO9jmtc40n7QSnDutp18"
         ],
         "specs": [
           {
@@ -11515,9 +11515,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/road-roller-1.jpg",
+        "mainImage": "/api/drive/images/1xbizENtgmPaJc_BVTXwpygNUjshhthIu",
         "galleryImages": [
-          "assets/products/construction/road-roller-1.jpg"
+          "/api/drive/images/1xbizENtgmPaJc_BVTXwpygNUjshhthIu"
         ],
         "specs": [
           {
@@ -11560,10 +11560,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/road-rollers-1.jpg",
+        "mainImage": "/api/drive/images/19-BVbq5OdVz2fpcf5MLoRvLiF0fpGD8W",
         "galleryImages": [
-          "assets/products/construction/road-rollers-1.jpg",
-          "assets/products/construction/road-rollers-2.jpg"
+          "/api/drive/images/19-BVbq5OdVz2fpcf5MLoRvLiF0fpGD8W",
+          "/api/drive/images/1j04iY84Y7D3ZbOUhdGFKmONw9t0HjVuF"
         ],
         "specs": [
           {
@@ -11606,9 +11606,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/road-sweepers-1.jpg",
+        "mainImage": "/api/drive/images/1fJ3S5sTodvMNxl3mL985OpqdxTQGMsok",
         "galleryImages": [
-          "assets/products/construction/road-sweepers-1.jpg"
+          "/api/drive/images/1fJ3S5sTodvMNxl3mL985OpqdxTQGMsok"
         ],
         "specs": [
           {
@@ -11651,9 +11651,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rock-buckets-1.jpg",
+        "mainImage": "/api/drive/images/16EesAmYSrl_Fze-4p8jpNGE1sgZYNpXc",
         "galleryImages": [
-          "assets/products/construction/rock-buckets-1.jpg"
+          "/api/drive/images/16EesAmYSrl_Fze-4p8jpNGE1sgZYNpXc"
         ],
         "specs": [
           {
@@ -11696,9 +11696,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/roll-crushers-and-double-roll-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1EKDGyJclyoFX9c6hFxUjY9g9ipxA5Xl8",
         "galleryImages": [
-          "assets/products/construction/roll-crushers-and-double-roll-crushers-1.jpg"
+          "/api/drive/images/1EKDGyJclyoFX9c6hFxUjY9g9ipxA5Xl8"
         ],
         "specs": [
           {
@@ -11741,10 +11741,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rotary-and-rotary-blast-hole-drilling-rigs-1.jpg",
+        "mainImage": "/api/drive/images/1wNh05FYiPp4H5TLu2WRqFkySEg_8D6rZ",
         "galleryImages": [
-          "assets/products/construction/rotary-and-rotary-blast-hole-drilling-rigs-1.jpg",
-          "assets/products/construction/rotary-and-rotary-blast-hole-drilling-rigs-2.jpg"
+          "/api/drive/images/1wNh05FYiPp4H5TLu2WRqFkySEg_8D6rZ",
+          "/api/drive/images/1apsfEUdVUn8b7A530zuSlLxNdlUagw-t"
         ],
         "specs": [
           {
@@ -11787,10 +11787,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rotary-drilling-rigs-1.jpg",
+        "mainImage": "/api/drive/images/10T9mc78lI1MDXwQBvBMQlSzTBix0Nbwy",
         "galleryImages": [
-          "assets/products/construction/rotary-drilling-rigs-1.jpg",
-          "assets/products/construction/rotary-drilling-rigs-2.jpg"
+          "/api/drive/images/10T9mc78lI1MDXwQBvBMQlSzTBix0Nbwy",
+          "/api/drive/images/1jgt6nGn7-QdaHIzT1kTyMHcIHwferULg"
         ],
         "specs": [
           {
@@ -11833,10 +11833,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/rough-terrain-cranes-1.jpg",
+        "mainImage": "/api/drive/images/18xj9EEhzpQ7uaDGIYLpJOW7J48598Kvo",
         "galleryImages": [
-          "assets/products/construction/rough-terrain-cranes-1.jpg",
-          "assets/products/construction/rough-terrain-cranes-2.jpg"
+          "/api/drive/images/18xj9EEhzpQ7uaDGIYLpJOW7J48598Kvo",
+          "/api/drive/images/1lctsq-fPu632AOXRdH7HZhCyphpPXKYr"
         ],
         "specs": [
           {
@@ -11879,9 +11879,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/sand-making-m-sand-and-sand-washing-plants-1.jpg",
+        "mainImage": "/api/drive/images/19aWXORbWmAZ63BSrPMBbsEUmlKiIgnPi",
         "galleryImages": [
-          "assets/products/construction/sand-making-m-sand-and-sand-washing-plants-1.jpg"
+          "/api/drive/images/19aWXORbWmAZ63BSrPMBbsEUmlKiIgnPi"
         ],
         "specs": [
           {
@@ -11924,11 +11924,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/scrapers-1.jpg",
+        "mainImage": "/api/drive/images/1rCVvdFPRPhGTDCc8ERC63cYZE4fj8qf_",
         "galleryImages": [
-          "assets/products/construction/scrapers-1.jpg",
-          "assets/products/construction/scrapers-2.jpg",
-          "assets/products/construction/scrapers-3.jpg"
+          "/api/drive/images/1rCVvdFPRPhGTDCc8ERC63cYZE4fj8qf_",
+          "/api/drive/images/1WeDNE_TT_EA9HpyGKR2B2oLmGdzaYSQA",
+          "/api/drive/images/140QFLhlBGpKPupW-3zhLK9VmHWKo81wb"
         ],
         "specs": [
           {
@@ -11971,9 +11971,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/sensor-pavers-1.jpg",
+        "mainImage": "/api/drive/images/1oXst2GMz0eX32J7pNsFYwgaU_AycwOkn",
         "galleryImages": [
-          "assets/products/construction/sensor-pavers-1.jpg"
+          "/api/drive/images/1oXst2GMz0eX32J7pNsFYwgaU_AycwOkn"
         ],
         "specs": [
           {
@@ -12016,9 +12016,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/sheet-piling-equipment-1.jpg",
+        "mainImage": "/api/drive/images/10D8vY-rBpeJLLBhycx0mtwIHUpjDiw3_",
         "galleryImages": [
-          "assets/products/construction/sheet-piling-equipment-1.jpg"
+          "/api/drive/images/10D8vY-rBpeJLLBhycx0mtwIHUpjDiw3_"
         ],
         "specs": [
           {
@@ -12061,9 +12061,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/side-discharge-loaders-sdl-1.jpg",
+        "mainImage": "/api/drive/images/1aeeCCHzR5gjSpmBFXoYilp-OVZIIlUi3",
         "galleryImages": [
-          "assets/products/construction/side-discharge-loaders-sdl-1.jpg"
+          "/api/drive/images/1aeeCCHzR5gjSpmBFXoYilp-OVZIIlUi3"
         ],
         "specs": [
           {
@@ -12106,13 +12106,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/site-dumpers-1.jpg",
+        "mainImage": "/api/drive/images/1aPv5kMGAy2gkGWqqUoijYbqJWO1ti6lT",
         "galleryImages": [
-          "assets/products/construction/site-dumpers-1.jpg",
-          "assets/products/construction/site-dumpers-2.jpg",
-          "assets/products/construction/site-dumpers-3.jpg",
-          "assets/products/construction/site-dumpers-4.jpg",
-          "assets/products/construction/site-dumpers-5.jpg"
+          "/api/drive/images/1aPv5kMGAy2gkGWqqUoijYbqJWO1ti6lT",
+          "/api/drive/images/1Lfe5O0RsZgYch1d0pVsyby-4llonU7OR",
+          "/api/drive/images/1N3XXXnwKu__9PSwhrHeupiYnap-rSdD3",
+          "/api/drive/images/1478Eg4QUIIBWzUUa5_9Mvn6z9oHXRY7M",
+          "/api/drive/images/1nmY9VV509oTGbVkXJyt2t0uTaCDEy7-3"
         ],
         "specs": [
           {
@@ -12155,10 +12155,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/skeleton-buckets-1.jpg",
+        "mainImage": "/api/drive/images/13bhjqbEf-gTvV2LXuRo5q6HMwGoPpMFP",
         "galleryImages": [
-          "assets/products/construction/skeleton-buckets-1.jpg",
-          "assets/products/construction/skeleton-buckets-2.jpg"
+          "/api/drive/images/13bhjqbEf-gTvV2LXuRo5q6HMwGoPpMFP",
+          "/api/drive/images/16yBFiy1iMeRnOlxz5jTD9wmuM5m0e9Ex"
         ],
         "specs": [
           {
@@ -12201,11 +12201,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/skid-steer-loaders-1.jpg",
+        "mainImage": "/api/drive/images/1mTZzp1mjpIttu0RyKq8v5V6WvLGmjY2R",
         "galleryImages": [
-          "assets/products/construction/skid-steer-loaders-1.jpg",
-          "assets/products/construction/skid-steer-loaders-2.jpg",
-          "assets/products/construction/skid-steer-loaders-3.jpg"
+          "/api/drive/images/1mTZzp1mjpIttu0RyKq8v5V6WvLGmjY2R",
+          "/api/drive/images/1V7oTYcHP2_M5OsvSBeLUHec18GkbBxxn",
+          "/api/drive/images/1CBFrBJLauboqRHd15wL03p2Joo53qRjW"
         ],
         "specs": [
           {
@@ -12248,10 +12248,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/soil-compactors-1.jpg",
+        "mainImage": "/api/drive/images/1tD4XX9LiqAk4d7Z1Pbex9rGgaFlUMKfC",
         "galleryImages": [
-          "assets/products/construction/soil-compactors-1.jpg",
-          "assets/products/construction/soil-compactors-2.jpg"
+          "/api/drive/images/1tD4XX9LiqAk4d7Z1Pbex9rGgaFlUMKfC",
+          "/api/drive/images/1Y09vvLRyAxn3zQA53f0p4FfdBZFL2PnQ"
         ],
         "specs": [
           {
@@ -12294,10 +12294,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/soil-stabilizers-1.jpg",
+        "mainImage": "/api/drive/images/1P_C6DgsrZIS69rX6sB1TJEMj8H68NNlQ",
         "galleryImages": [
-          "assets/products/construction/soil-stabilizers-1.jpg",
-          "assets/products/construction/soil-stabilizers-2.jpg"
+          "/api/drive/images/1P_C6DgsrZIS69rX6sB1TJEMj8H68NNlQ",
+          "/api/drive/images/1KePLEa0kMXejtBayqhoUXEH6VED158Vf"
         ],
         "specs": [
           {
@@ -12340,10 +12340,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/stationary-batching-plants-1.jpg",
+        "mainImage": "/api/drive/images/16fkkgeniSjq_T36WIldgLbgZ1NE1g9Ag",
         "galleryImages": [
-          "assets/products/construction/stationary-batching-plants-1.jpg",
-          "assets/products/construction/stationary-batching-plants-2.jpg"
+          "/api/drive/images/16fkkgeniSjq_T36WIldgLbgZ1NE1g9Ag",
+          "/api/drive/images/1zCnSQPdPwU7WOQlvp-ROAPWPgFQDqjHF"
         ],
         "specs": [
           {
@@ -12386,9 +12386,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/stone-cutting-rock-splitters-and-hydraulic-rock-breakers-1.jpg",
+        "mainImage": "/api/drive/images/1H_1UruUDucePiUgXaAYyTV7tVsyqe2ih",
         "galleryImages": [
-          "assets/products/construction/stone-cutting-rock-splitters-and-hydraulic-rock-breakers-1.jpg"
+          "/api/drive/images/1H_1UruUDucePiUgXaAYyTV7tVsyqe2ih"
         ],
         "specs": [
           {
@@ -12431,11 +12431,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/stone-screening-and-aggregate-crushing-plants-1.jpg",
+        "mainImage": "/api/drive/images/1ObSgqPGJeeeL5uCW569TeLU7X3GnZn_o",
         "galleryImages": [
-          "assets/products/construction/stone-screening-and-aggregate-crushing-plants-1.jpg",
-          "assets/products/construction/stone-screening-and-aggregate-crushing-plants-2.jpg",
-          "assets/products/construction/stone-screening-and-aggregate-crushing-plants-3.jpg"
+          "/api/drive/images/1ObSgqPGJeeeL5uCW569TeLU7X3GnZn_o",
+          "/api/drive/images/1t579PRasr0Xt-TGCo2ui5PFbZiIVviUI",
+          "/api/drive/images/1MXiC7ohH_m0ZFffYVsldOEaCYtS91hTb"
         ],
         "specs": [
           {
@@ -12478,9 +12478,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/submersible-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1U9qZD48cLpUAHdLAeeOSgedhgxPsUg-C",
         "galleryImages": [
-          "assets/products/construction/submersible-pumps-1.jpg"
+          "/api/drive/images/1U9qZD48cLpUAHdLAeeOSgedhgxPsUg-C"
         ],
         "specs": [
           {
@@ -12523,9 +12523,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/surface-miners-1.jpg",
+        "mainImage": "/api/drive/images/1AhthOMBeNzRQDJYpeQdHV8O3MOEoRjui",
         "galleryImages": [
-          "assets/products/construction/surface-miners-1.jpg"
+          "/api/drive/images/1AhthOMBeNzRQDJYpeQdHV8O3MOEoRjui"
         ],
         "specs": [
           {
@@ -12568,10 +12568,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/tandem-rollers-1.jpg",
+        "mainImage": "/api/drive/images/1KZVu0CKlxfttQF6i1BgxXyUPdRkNjlkT",
         "galleryImages": [
-          "assets/products/construction/tandem-rollers-1.jpg",
-          "assets/products/construction/tandem-rollers-2.jpg"
+          "/api/drive/images/1KZVu0CKlxfttQF6i1BgxXyUPdRkNjlkT",
+          "/api/drive/images/1Vg4dAyluDTel8VrrJbGhIigboIxqu3fb"
         ],
         "specs": [
           {
@@ -12614,11 +12614,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/telescopic-handlers-1.jpg",
+        "mainImage": "/api/drive/images/1CvznzIkBFQ8N2vUsN4o7QoXOLX8zPjr6",
         "galleryImages": [
-          "assets/products/construction/telescopic-handlers-1.jpg",
-          "assets/products/construction/telescopic-handlers-2.jpg",
-          "assets/products/construction/telescopic-handlers-3.jpg"
+          "/api/drive/images/1CvznzIkBFQ8N2vUsN4o7QoXOLX8zPjr6",
+          "/api/drive/images/1varEbBXhpQVG3N02lUa2v08xiy4R3dNF",
+          "/api/drive/images/1rMuf6lOenRg2Znmb7QUZuoBOx63p_NAk"
         ],
         "specs": [
           {
@@ -12661,10 +12661,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/tower-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1aHRzxCUXSwCAFychIjqElGyOeWxjtrW9",
         "galleryImages": [
-          "assets/products/construction/tower-cranes-1.jpg",
-          "assets/products/construction/tower-cranes-2.jpg"
+          "/api/drive/images/1aHRzxCUXSwCAFychIjqElGyOeWxjtrW9",
+          "/api/drive/images/1AGAOXQsGJ1jA6jd1fc3KAgcYqctcbvK0"
         ],
         "specs": [
           {
@@ -12707,9 +12707,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/trailer-concrete-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1vBOgWAWyRCM1bRLngzR44XoyFHePAvQn",
         "galleryImages": [
-          "assets/products/construction/trailer-concrete-pumps-1.jpg"
+          "/api/drive/images/1vBOgWAWyRCM1bRLngzR44XoyFHePAvQn"
         ],
         "specs": [
           {
@@ -12752,11 +12752,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/transit-mixers-1.jpg",
+        "mainImage": "/api/drive/images/1KrTeYsm-TPMtxr-LlnPrtSL0JOVYlx3W",
         "galleryImages": [
-          "assets/products/construction/transit-mixers-1.jpg",
-          "assets/products/construction/transit-mixers-2.jpg",
-          "assets/products/construction/transit-mixers-3.jpg"
+          "/api/drive/images/1KrTeYsm-TPMtxr-LlnPrtSL0JOVYlx3W",
+          "/api/drive/images/1czJUnPMfc7QP28dJz3rB2E1Pm5hmWfCI",
+          "/api/drive/images/1oqAs8Nw72_fTtRR4A3Jee6aWpFu4Tduu"
         ],
         "specs": [
           {
@@ -12799,11 +12799,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/trenchers-1.jpg",
+        "mainImage": "/api/drive/images/1PNdmdAlxe_YqetHHd1EsKTMHOd282R4H",
         "galleryImages": [
-          "assets/products/construction/trenchers-1.jpg",
-          "assets/products/construction/trenchers-2.jpg",
-          "assets/products/construction/trenchers-3.jpg"
+          "/api/drive/images/1PNdmdAlxe_YqetHHd1EsKTMHOd282R4H",
+          "/api/drive/images/1n-PeoAWr1d8pEil3WfiYbSefdfaJTRo0",
+          "/api/drive/images/13xItg_jZ_LAjPITxF17gaergS1sJin3I"
         ],
         "specs": [
           {
@@ -12846,10 +12846,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/trenching-buckets-1.jpg",
+        "mainImage": "/api/drive/images/1BYBtuLMkev_eb38qZKmCbepwswTwKzD7",
         "galleryImages": [
-          "assets/products/construction/trenching-buckets-1.jpg",
-          "assets/products/construction/trenching-buckets-2.jpg"
+          "/api/drive/images/1BYBtuLMkev_eb38qZKmCbepwswTwKzD7",
+          "/api/drive/images/19CKIu09VsBBjuWtZV_p02-PmkaZZqXCW"
         ],
         "specs": [
           {
@@ -12892,11 +12892,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/truck-mounted-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1A4GIQ1DV4lkuT3eIlqCJagI_c4B90TFi",
         "galleryImages": [
-          "assets/products/construction/truck-mounted-cranes-1.jpg",
-          "assets/products/construction/truck-mounted-cranes-2.jpg",
-          "assets/products/construction/truck-mounted-cranes-3.jpg"
+          "/api/drive/images/1A4GIQ1DV4lkuT3eIlqCJagI_c4B90TFi",
+          "/api/drive/images/1r6b3GTc4rfIHZ9LrqM9EcE3wd17qOwCl",
+          "/api/drive/images/1x8-LOEdsyVTG6zJa6NQ4YDJIT2-BZZaL"
         ],
         "specs": [
           {
@@ -12939,9 +12939,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/underground-drilling-rigs-long-hole-rigs-and-drill-jumbos-1.jpg",
+        "mainImage": "/api/drive/images/14Bu9UetqZu3thfRUjspCVpaEKFi-15Np",
         "galleryImages": [
-          "assets/products/construction/underground-drilling-rigs-long-hole-rigs-and-drill-jumbos-1.jpg"
+          "/api/drive/images/14Bu9UetqZu3thfRUjspCVpaEKFi-15Np"
         ],
         "specs": [
           {
@@ -12984,9 +12984,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/underground-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1DBWvaSXbNgs0B6fvsGOnZoExobML1Cn_",
         "galleryImages": [
-          "assets/products/construction/underground-dump-trucks-1.jpg"
+          "/api/drive/images/1DBWvaSXbNgs0B6fvsGOnZoExobML1Cn_"
         ],
         "specs": [
           {
@@ -13029,9 +13029,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/underground-loaders-1.jpg",
+        "mainImage": "/api/drive/images/1szBNFLd7DH47V909Btz1Qn2F3P5o4K6n",
         "galleryImages": [
-          "assets/products/construction/underground-loaders-1.jpg"
+          "/api/drive/images/1szBNFLd7DH47V909Btz1Qn2F3P5o4K6n"
         ],
         "specs": [
           {
@@ -13074,9 +13074,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/underground-mining-dozers-1.jpg",
+        "mainImage": "/api/drive/images/1EtggLhbGT7DAmTy3jVtMycSzgMRhk2Mj",
         "galleryImages": [
-          "assets/products/construction/underground-mining-dozers-1.jpg"
+          "/api/drive/images/1EtggLhbGT7DAmTy3jVtMycSzgMRhk2Mj"
         ],
         "specs": [
           {
@@ -13119,9 +13119,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/underground-mining-excavators-1.jpg",
+        "mainImage": "/api/drive/images/1WxbSw5VEJ3DWiKefai4wam6JmZVNkw8D",
         "galleryImages": [
-          "assets/products/construction/underground-mining-excavators-1.jpg"
+          "/api/drive/images/1WxbSw5VEJ3DWiKefai4wam6JmZVNkw8D"
         ],
         "specs": [
           {
@@ -13164,9 +13164,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/vertical-shaft-impact-crushers-vsi-1.jpg",
+        "mainImage": "/api/drive/images/1cIFL_10n9TsvF5yHeRwk4xHH9rGW6a6Y",
         "galleryImages": [
-          "assets/products/construction/vertical-shaft-impact-crushers-vsi-1.jpg"
+          "/api/drive/images/1cIFL_10n9TsvF5yHeRwk4xHH9rGW6a6Y"
         ],
         "specs": [
           {
@@ -13209,9 +13209,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/vibratory-rollers-1.jpg",
+        "mainImage": "/api/drive/images/1WyIkzZXNPkX71CzXMzIf96RQ97k-hCYB",
         "galleryImages": [
-          "assets/products/construction/vibratory-rollers-1.jpg"
+          "/api/drive/images/1WyIkzZXNPkX71CzXMzIf96RQ97k-hCYB"
         ],
         "specs": [
           {
@@ -13254,9 +13254,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/vibro-hammers-1.jpg",
+        "mainImage": "/api/drive/images/1CmOpWT31HVV6EY9gdzmexG1WKri2vuRe",
         "galleryImages": [
-          "assets/products/construction/vibro-hammers-1.jpg"
+          "/api/drive/images/1CmOpWT31HVV6EY9gdzmexG1WKri2vuRe"
         ],
         "specs": [
           {
@@ -13299,9 +13299,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/wall-cutting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1nGiDvY3pLMF1tjqDz6C_k_Vs52455vaJ",
         "galleryImages": [
-          "assets/products/construction/wall-cutting-machines-1.jpg"
+          "/api/drive/images/1nGiDvY3pLMF1tjqDz6C_k_Vs52455vaJ"
         ],
         "specs": [
           {
@@ -13344,10 +13344,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/water-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1uAPuoalh9YPGCVnIGtVHNHkC4x0o-iW9",
         "galleryImages": [
-          "assets/products/construction/water-pumps-1.jpg",
-          "assets/products/construction/water-pumps-2.jpg"
+          "/api/drive/images/1uAPuoalh9YPGCVnIGtVHNHkC4x0o-iW9",
+          "/api/drive/images/1VcXLS4TE_3Y7DP78KMeAlu4CZ7m8JnrH"
         ],
         "specs": [
           {
@@ -13390,12 +13390,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/wheel-loaders-1.jpg",
+        "mainImage": "/api/drive/images/1H5Bl8nrx7-UEa5FWh1_oBK-i7Dedcri2",
         "galleryImages": [
-          "assets/products/construction/wheel-loaders-1.jpg",
-          "assets/products/construction/wheel-loaders-2.jpg",
-          "assets/products/construction/wheel-loaders-3.jpg",
-          "assets/products/construction/wheel-loaders-4.jpg"
+          "/api/drive/images/1H5Bl8nrx7-UEa5FWh1_oBK-i7Dedcri2",
+          "/api/drive/images/1bI86ZCxeftVRmNLVkoNP9OPCQUq7PtfQ",
+          "/api/drive/images/19Irg8uHiMpT7kSilAzyCRk8xpQlDKgv8",
+          "/api/drive/images/1e8HT7TRBUOKIAJmj-eXhZNRTqiVZy4zj"
         ],
         "specs": [
           {
@@ -13438,11 +13438,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/construction/wheeled-excavators-1.jpg",
+        "mainImage": "/api/drive/images/140S2uDRJe4yJxyiWiLbsT6p-jOP6K0Oc",
         "galleryImages": [
-          "assets/products/construction/wheeled-excavators-1.jpg",
-          "assets/products/construction/wheeled-excavators-2.jpg",
-          "assets/products/construction/wheeled-excavators-3.jpg"
+          "/api/drive/images/140S2uDRJe4yJxyiWiLbsT6p-jOP6K0Oc",
+          "/api/drive/images/1WSarZx1U6hCktKmdLQ9btzkyxfiAiHZu",
+          "/api/drive/images/1OWB0OgJOlDhwnb_8NCcIjk0oP5i86s3l"
         ],
         "specs": [
           {
@@ -13490,7 +13490,7 @@ export const CATEGORIES = [
     "introText": "Turnkey manufacturing machinery spanning screw & centrifugal air compressors, industrial boilers & thermal heaters, conveyor systems, chemical metering pumps, and automated plant lines.",
     "metaDescription": "Turnkey manufacturing machinery spanning screw & centrifugal air compressors, industrial boilers & thermal heaters, conveyor systems, chemical metering pumps, and automated plant lines.",
     "freightNote": "Factory Acceptance Testing (FAT) & Crated Container Dispatch",
-    "fallbackHeroImage": "assets/products/industrial/air-compressors-screw-reciprocating-centrifugal-and-portable-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1uG4aEs3lPQEte0sD072eIBdwddQ0LG7_",
     "models": [
       {
         "id": "industrial-air-compressors-screw-reciprocating-centrifugal-and-portable",
@@ -13500,11 +13500,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/air-compressors-screw-reciprocating-centrifugal-and-portable-1.jpg",
+        "mainImage": "/api/drive/images/1uG4aEs3lPQEte0sD072eIBdwddQ0LG7_",
         "galleryImages": [
-          "assets/products/industrial/air-compressors-screw-reciprocating-centrifugal-and-portable-1.jpg",
-          "assets/products/industrial/air-compressors-screw-reciprocating-centrifugal-and-portable-2.jpg",
-          "assets/products/industrial/air-compressors-screw-reciprocating-centrifugal-and-portable-3.jpg"
+          "/api/drive/images/1uG4aEs3lPQEte0sD072eIBdwddQ0LG7_",
+          "/api/drive/images/1Eq-zVpJjr6ROTOamfBh2Xzr80nMGa0uV",
+          "/api/drive/images/11_ce5b4Z3YhrCeKtOq2Y-RGCMStdpbwS"
         ],
         "specs": [
           {
@@ -13547,10 +13547,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/automatic-semi-automatic-pouch-and-form-1.jpg",
+        "mainImage": "/api/drive/images/1q7XZhwaheLboTaac_css3yKtnOxL1sPQ",
         "galleryImages": [
-          "assets/products/industrial/automatic-semi-automatic-pouch-and-form-1.jpg",
-          "assets/products/industrial/automatic-semi-automatic-pouch-and-form-2.jpg"
+          "/api/drive/images/1q7XZhwaheLboTaac_css3yKtnOxL1sPQ",
+          "/api/drive/images/1fcBI-fm0btvRilyLYkUOYNnH7hmpYLDj"
         ],
         "specs": [
           {
@@ -13593,11 +13593,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/belt-and-roller-conveyors-items-1-2-1.jpg",
+        "mainImage": "/api/drive/images/1s-siwU8VYwIuhTf6BXrIbR1-sMmVWMUc",
         "galleryImages": [
-          "assets/products/industrial/belt-and-roller-conveyors-items-1-2-1.jpg",
-          "assets/products/industrial/belt-and-roller-conveyors-items-1-2-2.jpg",
-          "assets/products/industrial/belt-and-roller-conveyors-items-1-2-3.jpg"
+          "/api/drive/images/1s-siwU8VYwIuhTf6BXrIbR1-sMmVWMUc",
+          "/api/drive/images/14KxAvx30qwSc6QRJkM2r7vpCRHF_EbZF",
+          "/api/drive/images/1I8wUnEY_agPIAgIFkkyaAwPCbL1ggvJx"
         ],
         "specs": [
           {
@@ -13640,9 +13640,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/boilers-furnaces-and-thermal-heaters-1.jpg",
+        "mainImage": "/api/drive/images/1Xn60U415EOArNJFXI5VSgaYvz9O1syAv",
         "galleryImages": [
-          "assets/products/industrial/boilers-furnaces-and-thermal-heaters-1.jpg"
+          "/api/drive/images/1Xn60U415EOArNJFXI5VSgaYvz9O1syAv"
         ],
         "specs": [
           {
@@ -13685,9 +13685,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/bottle-liquid-powder-and-granule-filling-1.jpg",
+        "mainImage": "/api/drive/images/1bhCmQnQT91wkgQAuIlpWvj8tzc7lMuQy",
         "galleryImages": [
-          "assets/products/industrial/bottle-liquid-powder-and-granule-filling-1.jpg"
+          "/api/drive/images/1bhCmQnQT91wkgQAuIlpWvj8tzc7lMuQy"
         ],
         "specs": [
           {
@@ -13730,9 +13730,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/brick-block-and-cement-plant-machinery-1.jpg",
+        "mainImage": "/api/drive/images/1FbphonT43pSibB7zX1QI7JPOu2tFcyUV",
         "galleryImages": [
-          "assets/products/industrial/brick-block-and-cement-plant-machinery-1.jpg"
+          "/api/drive/images/1FbphonT43pSibB7zX1QI7JPOu2tFcyUV"
         ],
         "specs": [
           {
@@ -13775,10 +13775,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/bucket-elevators-and-pneumatic-conveying-1.jpg",
+        "mainImage": "/api/drive/images/1c33_W9bp3_E-gAOWsQFN-kC-AFfWXiB6",
         "galleryImages": [
-          "assets/products/industrial/bucket-elevators-and-pneumatic-conveying-1.jpg",
-          "assets/products/industrial/bucket-elevators-and-pneumatic-conveying-2.jpg"
+          "/api/drive/images/1c33_W9bp3_E-gAOWsQFN-kC-AFfWXiB6",
+          "/api/drive/images/1BFQPbHuMpQNCQ6qtYtN7ZAisW04-Ip6C"
         ],
         "specs": [
           {
@@ -13821,9 +13821,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/cnc-routing-and-milling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1u2uQWZGmUxBVvrc1R5h06mmTkJcLhG2L",
         "galleryImages": [
-          "assets/products/industrial/cnc-routing-and-milling-machines-1.jpg"
+          "/api/drive/images/1u2uQWZGmUxBVvrc1R5h06mmTkJcLhG2L"
         ],
         "specs": [
           {
@@ -13866,9 +13866,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/cnc-turning-and-lathe-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Y7frWhMyxFrsqXGyqiVeqvdsKyRQoQ9g",
         "galleryImages": [
-          "assets/products/industrial/cnc-turning-and-lathe-machines-1.jpg"
+          "/api/drive/images/1Y7frWhMyxFrsqXGyqiVeqvdsKyRQoQ9g"
         ],
         "specs": [
           {
@@ -13911,9 +13911,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/cables-busbars-and-power-backup-1.jpg",
+        "mainImage": "/api/drive/images/1_KW9IUQIoddCikBu6NYms5h4ywIVXKg2",
         "galleryImages": [
-          "assets/products/industrial/cables-busbars-and-power-backup-1.jpg"
+          "/api/drive/images/1_KW9IUQIoddCikBu6NYms5h4ywIVXKg2"
         ],
         "specs": [
           {
@@ -13956,10 +13956,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/centrifugal-pumps-and-industrial-water-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1ltBXfXl7itjLK3poaBL4MrXQU_Kmt-Uc",
         "galleryImages": [
-          "assets/products/industrial/centrifugal-pumps-and-industrial-water-pumps-1.jpg",
-          "assets/products/industrial/centrifugal-pumps-and-industrial-water-pumps-2.jpg"
+          "/api/drive/images/1ltBXfXl7itjLK3poaBL4MrXQU_Kmt-Uc",
+          "/api/drive/images/1oNic8L4lEev6V4V1T0r2pFng8mS8QS09"
         ],
         "specs": [
           {
@@ -14002,10 +14002,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/ceramic-and-tile-manufacturing-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1LelaJ4eSWhRLDKGYvJEAgovyJgN8iYCo",
         "galleryImages": [
-          "assets/products/industrial/ceramic-and-tile-manufacturing-equipment-1.jpg",
-          "assets/products/industrial/ceramic-and-tile-manufacturing-equipment-2.jpg"
+          "/api/drive/images/1LelaJ4eSWhRLDKGYvJEAgovyJgN8iYCo",
+          "/api/drive/images/1SBnufAG484MEL6gewoWQDPjNJ1iFpnWc"
         ],
         "specs": [
           {
@@ -14048,9 +14048,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/chain-screw-and-overhead-conveyors-items-3-4-6-1.jpg",
+        "mainImage": "/api/drive/images/1MmIHUcAFAnvdSZwZoY7nc7Fp9ZZTwkTq",
         "galleryImages": [
-          "assets/products/industrial/chain-screw-and-overhead-conveyors-items-3-4-6-1.jpg"
+          "/api/drive/images/1MmIHUcAFAnvdSZwZoY7nc7Fp9ZZTwkTq"
         ],
         "specs": [
           {
@@ -14093,9 +14093,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/chemical-transfer-dosing-and-metering-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1d7LGJd_jD5S6YEIsPAXwQtKZmzddeCPV",
         "galleryImages": [
-          "assets/products/industrial/chemical-transfer-dosing-and-metering-pumps-1.jpg"
+          "/api/drive/images/1d7LGJd_jD5S6YEIsPAXwQtKZmzddeCPV"
         ],
         "specs": [
           {
@@ -14138,10 +14138,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/commercial-and-packaging-printing-1.jpg",
+        "mainImage": "/api/drive/images/1cbDTkLcXFqhr8s24FSBckWnPz1sC02QX",
         "galleryImages": [
-          "assets/products/industrial/commercial-and-packaging-printing-1.jpg",
-          "assets/products/industrial/commercial-and-packaging-printing-2.jpg"
+          "/api/drive/images/1cbDTkLcXFqhr8s24FSBckWnPz1sC02QX",
+          "/api/drive/images/1RYbNTulrLTWd0QFHAaRLE5cLdVqXsjgf"
         ],
         "specs": [
           {
@@ -14184,9 +14184,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/complete-list-of-associated-services-1.jpg",
+        "mainImage": "/api/drive/images/14kTgIPivVjYQIFLz8miHKTtIMQuqCu5V",
         "galleryImages": [
-          "assets/products/industrial/complete-list-of-associated-services-1.jpg"
+          "/api/drive/images/14kTgIPivVjYQIFLz8miHKTtIMQuqCu5V"
         ],
         "specs": [
           {
@@ -14229,9 +14229,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/compressed-air-systems-1.jpg",
+        "mainImage": "/api/drive/images/1rKTLyJHztUV_qZY9t5b3lLAH3uLeNUML",
         "galleryImages": [
-          "assets/products/industrial/compressed-air-systems-1.jpg"
+          "/api/drive/images/1rKTLyJHztUV_qZY9t5b3lLAH3uLeNUML"
         ],
         "specs": [
           {
@@ -14274,9 +14274,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/control-and-power-panels-1.jpg",
+        "mainImage": "/api/drive/images/1NpGEOQvPoVEbjjorgiQHD43U3hmbgeDS",
         "galleryImages": [
-          "assets/products/industrial/control-and-power-panels-1.jpg"
+          "/api/drive/images/1NpGEOQvPoVEbjjorgiQHD43U3hmbgeDS"
         ],
         "specs": [
           {
@@ -14319,10 +14319,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/corrugated-boxes-and-cartons-1.jpg",
+        "mainImage": "/api/drive/images/1heBH3Ic4XIcgV3u2MlOyN9qj7cbpmAOE",
         "galleryImages": [
-          "assets/products/industrial/corrugated-boxes-and-cartons-1.jpg",
-          "assets/products/industrial/corrugated-boxes-and-cartons-2.jpg"
+          "/api/drive/images/1heBH3Ic4XIcgV3u2MlOyN9qj7cbpmAOE",
+          "/api/drive/images/1oSdwhCqAnVZkXlH9_3A-Wj35MLTwdxN-"
         ],
         "specs": [
           {
@@ -14365,10 +14365,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/dc-motors-1.jpg",
+        "mainImage": "/api/drive/images/1Se2jRaLP0nnhhicTez73LynFRe_kNctZ",
         "galleryImages": [
-          "assets/products/industrial/dc-motors-1.jpg",
-          "assets/products/industrial/dc-motors-2.jpg"
+          "/api/drive/images/1Se2jRaLP0nnhhicTez73LynFRe_kNctZ",
+          "/api/drive/images/1WiRXsVz4rEWMY3rVZgtTbm29jrF3Vx4V"
         ],
         "specs": [
           {
@@ -14411,9 +14411,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/diaphragm-pumps-and-pneumatic-pumps-1.jpg",
+        "mainImage": "/api/drive/images/14vuZl4H9-U-a77bh7m87GYvR84Dq-Phd",
         "galleryImages": [
-          "assets/products/industrial/diaphragm-pumps-and-pneumatic-pumps-1.jpg"
+          "/api/drive/images/14vuZl4H9-U-a77bh7m87GYvR84Dq-Phd"
         ],
         "specs": [
           {
@@ -14456,10 +14456,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/dust-collectors-bag-filters-and-cartridge-systems-1.jpg",
+        "mainImage": "/api/drive/images/1mdyNfQ_yBAdq8e_mnUq80avO98T-xIid",
         "galleryImages": [
-          "assets/products/industrial/dust-collectors-bag-filters-and-cartridge-systems-1.jpg",
-          "assets/products/industrial/dust-collectors-bag-filters-and-cartridge-systems-2.jpg"
+          "/api/drive/images/1mdyNfQ_yBAdq8e_mnUq80avO98T-xIid",
+          "/api/drive/images/1lYaXTIdh5STl_nZfBP0CEKMZIADle9qO"
         ],
         "specs": [
           {
@@ -14502,9 +14502,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/edge-banding-and-surface-finishing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1rRsZK6j74gNrhG_COGe7Tipkbz1H80k-",
         "galleryImages": [
-          "assets/products/industrial/edge-banding-and-surface-finishing-machines-1.jpg"
+          "/api/drive/images/1rRsZK6j74gNrhG_COGe7Tipkbz1H80k-"
         ],
         "specs": [
           {
@@ -14547,10 +14547,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/electric-and-hydraulic-hoists-and-winches-1.jpg",
+        "mainImage": "/api/drive/images/1_tUM5bccU7UYpvp66PXqhx1HgeVoXOaO",
         "galleryImages": [
-          "assets/products/industrial/electric-and-hydraulic-hoists-and-winches-1.jpg",
-          "assets/products/industrial/electric-and-hydraulic-hoists-and-winches-2.jpg"
+          "/api/drive/images/1_tUM5bccU7UYpvp66PXqhx1HgeVoXOaO",
+          "/api/drive/images/1FdGivUQloSF0NofpNqYKvi9HLqJjqoYg"
         ],
         "specs": [
           {
@@ -14593,10 +14593,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/explosion-proof-motors-1.jpg",
+        "mainImage": "/api/drive/images/1fwyYcp3qqhyeTh-iyuKFYHlXcM2piYgy",
         "galleryImages": [
-          "assets/products/industrial/explosion-proof-motors-1.jpg",
-          "assets/products/industrial/explosion-proof-motors-2.jpg"
+          "/api/drive/images/1fwyYcp3qqhyeTh-iyuKFYHlXcM2piYgy",
+          "/api/drive/images/1YJsESaWZzjuNnhsf-4dIjKsCG6PWcuhO"
         ],
         "specs": [
           {
@@ -14639,9 +14639,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/fire-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1z4k4kOqyCXZcvm16DMzeXGJojqMeegmz",
         "galleryImages": [
-          "assets/products/industrial/fire-pumps-1.jpg"
+          "/api/drive/images/1z4k4kOqyCXZcvm16DMzeXGJojqMeegmz"
         ],
         "specs": [
           {
@@ -14684,11 +14684,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/forklifts-and-warehouse-stackers-1.jpg",
+        "mainImage": "/api/drive/images/1vKznP8PIv1q40t4y9S289Md8mkAXMn_P",
         "galleryImages": [
-          "assets/products/industrial/forklifts-and-warehouse-stackers-1.jpg",
-          "assets/products/industrial/forklifts-and-warehouse-stackers-2.jpg",
-          "assets/products/industrial/forklifts-and-warehouse-stackers-3.jpg"
+          "/api/drive/images/1vKznP8PIv1q40t4y9S289Md8mkAXMn_P",
+          "/api/drive/images/1gZr_O5Sg0IHXZujnPpujPwFGdgVDNyv4",
+          "/api/drive/images/1rgyChptevqvoVEF5j5NeeYbeHhjtugSZ"
         ],
         "specs": [
           {
@@ -14731,10 +14731,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/fume-extraction-air-purifiers-and-oil-mist-collectors-1.jpg",
+        "mainImage": "/api/drive/images/12ZcPiF_ptN1PMbKsfkz2OD_8siyJ3pJl",
         "galleryImages": [
-          "assets/products/industrial/fume-extraction-air-purifiers-and-oil-mist-collectors-1.jpg",
-          "assets/products/industrial/fume-extraction-air-purifiers-and-oil-mist-collectors-2.jpg"
+          "/api/drive/images/12ZcPiF_ptN1PMbKsfkz2OD_8siyJ3pJl",
+          "/api/drive/images/1mA8FmU62PBvr8ZT-cVVnkfNmTeoa2T5-"
         ],
         "specs": [
           {
@@ -14777,9 +14777,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/gear-pumps-screw-pumps-and-oil-transfer-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1XoHuBDjLSPyF1Pfw_UH6V0UlfILikVk5",
         "galleryImages": [
-          "assets/products/industrial/gear-pumps-screw-pumps-and-oil-transfer-pumps-1.jpg"
+          "/api/drive/images/1XoHuBDjLSPyF1Pfw_UH6V0UlfILikVk5"
         ],
         "specs": [
           {
@@ -14822,11 +14822,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/geared-motors-and-brake-motors-1.jpg",
+        "mainImage": "/api/drive/images/114He4oYA68ayAshIPaqiL6udXUX1E2sm",
         "galleryImages": [
-          "assets/products/industrial/geared-motors-and-brake-motors-1.jpg",
-          "assets/products/industrial/geared-motors-and-brake-motors-2.jpg",
-          "assets/products/industrial/geared-motors-and-brake-motors-3.jpg"
+          "/api/drive/images/114He4oYA68ayAshIPaqiL6udXUX1E2sm",
+          "/api/drive/images/1nlh3ZFZepXCdfiGeeE0rxd5JEzxEGPdh",
+          "/api/drive/images/1nULAX4b64lzeALVAr_45Xrd40v3zwmuY"
         ],
         "specs": [
           {
@@ -14869,10 +14869,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/glass-processing-machinery-1.jpg",
+        "mainImage": "/api/drive/images/1AbjGBwepKideEtLEsiBbty9F0wZTPGDw",
         "galleryImages": [
-          "assets/products/industrial/glass-processing-machinery-1.jpg",
-          "assets/products/industrial/glass-processing-machinery-2.jpg"
+          "/api/drive/images/1AbjGBwepKideEtLEsiBbty9F0wZTPGDw",
+          "/api/drive/images/1WmdykJyQ2V9Y4-insDMByX0m7UPXOJZj"
         ],
         "specs": [
           {
@@ -14915,12 +14915,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/goods-lifts-scissor-lifts-and-dock-equipment-1.jpg",
+        "mainImage": "/api/drive/images/1fbV9CCmYftfO0B3XJWTLfE0P3ShMONnN",
         "galleryImages": [
-          "assets/products/industrial/goods-lifts-scissor-lifts-and-dock-equipment-1.jpg",
-          "assets/products/industrial/goods-lifts-scissor-lifts-and-dock-equipment-2.jpg",
-          "assets/products/industrial/goods-lifts-scissor-lifts-and-dock-equipment-3.jpg",
-          "assets/products/industrial/goods-lifts-scissor-lifts-and-dock-equipment-4.jpg"
+          "/api/drive/images/1fbV9CCmYftfO0B3XJWTLfE0P3ShMONnN",
+          "/api/drive/images/166srGrDe0mq0XQ8OWjd5WjXxN7XznzyU",
+          "/api/drive/images/16ICSZrFX9RrTY_TmIR-upoA72DEp2DBK",
+          "/api/drive/images/1ktRtSuxryIZR3NRLyVhQpB9rdwt8CIg1"
         ],
         "specs": [
           {
@@ -14963,9 +14963,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/grinding-machines-surface-and-cylindrical-1.jpg",
+        "mainImage": "/api/drive/images/1xfuepp9TpqlvVkX__m4O3OvWbB7hZG_Z",
         "galleryImages": [
-          "assets/products/industrial/grinding-machines-surface-and-cylindrical-1.jpg"
+          "/api/drive/images/1xfuepp9TpqlvVkX__m4O3OvWbB7hZG_Z"
         ],
         "specs": [
           {
@@ -15008,9 +15008,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/hvac-air-handling-and-ventilation-1.jpg",
+        "mainImage": "/api/drive/images/17DgosHvaSeiJvoYncUmtWIf-w_7Spbgw",
         "galleryImages": [
-          "assets/products/industrial/hvac-air-handling-and-ventilation-1.jpg"
+          "/api/drive/images/17DgosHvaSeiJvoYncUmtWIf-w_7Spbgw"
         ],
         "specs": [
           {
@@ -15053,9 +15053,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/heat-exchangers-cooling-towers-and-chillers-1.jpg",
+        "mainImage": "/api/drive/images/107wWUNx7V2FWZLQWNNJSWcH8srw51WCs",
         "galleryImages": [
-          "assets/products/industrial/heat-exchangers-cooling-towers-and-chillers-1.jpg"
+          "/api/drive/images/107wWUNx7V2FWZLQWNNJSWcH8srw51WCs"
         ],
         "specs": [
           {
@@ -15098,9 +15098,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/high-pressure-pumps-multistage-pumps-and-booster-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1UIXQNt5mmdA-zyNu6zvY63rPlilsXE-D",
         "galleryImages": [
-          "assets/products/industrial/high-pressure-pumps-multistage-pumps-and-booster-pumps-1.jpg"
+          "/api/drive/images/1UIXQNt5mmdA-zyNu6zvY63rPlilsXE-D"
         ],
         "specs": [
           {
@@ -15143,10 +15143,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/high-voltage-and-low-voltage-motors-1.jpg",
+        "mainImage": "/api/drive/images/1viZ8fx3VvHNkVyQH89YrNAJEksDPmb8V",
         "galleryImages": [
-          "assets/products/industrial/high-voltage-and-low-voltage-motors-1.jpg",
-          "assets/products/industrial/high-voltage-and-low-voltage-motors-2.jpg"
+          "/api/drive/images/1viZ8fx3VvHNkVyQH89YrNAJEksDPmb8V",
+          "/api/drive/images/1GLePZTE3Ns5B8csEq4vNdtYxExFa2PVs"
         ],
         "specs": [
           {
@@ -15189,9 +15189,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/horizontal-machining-centres-hmc-1.jpg",
+        "mainImage": "/api/drive/images/1P0ooWr8MYyPcVKiqrhkXZh2gO4BUGzvF",
         "galleryImages": [
-          "assets/products/industrial/horizontal-machining-centres-hmc-1.jpg"
+          "/api/drive/images/1P0ooWr8MYyPcVKiqrhkXZh2gO4BUGzvF"
         ],
         "specs": [
           {
@@ -15234,10 +15234,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-and-wet-scrubbers-electrostatic-precipitators-esp-1.jpg",
+        "mainImage": "/api/drive/images/1zglH7cNDMql-Zyjdah7OgA9utTlVNJXm",
         "galleryImages": [
-          "assets/products/industrial/industrial-and-wet-scrubbers-electrostatic-precipitators-esp-1.jpg",
-          "assets/products/industrial/industrial-and-wet-scrubbers-electrostatic-precipitators-esp-2.jpg"
+          "/api/drive/images/1zglH7cNDMql-Zyjdah7OgA9utTlVNJXm",
+          "/api/drive/images/1vYuzFWngr--g8iKeh0WpPVZzRwHKW5L8"
         ],
         "specs": [
           {
@@ -15280,10 +15280,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1fLp9TC1q86W8dXy5_savpcKhaVHigBYk",
         "galleryImages": [
-          "assets/products/industrial/industrial-cranes-1.jpg",
-          "assets/products/industrial/industrial-cranes-2.jpg"
+          "/api/drive/images/1fLp9TC1q86W8dXy5_savpcKhaVHigBYk",
+          "/api/drive/images/1hcM4pHzGINDvyXlwGjP7AVKdPRS4flUv"
         ],
         "specs": [
           {
@@ -15326,9 +15326,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-cyclone-separators-1.jpg",
+        "mainImage": "/api/drive/images/1Zjt3To_BLEVHOUELvHONjVZU8mFg-SrH",
         "galleryImages": [
-          "assets/products/industrial/industrial-cyclone-separators-1.jpg"
+          "/api/drive/images/1Zjt3To_BLEVHOUELvHONjVZU8mFg-SrH"
         ],
         "specs": [
           {
@@ -15371,10 +15371,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-electric-motors-and-ac-motors-1.jpg",
+        "mainImage": "/api/drive/images/1SR9L0GFy0BDskpkfB5T--ekRyRuoJ6FC",
         "galleryImages": [
-          "assets/products/industrial/industrial-electric-motors-and-ac-motors-1.jpg",
-          "assets/products/industrial/industrial-electric-motors-and-ac-motors-2.jpg"
+          "/api/drive/images/1SR9L0GFy0BDskpkfB5T--ekRyRuoJ6FC",
+          "/api/drive/images/1nv2ZYxn5YDdTPNUNQDMHD7MtEOjW-teF"
         ],
         "specs": [
           {
@@ -15417,9 +15417,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-fire-fighting-systems-1.jpg",
+        "mainImage": "/api/drive/images/1XyK972JS9xF0kB-qkZPgzW1jXXMya-uj",
         "galleryImages": [
-          "assets/products/industrial/industrial-fire-fighting-systems-1.jpg"
+          "/api/drive/images/1XyK972JS9xF0kB-qkZPgzW1jXXMya-uj"
         ],
         "specs": [
           {
@@ -15462,10 +15462,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-fuel-storage-tanks-1.jpg",
+        "mainImage": "/api/drive/images/11dfEWm-Kf6OKYfPz2ektPYTl0ccFIWVw",
         "galleryImages": [
-          "assets/products/industrial/industrial-fuel-storage-tanks-1.jpg",
-          "assets/products/industrial/industrial-fuel-storage-tanks-2.jpg"
+          "/api/drive/images/11dfEWm-Kf6OKYfPz2ektPYTl0ccFIWVw",
+          "/api/drive/images/1rTt8cYegSqKAmUMt7LuL9wagVngABVDC"
         ],
         "specs": [
           {
@@ -15508,10 +15508,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-gearboxes-planetary-worm-helical-and-bevel-1.jpg",
+        "mainImage": "/api/drive/images/1bLYARewnltqUhK_5neO0Tu15ABL8eMa7",
         "galleryImages": [
-          "assets/products/industrial/industrial-gearboxes-planetary-worm-helical-and-bevel-1.jpg",
-          "assets/products/industrial/industrial-gearboxes-planetary-worm-helical-and-bevel-2.jpg"
+          "/api/drive/images/1bLYARewnltqUhK_5neO0Tu15ABL8eMa7",
+          "/api/drive/images/157nU2zd6C_z0e2ZRm7hg2KhCRbyIJ-lc"
         ],
         "specs": [
           {
@@ -15554,10 +15554,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-piping-systems-1.jpg",
+        "mainImage": "/api/drive/images/1mliOcFKvVgwsF2lzKP9_DxlGaghSfEc8",
         "galleryImages": [
-          "assets/products/industrial/industrial-piping-systems-1.jpg",
-          "assets/products/industrial/industrial-piping-systems-2.jpg"
+          "/api/drive/images/1mliOcFKvVgwsF2lzKP9_DxlGaghSfEc8",
+          "/api/drive/images/1Q4IYxl01yN-clsJFmG6WUvH8kCAKRhcZ"
         ],
         "specs": [
           {
@@ -15600,9 +15600,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-sensors-1.jpg",
+        "mainImage": "/api/drive/images/1byxX8DFlFscRPu78b_C4Rcv7guJy52zP",
         "galleryImages": [
-          "assets/products/industrial/industrial-sensors-1.jpg"
+          "/api/drive/images/1byxX8DFlFscRPu78b_C4Rcv7guJy52zP"
         ],
         "specs": [
           {
@@ -15645,9 +15645,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/industrial-valves-and-industrial-pipe-fittings-1.jpg",
+        "mainImage": "/api/drive/images/1KM40YPFsWcb4raT4QwYIUqHtNLJXRfvW",
         "galleryImages": [
-          "assets/products/industrial/industrial-valves-and-industrial-pipe-fittings-1.jpg"
+          "/api/drive/images/1KM40YPFsWcb4raT4QwYIUqHtNLJXRfvW"
         ],
         "specs": [
           {
@@ -15690,9 +15690,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/oil-filtration-machines-1.jpg",
+        "mainImage": "/api/drive/images/1-c1UlN9JDCC1u2L3jzzrCyT59XAURdrW",
         "galleryImages": [
-          "assets/products/industrial/oil-filtration-machines-1.jpg"
+          "/api/drive/images/1-c1UlN9JDCC1u2L3jzzrCyT59XAURdrW"
         ],
         "specs": [
           {
@@ -15735,13 +15735,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-1.jpg",
+        "mainImage": "/api/drive/images/1R89NXmjUDHODTs228nJvvuHPMsnanhm0",
         "galleryImages": [
-          "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-1.jpg",
-          "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-2.jpg",
-          "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-3.jpg",
-          "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-4.jpg",
-          "assets/products/industrial/overhead-cranes-hoists-and-lifting-tackle-5.jpg"
+          "/api/drive/images/1R89NXmjUDHODTs228nJvvuHPMsnanhm0",
+          "/api/drive/images/1TnSpIg03V6_NlRdot9YkL8o4frgdb5aK",
+          "/api/drive/images/1mbdTncpTjttiomYD7u_D2s6niYp3a-Ku",
+          "/api/drive/images/17_CSDwlsQlDAQY7nFrQoB-x8F3Y6Wmyg",
+          "/api/drive/images/1bHGmliPMz3WdFvLzJo5HtLKllKDcpYrA"
         ],
         "specs": [
           {
@@ -15784,10 +15784,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/pallet-jacks-and-industrial-trolleys-1.jpg",
+        "mainImage": "/api/drive/images/18wgpTxI0-_U_Ia4XPN1T6BFpQ4u0v77_",
         "galleryImages": [
-          "assets/products/industrial/pallet-jacks-and-industrial-trolleys-1.jpg",
-          "assets/products/industrial/pallet-jacks-and-industrial-trolleys-2.jpg"
+          "/api/drive/images/18wgpTxI0-_U_Ia4XPN1T6BFpQ4u0v77_",
+          "/api/drive/images/10khhluk4YFu8W6JWn9crmq7yqu_DVa0g"
         ],
         "specs": [
           {
@@ -15830,10 +15830,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/paper-bags-cups-and-plates-1.jpg",
+        "mainImage": "/api/drive/images/1Z5xe-roxh_U2boFdWgjovnrvu2w8nQ5X",
         "galleryImages": [
-          "assets/products/industrial/paper-bags-cups-and-plates-1.jpg",
-          "assets/products/industrial/paper-bags-cups-and-plates-2.jpg"
+          "/api/drive/images/1Z5xe-roxh_U2boFdWgjovnrvu2w8nQ5X",
+          "/api/drive/images/1629kPKatBSmW_Vr2zsoWE8hk0mM9ldKX"
         ],
         "specs": [
           {
@@ -15876,9 +15876,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/planing-boring-and-mortising-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Ls0UF3-QUCpIww7z17354aq5SBfui_lw",
         "galleryImages": [
-          "assets/products/industrial/planing-boring-and-mortising-machines-1.jpg"
+          "/api/drive/images/1Ls0UF3-QUCpIww7z17354aq5SBfui_lw"
         ],
         "specs": [
           {
@@ -15921,9 +15921,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/pneumatic-actuation-and-control-cylinders-valves-and-fittings-1.jpg",
+        "mainImage": "/api/drive/images/1YLeML0lKYxHKA-GubmwovfkkAdF9m8Kl",
         "galleryImages": [
-          "assets/products/industrial/pneumatic-actuation-and-control-cylinders-valves-and-fittings-1.jpg"
+          "/api/drive/images/1YLeML0lKYxHKA-GubmwovfkkAdF9m8Kl"
         ],
         "specs": [
           {
@@ -15966,10 +15966,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/post-press-finishing-and-recycling-1.jpg",
+        "mainImage": "/api/drive/images/1w9lf1XU6wzOVglxQFwJTmo2VCJeYjf30",
         "galleryImages": [
-          "assets/products/industrial/post-press-finishing-and-recycling-1.jpg",
-          "assets/products/industrial/post-press-finishing-and-recycling-2.jpg"
+          "/api/drive/images/1w9lf1XU6wzOVglxQFwJTmo2VCJeYjf30",
+          "/api/drive/images/1v-74siXGfL58nIhvURoN3zqKCNOlGc6A"
         ],
         "specs": [
           {
@@ -16012,9 +16012,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/press-brakes-and-industrial-presses-1.jpg",
+        "mainImage": "/api/drive/images/1RE46NPj4cZkCmRYVfco7V_PvC4UVO7Lz",
         "galleryImages": [
-          "assets/products/industrial/press-brakes-and-industrial-presses-1.jpg"
+          "/api/drive/images/1RE46NPj4cZkCmRYVfco7V_PvC4UVO7Lz"
         ],
         "specs": [
           {
@@ -16057,9 +16057,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/pulp-and-paper-production-1.jpg",
+        "mainImage": "/api/drive/images/1RCmx3MwrFATEPW0aHQqn5Gsgy5tiztpH",
         "galleryImages": [
-          "assets/products/industrial/pulp-and-paper-production-1.jpg"
+          "/api/drive/images/1RCmx3MwrFATEPW0aHQqn5Gsgy5tiztpH"
         ],
         "specs": [
           {
@@ -16102,9 +16102,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/punching-and-shearing-machines-1.jpg",
+        "mainImage": "/api/drive/images/131YHwx9pOzvFwOGIIAwP8sz2lRYMQDHe",
         "galleryImages": [
-          "assets/products/industrial/punching-and-shearing-machines-1.jpg"
+          "/api/drive/images/131YHwx9pOzvFwOGIIAwP8sz2lRYMQDHe"
         ],
         "specs": [
           {
@@ -16147,9 +16147,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/robotic-welding-and-cnc-plasma-profile-systems-1.jpg",
+        "mainImage": "/api/drive/images/1uAjip440enpuJ_o8JcleS-8vmJ0NdVXk",
         "galleryImages": [
-          "assets/products/industrial/robotic-welding-and-cnc-plasma-profile-systems-1.jpg"
+          "/api/drive/images/1uAjip440enpuJ_o8JcleS-8vmJ0NdVXk"
         ],
         "specs": [
           {
@@ -16192,10 +16192,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/roll-converting-slitting-and-cutting-1.jpg",
+        "mainImage": "/api/drive/images/1NIen7iZ-WPbEjXgiz2CapEjxwmo0dC6n",
         "galleryImages": [
-          "assets/products/industrial/roll-converting-slitting-and-cutting-1.jpg",
-          "assets/products/industrial/roll-converting-slitting-and-cutting-2.jpg"
+          "/api/drive/images/1NIen7iZ-WPbEjXgiz2CapEjxwmo0dC6n",
+          "/api/drive/images/1s6foYuMPCVHO3JfmSe3Rs3PBRgtrl3R7"
         ],
         "specs": [
           {
@@ -16238,10 +16238,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/sawing-and-cutting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1jmkYjriV99KdLDyGraafPtXARlqcWKYd",
         "galleryImages": [
-          "assets/products/industrial/sawing-and-cutting-machines-1.jpg",
-          "assets/products/industrial/sawing-and-cutting-machines-2.jpg"
+          "/api/drive/images/1jmkYjriV99KdLDyGraafPtXARlqcWKYd",
+          "/api/drive/images/1fsmd7_bNeUKMw_rX7T8sYDEDf8RLKtr0"
         ],
         "specs": [
           {
@@ -16284,10 +16284,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/servo-motors-and-stepper-motors-1.jpg",
+        "mainImage": "/api/drive/images/10IQBPQgQ_zFKrtT2CllRnxRB6yTHNa44",
         "galleryImages": [
-          "assets/products/industrial/servo-motors-and-stepper-motors-1.jpg",
-          "assets/products/industrial/servo-motors-and-stepper-motors-2.jpg"
+          "/api/drive/images/10IQBPQgQ_zFKrtT2CllRnxRB6yTHNa44",
+          "/api/drive/images/11iQwbSO1gFkr1ZKWIZ7ulu9_xrUqy_50"
         ],
         "specs": [
           {
@@ -16330,10 +16330,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/slurry-pumps-sewage-pumps-and-fire-fighting-pumps-1.jpg",
+        "mainImage": "/api/drive/images/16T3Cxi6JHwpXvTV9N1XNyOvWdZkus72q",
         "galleryImages": [
-          "assets/products/industrial/slurry-pumps-sewage-pumps-and-fire-fighting-pumps-1.jpg",
-          "assets/products/industrial/slurry-pumps-sewage-pumps-and-fire-fighting-pumps-2.jpg"
+          "/api/drive/images/16T3Cxi6JHwpXvTV9N1XNyOvWdZkus72q",
+          "/api/drive/images/1sozb8JXRxrQOgFEKKxkqyjyrZeaNAuui"
         ],
         "specs": [
           {
@@ -16376,9 +16376,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/stamping-forming-joining-and-surface-finishing-1.jpg",
+        "mainImage": "/api/drive/images/16uht-vZu00USfXjFYgMpxwoog5tihfEe",
         "galleryImages": [
-          "assets/products/industrial/stamping-forming-joining-and-surface-finishing-1.jpg"
+          "/api/drive/images/16uht-vZu00USfXjFYgMpxwoog5tihfEe"
         ],
         "specs": [
           {
@@ -16421,9 +16421,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/stone-marble-and-granite-machinery-1.jpg",
+        "mainImage": "/api/drive/images/13d3IQFSmahAyqFG18ZmvlfLP6rdZWigI",
         "galleryImages": [
-          "assets/products/industrial/stone-marble-and-granite-machinery-1.jpg"
+          "/api/drive/images/13d3IQFSmahAyqFG18ZmvlfLP6rdZWigI"
         ],
         "specs": [
           {
@@ -16466,9 +16466,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/submersible-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1x-lYVcD_8X7SJGosk1SEVrw8JWnJN24C",
         "galleryImages": [
-          "assets/products/industrial/submersible-pumps-1.jpg"
+          "/api/drive/images/1x-lYVcD_8X7SJGosk1SEVrw8JWnJN24C"
         ],
         "specs": [
           {
@@ -16511,9 +16511,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/switchgear-and-panel-components-1.jpg",
+        "mainImage": "/api/drive/images/1XZ_WlXBZto4n4sdPOFkSCi5uU4uG0e3u",
         "galleryImages": [
-          "assets/products/industrial/switchgear-and-panel-components-1.jpg"
+          "/api/drive/images/1XZ_WlXBZto4n4sdPOFkSCi5uU4uG0e3u"
         ],
         "specs": [
           {
@@ -16556,12 +16556,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/thermal-and-waterjet-cutting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1GMSlASdpiuc1qOj_L4M4OvfQxAAlZdmq",
         "galleryImages": [
-          "assets/products/industrial/thermal-and-waterjet-cutting-machines-1.jpg",
-          "assets/products/industrial/thermal-and-waterjet-cutting-machines-2.jpg",
-          "assets/products/industrial/thermal-and-waterjet-cutting-machines-3.jpg",
-          "assets/products/industrial/thermal-and-waterjet-cutting-machines-4.jpg"
+          "/api/drive/images/1GMSlASdpiuc1qOj_L4M4OvfQxAAlZdmq",
+          "/api/drive/images/1WxiG1CS9nMk3LkRB4tfUCdZb8M50vLpI",
+          "/api/drive/images/11hZL9MoKnLLYVKnZIiIOruSWdzydFdtJ",
+          "/api/drive/images/1r7NYkznwHe4P5zOCYeDskJNy8zMOA-qD"
         ],
         "specs": [
           {
@@ -16604,10 +16604,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/vacuum-pumps-piston-pumps-and-hydraulic-pumps-1.jpg",
+        "mainImage": "/api/drive/images/109FuUcE5E0681UgUEsJ7RPhqWjmKXGQn",
         "galleryImages": [
-          "assets/products/industrial/vacuum-pumps-piston-pumps-and-hydraulic-pumps-1.jpg",
-          "assets/products/industrial/vacuum-pumps-piston-pumps-and-hydraulic-pumps-2.jpg"
+          "/api/drive/images/109FuUcE5E0681UgUEsJ7RPhqWjmKXGQn",
+          "/api/drive/images/1xjmDiIAO1BRgA1VI3aWsC-77YHYZwZUV"
         ],
         "specs": [
           {
@@ -16650,10 +16650,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/vacuum-shrink-stretch-carton-and-box-packing-1.jpg",
+        "mainImage": "/api/drive/images/1DsFHbNHxEL7seSCZaB19PX-xkms7Fwj9",
         "galleryImages": [
-          "assets/products/industrial/vacuum-shrink-stretch-carton-and-box-packing-1.jpg",
-          "assets/products/industrial/vacuum-shrink-stretch-carton-and-box-packing-2.jpg"
+          "/api/drive/images/1DsFHbNHxEL7seSCZaB19PX-xkms7Fwj9",
+          "/api/drive/images/1Lkd6imHQzKVw1rHwYOYp9o6LLp9mVnqc"
         ],
         "specs": [
           {
@@ -16696,9 +16696,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/variable-frequency-drives-vfd-motor-starters-soft-starters-and-industria-1.jpg",
+        "mainImage": "/api/drive/images/1uSaP6yMWkte457ZzaIVJQKDDB2GtQ2sV",
         "galleryImages": [
-          "assets/products/industrial/variable-frequency-drives-vfd-motor-starters-soft-starters-and-industria-1.jpg"
+          "/api/drive/images/1uSaP6yMWkte457ZzaIVJQKDDB2GtQ2sV"
         ],
         "specs": [
           {
@@ -16741,9 +16741,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/vertical-machining-centres-vmc-1.jpg",
+        "mainImage": "/api/drive/images/1hqk00cY1KsyzxWyKLPjFG2YCv_z9b6C1",
         "galleryImages": [
-          "assets/products/industrial/vertical-machining-centres-vmc-1.jpg"
+          "/api/drive/images/1hqk00cY1KsyzxWyKLPjFG2YCv_z9b6C1"
         ],
         "specs": [
           {
@@ -16786,9 +16786,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/water-filtration-ro-plants-and-activated-carbon-filters-1.jpg",
+        "mainImage": "/api/drive/images/1M3caCUeWK2lnOwiTy2lbC_HKATFuUnqf",
         "galleryImages": [
-          "assets/products/industrial/water-filtration-ro-plants-and-activated-carbon-filters-1.jpg"
+          "/api/drive/images/1M3caCUeWK2lnOwiTy2lbC_HKATFuUnqf"
         ],
         "specs": [
           {
@@ -16831,9 +16831,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/industrial/image-1.jpg",
+        "mainImage": "/api/drive/images/1BcodaxbvKL6ZH2lGF5t2kyh7cotcVUVp",
         "galleryImages": [
-          "assets/products/industrial/image-1.jpg"
+          "/api/drive/images/1BcodaxbvKL6ZH2lGF5t2kyh7cotcVUVp"
         ],
         "specs": [
           {
@@ -16881,7 +16881,7 @@ export const CATEGORIES = [
     "introText": "Hygienic stainless-steel food processing equipment, auger powder dosing systems, rotary capping & labeling lines, foil container presses, shrink wrappers, and protective packaging machinery.",
     "metaDescription": "Hygienic stainless-steel food processing equipment, auger powder dosing systems, rotary capping & labeling lines, foil container presses, shrink wrappers, and protective packaging machinery.",
     "freightNote": "Sanitary Weld Verification & Synchronized Packaging Line Commissioning",
-    "fallbackHeroImage": "assets/products/food-processing/aerosol-can-liquid-filling-valve-crimping-and-propellant-machines-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1IycQTe-IMBf92Hb2N1QN0nsUPNSB_3GH",
     "models": [
       {
         "id": "food-processing-aerosol-can-liquid-filling-valve-crimping-and-propellant-machines",
@@ -16891,9 +16891,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/aerosol-can-liquid-filling-valve-crimping-and-propellant-machines-1.jpg",
+        "mainImage": "/api/drive/images/1IycQTe-IMBf92Hb2N1QN0nsUPNSB_3GH",
         "galleryImages": [
-          "assets/products/food-processing/aerosol-can-liquid-filling-valve-crimping-and-propellant-machines-1.jpg"
+          "/api/drive/images/1IycQTe-IMBf92Hb2N1QN0nsUPNSB_3GH"
         ],
         "specs": [
           {
@@ -16936,9 +16936,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/air-cushion-and-inflatable-void-fill-protective-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1bve8rij6tVbk9Hzaw_m6jnxWdzmJYVb1",
         "galleryImages": [
-          "assets/products/food-processing/air-cushion-and-inflatable-void-fill-protective-packaging-machines-1.jpg"
+          "/api/drive/images/1bve8rij6tVbk9Hzaw_m6jnxWdzmJYVb1"
         ],
         "specs": [
           {
@@ -16981,9 +16981,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/auger-powder-dosing-and-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1pMNtAr8llDy4qHXpXRyM6oUv80MKJVWX",
         "galleryImages": [
-          "assets/products/food-processing/auger-powder-dosing-and-filling-machines-1.jpg"
+          "/api/drive/images/1pMNtAr8llDy4qHXpXRyM6oUv80MKJVWX"
         ],
         "specs": [
           {
@@ -17026,9 +17026,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-aluminium-foil-container-making-presses-1.jpg",
+        "mainImage": "/api/drive/images/1-wcEluai44d0bMvaaOsIS2Q255diI-eJ",
         "galleryImages": [
-          "assets/products/food-processing/automatic-aluminium-foil-container-making-presses-1.jpg"
+          "/api/drive/images/1-wcEluai44d0bMvaaOsIS2Q255diI-eJ"
         ],
         "specs": [
           {
@@ -17071,9 +17071,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-band-bundling-and-stretch-banding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1jR7nbxx87o-3veHbaINs0YARFVKTH-Gs",
         "galleryImages": [
-          "assets/products/food-processing/automatic-band-bundling-and-stretch-banding-machines-1.jpg"
+          "/api/drive/images/1jR7nbxx87o-3veHbaINs0YARFVKTH-Gs"
         ],
         "specs": [
           {
@@ -17116,9 +17116,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-bottle-bundle-shrink-wrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1EeCIMbwootJ072Dr2fUwX8e8NQaHalmN",
         "galleryImages": [
-          "assets/products/food-processing/automatic-bottle-bundle-shrink-wrapping-machines-1.jpg"
+          "/api/drive/images/1EeCIMbwootJ072Dr2fUwX8e8NQaHalmN"
         ],
         "specs": [
           {
@@ -17161,9 +17161,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-bottle-screw-and-ropp-cap-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1dxXK_VbIMp0VUm6_5Tkni0iVJpjgUIsZ",
         "galleryImages": [
-          "assets/products/food-processing/automatic-bottle-screw-and-ropp-cap-sealing-machines-1.jpg"
+          "/api/drive/images/1dxXK_VbIMp0VUm6_5Tkni0iVJpjgUIsZ"
         ],
         "specs": [
           {
@@ -17206,10 +17206,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-bottle-sticker-labelling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1qEzPajJ1-c3yBgttqzWCglxTe5zs-Zh-",
         "galleryImages": [
-          "assets/products/food-processing/automatic-bottle-sticker-labelling-machines-1.jpg",
-          "assets/products/food-processing/automatic-bottle-sticker-labelling-machines-2.jpg"
+          "/api/drive/images/1qEzPajJ1-c3yBgttqzWCglxTe5zs-Zh-",
+          "/api/drive/images/1v9aPnJDzYd2jIru35Wce0NoIGsH5ENg5"
         ],
         "specs": [
           {
@@ -17252,10 +17252,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-bottle-unscrambling-and-feeding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1HBxTzS9IdWdmDXGpuCOQJilmn6Gy3fPa",
         "galleryImages": [
-          "assets/products/food-processing/automatic-bottle-unscrambling-and-feeding-machines-1.jpg",
-          "assets/products/food-processing/automatic-bottle-unscrambling-and-feeding-machines-2.jpg"
+          "/api/drive/images/1HBxTzS9IdWdmDXGpuCOQJilmn6Gy3fPa",
+          "/api/drive/images/1J9lT5TLHLw_8q_enB0Bpr9FTuHL2VRlp"
         ],
         "specs": [
           {
@@ -17298,9 +17298,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-box-cellophane-overwrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1HGQnNOkYdwxumOj3tmOaQE6qG3XZxkZu",
         "galleryImages": [
-          "assets/products/food-processing/automatic-box-cellophane-overwrapping-machines-1.jpg"
+          "/api/drive/images/1HGQnNOkYdwxumOj3tmOaQE6qG3XZxkZu"
         ],
         "specs": [
           {
@@ -17343,9 +17343,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-can-filling-and-seaming-closing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1yQ3wIi7MTc2UQ7bs02If0q2GjBAQcvJ-",
         "galleryImages": [
-          "assets/products/food-processing/automatic-can-filling-and-seaming-closing-machines-1.jpg"
+          "/api/drive/images/1yQ3wIi7MTc2UQ7bs02If0q2GjBAQcvJ-"
         ],
         "specs": [
           {
@@ -17388,9 +17388,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-cap-feeding-sorting-and-elevator-systems-1.jpg",
+        "mainImage": "/api/drive/images/1w0t1iaTzw4IXiU9uUnQ06ey4-ASEWN-q",
         "galleryImages": [
-          "assets/products/food-processing/automatic-cap-feeding-sorting-and-elevator-systems-1.jpg"
+          "/api/drive/images/1w0t1iaTzw4IXiU9uUnQ06ey4-ASEWN-q"
         ],
         "specs": [
           {
@@ -17433,9 +17433,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-carton-erecting-and-case-forming-machines-1.jpg",
+        "mainImage": "/api/drive/images/1G94r-S6ojU1ZyJwO249l7yw0ScnPqbeO",
         "galleryImages": [
-          "assets/products/food-processing/automatic-carton-erecting-and-case-forming-machines-1.jpg"
+          "/api/drive/images/1G94r-S6ojU1ZyJwO249l7yw0ScnPqbeO"
         ],
         "specs": [
           {
@@ -17478,9 +17478,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-carton-folder-gluer-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Hd1rYm43g1Ggu3QZyLDu7Fm5-pXd1oG9",
         "galleryImages": [
-          "assets/products/food-processing/automatic-carton-folder-gluer-machines-1.jpg"
+          "/api/drive/images/1Hd1rYm43g1Ggu3QZyLDu7Fm5-pXd1oG9"
         ],
         "specs": [
           {
@@ -17523,9 +17523,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-carton-taping-and-case-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1A9-UbSVlh2OU_7Ra0Tkx0UVq6SmN9zvf",
         "galleryImages": [
-          "assets/products/food-processing/automatic-carton-taping-and-case-sealing-machines-1.jpg"
+          "/api/drive/images/1A9-UbSVlh2OU_7Ra0Tkx0UVq6SmN9zvf"
         ],
         "specs": [
           {
@@ -17568,9 +17568,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-front-and-back-flat-bottle-labelling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1h0ZHVZICPbar9JlBN8LD6i7-O6POFtw0",
         "galleryImages": [
-          "assets/products/food-processing/automatic-front-and-back-flat-bottle-labelling-machines-1.jpg"
+          "/api/drive/images/1h0ZHVZICPbar9JlBN8LD6i7-O6POFtw0"
         ],
         "specs": [
           {
@@ -17613,9 +17613,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-layer-palletizers-and-depalletizing-lines-1.jpg",
+        "mainImage": "/api/drive/images/1elWLqTaLoPxC5t_ymHh-BlyZqZufJ3zc",
         "galleryImages": [
-          "assets/products/food-processing/automatic-layer-palletizers-and-depalletizing-lines-1.jpg"
+          "/api/drive/images/1elWLqTaLoPxC5t_ymHh-BlyZqZufJ3zc"
         ],
         "specs": [
           {
@@ -17658,10 +17658,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-linear-liquid-bottle-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1mvC1m7g2VFDE63G1xGkWDqrzrFEGrPEn",
         "galleryImages": [
-          "assets/products/food-processing/automatic-linear-liquid-bottle-filling-machines-1.jpg",
-          "assets/products/food-processing/automatic-linear-liquid-bottle-filling-machines-2.jpg"
+          "/api/drive/images/1mvC1m7g2VFDE63G1xGkWDqrzrFEGrPEn",
+          "/api/drive/images/14MAJynDX24FEKoz6cEhOQo2fZK5Xz6hv"
         ],
         "specs": [
           {
@@ -17704,12 +17704,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-masala-processing-plants-1.jpg",
+        "mainImage": "/api/drive/images/1cPCMAiIhKP1O-7ULkpMTXezQvWLVwrpn",
         "galleryImages": [
-          "assets/products/food-processing/automatic-masala-processing-plants-1.jpg",
-          "assets/products/food-processing/automatic-masala-processing-plants-2.jpg",
-          "assets/products/food-processing/automatic-masala-processing-plants-3.jpg",
-          "assets/products/food-processing/automatic-masala-processing-plants-4.jpg"
+          "/api/drive/images/1cPCMAiIhKP1O-7ULkpMTXezQvWLVwrpn",
+          "/api/drive/images/1hpFCEZp1SYi05HM2yrZsFu8Zr-FYoeLX",
+          "/api/drive/images/1Oi4VXnA4E9sRCAOuR403A8P803qR9x7G",
+          "/api/drive/images/1JaqKUqjpzBQLsn2MB13kPruwi8rO3kMX"
         ],
         "specs": [
           {
@@ -17752,9 +17752,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-ointment-and-cream-tube-filling-and-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1OmTqNJTcpVBujwQp8TxHErHzwLhP0-xx",
         "galleryImages": [
-          "assets/products/food-processing/automatic-ointment-and-cream-tube-filling-and-sealing-machines-1.jpg"
+          "/api/drive/images/1OmTqNJTcpVBujwQp8TxHErHzwLhP0-xx"
         ],
         "specs": [
           {
@@ -17797,9 +17797,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-paint-adhesive-and-grease-pail-filling-and-lid-pressing-1.jpg",
+        "mainImage": "/api/drive/images/1NWf8Ay0kOcJRprmn5hf1m4YbzjoEVxEi",
         "galleryImages": [
-          "assets/products/food-processing/automatic-paint-adhesive-and-grease-pail-filling-and-lid-pressing-1.jpg"
+          "/api/drive/images/1NWf8Ay0kOcJRprmn5hf1m4YbzjoEVxEi"
         ],
         "specs": [
           {
@@ -17842,9 +17842,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-pallet-stretch-hood-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/12zWo8U4a4t8J9-4_L_NAz3aisxAqDlSF",
         "galleryImages": [
-          "assets/products/food-processing/automatic-pallet-stretch-hood-packaging-machines-1.jpg"
+          "/api/drive/images/12zWo8U4a4t8J9-4_L_NAz3aisxAqDlSF"
         ],
         "specs": [
           {
@@ -17887,9 +17887,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-print-and-apply-tamp-carton-labelling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ac1naGG_YX2i4BhUocEDQCyXHMT-dkx9",
         "galleryImages": [
-          "assets/products/food-processing/automatic-print-and-apply-tamp-carton-labelling-machines-1.jpg"
+          "/api/drive/images/1ac1naGG_YX2i4BhUocEDQCyXHMT-dkx9"
         ],
         "specs": [
           {
@@ -17932,12 +17932,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-processing-and-concentration-lines-1.jpg",
+        "mainImage": "/api/drive/images/1wuSBQXSsd90SXgww0LeLu3EP6RbJas6Z",
         "galleryImages": [
-          "assets/products/food-processing/automatic-processing-and-concentration-lines-1.jpg",
-          "assets/products/food-processing/automatic-processing-and-concentration-lines-2.jpg",
-          "assets/products/food-processing/automatic-processing-and-concentration-lines-3.jpg",
-          "assets/products/food-processing/automatic-processing-and-concentration-lines-4.jpg"
+          "/api/drive/images/1wuSBQXSsd90SXgww0LeLu3EP6RbJas6Z",
+          "/api/drive/images/1o0ZP1qr-PnfROkqUQI87ACUJ1JzJakF9",
+          "/api/drive/images/1GQlg4SfE3FiQ4-c2PD2RZbAwLYW82Mx5",
+          "/api/drive/images/1nVJdRJX4xGcyuR5okT1T-THI_oULZOea"
         ],
         "specs": [
           {
@@ -17980,10 +17980,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-ropp-cap-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1EsPp-qp6b1LPESgJafCU8ZS0OYtis0CH",
         "galleryImages": [
-          "assets/products/food-processing/automatic-ropp-cap-sealing-machines-1.jpg",
-          "assets/products/food-processing/automatic-ropp-cap-sealing-machines-2.jpg"
+          "/api/drive/images/1EsPp-qp6b1LPESgJafCU8ZS0OYtis0CH",
+          "/api/drive/images/13PaIb9uW9FHW9g7DV3Ma4_o3v137KxRX"
         ],
         "specs": [
           {
@@ -18026,9 +18026,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-spout-pouch-filling-and-capping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1_WWXELW0IPnuod5H3uLo38FkBjDF3pDm",
         "galleryImages": [
-          "assets/products/food-processing/automatic-spout-pouch-filling-and-capping-machines-1.jpg"
+          "/api/drive/images/1_WWXELW0IPnuod5H3uLo38FkBjDF3pDm"
         ],
         "specs": [
           {
@@ -18071,9 +18071,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-top-and-bottom-pouch-and-flat-carton-labellers-1.jpg",
+        "mainImage": "/api/drive/images/16ESLHR5Os0qij7Tqm4b97AUxZCbyRP27",
         "galleryImages": [
-          "assets/products/food-processing/automatic-top-and-bottom-pouch-and-flat-carton-labellers-1.jpg"
+          "/api/drive/images/16ESLHR5Os0qij7Tqm4b97AUxZCbyRP27"
         ],
         "specs": [
           {
@@ -18116,9 +18116,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/automatic-wrap-around-case-packers-1.jpg",
+        "mainImage": "/api/drive/images/1TB64O2e4ZguSTXk4ec3fuUxYRtA0UgId",
         "galleryImages": [
-          "assets/products/food-processing/automatic-wrap-around-case-packers-1.jpg"
+          "/api/drive/images/1TB64O2e4ZguSTXk4ec3fuUxYRtA0UgId"
         ],
         "specs": [
           {
@@ -18161,10 +18161,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/bakery-cooling-conveyors-and-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1u-vU3p8vCPGTDwD0mOG20kMl-xrr1dxy",
         "galleryImages": [
-          "assets/products/food-processing/bakery-cooling-conveyors-and-packaging-machines-1.jpg",
-          "assets/products/food-processing/bakery-cooling-conveyors-and-packaging-machines-2.jpg"
+          "/api/drive/images/1u-vU3p8vCPGTDwD0mOG20kMl-xrr1dxy",
+          "/api/drive/images/1G26yWahAOjGwH9tQG2PoFLdLVO5QRp9o"
         ],
         "specs": [
           {
@@ -18207,10 +18207,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/bakery-rotary-rack-deck-and-tunnel-ovens-1.jpg",
+        "mainImage": "/api/drive/images/13CvhzIe5x5-G23SP-72-6dql7bxqJtL4",
         "galleryImages": [
-          "assets/products/food-processing/bakery-rotary-rack-deck-and-tunnel-ovens-1.jpg",
-          "assets/products/food-processing/bakery-rotary-rack-deck-and-tunnel-ovens-2.jpg"
+          "/api/drive/images/13CvhzIe5x5-G23SP-72-6dql7bxqJtL4",
+          "/api/drive/images/1EYTqjDv4qCfs1mm4afx13TUPNz215nrT"
         ],
         "specs": [
           {
@@ -18253,10 +18253,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/biscuit-cookie-cake-and-pastry-depositors-1.jpg",
+        "mainImage": "/api/drive/images/1OCLx6xgpCR9LqxaQPW2Tz883WkcALMy9",
         "galleryImages": [
-          "assets/products/food-processing/biscuit-cookie-cake-and-pastry-depositors-1.jpg",
-          "assets/products/food-processing/biscuit-cookie-cake-and-pastry-depositors-2.jpg"
+          "/api/drive/images/1OCLx6xgpCR9LqxaQPW2Tz883WkcALMy9",
+          "/api/drive/images/1wNIHIkZ_TJgP0ZGXuNpCg5lS7Ffwf7hi"
         ],
         "specs": [
           {
@@ -18299,10 +18299,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/blast-freezers-and-blast-chillers-1.jpg",
+        "mainImage": "/api/drive/images/1p2Aq_lKjcKyILkgf1SOszpt5islvGYb5",
         "galleryImages": [
-          "assets/products/food-processing/blast-freezers-and-blast-chillers-1.jpg",
-          "assets/products/food-processing/blast-freezers-and-blast-chillers-2.jpg"
+          "/api/drive/images/1p2Aq_lKjcKyILkgf1SOszpt5islvGYb5",
+          "/api/drive/images/1Fe7qifQrd-jzeK-GLiFZYgW0NmHQfXZy"
         ],
         "specs": [
           {
@@ -18345,9 +18345,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/bottle-shrink-sleeve-applicators-and-steam-tunnels-1.jpg",
+        "mainImage": "/api/drive/images/1i8Tl6sGy32-Qch_SxpHPqIPmk3YYQpX8",
         "galleryImages": [
-          "assets/products/food-processing/bottle-shrink-sleeve-applicators-and-steam-tunnels-1.jpg"
+          "/api/drive/images/1i8Tl6sGy32-Qch_SxpHPqIPmk3YYQpX8"
         ],
         "specs": [
           {
@@ -18390,11 +18390,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/bread-making-and-slicing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1-Fb8W9iV0Y7NEbzsza1ZBB44tBZpNBU9",
         "galleryImages": [
-          "assets/products/food-processing/bread-making-and-slicing-machines-1.jpg",
-          "assets/products/food-processing/bread-making-and-slicing-machines-2.jpg",
-          "assets/products/food-processing/bread-making-and-slicing-machines-3.jpg"
+          "/api/drive/images/1-Fb8W9iV0Y7NEbzsza1ZBB44tBZpNBU9",
+          "/api/drive/images/1ONnuKrmrBOA2_21GggiCWnuYOaenBzwg",
+          "/api/drive/images/1Eq_mgNAOw1565W0sPwdNCsXFRqPjzncN"
         ],
         "specs": [
           {
@@ -18437,9 +18437,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/buffet-cereal-dispensers-1.jpg",
+        "mainImage": "/api/drive/images/18XDWgAQTMGG5J9hsKK7DBXEchK26kkAh",
         "galleryImages": [
-          "assets/products/food-processing/buffet-cereal-dispensers-1.jpg"
+          "/api/drive/images/18XDWgAQTMGG5J9hsKK7DBXEchK26kkAh"
         ],
         "specs": [
           {
@@ -18482,10 +18482,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/buffet-display-and-bain-marie-hot-food-counters-1.jpg",
+        "mainImage": "/api/drive/images/1nubn9puelEAqHfbIyaR25CEhw93DOXl3",
         "galleryImages": [
-          "assets/products/food-processing/buffet-display-and-bain-marie-hot-food-counters-1.jpg",
-          "assets/products/food-processing/buffet-display-and-bain-marie-hot-food-counters-2.jpg"
+          "/api/drive/images/1nubn9puelEAqHfbIyaR25CEhw93DOXl3",
+          "/api/drive/images/1coAKzsF8P13x3SB7kaeCGz5DGQ2vbcww"
         ],
         "specs": [
           {
@@ -18528,9 +18528,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/bulk-rice-wheat-flour-dal-and-sugar-bagging-and-sewing-lines-1.jpg",
+        "mainImage": "/api/drive/images/1uvxBo01EFn7Er64a0_ZIXKtDo-zoCNZZ",
         "galleryImages": [
-          "assets/products/food-processing/bulk-rice-wheat-flour-dal-and-sugar-bagging-and-sewing-lines-1.jpg"
+          "/api/drive/images/1uvxBo01EFn7Er64a0_ZIXKtDo-zoCNZZ"
         ],
         "specs": [
           {
@@ -18573,9 +18573,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/butter-making-churners-and-ghee-manufacturing-1.jpg",
+        "mainImage": "/api/drive/images/1TTUX1wLcuGBkJNSy_r5dPoiJMbxFpyep",
         "galleryImages": [
-          "assets/products/food-processing/butter-making-churners-and-ghee-manufacturing-1.jpg"
+          "/api/drive/images/1TTUX1wLcuGBkJNSy_r5dPoiJMbxFpyep"
         ],
         "specs": [
           {
@@ -18618,9 +18618,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cake-display-counters-and-bakery-display-cabinets-1.jpg",
+        "mainImage": "/api/drive/images/1MSxCANFG0yRJ_hk9r9_HXpWNWAfOw6_2",
         "galleryImages": [
-          "assets/products/food-processing/cake-display-counters-and-bakery-display-cabinets-1.jpg"
+          "/api/drive/images/1MSxCANFG0yRJ_hk9r9_HXpWNWAfOw6_2"
         ],
         "specs": [
           {
@@ -18663,9 +18663,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/carpet-cleaning-and-spray-extraction-machines-1.jpg",
+        "mainImage": "/api/drive/images/1_XrAAAwIMbzHbhlUX2lfeX4QW6_KwvqG",
         "galleryImages": [
-          "assets/products/food-processing/carpet-cleaning-and-spray-extraction-machines-1.jpg"
+          "/api/drive/images/1_XrAAAwIMbzHbhlUX2lfeX4QW6_KwvqG"
         ],
         "specs": [
           {
@@ -18708,9 +18708,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/chafing-dishes-electric-and-induction-buffet-warmers-1.jpg",
+        "mainImage": "/api/drive/images/1l3aJhHO_dfTH1cjBxWGOTYZzo9UJQWjj",
         "galleryImages": [
-          "assets/products/food-processing/chafing-dishes-electric-and-induction-buffet-warmers-1.jpg"
+          "/api/drive/images/1l3aJhHO_dfTH1cjBxWGOTYZzo9UJQWjj"
         ],
         "specs": [
           {
@@ -18753,10 +18753,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/chocolate-melting-tempering-and-candy-machines-1.jpg",
+        "mainImage": "/api/drive/images/14aa9gOmAmVfANPTq1lLEsqTE5KAobN7E",
         "galleryImages": [
-          "assets/products/food-processing/chocolate-melting-tempering-and-candy-machines-1.jpg",
-          "assets/products/food-processing/chocolate-melting-tempering-and-candy-machines-2.jpg"
+          "/api/drive/images/14aa9gOmAmVfANPTq1lLEsqTE5KAobN7E",
+          "/api/drive/images/1dmE-vHUfrUTmcQs70L7PdUCHBlUvB57-"
         ],
         "specs": [
           {
@@ -18799,10 +18799,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cold-food-display-counters-and-salad-bars-1.jpg",
+        "mainImage": "/api/drive/images/1hJwoRN4cVmYE3pXgFOeaolRchoPPi6Au",
         "galleryImages": [
-          "assets/products/food-processing/cold-food-display-counters-and-salad-bars-1.jpg",
-          "assets/products/food-processing/cold-food-display-counters-and-salad-bars-2.jpg"
+          "/api/drive/images/1hJwoRN4cVmYE3pXgFOeaolRchoPPi6Au",
+          "/api/drive/images/1hw2gxHljEl7MS926k5L_HteFbREjafAO"
         ],
         "specs": [
           {
@@ -18845,9 +18845,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cold-press-and-wooden-chekku-marachekku-machines-1.jpg",
+        "mainImage": "/api/drive/images/1AzjH0eOtLDDyBAPsVmV7Q57IfKf0DgXm",
         "galleryImages": [
-          "assets/products/food-processing/cold-press-and-wooden-chekku-marachekku-machines-1.jpg"
+          "/api/drive/images/1AzjH0eOtLDDyBAPsVmV7Q57IfKf0DgXm"
         ],
         "specs": [
           {
@@ -18890,9 +18890,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cold-storage-plants-and-walk-in-cold-rooms-1.jpg",
+        "mainImage": "/api/drive/images/195XEeJUO1Xip1JmF5QvVFMBrTyRoC-3b",
         "galleryImages": [
-          "assets/products/food-processing/cold-storage-plants-and-walk-in-cold-rooms-1.jpg"
+          "/api/drive/images/195XEeJUO1Xip1JmF5QvVFMBrTyRoC-3b"
         ],
         "specs": [
           {
@@ -18935,9 +18935,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-and-industrial-wet-and-dry-vacuum-cleaners-1.jpg",
+        "mainImage": "/api/drive/images/1x7oJ8HoVjWFwXcvNI2Oy7OF1mIBBVILz",
         "galleryImages": [
-          "assets/products/food-processing/commercial-and-industrial-wet-and-dry-vacuum-cleaners-1.jpg"
+          "/api/drive/images/1x7oJ8HoVjWFwXcvNI2Oy7OF1mIBBVILz"
         ],
         "specs": [
           {
@@ -18980,9 +18980,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-automatic-donut-making-machines-1.jpg",
+        "mainImage": "/api/drive/images/1VWfj0gkd93cXQZqFOC6S7ot5klfMkGRJ",
         "galleryImages": [
-          "assets/products/food-processing/commercial-automatic-donut-making-machines-1.jpg"
+          "/api/drive/images/1VWfj0gkd93cXQZqFOC6S7ot5klfMkGRJ"
         ],
         "specs": [
           {
@@ -19025,9 +19025,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-beverage-and-cold-juice-dispensers-1.jpg",
+        "mainImage": "/api/drive/images/1Am9wERr9ljzvxS_jPiNDOdDFdkksDGW1",
         "galleryImages": [
-          "assets/products/food-processing/commercial-beverage-and-cold-juice-dispensers-1.jpg"
+          "/api/drive/images/1Am9wERr9ljzvxS_jPiNDOdDFdkksDGW1"
         ],
         "specs": [
           {
@@ -19070,9 +19070,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-chapati-and-roti-making-machines-1.jpg",
+        "mainImage": "/api/drive/images/1lQoW68eofCWkK1JaIpesnBsyUU4D_Zlr",
         "galleryImages": [
-          "assets/products/food-processing/commercial-chapati-and-roti-making-machines-1.jpg"
+          "/api/drive/images/1lQoW68eofCWkK1JaIpesnBsyUU4D_Zlr"
         ],
         "specs": [
           {
@@ -19115,9 +19115,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-cling-film-food-tray-wrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/12Q_u60vLv7py2Q3N_nsF8JKRgFvP8GYu",
         "galleryImages": [
-          "assets/products/food-processing/commercial-cling-film-food-tray-wrapping-machines-1.jpg"
+          "/api/drive/images/12Q_u60vLv7py2Q3N_nsF8JKRgFvP8GYu"
         ],
         "specs": [
           {
@@ -19160,9 +19160,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-coconut-scrapers-1.jpg",
+        "mainImage": "/api/drive/images/1tcTvuaK9LM7PVxcadspPwmGz5AkBboME",
         "galleryImages": [
-          "assets/products/food-processing/commercial-coconut-scrapers-1.jpg"
+          "/api/drive/images/1tcTvuaK9LM7PVxcadspPwmGz5AkBboME"
         ],
         "specs": [
           {
@@ -19205,9 +19205,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-espresso-machines-and-coffee-grinders-1.jpg",
+        "mainImage": "/api/drive/images/1dXTPc9Fr6iPRkl6pSygS74BOX1PpLvMb",
         "galleryImages": [
-          "assets/products/food-processing/commercial-espresso-machines-and-coffee-grinders-1.jpg"
+          "/api/drive/images/1dXTPc9Fr6iPRkl6pSygS74BOX1PpLvMb"
         ],
         "specs": [
           {
@@ -19250,9 +19250,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-food-serving-trolleys-1.jpg",
+        "mainImage": "/api/drive/images/1cm-W-wFNj5hTIaQwwCTo6GJUyJxX4Apj",
         "galleryImages": [
-          "assets/products/food-processing/commercial-food-serving-trolleys-1.jpg"
+          "/api/drive/images/1cm-W-wFNj5hTIaQwwCTo6GJUyJxX4Apj"
         ],
         "specs": [
           {
@@ -19295,9 +19295,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-heavy-duty-and-immersion-hand-blenders-1.jpg",
+        "mainImage": "/api/drive/images/1GplQnjsocX4L4xX3ob3jDLF9g5_jsgUT",
         "galleryImages": [
-          "assets/products/food-processing/commercial-heavy-duty-and-immersion-hand-blenders-1.jpg"
+          "/api/drive/images/1GplQnjsocX4L4xX3ob3jDLF9g5_jsgUT"
         ],
         "specs": [
           {
@@ -19340,9 +19340,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-idli-and-dosa-making-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Xntkd4wknOkEuFtXv9nFVi4zcETMvYrv",
         "galleryImages": [
-          "assets/products/food-processing/commercial-idli-and-dosa-making-machines-1.jpg"
+          "/api/drive/images/1Xntkd4wknOkEuFtXv9nFVi4zcETMvYrv"
         ],
         "specs": [
           {
@@ -19385,9 +19385,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-meat-slicers-bone-saws-and-poultry-cutters-1.jpg",
+        "mainImage": "/api/drive/images/1Au4aFl5naIQcZWopQkUWstAzygWoOiu3",
         "galleryImages": [
-          "assets/products/food-processing/commercial-meat-slicers-bone-saws-and-poultry-cutters-1.jpg"
+          "/api/drive/images/1Au4aFl5naIQcZWopQkUWstAzygWoOiu3"
         ],
         "specs": [
           {
@@ -19430,9 +19430,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-pizza-and-deck-conveyor-ovens-1.jpg",
+        "mainImage": "/api/drive/images/1lBetaPdRe6IgUDPYljviAqnhYMFRNs69",
         "galleryImages": [
-          "assets/products/food-processing/commercial-pizza-and-deck-conveyor-ovens-1.jpg"
+          "/api/drive/images/1lBetaPdRe6IgUDPYljviAqnhYMFRNs69"
         ],
         "specs": [
           {
@@ -19475,9 +19475,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-pot-and-utensil-washing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Dhj082r7Hg_oUE1Qtx0828wKSwtrAZdR",
         "galleryImages": [
-          "assets/products/food-processing/commercial-pot-and-utensil-washing-machines-1.jpg"
+          "/api/drive/images/1Dhj082r7Hg_oUE1Qtx0828wKSwtrAZdR"
         ],
         "specs": [
           {
@@ -19520,9 +19520,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-rice-washing-machines-and-steam-cookers-1.jpg",
+        "mainImage": "/api/drive/images/1jVC-8cNrpmlpUPDPl9i0n9slAgvWoC9t",
         "galleryImages": [
-          "assets/products/food-processing/commercial-rice-washing-machines-and-steam-cookers-1.jpg"
+          "/api/drive/images/1jVC-8cNrpmlpUPDPl9i0n9slAgvWoC9t"
         ],
         "specs": [
           {
@@ -19565,9 +19565,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-tea-makers-and-steam-milk-frothers-1.jpg",
+        "mainImage": "/api/drive/images/1ePQdNYs_uOjzHpGjSwW4waY5KfuH_bA4",
         "galleryImages": [
-          "assets/products/food-processing/commercial-tea-makers-and-steam-milk-frothers-1.jpg"
+          "/api/drive/images/1ePQdNYs_uOjzHpGjSwW4waY5KfuH_bA4"
         ],
         "specs": [
           {
@@ -19610,9 +19610,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/commercial-vegetable-cutters-slicers-and-food-processors-1.jpg",
+        "mainImage": "/api/drive/images/1Xvbbb_oiOuJ20gUy5JBP6fm0qGncvj90",
         "galleryImages": [
-          "assets/products/food-processing/commercial-vegetable-cutters-slicers-and-food-processors-1.jpg"
+          "/api/drive/images/1Xvbbb_oiOuJ20gUy5JBP6fm0qGncvj90"
         ],
         "specs": [
           {
@@ -19655,9 +19655,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/contact-plate-freezers-1.jpg",
+        "mainImage": "/api/drive/images/1mQAvn39h7vQWbqjqkp5jE5eW6Dci_qpi",
         "galleryImages": [
-          "assets/products/food-processing/contact-plate-freezers-1.jpg"
+          "/api/drive/images/1mQAvn39h7vQWbqjqkp5jE5eW6Dci_qpi"
         ],
         "specs": [
           {
@@ -19700,9 +19700,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/continuous-inkjet-cij-batch-and-expiry-coding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1JPttd0Lfs8inRbJjus3CIIyf-W-REXHk",
         "galleryImages": [
-          "assets/products/food-processing/continuous-inkjet-cij-batch-and-expiry-coding-machines-1.jpg"
+          "/api/drive/images/1JPttd0Lfs8inRbJjus3CIIyf-W-REXHk"
         ],
         "specs": [
           {
@@ -19745,11 +19745,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cup-and-meal-tray-heat-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/18lcD_H2H2nc7xwq9I1Qco3CjY_wT4DjO",
         "galleryImages": [
-          "assets/products/food-processing/cup-and-meal-tray-heat-sealing-machines-1.jpg",
-          "assets/products/food-processing/cup-and-meal-tray-heat-sealing-machines-2.jpg",
-          "assets/products/food-processing/cup-and-meal-tray-heat-sealing-machines-3.jpg"
+          "/api/drive/images/18lcD_H2H2nc7xwq9I1Qco3CjY_wT4DjO",
+          "/api/drive/images/1s2EAuv4VnRAQgRtVogxJoXygmJeNCQVV",
+          "/api/drive/images/1l1TyAE7r5-8kZaqf1Dd9cJCs0qUAexD7"
         ],
         "specs": [
           {
@@ -19792,11 +19792,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/cutting-dicing-slicing-chopping-and-shredding-1.jpg",
+        "mainImage": "/api/drive/images/19SokRuc93QO7qQ_m9bRuPsbSWQvfpVON",
         "galleryImages": [
-          "assets/products/food-processing/cutting-dicing-slicing-chopping-and-shredding-1.jpg",
-          "assets/products/food-processing/cutting-dicing-slicing-chopping-and-shredding-2.jpg",
-          "assets/products/food-processing/cutting-dicing-slicing-chopping-and-shredding-3.jpg"
+          "/api/drive/images/19SokRuc93QO7qQ_m9bRuPsbSWQvfpVON",
+          "/api/drive/images/1xsKdoMgsPShkySihsnvZ8Y1hhmT3RhhU",
+          "/api/drive/images/1hyFwRV1bIEOC3GR4fZASjtRZ6zUBnXJu"
         ],
         "specs": [
           {
@@ -19839,9 +19839,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/dal-mile-machine-1.jpg",
+        "mainImage": "/api/drive/images/1U_74UtepbkeXM1iodmhKG3SPK_WOzA8l",
         "galleryImages": [
-          "assets/products/food-processing/dal-mile-machine-1.jpg"
+          "/api/drive/images/1U_74UtepbkeXM1iodmhKG3SPK_WOzA8l"
         ],
         "specs": [
           {
@@ -19884,9 +19884,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/dal-mill-5hp-machine-1.jpg",
+        "mainImage": "/api/drive/images/1ga3eKSoBUkURSei0SXGKZKrTKtcS6-HL",
         "galleryImages": [
-          "assets/products/food-processing/dal-mill-5hp-machine-1.jpg"
+          "/api/drive/images/1ga3eKSoBUkURSei0SXGKZKrTKtcS6-HL"
         ],
         "specs": [
           {
@@ -19929,9 +19929,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/dal-mile-processing-1.jpg",
+        "mainImage": "/api/drive/images/1BXn8K9ZrOv1wMd4eNSg0pQUJC_83QQ6o",
         "galleryImages": [
-          "assets/products/food-processing/dal-mile-processing-1.jpg"
+          "/api/drive/images/1BXn8K9ZrOv1wMd4eNSg0pQUJC_83QQ6o"
         ],
         "specs": [
           {
@@ -19974,11 +19974,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/dough-dividers-rounders-sheeters-and-moulders-1.jpg",
+        "mainImage": "/api/drive/images/17pYWh-5CJhqfzTKRykB2r68mPXmphIm5",
         "galleryImages": [
-          "assets/products/food-processing/dough-dividers-rounders-sheeters-and-moulders-1.jpg",
-          "assets/products/food-processing/dough-dividers-rounders-sheeters-and-moulders-2.jpg",
-          "assets/products/food-processing/dough-dividers-rounders-sheeters-and-moulders-3.jpg"
+          "/api/drive/images/17pYWh-5CJhqfzTKRykB2r68mPXmphIm5",
+          "/api/drive/images/1rjN63XO6uovqG7VaZbhHYaX-lQOIselb",
+          "/api/drive/images/181XDY4VBMOin4PPGxJ_U4IkmLopEm_B4"
         ],
         "specs": [
           {
@@ -20021,10 +20021,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/dough-kneading-spiral-and-planetary-mixers-1.jpg",
+        "mainImage": "/api/drive/images/1O8ZUCdXboOXPoo1kiAHd69_QYmcy0Jhq",
         "galleryImages": [
-          "assets/products/food-processing/dough-kneading-spiral-and-planetary-mixers-1.jpg",
-          "assets/products/food-processing/dough-kneading-spiral-and-planetary-mixers-2.jpg"
+          "/api/drive/images/1O8ZUCdXboOXPoo1kiAHd69_QYmcy0Jhq",
+          "/api/drive/images/15bpEKZQCa9LeiQmvfzie5Zu528GTmmA0"
         ],
         "specs": [
           {
@@ -20067,9 +20067,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/drum-and-bulk-container-net-weight-liquid-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ut8Qb_60OTGlJM2dVJadS-zWPy00gUEh",
         "galleryImages": [
-          "assets/products/food-processing/drum-and-bulk-container-net-weight-liquid-filling-machines-1.jpg"
+          "/api/drive/images/1ut8Qb_60OTGlJM2dVJadS-zWPy00gUEh"
         ],
         "specs": [
           {
@@ -20112,9 +20112,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/duplex-film-and-paper-slitter-rewinder-machines-1.jpg",
+        "mainImage": "/api/drive/images/1i_DoA8tkOv6S5NwlrCSzPJE7HSN0sh3K",
         "galleryImages": [
-          "assets/products/food-processing/duplex-film-and-paper-slitter-rewinder-machines-1.jpg"
+          "/api/drive/images/1i_DoA8tkOv6S5NwlrCSzPJE7HSN0sh3K"
         ],
         "specs": [
           {
@@ -20157,9 +20157,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/electromagnetic-induction-aluminium-foil-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Oim3Zid5neay9aCOtenai_ZMBIFDQrVW",
         "galleryImages": [
-          "assets/products/food-processing/electromagnetic-induction-aluminium-foil-sealing-machines-1.jpg"
+          "/api/drive/images/1Oim3Zid5neay9aCOtenai_ZMBIFDQrVW"
         ],
         "specs": [
           {
@@ -20202,9 +20202,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/electronic-component-and-battery-tape-and-reel-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1gZIj2WsNmaAZjfDkk3z9-akLAOBJLdB1",
         "galleryImages": [
-          "assets/products/food-processing/electronic-component-and-battery-tape-and-reel-packaging-machines-1.jpg"
+          "/api/drive/images/1gZIj2WsNmaAZjfDkk3z9-akLAOBJLdB1"
         ],
         "specs": [
           {
@@ -20247,9 +20247,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/electronic-tablet-and-capsule-counting-bottle-filling-lines-1.jpg",
+        "mainImage": "/api/drive/images/1MBj7O9y_Acy4AyLNV7dVy6VNCEi7TLcf",
         "galleryImages": [
-          "assets/products/food-processing/electronic-tablet-and-capsule-counting-bottle-filling-lines-1.jpg"
+          "/api/drive/images/1MBj7O9y_Acy4AyLNV7dVy6VNCEi7TLcf"
         ],
         "specs": [
           {
@@ -20292,10 +20292,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fish-cleaning-filleting-skinning-and-cutting-1.jpg",
+        "mainImage": "/api/drive/images/1acpPAq6ZFD8gTruyq1GyRhgbjyHFVe7E",
         "galleryImages": [
-          "assets/products/food-processing/fish-cleaning-filleting-skinning-and-cutting-1.jpg",
-          "assets/products/food-processing/fish-cleaning-filleting-skinning-and-cutting-2.jpg"
+          "/api/drive/images/1acpPAq6ZFD8gTruyq1GyRhgbjyHFVe7E",
+          "/api/drive/images/1SvSFLYDIcPe5pxFkasoU8Fub_Oh_GuaA"
         ],
         "specs": [
           {
@@ -20338,9 +20338,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/flatwork-ironers-and-laundry-press-machines-1.jpg",
+        "mainImage": "/api/drive/images/1iTJGri1xsaXI9V6XmGTd4p25Hi0TDNIF",
         "galleryImages": [
-          "assets/products/food-processing/flatwork-ironers-and-laundry-press-machines-1.jpg"
+          "/api/drive/images/1iTJGri1xsaXI9V6XmGTd4p25Hi0TDNIF"
         ],
         "specs": [
           {
@@ -20383,11 +20383,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/flour-mill-atta-chakki-and-roller-mills-1.jpg",
+        "mainImage": "/api/drive/images/1XQPfEpxaVWTFXFhCY-Ewr7qIQ_2vW19F",
         "galleryImages": [
-          "assets/products/food-processing/flour-mill-atta-chakki-and-roller-mills-1.jpg",
-          "assets/products/food-processing/flour-mill-atta-chakki-and-roller-mills-2.jpg",
-          "assets/products/food-processing/flour-mill-atta-chakki-and-roller-mills-3.jpg"
+          "/api/drive/images/1XQPfEpxaVWTFXFhCY-Ewr7qIQ_2vW19F",
+          "/api/drive/images/16aqRTjD_4moTLeuCSz-gE79dcst5J7RD",
+          "/api/drive/images/1EqGhUYkJrjDca5Jnkm9Q3vsOVQ-WHxPh"
         ],
         "specs": [
           {
@@ -20430,9 +20430,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/flying-co-laser-coding-and-marking-systems-1.jpg",
+        "mainImage": "/api/drive/images/1Ng7cRvVzaslmRmuLv-5tn_-X6ZnVuGD2",
         "galleryImages": [
-          "assets/products/food-processing/flying-co-laser-coding-and-marking-systems-1.jpg"
+          "/api/drive/images/1Ng7cRvVzaslmRmuLv-5tn_-X6ZnVuGD2"
         ],
         "specs": [
           {
@@ -20475,9 +20475,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-dehydrators-and-industrial-drying-machines-1.jpg",
+        "mainImage": "/api/drive/images/195rwpYs2ViT65W-oDeA4yJ-54xzaKUle",
         "galleryImages": [
-          "assets/products/food-processing/food-dehydrators-and-industrial-drying-machines-1.jpg"
+          "/api/drive/images/195rwpYs2ViT65W-oDeA4yJ-54xzaKUle"
         ],
         "specs": [
           {
@@ -20520,10 +20520,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-extrusion-machines-1.jpg",
+        "mainImage": "/api/drive/images/1w4XkpyZSFMEk5Q8EOnns9YL1TSj1ojTU",
         "galleryImages": [
-          "assets/products/food-processing/food-extrusion-machines-1.jpg",
-          "assets/products/food-processing/food-extrusion-machines-2.jpg"
+          "/api/drive/images/1w4XkpyZSFMEk5Q8EOnns9YL1TSj1ojTU",
+          "/api/drive/images/1ippxn27sPc4v2JjBUc6o7qOsjaM0yxmc"
         ],
         "specs": [
           {
@@ -20566,10 +20566,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-forming-machines-1.jpg",
+        "mainImage": "/api/drive/images/12wxOuelUvYbUz8gGboas2jyacckw2zuM",
         "galleryImages": [
-          "assets/products/food-processing/food-forming-machines-1.jpg",
-          "assets/products/food-processing/food-forming-machines-2.jpg"
+          "/api/drive/images/12wxOuelUvYbUz8gGboas2jyacckw2zuM",
+          "/api/drive/images/15WJWMwciPOeKeLfgtPd5FpnXHxGtNcVQ"
         ],
         "specs": [
           {
@@ -20612,9 +20612,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-grade-pumps-and-sanitary-valves-1.jpg",
+        "mainImage": "/api/drive/images/1-nRiX1S90x9rOf3MNPpv09aME5Pfjz_q",
         "galleryImages": [
-          "assets/products/food-processing/food-grade-pumps-and-sanitary-valves-1.jpg"
+          "/api/drive/images/1-nRiX1S90x9rOf3MNPpv09aME5Pfjz_q"
         ],
         "specs": [
           {
@@ -20657,9 +20657,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-inspection-systems-metal-detectors-and-x-ray-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Ai_daFKJNmorEzUhdmkdleFme7S3s--r",
         "galleryImages": [
-          "assets/products/food-processing/food-inspection-systems-metal-detectors-and-x-ray-machines-1.jpg"
+          "/api/drive/images/1Ai_daFKJNmorEzUhdmkdleFme7S3s--r"
         ],
         "specs": [
           {
@@ -20702,9 +20702,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/food-processing-conveyors-and-bucket-elevators-1.jpg",
+        "mainImage": "/api/drive/images/1cR8JbrjF5jzLe09tmWZ5MRRTvjTBXaRC",
         "galleryImages": [
-          "assets/products/food-processing/food-processing-conveyors-and-bucket-elevators-1.jpg"
+          "/api/drive/images/1cR8JbrjF5jzLe09tmWZ5MRRTvjTBXaRC"
         ],
         "specs": [
           {
@@ -20747,12 +20747,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fruit-and-vegetable-dehydration-and-drying-machines-1.jpg",
+        "mainImage": "/api/drive/images/1hwczxJBZy94KaEpMTSoSwG_zLcivRApf",
         "galleryImages": [
-          "assets/products/food-processing/fruit-and-vegetable-dehydration-and-drying-machines-1.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-dehydration-and-drying-machines-2.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-dehydration-and-drying-machines-3.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-dehydration-and-drying-machines-4.jpg"
+          "/api/drive/images/1hwczxJBZy94KaEpMTSoSwG_zLcivRApf",
+          "/api/drive/images/1DAiP02JJPzO6IDT5ftUmSTeIn32-Oi5m",
+          "/api/drive/images/1IYjV92ntLsQJ73vQc85TAQTYyAQPePDe",
+          "/api/drive/images/1Nofx2szoiEu-nWcvx2dP8I1XWwrYnu4S"
         ],
         "specs": [
           {
@@ -20795,12 +20795,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fruit-and-vegetable-sorting-and-grading-machines-1.jpg",
+        "mainImage": "/api/drive/images/19IIe9ORpAFOPilTV2WQnaoza5ZdOMLk4",
         "galleryImages": [
-          "assets/products/food-processing/fruit-and-vegetable-sorting-and-grading-machines-1.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-sorting-and-grading-machines-2.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-sorting-and-grading-machines-3.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-sorting-and-grading-machines-4.jpg"
+          "/api/drive/images/19IIe9ORpAFOPilTV2WQnaoza5ZdOMLk4",
+          "/api/drive/images/1wF0Cs-OQNSd1tJYvnZ-uWCJoy9ttzYfH",
+          "/api/drive/images/1etJhWhRPQnV_DGYYoPyjy1vdq0SSQwuD",
+          "/api/drive/images/1SogIAj6AcjiMm5m8XGjMQeGgJFFbueDB"
         ],
         "specs": [
           {
@@ -20843,12 +20843,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fruit-and-vegetable-washing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1fnjSHKdlYcbNa1JQfMUkR5NxeuiSE-K6",
         "galleryImages": [
-          "assets/products/food-processing/fruit-and-vegetable-washing-machines-1.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-washing-machines-2.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-washing-machines-3.jpg",
-          "assets/products/food-processing/fruit-and-vegetable-washing-machines-4.jpg"
+          "/api/drive/images/1fnjSHKdlYcbNa1JQfMUkR5NxeuiSE-K6",
+          "/api/drive/images/1N78PDAtDHxt1fQOUqpJ19aQwUlkgkT4E",
+          "/api/drive/images/1wxigNcz0SmhKSucRFequ7FpVNoM_Crp2",
+          "/api/drive/images/1wjayYbZ1x_EhP8Dy0ZLImnB4E8X9t003"
         ],
         "specs": [
           {
@@ -20891,11 +20891,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fruit-pulping-juice-extraction-and-citrus-juicers-1.jpg",
+        "mainImage": "/api/drive/images/1KIcQz6f-hwkpWvq58zXMaPDF05YoKQmb",
         "galleryImages": [
-          "assets/products/food-processing/fruit-pulping-juice-extraction-and-citrus-juicers-1.jpg",
-          "assets/products/food-processing/fruit-pulping-juice-extraction-and-citrus-juicers-2.jpg",
-          "assets/products/food-processing/fruit-pulping-juice-extraction-and-citrus-juicers-3.jpg"
+          "/api/drive/images/1KIcQz6f-hwkpWvq58zXMaPDF05YoKQmb",
+          "/api/drive/images/1lPP_MnoKYXTPJfpkAZS2-5oT9nKq-TKc",
+          "/api/drive/images/1wAiwyaLMWi20eMcsgX_yc7C0tZHGCm4z"
         ],
         "specs": [
           {
@@ -20938,10 +20938,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/fruit-potato-and-onion-peeling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1bfp0NF83Fn0NeaU9ecUwMHdnc-Hlq8za",
         "galleryImages": [
-          "assets/products/food-processing/fruit-potato-and-onion-peeling-machines-1.jpg",
-          "assets/products/food-processing/fruit-potato-and-onion-peeling-machines-2.jpg"
+          "/api/drive/images/1bfp0NF83Fn0NeaU9ecUwMHdnc-Hlq8za",
+          "/api/drive/images/1rCL-xbimtncXIxXWyqF8-UEkBFGsKKhZ"
         ],
         "specs": [
           {
@@ -20984,9 +20984,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/glass-bottle-crown-capping-and-corking-machines-1.jpg",
+        "mainImage": "/api/drive/images/1DZ7Xy0nqPfAXZ2exrZlsNeBnZnIm1Iho",
         "galleryImages": [
-          "assets/products/food-processing/glass-bottle-crown-capping-and-corking-machines-1.jpg"
+          "/api/drive/images/1DZ7Xy0nqPfAXZ2exrZlsNeBnZnIm1Iho"
         ],
         "specs": [
           {
@@ -21029,9 +21029,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/grain-silos-processing-1.jpg",
+        "mainImage": "/api/drive/images/186vADn-mfXuTFrRBwhTomZOxdrWRiQSx",
         "galleryImages": [
-          "assets/products/food-processing/grain-silos-processing-1.jpg"
+          "/api/drive/images/186vADn-mfXuTFrRBwhTomZOxdrWRiQSx"
         ],
         "specs": [
           {
@@ -21074,9 +21074,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/grainding-machine-1.jpg",
+        "mainImage": "/api/drive/images/1qCc2cP8mi6kgXpOOhTleiNgeAxHHN5nE",
         "galleryImages": [
-          "assets/products/food-processing/grainding-machine-1.jpg"
+          "/api/drive/images/1qCc2cP8mi6kgXpOOhTleiNgeAxHHN5nE"
         ],
         "specs": [
           {
@@ -21119,9 +21119,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/hardware-screw-and-fastener-counting-packing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1qoB1aVdp_iAyK4f8gzJnqfpZuMR6Z_1a",
         "galleryImages": [
-          "assets/products/food-processing/hardware-screw-and-fastener-counting-packing-machines-1.jpg"
+          "/api/drive/images/1qoB1aVdp_iAyK4f8gzJnqfpZuMR6Z_1a"
         ],
         "specs": [
           {
@@ -21164,9 +21164,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/heated-food-holding-and-banquet-cabinets-1.jpg",
+        "mainImage": "/api/drive/images/1169y-eR5lTWaRJB9enZookDwLUoTfz7h",
         "galleryImages": [
-          "assets/products/food-processing/heated-food-holding-and-banquet-cabinets-1.jpg"
+          "/api/drive/images/1169y-eR5lTWaRJB9enZookDwLUoTfz7h"
         ],
         "specs": [
           {
@@ -21209,9 +21209,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/high-pressure-washers-and-steam-cleaning-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ruW3xUuxA4bpoqvrgxKo3Q4b8VOLMlLK",
         "galleryImages": [
-          "assets/products/food-processing/high-pressure-washers-and-steam-cleaning-machines-1.jpg"
+          "/api/drive/images/1ruW3xUuxA4bpoqvrgxKo3Q4b8VOLMlLK"
         ],
         "specs": [
           {
@@ -21254,9 +21254,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/high-speed-automatic-paper-cup-and-bowl-forming-machines-1.jpg",
+        "mainImage": "/api/drive/images/10-zHG6B2DeqfrBOhOqSU3FNGs9pKy2dZ",
         "galleryImages": [
-          "assets/products/food-processing/high-speed-automatic-paper-cup-and-bowl-forming-machines-1.jpg"
+          "/api/drive/images/10-zHG6B2DeqfrBOhOqSU3FNGs9pKy2dZ"
         ],
         "specs": [
           {
@@ -21299,9 +21299,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/high-speed-delta-pick-and-place-packaging-robots-1.jpg",
+        "mainImage": "/api/drive/images/17nMKiO3E0QrVzvTfwh-buM78qWdnw-AL",
         "galleryImages": [
-          "assets/products/food-processing/high-speed-delta-pick-and-place-packaging-robots-1.jpg"
+          "/api/drive/images/17nMKiO3E0QrVzvTfwh-buM78qWdnw-AL"
         ],
         "specs": [
           {
@@ -21344,9 +21344,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/high-speed-rotary-wrap-around-bottle-labelling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1dtEb3GDLGz7sfaw8hqBpycsNgvRtmQx4",
         "galleryImages": [
-          "assets/products/food-processing/high-speed-rotary-wrap-around-bottle-labelling-machines-1.jpg"
+          "/api/drive/images/1dtEb3GDLGz7sfaw8hqBpycsNgvRtmQx4"
         ],
         "specs": [
           {
@@ -21389,9 +21389,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/hood-type-pass-through-dishwashers-1.jpg",
+        "mainImage": "/api/drive/images/1lrwRWmiTZ7pcW6mzw0IR88VfPNCJhk46",
         "galleryImages": [
-          "assets/products/food-processing/hood-type-pass-through-dishwashers-1.jpg"
+          "/api/drive/images/1lrwRWmiTZ7pcW6mzw0IR88VfPNCJhk46"
         ],
         "specs": [
           {
@@ -21434,10 +21434,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/horizontal-and-vertical-continuous-band-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1E1gNATgL6tZfj80hcofBsZ537Z_MBM5T",
         "galleryImages": [
-          "assets/products/food-processing/horizontal-and-vertical-continuous-band-sealing-machines-1.jpg",
-          "assets/products/food-processing/horizontal-and-vertical-continuous-band-sealing-machines-2.jpg"
+          "/api/drive/images/1E1gNATgL6tZfj80hcofBsZ537Z_MBM5T",
+          "/api/drive/images/1r3Svtob06N-RZ7AE5siFI3c4ESPOl6mA"
         ],
         "specs": [
           {
@@ -21480,9 +21480,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/horizontal-cartoning-and-product-inserting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1euuCqvSomUuI1b2_1WZTIUrRCBrTgSQZ",
         "galleryImages": [
-          "assets/products/food-processing/horizontal-cartoning-and-product-inserting-machines-1.jpg"
+          "/api/drive/images/1euuCqvSomUuI1b2_1WZTIUrRCBrTgSQZ"
         ],
         "specs": [
           {
@@ -21525,9 +21525,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/horizontal-form-fill-seal-hffs-flow-wrap-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Wtz427IJ1_fXFwJdX0ZiTxamISGfHeFe",
         "galleryImages": [
-          "assets/products/food-processing/horizontal-form-fill-seal-hffs-flow-wrap-machines-1.jpg"
+          "/api/drive/images/1Wtz427IJ1_fXFwJdX0ZiTxamISGfHeFe"
         ],
         "specs": [
           {
@@ -21570,9 +21570,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/horizontal-orbital-and-axial-roll-stretch-wrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1lP20u6IT_v65AzoAsS7SqifZS9e3cWOV",
         "galleryImages": [
-          "assets/products/food-processing/horizontal-orbital-and-axial-roll-stretch-wrapping-machines-1.jpg"
+          "/api/drive/images/1lP20u6IT_v65AzoAsS7SqifZS9e3cWOV"
         ],
         "specs": [
           {
@@ -21615,9 +21615,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/hydraulic-textile-and-cotton-bale-press-packing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1hDDneU_onSqGvMm-AQu1YxYETkLCstNa",
         "galleryImages": [
-          "assets/products/food-processing/hydraulic-textile-and-cotton-bale-press-packing-machines-1.jpg"
+          "/api/drive/images/1hDDneU_onSqGvMm-AQu1YxYETkLCstNa"
         ],
         "specs": [
           {
@@ -21660,9 +21660,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/ice-cream-manufacturing-and-batch-freezers-1.jpg",
+        "mainImage": "/api/drive/images/10NXSJvwM5JHVlBhKWVDGchWl3IqSPV8G",
         "galleryImages": [
-          "assets/products/food-processing/ice-cream-manufacturing-and-batch-freezers-1.jpg"
+          "/api/drive/images/10NXSJvwM5JHVlBhKWVDGchWl3IqSPV8G"
         ],
         "specs": [
           {
@@ -21705,9 +21705,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/impeller-and-pneumatic-valve-bag-filling-machines-cement-and-fertilizer-1.jpg",
+        "mainImage": "/api/drive/images/1_7dj_tvAf9zDR3-ihNQ2dMVWpS1jCbnm",
         "galleryImages": [
-          "assets/products/food-processing/impeller-and-pneumatic-valve-bag-filling-machines-cement-and-fertilizer-1.jpg"
+          "/api/drive/images/1_7dj_tvAf9zDR3-ihNQ2dMVWpS1jCbnm"
         ],
         "specs": [
           {
@@ -21750,9 +21750,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-and-lpg-gas-cylinder-electronic-filling-carousels-1.jpg",
+        "mainImage": "/api/drive/images/1jPEXu39ntX4D4dbXswBJJzQvhLHlsH9z",
         "galleryImages": [
-          "assets/products/food-processing/industrial-and-lpg-gas-cylinder-electronic-filling-carousels-1.jpg"
+          "/api/drive/images/1jPEXu39ntX4D4dbXswBJJzQvhLHlsH9z"
         ],
         "specs": [
           {
@@ -21795,9 +21795,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-boilers-steam-generators-and-water-chillers-1.jpg",
+        "mainImage": "/api/drive/images/1eH-hYmTAPwScNLkUVmB_vIhIhhmteCt-",
         "galleryImages": [
-          "assets/products/food-processing/industrial-boilers-steam-generators-and-water-chillers-1.jpg"
+          "/api/drive/images/1eH-hYmTAPwScNLkUVmB_vIhIhhmteCt-"
         ],
         "specs": [
           {
@@ -21840,10 +21840,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-deep-fryers-and-continuous-frying-systems-1.jpg",
+        "mainImage": "/api/drive/images/1RssVusgneXK27WERAZ72exOVNOA1x_zx",
         "galleryImages": [
-          "assets/products/food-processing/industrial-deep-fryers-and-continuous-frying-systems-1.jpg",
-          "assets/products/food-processing/industrial-deep-fryers-and-continuous-frying-systems-2.jpg"
+          "/api/drive/images/1RssVusgneXK27WERAZ72exOVNOA1x_zx",
+          "/api/drive/images/1AWbQ9mpchtoHWpr6pvNuMDNsXwAYHdhN"
         ],
         "specs": [
           {
@@ -21886,9 +21886,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-floor-sweepers-1.jpg",
+        "mainImage": "/api/drive/images/1_TVt-hR3GcfqFNJ7TtCdbm2JvB9JhQYa",
         "galleryImages": [
-          "assets/products/food-processing/industrial-floor-sweepers-1.jpg"
+          "/api/drive/images/1_TVt-hR3GcfqFNJ7TtCdbm2JvB9JhQYa"
         ],
         "specs": [
           {
@@ -21931,10 +21931,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-food-ribbon-and-paddle-mixers-1.jpg",
+        "mainImage": "/api/drive/images/13IaJgpYgdm-Eja-_80lXGCHeupSSOrU2",
         "galleryImages": [
-          "assets/products/food-processing/industrial-food-ribbon-and-paddle-mixers-1.jpg",
-          "assets/products/food-processing/industrial-food-ribbon-and-paddle-mixers-2.jpg"
+          "/api/drive/images/13IaJgpYgdm-Eja-_80lXGCHeupSSOrU2",
+          "/api/drive/images/1_8FnhSipRklYZzBJOGsfjAtjIgykGiFu"
         ],
         "specs": [
           {
@@ -21977,12 +21977,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-hammer-mills-1.jpg",
+        "mainImage": "/api/drive/images/1CzRWXfhm67abXGRmgZxE3o1KgkutRzyn",
         "galleryImages": [
-          "assets/products/food-processing/industrial-hammer-mills-1.jpg",
-          "assets/products/food-processing/industrial-hammer-mills-2.jpg",
-          "assets/products/food-processing/industrial-hammer-mills-3.jpg",
-          "assets/products/food-processing/industrial-hammer-mills-4.jpg"
+          "/api/drive/images/1CzRWXfhm67abXGRmgZxE3o1KgkutRzyn",
+          "/api/drive/images/1veGreyQqEO4IrGxIACShfsNj_jWGJTS8",
+          "/api/drive/images/14f8-llLb5edaGjIBxkCJH062AiszYyOL",
+          "/api/drive/images/1YVseTXkNFuKcVjFEkQ_o1GnS1yGoTpgG"
         ],
         "specs": [
           {
@@ -22025,9 +22025,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/industrial-ro-water-treatment-plants-and-filters-1.jpg",
+        "mainImage": "/api/drive/images/1P0Z7AAcNrxUfV9-gmgD3pOrKM-C6LlTd",
         "galleryImages": [
-          "assets/products/food-processing/industrial-ro-water-treatment-plants-and-filters-1.jpg"
+          "/api/drive/images/1P0Z7AAcNrxUfV9-gmgD3pOrKM-C6LlTd"
         ],
         "specs": [
           {
@@ -22070,9 +22070,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/l-bar-sealers-and-heat-shrink-tunnel-machines-1.jpg",
+        "mainImage": "/api/drive/images/14CHO6937seakI52U5npqjXDUCHLQLN6z",
         "galleryImages": [
-          "assets/products/food-processing/l-bar-sealers-and-heat-shrink-tunnel-machines-1.jpg"
+          "/api/drive/images/14CHO6937seakI52U5npqjXDUCHLQLN6z"
         ],
         "specs": [
           {
@@ -22115,9 +22115,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/labelling-date-coding-and-batch-coding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1SZ8oQ2qRwKgOShflYpaipJ0Xz4Znh1Iz",
         "galleryImages": [
-          "assets/products/food-processing/labelling-date-coding-and-batch-coding-machines-1.jpg"
+          "/api/drive/images/1SZ8oQ2qRwKgOShflYpaipJ0Xz4Znh1Iz"
         ],
         "specs": [
           {
@@ -22160,9 +22160,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/linen-handling-and-housekeeping-trolleys-1.jpg",
+        "mainImage": "/api/drive/images/1zKPwvdfr4UMalNPg3Lr-FKkOynnLJAL_",
         "galleryImages": [
-          "assets/products/food-processing/linen-handling-and-housekeeping-trolleys-1.jpg"
+          "/api/drive/images/1zKPwvdfr4UMalNPg3Lr-FKkOynnLJAL_"
         ],
         "specs": [
           {
@@ -22205,9 +22205,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/liquid-oil-bottle-and-cup-filling-and-capping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1jWNCBQWscbHcCGllkElSR4xw_Vn7aa8K",
         "galleryImages": [
-          "assets/products/food-processing/liquid-oil-bottle-and-cup-filling-and-capping-machines-1.jpg"
+          "/api/drive/images/1jWNCBQWscbHcCGllkElSR4xw_Vn7aa8K"
         ],
         "specs": [
           {
@@ -22250,9 +22250,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/masala-pulverizers-1.jpg",
+        "mainImage": "/api/drive/images/1axoNJkqtY8gEt8NArM2DMmlI_buarrhc",
         "galleryImages": [
-          "assets/products/food-processing/masala-pulverizers-1.jpg"
+          "/api/drive/images/1axoNJkqtY8gEt8NArM2DMmlI_buarrhc"
         ],
         "specs": [
           {
@@ -22295,9 +22295,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/meat-bowl-choppers-mixers-and-tenderizers-1.jpg",
+        "mainImage": "/api/drive/images/1Ov0NovH7s3ssdq6ykKAfjVynknqslAe1",
         "galleryImages": [
-          "assets/products/food-processing/meat-bowl-choppers-mixers-and-tenderizers-1.jpg"
+          "/api/drive/images/1Ov0NovH7s3ssdq6ykKAfjVynknqslAe1"
         ],
         "specs": [
           {
@@ -22340,10 +22340,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/meat-cutting-and-slicing-band-saws-1.jpg",
+        "mainImage": "/api/drive/images/1OeYg5doOCwFyg_MBd5Zy67Nu80M4HpwF",
         "galleryImages": [
-          "assets/products/food-processing/meat-cutting-and-slicing-band-saws-1.jpg",
-          "assets/products/food-processing/meat-cutting-and-slicing-band-saws-2.jpg"
+          "/api/drive/images/1OeYg5doOCwFyg_MBd5Zy67Nu80M4HpwF",
+          "/api/drive/images/1wQnPBdoQR5qzJAFEQyunCUb1YSS5xbhE"
         ],
         "specs": [
           {
@@ -22386,9 +22386,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/meat-marinating-vacuum-tumblers-1.jpg",
+        "mainImage": "/api/drive/images/1zJQ56bx_lRaAZ5tUy8JVyA6JqdrPbeaW",
         "galleryImages": [
-          "assets/products/food-processing/meat-marinating-vacuum-tumblers-1.jpg"
+          "/api/drive/images/1zJQ56bx_lRaAZ5tUy8JVyA6JqdrPbeaW"
         ],
         "specs": [
           {
@@ -22431,9 +22431,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/meat-mincing-and-industrial-grinders-1.jpg",
+        "mainImage": "/api/drive/images/17o9848auxEMrrxmoX1bfWjqiCV8Bh8i8",
         "galleryImages": [
-          "assets/products/food-processing/meat-mincing-and-industrial-grinders-1.jpg"
+          "/api/drive/images/17o9848auxEMrrxmoX1bfWjqiCV8Bh8i8"
         ],
         "specs": [
           {
@@ -22476,9 +22476,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/meat-smoking-ovens-and-blast-freezing-systems-1.jpg",
+        "mainImage": "/api/drive/images/1n2_hLfhVzEH_yW-bBD2Mcx2Q8_5C9YKu",
         "galleryImages": [
-          "assets/products/food-processing/meat-smoking-ovens-and-blast-freezing-systems-1.jpg"
+          "/api/drive/images/1n2_hLfhVzEH_yW-bBD2Mcx2Q8_5C9YKu"
         ],
         "specs": [
           {
@@ -22521,10 +22521,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/milk-chilling-units-bulk-milk-coolers-and-storage-tanks-1.jpg",
+        "mainImage": "/api/drive/images/1P4X7yWu8ZBDRytx1ZJUR2YowOlvWPtWC",
         "galleryImages": [
-          "assets/products/food-processing/milk-chilling-units-bulk-milk-coolers-and-storage-tanks-1.jpg",
-          "assets/products/food-processing/milk-chilling-units-bulk-milk-coolers-and-storage-tanks-2.jpg"
+          "/api/drive/images/1P4X7yWu8ZBDRytx1ZJUR2YowOlvWPtWC",
+          "/api/drive/images/1Y3jf0NdHDAGTnErw4HzNUFgtEqmgTB6s"
         ],
         "specs": [
           {
@@ -22567,9 +22567,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/milk-cream-separators-1.jpg",
+        "mainImage": "/api/drive/images/1wx9W5keaV-inyGdaqJxU9k1aEo3LP9vJ",
         "galleryImages": [
-          "assets/products/food-processing/milk-cream-separators-1.jpg"
+          "/api/drive/images/1wx9W5keaV-inyGdaqJxU9k1aEo3LP9vJ"
         ],
         "specs": [
           {
@@ -22612,9 +22612,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/milk-filling-and-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1bqWpAtl2_T4wya2J5ytTnVERmlAvm5yy",
         "galleryImages": [
-          "assets/products/food-processing/milk-filling-and-packaging-machines-1.jpg"
+          "/api/drive/images/1bqWpAtl2_T4wya2J5ytTnVERmlAvm5yy"
         ],
         "specs": [
           {
@@ -22657,10 +22657,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/milk-powder-plants-and-dairy-cip-cleaning-systems-1.jpg",
+        "mainImage": "/api/drive/images/1UY2_5mWJar_OPw29vreTYTHSN7Nf-f1g",
         "galleryImages": [
-          "assets/products/food-processing/milk-powder-plants-and-dairy-cip-cleaning-systems-1.jpg",
-          "assets/products/food-processing/milk-powder-plants-and-dairy-cip-cleaning-systems-2.jpg"
+          "/api/drive/images/1UY2_5mWJar_OPw29vreTYTHSN7Nf-f1g",
+          "/api/drive/images/1sZhl8XGF2K5u8PO952QKp3F-PA7cKLIn"
         ],
         "specs": [
           {
@@ -22703,11 +22703,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/milk-processing-plants-pasteurizers-and-homogenizers-1.jpg",
+        "mainImage": "/api/drive/images/16Xa94wF8j9RL9406vJdL38nxAtO0Nwuj",
         "galleryImages": [
-          "assets/products/food-processing/milk-processing-plants-pasteurizers-and-homogenizers-1.jpg",
-          "assets/products/food-processing/milk-processing-plants-pasteurizers-and-homogenizers-2.jpg",
-          "assets/products/food-processing/milk-processing-plants-pasteurizers-and-homogenizers-3.jpg"
+          "/api/drive/images/16Xa94wF8j9RL9406vJdL38nxAtO0Nwuj",
+          "/api/drive/images/1uo6nn7d8Eiwf7Ku7KIDcKppaCrJqPCpK",
+          "/api/drive/images/1RYdwIajQV0fW6tckp7cb1Q6gJ11G-gTA"
         ],
         "specs": [
           {
@@ -22750,10 +22750,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/multi-head-weigher-granule-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/13U7p9cWDU5Crs5r9b0IZN7YIKtltk6mT",
         "galleryImages": [
-          "assets/products/food-processing/multi-head-weigher-granule-filling-machines-1.jpg",
-          "assets/products/food-processing/multi-head-weigher-granule-filling-machines-2.jpg"
+          "/api/drive/images/13U7p9cWDU5Crs5r9b0IZN7YIKtltk6mT",
+          "/api/drive/images/1OYV3WszIJ8DVrezzaFDwgV6jA5Kc7GKf"
         ],
         "specs": [
           {
@@ -22796,9 +22796,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/multi-lane-stick-pack-and-sachet-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Ollblt5VB5_KFD27zQ7hBypdc3_r-WML",
         "galleryImages": [
-          "assets/products/food-processing/multi-lane-stick-pack-and-sachet-packaging-machines-1.jpg"
+          "/api/drive/images/1Ollblt5VB5_KFD27zQ7hBypdc3_r-WML"
         ],
         "specs": [
           {
@@ -22841,10 +22841,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/multihead-weighers-and-automatic-weighing-filling-systems-1.jpg",
+        "mainImage": "/api/drive/images/1feu35q8yDqGeD_2AZUPJWyz8Mf0_-sHj",
         "galleryImages": [
-          "assets/products/food-processing/multihead-weighers-and-automatic-weighing-filling-systems-1.jpg",
-          "assets/products/food-processing/multihead-weighers-and-automatic-weighing-filling-systems-2.jpg"
+          "/api/drive/images/1feu35q8yDqGeD_2AZUPJWyz8Mf0_-sHj",
+          "/api/drive/images/1LyBigobOB6MiB9V1q9ZIJM_FoxkMiaGP"
         ],
         "specs": [
           {
@@ -22887,9 +22887,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/nitrogen-flushed-snack-and-chips-multi-head-packing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1KhTBl3LKlkU_kMeCDS8CcBwqfzHRdK3A",
         "galleryImages": [
-          "assets/products/food-processing/nitrogen-flushed-snack-and-chips-multi-head-packing-machines-1.jpg"
+          "/api/drive/images/1KhTBl3LKlkU_kMeCDS8CcBwqfzHRdK3A"
         ],
         "specs": [
           {
@@ -22932,9 +22932,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/oil-expeller-and-seed-extraction-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Ukayhrm7Tm0wCPok9N0F_bTQcEISGulX",
         "galleryImages": [
-          "assets/products/food-processing/oil-expeller-and-seed-extraction-machines-1.jpg"
+          "/api/drive/images/1Ukayhrm7Tm0wCPok9N0F_bTQcEISGulX"
         ],
         "specs": [
           {
@@ -22977,11 +22977,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/oil-filling-and-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1G3xDBHWNLnRaPhco3UKfjm-Ww1N1Z0ld",
         "galleryImages": [
-          "assets/products/food-processing/oil-filling-and-packaging-machines-1.jpg",
-          "assets/products/food-processing/oil-filling-and-packaging-machines-2.jpg",
-          "assets/products/food-processing/oil-filling-and-packaging-machines-3.jpg"
+          "/api/drive/images/1G3xDBHWNLnRaPhco3UKfjm-Ww1N1Z0ld",
+          "/api/drive/images/1pn8COBswXbZFE_z0iQ_1Uf7xdVZb-7dc",
+          "/api/drive/images/1T7FRo1muaaPhAsMLluv06focLn1xd_9I"
         ],
         "specs": [
           {
@@ -23024,10 +23024,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/oil-filter-press-machines-1.jpg",
+        "mainImage": "/api/drive/images/1MRSfglnoUkE2n8q9Y9-kYAGGAkOO07xG",
         "galleryImages": [
-          "assets/products/food-processing/oil-filter-press-machines-1.jpg",
-          "assets/products/food-processing/oil-filter-press-machines-2.jpg"
+          "/api/drive/images/1MRSfglnoUkE2n8q9Y9-kYAGGAkOO07xG",
+          "/api/drive/images/1JJXpnh3_9F4YHakCdfQFNSiHQxi10oDE"
         ],
         "specs": [
           {
@@ -23070,10 +23070,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/oil-refining-plants-and-storage-tanks-1.jpg",
+        "mainImage": "/api/drive/images/1g-JMiPDrnpcbVGdC2JHdfPR8qImjP0mG",
         "galleryImages": [
-          "assets/products/food-processing/oil-refining-plants-and-storage-tanks-1.jpg",
-          "assets/products/food-processing/oil-refining-plants-and-storage-tanks-2.jpg"
+          "/api/drive/images/1g-JMiPDrnpcbVGdC2JHdfPR8qImjP0mG",
+          "/api/drive/images/1dEkNfwV3_r7oGQ8LuxO66zqLRxgu2prc"
         ],
         "specs": [
           {
@@ -23116,9 +23116,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/online-thermal-inkjet-tij-cartridge-coders-1.jpg",
+        "mainImage": "/api/drive/images/1UbA9nLCMqanHoh4BNxYCzdKApNt4XeeI",
         "galleryImages": [
-          "assets/products/food-processing/online-thermal-inkjet-tij-cartridge-coders-1.jpg"
+          "/api/drive/images/1UbA9nLCMqanHoh4BNxYCzdKApNt4XeeI"
         ],
         "specs": [
           {
@@ -23161,9 +23161,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/optical-vision-and-visual-bottle-inspection-machines-1.jpg",
+        "mainImage": "/api/drive/images/1t8d7eMtelcI_COFS4aAxoTejgvJlNcc1",
         "galleryImages": [
-          "assets/products/food-processing/optical-vision-and-visual-bottle-inspection-machines-1.jpg"
+          "/api/drive/images/1t8d7eMtelcI_COFS4aAxoTejgvJlNcc1"
         ],
         "specs": [
           {
@@ -23206,9 +23206,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/paneer-and-cheese-making-and-press-machines-1.jpg",
+        "mainImage": "/api/drive/images/1f5CPvcTNLCBBmLlDwXj7ghkMr8k4Ks5Z",
         "galleryImages": [
-          "assets/products/food-processing/paneer-and-cheese-making-and-press-machines-1.jpg"
+          "/api/drive/images/1f5CPvcTNLCBBmLlDwXj7ghkMr8k4Ks5Z"
         ],
         "specs": [
           {
@@ -23251,9 +23251,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/pharmaceutical-blister-and-alu-alu-strip-packaging-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Fg7efZhpzEdUNcJIxZBSB771z4dMiaFu",
         "galleryImages": [
-          "assets/products/food-processing/pharmaceutical-blister-and-alu-alu-strip-packaging-machines-1.jpg"
+          "/api/drive/images/1Fg7efZhpzEdUNcJIxZBSB771z4dMiaFu"
         ],
         "specs": [
           {
@@ -23296,9 +23296,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/pneumatic-piston-liquid-and-viscous-paste-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1VGGghEL-MkrRYHuCRMCRAvbV1sHButua",
         "galleryImages": [
-          "assets/products/food-processing/pneumatic-piston-liquid-and-viscous-paste-filling-machines-1.jpg"
+          "/api/drive/images/1VGGghEL-MkrRYHuCRMCRAvbV1sHButua"
         ],
         "specs": [
           {
@@ -23341,10 +23341,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/poultry-processing-and-chicken-plucking-machines-1.jpg",
+        "mainImage": "/api/drive/images/1-kafXduz3vF2nz0XirXmYYPOYPpHA1tz",
         "galleryImages": [
-          "assets/products/food-processing/poultry-processing-and-chicken-plucking-machines-1.jpg",
-          "assets/products/food-processing/poultry-processing-and-chicken-plucking-machines-2.jpg"
+          "/api/drive/images/1-kafXduz3vF2nz0XirXmYYPOYPpHA1tz",
+          "/api/drive/images/1O6hi65LMkKUAcORnkSo7qy438nMeHoYv"
         ],
         "specs": [
           {
@@ -23387,9 +23387,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/powder-granule-and-sachet-auger-packing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1YL8g235vjQ_eIauozoKl4ErGxGIGuNdb",
         "galleryImages": [
-          "assets/products/food-processing/powder-granule-and-sachet-auger-packing-machines-1.jpg"
+          "/api/drive/images/1YL8g235vjQ_eIauozoKl4ErGxGIGuNdb"
         ],
         "specs": [
           {
@@ -23432,9 +23432,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rack-conveyor-and-flight-dishwashing-systems-1.jpg",
+        "mainImage": "/api/drive/images/1yDVRicWjqoeawbViCl9xZXBaStX0nYyy",
         "galleryImages": [
-          "assets/products/food-processing/rack-conveyor-and-flight-dishwashing-systems-1.jpg"
+          "/api/drive/images/1yDVRicWjqoeawbViCl9xZXBaStX0nYyy"
         ],
         "specs": [
           {
@@ -23477,11 +23477,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rice-milling-hulling-and-paddy-dehusking-1.jpg",
+        "mainImage": "/api/drive/images/1NamulLEhJm5KvIrCHIyNTkIprlARSRqW",
         "galleryImages": [
-          "assets/products/food-processing/rice-milling-hulling-and-paddy-dehusking-1.jpg",
-          "assets/products/food-processing/rice-milling-hulling-and-paddy-dehusking-2.jpg",
-          "assets/products/food-processing/rice-milling-hulling-and-paddy-dehusking-3.jpg"
+          "/api/drive/images/1NamulLEhJm5KvIrCHIyNTkIprlARSRqW",
+          "/api/drive/images/12l_biGbOTLIgEedDPiECpQSaWBsOsLHv",
+          "/api/drive/images/10CsyeDm-D3ZWGPSPSpVQ8yCZcQgbUD0i"
         ],
         "specs": [
           {
@@ -23524,9 +23524,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rice-polishing-and-colour-sorting-1.jpg",
+        "mainImage": "/api/drive/images/13YCHnaWtwAq3EQjcqX1RV-xoT0MpK_-t",
         "galleryImages": [
-          "assets/products/food-processing/rice-polishing-and-colour-sorting-1.jpg"
+          "/api/drive/images/13YCHnaWtwAq3EQjcqX1RV-xoT0MpK_-t"
         ],
         "specs": [
           {
@@ -23569,10 +23569,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/robotic-case-bag-and-bottle-palletizing-systems-1.jpg",
+        "mainImage": "/api/drive/images/1Es-sTkeDKk1Kv9rmQbES3x-xIKQGox9J",
         "galleryImages": [
-          "assets/products/food-processing/robotic-case-bag-and-bottle-palletizing-systems-1.jpg",
-          "assets/products/food-processing/robotic-case-bag-and-bottle-palletizing-systems-2.jpg"
+          "/api/drive/images/1Es-sTkeDKk1Kv9rmQbES3x-xIKQGox9J",
+          "/api/drive/images/12es8Dvk7_bIztT4PTJoQDEAlNVKQNbn3"
         ],
         "specs": [
           {
@@ -23615,9 +23615,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rotary-and-tunnel-bottle-washing-and-rinsing-machines-1.jpg",
+        "mainImage": "/api/drive/images/15gEyTmuVn10unELgCP_aI3QaLYRtxETO",
         "galleryImages": [
-          "assets/products/food-processing/rotary-and-tunnel-bottle-washing-and-rinsing-machines-1.jpg"
+          "/api/drive/images/15gEyTmuVn10unELgCP_aI3QaLYRtxETO"
         ],
         "specs": [
           {
@@ -23660,9 +23660,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rotary-arm-pallet-stretch-wrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1QYiKYNjstaYEYtUpk5LKafGwu_P0F59Q",
         "galleryImages": [
-          "assets/products/food-processing/rotary-arm-pallet-stretch-wrapping-machines-1.jpg"
+          "/api/drive/images/1QYiKYNjstaYEYtUpk5LKafGwu_P0F59Q"
         ],
         "specs": [
           {
@@ -23705,9 +23705,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rotary-dairy-yogurt-ghee-and-ice-cream-cup-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/15l20lTwiNYsVRZyMphRV1bXkvleggxla",
         "galleryImages": [
-          "assets/products/food-processing/rotary-dairy-yogurt-ghee-and-ice-cream-cup-filling-machines-1.jpg"
+          "/api/drive/images/15l20lTwiNYsVRZyMphRV1bXkvleggxla"
         ],
         "specs": [
           {
@@ -23750,9 +23750,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rotary-premade-stand-up-and-zipper-pouch-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1UhGvPbv0gZ1mAQESkM1FLDbJE_Xay2jk",
         "galleryImages": [
-          "assets/products/food-processing/rotary-premade-stand-up-and-zipper-pouch-filling-machines-1.jpg"
+          "/api/drive/images/1UhGvPbv0gZ1mAQESkM1FLDbJE_Xay2jk"
         ],
         "specs": [
           {
@@ -23795,10 +23795,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/rotary-water-and-beverage-rinsing-filling-capping-monoblocks-1.jpg",
+        "mainImage": "/api/drive/images/1Feb0HHM9fLwVHvRjSo8KXCtimAxYJ3IY",
         "galleryImages": [
-          "assets/products/food-processing/rotary-water-and-beverage-rinsing-filling-capping-monoblocks-1.jpg",
-          "assets/products/food-processing/rotary-water-and-beverage-rinsing-filling-capping-monoblocks-2.jpg"
+          "/api/drive/images/1Feb0HHM9fLwVHvRjSo8KXCtimAxYJ3IY",
+          "/api/drive/images/19y6oYneuN0x3cCvP832kIMu-dLUvg163"
         ],
         "specs": [
           {
@@ -23841,9 +23841,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/sausage-filling-and-processing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1QEzfZu37UXbX1HbQYpQMcc6_J9TBzwRw",
         "galleryImages": [
-          "assets/products/food-processing/sausage-filling-and-processing-machines-1.jpg"
+          "/api/drive/images/1QEzfZu37UXbX1HbQYpQMcc6_J9TBzwRw"
         ],
         "specs": [
           {
@@ -23886,10 +23886,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/seed-cleaning-roasting-and-pre-processing-1.jpg",
+        "mainImage": "/api/drive/images/1N4Rm7D4VT9IYvWqvcxKus4kWpA_z1-lK",
         "galleryImages": [
-          "assets/products/food-processing/seed-cleaning-roasting-and-pre-processing-1.jpg",
-          "assets/products/food-processing/seed-cleaning-roasting-and-pre-processing-2.jpg"
+          "/api/drive/images/1N4Rm7D4VT9IYvWqvcxKus4kWpA_z1-lK",
+          "/api/drive/images/11scP_v_3aGjLGSokdgvvoNw9Er0-uCWX"
         ],
         "specs": [
           {
@@ -23932,9 +23932,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/semi-automatic-and-automatic-arch-carton-strapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1W1SPSHEh0z5F89hh-PjHye9JKE6ZgJpT",
         "galleryImages": [
-          "assets/products/food-processing/semi-automatic-and-automatic-arch-carton-strapping-machines-1.jpg"
+          "/api/drive/images/1W1SPSHEh0z5F89hh-PjHye9JKE6ZgJpT"
         ],
         "specs": [
           {
@@ -23977,10 +23977,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/semi-automatic-tabletop-round-bottle-sticker-labellers-1.jpg",
+        "mainImage": "/api/drive/images/11RGPPk4gNoH0fI90nkikIu8KICtONVsr",
         "galleryImages": [
-          "assets/products/food-processing/semi-automatic-tabletop-round-bottle-sticker-labellers-1.jpg",
-          "assets/products/food-processing/semi-automatic-tabletop-round-bottle-sticker-labellers-2.jpg"
+          "/api/drive/images/11RGPPk4gNoH0fI90nkikIu8KICtONVsr",
+          "/api/drive/images/1owwZaIq8led4M9IB0uac8PlPZKI8FyaR"
         ],
         "specs": [
           {
@@ -24023,10 +24023,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/shrink-wrapping-carton-packing-and-packaging-lines-1.jpg",
+        "mainImage": "/api/drive/images/1aleMwOjboan4Xm-VfhNs9151dCM1iI8z",
         "galleryImages": [
-          "assets/products/food-processing/shrink-wrapping-carton-packing-and-packaging-lines-1.jpg",
-          "assets/products/food-processing/shrink-wrapping-carton-packing-and-packaging-lines-2.jpg"
+          "/api/drive/images/1aleMwOjboan4Xm-VfhNs9151dCM1iI8z",
+          "/api/drive/images/1imb1KJbIdUe2Gm6oyiZaQgrRQ5zca-Ce"
         ],
         "specs": [
           {
@@ -24069,9 +24069,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/single-and-double-chamber-vacuum-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1lZEV08Ca1dUFJdftHTxAoUpVKA9VCTb0",
         "galleryImages": [
-          "assets/products/food-processing/single-and-double-chamber-vacuum-sealing-machines-1.jpg"
+          "/api/drive/images/1lZEV08Ca1dUFJdftHTxAoUpVKA9VCTb0"
         ],
         "specs": [
           {
@@ -24114,9 +24114,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/softy-and-soft-serve-ice-cream-machines-1.jpg",
+        "mainImage": "/api/drive/images/1V-2M5AhluJg7Xa2peLQpPguV8f-o-yUy",
         "galleryImages": [
-          "assets/products/food-processing/softy-and-soft-serve-ice-cream-machines-1.jpg"
+          "/api/drive/images/1V-2M5AhluJg7Xa2peLQpPguV8f-o-yUy"
         ],
         "specs": [
           {
@@ -24159,9 +24159,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/spice-mixing-and-ribbon-blender-1.jpg",
+        "mainImage": "/api/drive/images/1lGRNtVteeVDbTwFi-acCXEb5AvmQRNcC",
         "galleryImages": [
-          "assets/products/food-processing/spice-mixing-and-ribbon-blender-1.jpg"
+          "/api/drive/images/1lGRNtVteeVDbTwFi-acCXEb5AvmQRNcC"
         ],
         "specs": [
           {
@@ -24204,11 +24204,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/spice-mixing-and-ribbon-blenders-1.jpg",
+        "mainImage": "/api/drive/images/1V6nfDB594RkYyLBgGW6o_OhLWq8tKCRK",
         "galleryImages": [
-          "assets/products/food-processing/spice-mixing-and-ribbon-blenders-1.jpg",
-          "assets/products/food-processing/spice-mixing-and-ribbon-blenders-2.jpg",
-          "assets/products/food-processing/spice-mixing-and-ribbon-blenders-3.jpg"
+          "/api/drive/images/1V6nfDB594RkYyLBgGW6o_OhLWq8tKCRK",
+          "/api/drive/images/15KX5D1Cy6LT8MvBNwtwBhR4PqdD28E0D",
+          "/api/drive/images/17MtoirDXqxY8WnJRuNGb-CMe4LxAvRa1"
         ],
         "specs": [
           {
@@ -24251,11 +24251,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/spice-roasting-and-drying-machines-1.jpg",
+        "mainImage": "/api/drive/images/1vVl2HIYNXRd-O_MEKnHReUhyR7w5wzdO",
         "galleryImages": [
-          "assets/products/food-processing/spice-roasting-and-drying-machines-1.jpg",
-          "assets/products/food-processing/spice-roasting-and-drying-machines-2.jpg",
-          "assets/products/food-processing/spice-roasting-and-drying-machines-3.jpg"
+          "/api/drive/images/1vVl2HIYNXRd-O_MEKnHReUhyR7w5wzdO",
+          "/api/drive/images/1j98srOWEYClBdonGl45xSX8_u92xCC14",
+          "/api/drive/images/1dO4WyOa1DIBR701uo7AAO4GqbzsYYw7b"
         ],
         "specs": [
           {
@@ -24298,12 +24298,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/spice-sieving-screening-and-destoning-1.jpg",
+        "mainImage": "/api/drive/images/1tq0ly3L8XCUQJtr0Wj3eODyKq1e-sTL_",
         "galleryImages": [
-          "assets/products/food-processing/spice-sieving-screening-and-destoning-1.jpg",
-          "assets/products/food-processing/spice-sieving-screening-and-destoning-2.jpg",
-          "assets/products/food-processing/spice-sieving-screening-and-destoning-3.jpg",
-          "assets/products/food-processing/spice-sieving-screening-and-destoning-4.jpg"
+          "/api/drive/images/1tq0ly3L8XCUQJtr0Wj3eODyKq1e-sTL_",
+          "/api/drive/images/1Y35krx_E22VBxlpIJeGAtCeLPm428y37",
+          "/api/drive/images/1z7xys5eXxuPFfGG0YJ-MwuEDrGeVd-Kv",
+          "/api/drive/images/1aOfV1KYcT6pAvrkzc_lLjds3Jk-9pU2X"
         ],
         "specs": [
           {
@@ -24346,9 +24346,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/stainless-steel-storage-and-food-grade-mixing-tanks-1.jpg",
+        "mainImage": "/api/drive/images/1D3ZEBYQUBUtkauiRnTwfGsI22c4IWjCM",
         "galleryImages": [
-          "assets/products/food-processing/stainless-steel-storage-and-food-grade-mixing-tanks-1.jpg"
+          "/api/drive/images/1D3ZEBYQUBUtkauiRnTwfGsI22c4IWjCM"
         ],
         "specs": [
           {
@@ -24391,9 +24391,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/steam-cooking-vessels-kettles-and-tilting-pans-1.jpg",
+        "mainImage": "/api/drive/images/1LA1leq8hVzv5FMMO_Yeckdb4zI4sC58-",
         "galleryImages": [
-          "assets/products/food-processing/steam-cooking-vessels-kettles-and-tilting-pans-1.jpg"
+          "/api/drive/images/1LA1leq8hVzv5FMMO_Yeckdb4zI4sC58-"
         ],
         "specs": [
           {
@@ -24436,9 +24436,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/sterile-ampoule-vial-and-syringe-filling-and-sealing-lines-1.jpg",
+        "mainImage": "/api/drive/images/1h3Md8PboEbp5gI_qVhqZxFIwdgHtLyBc",
         "galleryImages": [
-          "assets/products/food-processing/sterile-ampoule-vial-and-syringe-filling-and-sealing-lines-1.jpg"
+          "/api/drive/images/1h3Md8PboEbp5gI_qVhqZxFIwdgHtLyBc"
         ],
         "specs": [
           {
@@ -24481,11 +24481,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/tabletop-and-foot-pedal-impulse-bag-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1BqBhdHmJ6m2MUDVFptIsXZfYyLPnTiy-",
         "galleryImages": [
-          "assets/products/food-processing/tabletop-and-foot-pedal-impulse-bag-sealing-machines-1.jpg",
-          "assets/products/food-processing/tabletop-and-foot-pedal-impulse-bag-sealing-machines-2.jpg",
-          "assets/products/food-processing/tabletop-and-foot-pedal-impulse-bag-sealing-machines-3.jpg"
+          "/api/drive/images/1BqBhdHmJ6m2MUDVFptIsXZfYyLPnTiy-",
+          "/api/drive/images/1kyhZKU5Ey2n5PYzvgHVtBRM0WUPKg7hK",
+          "/api/drive/images/1xxB1KzZmn2KPIfbj6m8ismWke7WQXuh4"
         ],
         "specs": [
           {
@@ -24528,9 +24528,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/thermal-transfer-overprinting-tto-ribbon-coders-1.jpg",
+        "mainImage": "/api/drive/images/1KLJuOQtqV208_V6KcHP-cMvdw9D3VgSV",
         "galleryImages": [
-          "assets/products/food-processing/thermal-transfer-overprinting-tto-ribbon-coders-1.jpg"
+          "/api/drive/images/1KLJuOQtqV208_V6KcHP-cMvdw9D3VgSV"
         ],
         "specs": [
           {
@@ -24573,9 +24573,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/thermoforming-vacuum-skin-packaging-vsp-machines-1.jpg",
+        "mainImage": "/api/drive/images/1xWmlstf2YmQ1WMYF8eMqDXvASdn7IPkQ",
         "galleryImages": [
-          "assets/products/food-processing/thermoforming-vacuum-skin-packaging-vsp-machines-1.jpg"
+          "/api/drive/images/1xWmlstf2YmQ1WMYF8eMqDXvASdn7IPkQ"
         ],
         "specs": [
           {
@@ -24618,9 +24618,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/three-and-four-side-seal-liquid-and-paste-sachet-machines-1.jpg",
+        "mainImage": "/api/drive/images/1szZECzapaBZKI9Acow3K9ekM9tsPBUV_",
         "galleryImages": [
-          "assets/products/food-processing/three-and-four-side-seal-liquid-and-paste-sachet-machines-1.jpg"
+          "/api/drive/images/1szZECzapaBZKI9Acow3K9ekM9tsPBUV_"
         ],
         "specs": [
           {
@@ -24663,9 +24663,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/top-load-side-load-and-robotic-case-packing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1jPSzE2UwBVxMZF-KAfD3PQluocQd_bCC",
         "galleryImages": [
-          "assets/products/food-processing/top-load-side-load-and-robotic-case-packing-machines-1.jpg"
+          "/api/drive/images/1jPSzE2UwBVxMZF-KAfD3PQluocQd_bCC"
         ],
         "specs": [
           {
@@ -24708,9 +24708,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/trigger-sprayer-and-lotion-pump-dispenser-capping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1dIIHBGSr4WLCm35UaR6BwpLwL1MVATEV",
         "galleryImages": [
-          "assets/products/food-processing/trigger-sprayer-and-lotion-pump-dispenser-capping-machines-1.jpg"
+          "/api/drive/images/1dIIHBGSr4WLCm35UaR6BwpLwL1MVATEV"
         ],
         "specs": [
           {
@@ -24753,9 +24753,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/tunnel-iqf-and-spiral-freezers-1.jpg",
+        "mainImage": "/api/drive/images/1V4wt5j8lTtpN8hwwZWF2G-9KE0vMpVXY",
         "galleryImages": [
-          "assets/products/food-processing/tunnel-iqf-and-spiral-freezers-1.jpg"
+          "/api/drive/images/1V4wt5j8lTtpN8hwwZWF2G-9KE0vMpVXY"
         ],
         "specs": [
           {
@@ -24798,9 +24798,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/turntable-pallet-stretch-wrapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1-ES6MO-EPQm7578AMrjqr2U6j9njlUZk",
         "galleryImages": [
-          "assets/products/food-processing/turntable-pallet-stretch-wrapping-machines-1.jpg"
+          "/api/drive/images/1-ES6MO-EPQm7578AMrjqr2U6j9njlUZk"
         ],
         "specs": [
           {
@@ -24843,9 +24843,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/ultrasonic-plastic-and-laminated-tube-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1KgJqcl9Q6od8g2SQyDpKliXGNWkmYtLq",
         "galleryImages": [
-          "assets/products/food-processing/ultrasonic-plastic-and-laminated-tube-sealing-machines-1.jpg"
+          "/api/drive/images/1KgJqcl9Q6od8g2SQyDpKliXGNWkmYtLq"
         ],
         "specs": [
           {
@@ -24888,9 +24888,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/under-counter-dishwashers-and-glass-washers-1.jpg",
+        "mainImage": "/api/drive/images/19qj76dRWg1IdXzO5xn76eH9SL5AaHjjD",
         "galleryImages": [
-          "assets/products/food-processing/under-counter-dishwashers-and-glass-washers-1.jpg"
+          "/api/drive/images/19qj76dRWg1IdXzO5xn76eH9SL5AaHjjD"
         ],
         "specs": [
           {
@@ -24933,9 +24933,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vacuum-cooling-and-preservation-systems-1.jpg",
+        "mainImage": "/api/drive/images/1GPkRzPNdSXzA1uaVI-Yna6eBiAXcRh5n",
         "galleryImages": [
-          "assets/products/food-processing/vacuum-cooling-and-preservation-systems-1.jpg"
+          "/api/drive/images/1GPkRzPNdSXzA1uaVI-Yna6eBiAXcRh5n"
         ],
         "specs": [
           {
@@ -24978,9 +24978,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vacuum-freeze-dryers-lyophilizers-1.jpg",
+        "mainImage": "/api/drive/images/179OIchI8bVFVTlQ07J31KsulznyBDMrb",
         "galleryImages": [
-          "assets/products/food-processing/vacuum-freeze-dryers-lyophilizers-1.jpg"
+          "/api/drive/images/179OIchI8bVFVTlQ07J31KsulznyBDMrb"
         ],
         "specs": [
           {
@@ -25023,9 +25023,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vacuum-twist-off-lug-capping-and-jar-lid-closing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Tf7ej6ZVckja72chs3lvMhU_cirOMzM7",
         "galleryImages": [
-          "assets/products/food-processing/vacuum-twist-off-lug-capping-and-jar-lid-closing-machines-1.jpg"
+          "/api/drive/images/1Tf7ej6ZVckja72chs3lvMhU_cirOMzM7"
         ],
         "specs": [
           {
@@ -25068,9 +25068,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vacuum-map-and-food-tray-sealing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1UnvQnIbbTDDFfYUm3gnzZOrY6q2TLq9h",
         "galleryImages": [
-          "assets/products/food-processing/vacuum-map-and-food-tray-sealing-machines-1.jpg"
+          "/api/drive/images/1UnvQnIbbTDDFfYUm3gnzZOrY6q2TLq9h"
         ],
         "specs": [
           {
@@ -25113,9 +25113,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vertical-and-horizontal-automatic-pallet-strapping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1O52rZo3vkCbWDjMGEoNxbBvKawEUPdSH",
         "galleryImages": [
-          "assets/products/food-processing/vertical-and-horizontal-automatic-pallet-strapping-machines-1.jpg"
+          "/api/drive/images/1O52rZo3vkCbWDjMGEoNxbBvKawEUPdSH"
         ],
         "specs": [
           {
@@ -25158,9 +25158,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vertical-and-horizontal-form-fill-seal-1.jpg",
+        "mainImage": "/api/drive/images/1Ojn133levqIc5BWBwS6vsM0KyHAZz9V8",
         "galleryImages": [
-          "assets/products/food-processing/vertical-and-horizontal-form-fill-seal-1.jpg"
+          "/api/drive/images/1Ojn133levqIc5BWBwS6vsM0KyHAZz9V8"
         ],
         "specs": [
           {
@@ -25203,9 +25203,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vertical-form-fill-seal-vffs-collar-type-pouch-machines-1.jpg",
+        "mainImage": "/api/drive/images/12gQy7vc4NzwVbQANhRLjNvX9VcM36Pgg",
         "galleryImages": [
-          "assets/products/food-processing/vertical-form-fill-seal-vffs-collar-type-pouch-machines-1.jpg"
+          "/api/drive/images/12gQy7vc4NzwVbQANhRLjNvX9VcM36Pgg"
         ],
         "specs": [
           {
@@ -25248,9 +25248,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/vertical-form-fill-seal-vffs-pouch-and-sachet-filling-machines-1.jpg",
+        "mainImage": "/api/drive/images/12m7VdYPHGaSUMT9Ez66GIQhQgDfWGJ9d",
         "galleryImages": [
-          "assets/products/food-processing/vertical-form-fill-seal-vffs-pouch-and-sachet-filling-machines-1.jpg"
+          "/api/drive/images/12m7VdYPHGaSUMT9Ez66GIQhQgDfWGJ9d"
         ],
         "specs": [
           {
@@ -25293,10 +25293,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/waffle-and-ice-cream-cone-making-machines-1.jpg",
+        "mainImage": "/api/drive/images/1_nv03deIx9KwUD5eVtk_bz75t7JtAmKR",
         "galleryImages": [
-          "assets/products/food-processing/waffle-and-ice-cream-cone-making-machines-1.jpg",
-          "assets/products/food-processing/waffle-and-ice-cream-cone-making-machines-2.jpg"
+          "/api/drive/images/1_nv03deIx9KwUD5eVtk_bz75t7JtAmKR",
+          "/api/drive/images/1NOSlocUwaIqJzobLnDwbLqaXkjzM3Xwf"
         ],
         "specs": [
           {
@@ -25339,9 +25339,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/food-processing/walk-behind-floor-scrubbers-and-single-disc-polishers-1.jpg",
+        "mainImage": "/api/drive/images/1uGLKupNIfNscqZOKZkaQZJAPWakrP_du",
         "galleryImages": [
-          "assets/products/food-processing/walk-behind-floor-scrubbers-and-single-disc-polishers-1.jpg"
+          "/api/drive/images/1uGLKupNIfNscqZOKZkaQZJAPWakrP_du"
         ],
         "specs": [
           {
@@ -25389,7 +25389,7 @@ export const CATEGORIES = [
     "introText": "Commercial printing systems including foil/sachet rotogravure presses, cosmetic & pharma tube decorators, automatic ink dispensing & viscosity control, label slitter-rewinders, and CAD tooling units.",
     "metaDescription": "Commercial printing systems including foil/sachet rotogravure presses, cosmetic & pharma tube decorators, automatic ink dispensing & viscosity control, label slitter-rewinders, and CAD tooling units.",
     "freightNote": "Dehumidified Export Crating & Cylinder Web-Tension Verification",
-    "fallbackHeroImage": "assets/products/printing-machinery/3d-cad-modelling-and-slicing-workstations-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1m6L6L9XCXygPzBVUKuqT3PH4rL6XLnF_",
     "models": [
       {
         "id": "printing-machinery-3d-cad-modelling-and-slicing-workstations",
@@ -25399,9 +25399,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/3d-cad-modelling-and-slicing-workstations-1.jpg",
+        "mainImage": "/api/drive/images/1m6L6L9XCXygPzBVUKuqT3PH4rL6XLnF_",
         "galleryImages": [
-          "assets/products/printing-machinery/3d-cad-modelling-and-slicing-workstations-1.jpg"
+          "/api/drive/images/1m6L6L9XCXygPzBVUKuqT3PH4rL6XLnF_"
         ],
         "specs": [
           {
@@ -25444,9 +25444,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/aluminium-foil-pouch-and-sachet-rotogravure-presses-1.jpg",
+        "mainImage": "/api/drive/images/1rt-ZWggjY54Ymmb0Wa6aa9MmVqTkm1aq",
         "galleryImages": [
-          "assets/products/printing-machinery/aluminium-foil-pouch-and-sachet-rotogravure-presses-1.jpg"
+          "/api/drive/images/1rt-ZWggjY54Ymmb0Wa6aa9MmVqTkm1aq"
         ],
         "specs": [
           {
@@ -25489,9 +25489,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automated-support-removal-and-vapor-smoothing-systems-1.jpg",
+        "mainImage": "/api/drive/images/1xEucngFg1Ygb2vad6NaeszLdonZSHw2M",
         "galleryImages": [
-          "assets/products/printing-machinery/automated-support-removal-and-vapor-smoothing-systems-1.jpg"
+          "/api/drive/images/1xEucngFg1Ygb2vad6NaeszLdonZSHw2M"
         ],
         "specs": [
           {
@@ -25534,10 +25534,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-cosmetic-and-pharma-tube-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1bYVGw8UgzuziWzsSZF1Pa5_s9cghKHZW",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-cosmetic-and-pharma-tube-printing-machines-1.jpg",
-          "assets/products/printing-machinery/automatic-cosmetic-and-pharma-tube-printing-machines-2.jpg"
+          "/api/drive/images/1bYVGw8UgzuziWzsSZF1Pa5_s9cghKHZW",
+          "/api/drive/images/1ixyR3YjUhQjqPYfh2lPeuhatnKjaKW4B"
         ],
         "specs": [
           {
@@ -25580,9 +25580,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-ink-dispensing-mixing-and-viscosity-control-systems-1.jpg",
+        "mainImage": "/api/drive/images/1IuSBlWfWRaVV5afm3adtweInRAnJaFMA",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-ink-dispensing-mixing-and-viscosity-control-systems-1.jpg"
+          "/api/drive/images/1IuSBlWfWRaVV5afm3adtweInRAnJaFMA"
         ],
         "specs": [
           {
@@ -25625,9 +25625,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-label-inspection-and-slitter-rewinder-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Yinoj9uK3P2inz7vbHAcIXGzmRGHTSpD",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-label-inspection-and-slitter-rewinder-machines-1.jpg"
+          "/api/drive/images/1Yinoj9uK3P2inz7vbHAcIXGzmRGHTSpD"
         ],
         "specs": [
           {
@@ -25670,10 +25670,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-multi-clamp-perfect-book-binding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1otONIm1tBjMEQQWbYTYRGLUmBOdVrOLX",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-multi-clamp-perfect-book-binding-machines-1.jpg",
-          "assets/products/printing-machinery/automatic-multi-clamp-perfect-book-binding-machines-2.jpg"
+          "/api/drive/images/1otONIm1tBjMEQQWbYTYRGLUmBOdVrOLX",
+          "/api/drive/images/1qR4CQM8h-rpuC0B0OeXCkPQc8-1X3AbU"
         ],
         "specs": [
           {
@@ -25716,9 +25716,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-offset-plate-punching-and-bending-machines-1.jpg",
+        "mainImage": "/api/drive/images/1K-LizSW-mSbLUw16vaWTM5AoJJWi0-9g",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-offset-plate-punching-and-bending-machines-1.jpg"
+          "/api/drive/images/1K-LizSW-mSbLUw16vaWTM5AoJJWi0-9g"
         ],
         "specs": [
           {
@@ -25761,9 +25761,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-saddle-stitching-booklet-makers-1.jpg",
+        "mainImage": "/api/drive/images/1lc9-3fCzjKKECo4uHcART-NNPpTBMg82",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-saddle-stitching-booklet-makers-1.jpg"
+          "/api/drive/images/1lc9-3fCzjKKECo4uHcART-NNPpTBMg82"
         ],
         "specs": [
           {
@@ -25806,9 +25806,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-three-knife-book-trimming-machines-1.jpg",
+        "mainImage": "/api/drive/images/1zhvVYHRFmS4S12-dQT9bxUfiGSACrY5b",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-three-knife-book-trimming-machines-1.jpg"
+          "/api/drive/images/1zhvVYHRFmS4S12-dQT9bxUfiGSACrY5b"
         ],
         "specs": [
           {
@@ -25851,9 +25851,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/automatic-wire-o-and-spiral-coil-binding-machines-1.jpg",
+        "mainImage": "/api/drive/images/1-od3qOdiueOlkQn6yF3yljMiamt9a1b7",
         "galleryImages": [
-          "assets/products/printing-machinery/automatic-wire-o-and-spiral-coil-binding-machines-1.jpg"
+          "/api/drive/images/1-od3qOdiueOlkQn6yF3yljMiamt9a1b7"
         ],
         "specs": [
           {
@@ -25896,9 +25896,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/barcode-qr-code-thermal-transfer-and-rfid-label-printers-1.jpg",
+        "mainImage": "/api/drive/images/1tW_N9NbcqqX1IgJlhIdmM3aO6KnH2fZM",
         "galleryImages": [
-          "assets/products/printing-machinery/barcode-qr-code-thermal-transfer-and-rfid-label-printers-1.jpg"
+          "/api/drive/images/1tW_N9NbcqqX1IgJlhIdmM3aO6KnH2fZM"
         ],
         "specs": [
           {
@@ -25941,9 +25941,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/binder-jetting-and-material-jetting-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1hKP6s7IstfJcn_tZyDk7xjjvGINrBXq7",
         "galleryImages": [
-          "assets/products/printing-machinery/binder-jetting-and-material-jetting-3d-printers-1.jpg"
+          "/api/drive/images/1hKP6s7IstfJcn_tZyDk7xjjvGINrBXq7"
         ],
         "specs": [
           {
@@ -25986,10 +25986,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/book-block-thread-sewing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1il_cXhsujWpMGuQkMtqIiuMZ5IoE6H1J",
         "galleryImages": [
-          "assets/products/printing-machinery/book-block-thread-sewing-machines-1.jpg",
-          "assets/products/printing-machinery/book-block-thread-sewing-machines-2.jpg"
+          "/api/drive/images/1il_cXhsujWpMGuQkMtqIiuMZ5IoE6H1J",
+          "/api/drive/images/1jwANkNS-aDbn6C9PqjqzhuS5zRqvn5xh"
         ],
         "specs": [
           {
@@ -26032,9 +26032,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/ceramic-and-clay-paste-extrusion-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/13Y3QF9Slm7bU47lH2YrPK0hcXqdL2dml",
         "galleryImages": [
-          "assets/products/printing-machinery/ceramic-and-clay-paste-extrusion-3d-printers-1.jpg"
+          "/api/drive/images/13Y3QF9Slm7bU47lH2YrPK0hcXqdL2dml"
         ],
         "specs": [
           {
@@ -26077,10 +26077,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/commercial-garment-heat-transfer-presses-1.jpg",
+        "mainImage": "/api/drive/images/1LjqH-iRbtszkRycAB6StOBnAbhvsmdur",
         "galleryImages": [
-          "assets/products/printing-machinery/commercial-garment-heat-transfer-presses-1.jpg",
-          "assets/products/printing-machinery/commercial-garment-heat-transfer-presses-2.jpg"
+          "/api/drive/images/1LjqH-iRbtszkRycAB6StOBnAbhvsmdur",
+          "/api/drive/images/1JoqKMxRrm6TUULh51Vn3bMmSuM56nJrk"
         ],
         "specs": [
           {
@@ -26123,9 +26123,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/computer-to-screen-cts-laser-and-inkjet-imaging-systems-1.jpg",
+        "mainImage": "/api/drive/images/1W2KbzR3Ytj2o7h6c4Imtz-UECyplioPu",
         "galleryImages": [
-          "assets/products/printing-machinery/computer-to-screen-cts-laser-and-inkjet-imaging-systems-1.jpg"
+          "/api/drive/images/1W2KbzR3Ytj2o7h6c4Imtz-UECyplioPu"
         ],
         "specs": [
           {
@@ -26168,9 +26168,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/concrete-and-architectural-construction-3d-printing-systems-1.jpg",
+        "mainImage": "/api/drive/images/1f5xu6UJ4T-SRf8KlvO-scr6PDY5LYN1q",
         "galleryImages": [
-          "assets/products/printing-machinery/concrete-and-architectural-construction-3d-printing-systems-1.jpg"
+          "/api/drive/images/1f5xu6UJ4T-SRf8KlvO-scr6PDY5LYN1q"
         ],
         "specs": [
           {
@@ -26213,9 +26213,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/continuous-and-thermal-inkjet-batch-and-expiry-coders-1.jpg",
+        "mainImage": "/api/drive/images/1OIktnen4fTVuY_N7RGXzrQVwOUppJ2Aa",
         "galleryImages": [
-          "assets/products/printing-machinery/continuous-and-thermal-inkjet-batch-and-expiry-coders-1.jpg"
+          "/api/drive/images/1OIktnen4fTVuY_N7RGXzrQVwOUppJ2Aa"
         ],
         "specs": [
           {
@@ -26258,9 +26258,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/continuous-carbon-fibre-and-composite-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1SiGsAZYgiG7OQno-2pmnIfcqWRBUPBe7",
         "galleryImages": [
-          "assets/products/printing-machinery/continuous-carbon-fibre-and-composite-3d-printers-1.jpg"
+          "/api/drive/images/1SiGsAZYgiG7OQno-2pmnIfcqWRBUPBe7"
         ],
         "specs": [
           {
@@ -26303,10 +26303,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/continuous-stationery-and-computer-forms-presses-1.jpg",
+        "mainImage": "/api/drive/images/1UFwCrPN6KGKecoUf9WkxB6aJgBhT-2BD",
         "galleryImages": [
-          "assets/products/printing-machinery/continuous-stationery-and-computer-forms-presses-1.jpg",
-          "assets/products/printing-machinery/continuous-stationery-and-computer-forms-presses-2.jpg"
+          "/api/drive/images/1UFwCrPN6KGKecoUf9WkxB6aJgBhT-2BD",
+          "/api/drive/images/1D1p4cbjtvtxsJVg7SQvXxmUc4xXigEym"
         ],
         "specs": [
           {
@@ -26349,9 +26349,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/corrugated-box-flexo-printer-slotter-die-cutters-1.jpg",
+        "mainImage": "/api/drive/images/1E5DPxxOEdGAAYgnzvh1nHZOgdPIqs81Q",
         "galleryImages": [
-          "assets/products/printing-machinery/corrugated-box-flexo-printer-slotter-die-cutters-1.jpg"
+          "/api/drive/images/1E5DPxxOEdGAAYgnzvh1nHZOgdPIqs81Q"
         ],
         "specs": [
           {
@@ -26394,9 +26394,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/culinary-and-chocolate-food-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1A3C5iBaHDqnMZ2nNPKEoTo0IwC2OKrgD",
         "galleryImages": [
-          "assets/products/printing-machinery/culinary-and-chocolate-food-3d-printers-1.jpg"
+          "/api/drive/images/1A3C5iBaHDqnMZ2nNPKEoTo0IwC2OKrgD"
         ],
         "specs": [
           {
@@ -26439,9 +26439,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/curved-platen-cap-and-hat-heat-press-machines-1.jpg",
+        "mainImage": "/api/drive/images/1tCjVWHRYzKtQQzYNmV7xFm0oEvvnwWPR",
         "galleryImages": [
-          "assets/products/printing-machinery/curved-platen-cap-and-hat-heat-press-machines-1.jpg"
+          "/api/drive/images/1tCjVWHRYzKtQQzYNmV7xFm0oEvvnwWPR"
         ],
         "specs": [
           {
@@ -26484,10 +26484,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/cylindrical-and-conical-bottle-screen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1RbgTpujnMZSyJp-oS_g6vjaDH0yr3AdS",
         "galleryImages": [
-          "assets/products/printing-machinery/cylindrical-and-conical-bottle-screen-printing-machines-1.jpg",
-          "assets/products/printing-machinery/cylindrical-and-conical-bottle-screen-printing-machines-2.jpg"
+          "/api/drive/images/1RbgTpujnMZSyJp-oS_g6vjaDH0yr3AdS",
+          "/api/drive/images/1bcnT5haq7psFUqYvsepKRVd6kMKaAffg"
         ],
         "specs": [
           {
@@ -26530,9 +26530,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/dlp-digital-light-processing-resin-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/158oELFXn6xtNvTKcf_u59i8xwos95Xa0",
         "galleryImages": [
-          "assets/products/printing-machinery/dlp-digital-light-processing-resin-3d-printers-1.jpg"
+          "/api/drive/images/158oELFXn6xtNvTKcf_u59i8xwos95Xa0"
         ],
         "specs": [
           {
@@ -26575,9 +26575,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/decorative-laminates-paper-and-wallpaper-gravure-machines-1.jpg",
+        "mainImage": "/api/drive/images/1KGdaeNJGkYoob-5xB9yemKs6PNIIH8Xr",
         "galleryImages": [
-          "assets/products/printing-machinery/decorative-laminates-paper-and-wallpaper-gravure-machines-1.jpg"
+          "/api/drive/images/1KGdaeNJGkYoob-5xB9yemKs6PNIIH8Xr"
         ],
         "specs": [
           {
@@ -26620,9 +26620,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/digital-ceramic-tile-and-glass-inkjet-printers-1.jpg",
+        "mainImage": "/api/drive/images/1ErRZ7-g9KlZLquICp0GjX65EyEq-RH11",
         "galleryImages": [
-          "assets/products/printing-machinery/digital-ceramic-tile-and-glass-inkjet-printers-1.jpg"
+          "/api/drive/images/1ErRZ7-g9KlZLquICp0GjX65EyEq-RH11"
         ],
         "specs": [
           {
@@ -26665,10 +26665,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/digital-photo-lab-and-minilab-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1zavTtiHvh1S9y0WlffGJH8pzsidgUuCq",
         "galleryImages": [
-          "assets/products/printing-machinery/digital-photo-lab-and-minilab-printing-machines-1.jpg",
-          "assets/products/printing-machinery/digital-photo-lab-and-minilab-printing-machines-2.jpg"
+          "/api/drive/images/1zavTtiHvh1S9y0WlffGJH8pzsidgUuCq",
+          "/api/drive/images/1IWYcDAa_gHvVE9ecPPJfTV2-hkzhGYV9"
         ],
         "specs": [
           {
@@ -26711,11 +26711,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/digital-production-toner-and-led-printing-presses-1.jpg",
+        "mainImage": "/api/drive/images/1EzGxrtzpTYlJJQDZnlRWVL_xheMVG9Re",
         "galleryImages": [
-          "assets/products/printing-machinery/digital-production-toner-and-led-printing-presses-1.jpg",
-          "assets/products/printing-machinery/digital-production-toner-and-led-printing-presses-2.jpg",
-          "assets/products/printing-machinery/digital-production-toner-and-led-printing-presses-3.jpg"
+          "/api/drive/images/1EzGxrtzpTYlJJQDZnlRWVL_xheMVG9Re",
+          "/api/drive/images/12SvF2oqgmgF3oMYtrLaTHEQSnSZYo6IQ",
+          "/api/drive/images/1P11PIFoiIw5IBfPsIaueBZYiFiz7aRE-"
         ],
         "specs": [
           {
@@ -26758,10 +26758,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/digital-roll-to-roll-uv-and-inkjet-label-printers-1.jpg",
+        "mainImage": "/api/drive/images/1jGHY0G14ariKq4TXLUjwHl21YUBrkkS1",
         "galleryImages": [
-          "assets/products/printing-machinery/digital-roll-to-roll-uv-and-inkjet-label-printers-1.jpg",
-          "assets/products/printing-machinery/digital-roll-to-roll-uv-and-inkjet-label-printers-2.jpg"
+          "/api/drive/images/1jGHY0G14ariKq4TXLUjwHl21YUBrkkS1",
+          "/api/drive/images/1Lyngq3PV84fZHp4O0r4O_kf0qWThR6s8"
         ],
         "specs": [
           {
@@ -26804,9 +26804,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/direct-to-fabric-belt-textile-and-pigment-printers-1.jpg",
+        "mainImage": "/api/drive/images/12Tue-_ZtceLz5bBcCAUN0GlkYGHpwqcX",
         "galleryImages": [
-          "assets/products/printing-machinery/direct-to-fabric-belt-textile-and-pigment-printers-1.jpg"
+          "/api/drive/images/12Tue-_ZtceLz5bBcCAUN0GlkYGHpwqcX"
         ],
         "specs": [
           {
@@ -26849,9 +26849,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/direct-to-film-dtf-printers-and-powder-shaker-dryers-1.jpg",
+        "mainImage": "/api/drive/images/15z0IN-Eb8masrIHB3LDmGSc16TRffMgp",
         "galleryImages": [
-          "assets/products/printing-machinery/direct-to-film-dtf-printers-and-powder-shaker-dryers-1.jpg"
+          "/api/drive/images/15z0IN-Eb8masrIHB3LDmGSc16TRffMgp"
         ],
         "specs": [
           {
@@ -26894,10 +26894,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/direct-to-garment-dtg-t-shirt-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ewaKqurvmLETUO7hfK4wBzBy-HKHajM0",
         "galleryImages": [
-          "assets/products/printing-machinery/direct-to-garment-dtg-t-shirt-printing-machines-1.jpg",
-          "assets/products/printing-machinery/direct-to-garment-dtg-t-shirt-printing-machines-2.jpg"
+          "/api/drive/images/1ewaKqurvmLETUO7hfK4wBzBy-HKHajM0",
+          "/api/drive/images/179i0GLWwcLVVhF1cWMbUb41KtDy2I3gg"
         ],
         "specs": [
           {
@@ -26940,10 +26940,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/direct-to-object-rotary-cylindrical-uv-printers-1.jpg",
+        "mainImage": "/api/drive/images/11hjgJ9-a1rNYmx_EczugqxyQLpT7tDqK",
         "galleryImages": [
-          "assets/products/printing-machinery/direct-to-object-rotary-cylindrical-uv-printers-1.jpg",
-          "assets/products/printing-machinery/direct-to-object-rotary-cylindrical-uv-printers-2.jpg"
+          "/api/drive/images/11hjgJ9-a1rNYmx_EczugqxyQLpT7tDqK",
+          "/api/drive/images/1sWcmCitgR0FAxXL1bMx1-ztcFh145OjM"
         ],
         "specs": [
           {
@@ -26986,9 +26986,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/directed-energy-deposition-ded-systems-1.jpg",
+        "mainImage": "/api/drive/images/1MWBRkjXgPYF47bNHX1OWRN5BnaJCrNWU",
         "galleryImages": [
-          "assets/products/printing-machinery/directed-energy-deposition-ded-systems-1.jpg"
+          "/api/drive/images/1MWBRkjXgPYF47bNHX1OWRN5BnaJCrNWU"
         ],
         "specs": [
           {
@@ -27031,9 +27031,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/dual-extruder-and-multi-material-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1jpqDYDfYsDkX9XXyQ_UDsWvvcOyFqDtp",
         "galleryImages": [
-          "assets/products/printing-machinery/dual-extruder-and-multi-material-3d-printers-1.jpg"
+          "/api/drive/images/1jpqDYDfYsDkX9XXyQ_UDsWvvcOyFqDtp"
         ],
         "specs": [
           {
@@ -27076,9 +27076,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/dye-sublimation-roll-to-roll-and-rotary-calender-machines-1.jpg",
+        "mainImage": "/api/drive/images/1o7N5rrbF0-0FXZeoUzBmy3V6gqz7jQGz",
         "galleryImages": [
-          "assets/products/printing-machinery/dye-sublimation-roll-to-roll-and-rotary-calender-machines-1.jpg"
+          "/api/drive/images/1o7N5rrbF0-0FXZeoUzBmy3V6gqz7jQGz"
         ],
         "specs": [
           {
@@ -27121,10 +27121,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/electron-beam-melting-ebm-machines-1.jpg",
+        "mainImage": "/api/drive/images/1YOpy9VQp-bAhFFsCYMLTs-pAZaI8_8GM",
         "galleryImages": [
-          "assets/products/printing-machinery/electron-beam-melting-ebm-machines-1.jpg",
-          "assets/products/printing-machinery/electron-beam-melting-ebm-machines-2.jpg"
+          "/api/drive/images/1YOpy9VQp-bAhFFsCYMLTs-pAZaI8_8GM",
+          "/api/drive/images/1rEiKq7vM2OQsh5MeuolbHZpdlT_sAI95"
         ],
         "specs": [
           {
@@ -27167,9 +27167,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/extra-wide-format-3-2m-5m-flex-banner-and-hoarding-printers-1.jpg",
+        "mainImage": "/api/drive/images/1iaE9KtUzLtIw_IUxbPQqh6bCGiSttFIa",
         "galleryImages": [
-          "assets/products/printing-machinery/extra-wide-format-3-2m-5m-flex-banner-and-hoarding-printers-1.jpg"
+          "/api/drive/images/1iaE9KtUzLtIw_IUxbPQqh6bCGiSttFIa"
         ],
         "specs": [
           {
@@ -27212,9 +27212,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/fine-art-canvas-and-architectural-graphics-plotters-1.jpg",
+        "mainImage": "/api/drive/images/15EpAWs-_8X2BwDz0eBzdpKUAqh3CIQ03",
         "galleryImages": [
-          "assets/products/printing-machinery/fine-art-canvas-and-architectural-graphics-plotters-1.jpg"
+          "/api/drive/images/15EpAWs-_8X2BwDz0eBzdpKUAqh3CIQ03"
         ],
         "specs": [
           {
@@ -27257,9 +27257,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/flexographic-photopolymer-plate-making-and-washing-machines-1.jpg",
+        "mainImage": "/api/drive/images/14KHgA9IF0TR9w_owe9ZpKCoYyzjMv2sP",
         "galleryImages": [
-          "assets/products/printing-machinery/flexographic-photopolymer-plate-making-and-washing-machines-1.jpg"
+          "/api/drive/images/14KHgA9IF0TR9w_owe9ZpKCoYyzjMv2sP"
         ],
         "specs": [
           {
@@ -27302,11 +27302,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/four-colour-cmyk-sheet-fed-offset-presses-1.jpg",
+        "mainImage": "/api/drive/images/1wpw3gtNjrFBqw6YZzHv6L1SyK9CyO0WJ",
         "galleryImages": [
-          "assets/products/printing-machinery/four-colour-cmyk-sheet-fed-offset-presses-1.jpg",
-          "assets/products/printing-machinery/four-colour-cmyk-sheet-fed-offset-presses-2.jpg",
-          "assets/products/printing-machinery/four-colour-cmyk-sheet-fed-offset-presses-3.jpg"
+          "/api/drive/images/1wpw3gtNjrFBqw6YZzHv6L1SyK9CyO0WJ",
+          "/api/drive/images/1sRL53doplqOURFbkpuTaNmUiEW0wjDJy",
+          "/api/drive/images/1mW1IC_z3cy7j3oar1sPr1rx90IO7ZuTd"
         ],
         "specs": [
           {
@@ -27349,10 +27349,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/fully-automatic-oval-and-carousel-textile-screen-printing-presses-1.jpg",
+        "mainImage": "/api/drive/images/1Pi09vWD9qbO0wTw_l_3wZTfRC3vNHGaT",
         "galleryImages": [
-          "assets/products/printing-machinery/fully-automatic-oval-and-carousel-textile-screen-printing-presses-1.jpg",
-          "assets/products/printing-machinery/fully-automatic-oval-and-carousel-textile-screen-printing-presses-2.jpg"
+          "/api/drive/images/1Pi09vWD9qbO0wTw_l_3wZTfRC3vNHGaT",
+          "/api/drive/images/1gctxWUevUkdxAIkAkujVNA8LZt33DI_s"
         ],
         "specs": [
           {
@@ -27395,9 +27395,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/gravure-and-shrink-sleeve-label-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1w3vLR4h8LT03-3bUWFM333dIqOxk7rIi",
         "galleryImages": [
-          "assets/products/printing-machinery/gravure-and-shrink-sleeve-label-printing-machines-1.jpg"
+          "/api/drive/images/1w3vLR4h8LT03-3bUWFM333dIqOxk7rIi"
         ],
         "specs": [
           {
@@ -27440,9 +27440,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/gravure-cylinder-electronic-and-laser-engraving-machines-1.jpg",
+        "mainImage": "/api/drive/images/15hwwASzvL813FoIS3EK5Zn7HooojdwdJ",
         "galleryImages": [
-          "assets/products/printing-machinery/gravure-cylinder-electronic-and-laser-engraving-machines-1.jpg"
+          "/api/drive/images/15hwwASzvL813FoIS3EK5Zn7HooojdwdJ"
         ],
         "specs": [
           {
@@ -27485,10 +27485,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/handheld-3d-laser-and-structured-light-scanners-1.jpg",
+        "mainImage": "/api/drive/images/1WmSel_7N1Ruz6xkplOBfKTfsLW7yeedn",
         "galleryImages": [
-          "assets/products/printing-machinery/handheld-3d-laser-and-structured-light-scanners-1.jpg",
-          "assets/products/printing-machinery/handheld-3d-laser-and-structured-light-scanners-2.jpg"
+          "/api/drive/images/1WmSel_7N1Ruz6xkplOBfKTfsLW7yeedn",
+          "/api/drive/images/1TGsqRBasPtgDrh78g-OGoaUfHCqKHCDA"
         ],
         "specs": [
           {
@@ -27531,10 +27531,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/hard-cover-case-making-and-casing-in-lines-1.jpg",
+        "mainImage": "/api/drive/images/1l_qYvY-lbR_PmyibJhG-cXGzv_5yO_4o",
         "galleryImages": [
-          "assets/products/printing-machinery/hard-cover-case-making-and-casing-in-lines-1.jpg",
-          "assets/products/printing-machinery/hard-cover-case-making-and-casing-in-lines-2.jpg"
+          "/api/drive/images/1l_qYvY-lbR_PmyibJhG-cXGzv_5yO_4o",
+          "/api/drive/images/1AsKyG6gjOdbF-dGfI9fBUKy7oDfNN3dF"
         ],
         "specs": [
           {
@@ -27577,10 +27577,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/high-speed-continuous-feed-industrial-inkjet-presses-1.jpg",
+        "mainImage": "/api/drive/images/15EgRLNFLAzTHWkycoQo6ICgpfVZpn_NO",
         "galleryImages": [
-          "assets/products/printing-machinery/high-speed-continuous-feed-industrial-inkjet-presses-1.jpg",
-          "assets/products/printing-machinery/high-speed-continuous-feed-industrial-inkjet-presses-2.jpg"
+          "/api/drive/images/15EgRLNFLAzTHWkycoQo6ICgpfVZpn_NO",
+          "/api/drive/images/1ob16Xw14G8jJhjE4FoLcALNtw5gvHtfU"
         ],
         "specs": [
           {
@@ -27623,9 +27623,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/hybrid-flatbed-and-roll-to-roll-uv-printers-1.jpg",
+        "mainImage": "/api/drive/images/18kxlP4dLEFTXakKILRaByjk0UXeVjCID",
         "galleryImages": [
-          "assets/products/printing-machinery/hybrid-flatbed-and-roll-to-roll-uv-printers-1.jpg"
+          "/api/drive/images/18kxlP4dLEFTXakKILRaByjk0UXeVjCID"
         ],
         "specs": [
           {
@@ -27668,11 +27668,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/hydraulic-paper-roll-lifters-and-reel-handling-trolleys-1.jpg",
+        "mainImage": "/api/drive/images/1YnCfeG78FfPYa72VKFkxvg9NulxACHT_",
         "galleryImages": [
-          "assets/products/printing-machinery/hydraulic-paper-roll-lifters-and-reel-handling-trolleys-1.jpg",
-          "assets/products/printing-machinery/hydraulic-paper-roll-lifters-and-reel-handling-trolleys-2.jpg",
-          "assets/products/printing-machinery/hydraulic-paper-roll-lifters-and-reel-handling-trolleys-3.jpg"
+          "/api/drive/images/1YnCfeG78FfPYa72VKFkxvg9NulxACHT_",
+          "/api/drive/images/1Zy_80h1zEuLqV1GAL5qugx2cTpXsl28D",
+          "/api/drive/images/1HW6loTLKA31dJhpvzntH-zVcBETvDl1P"
         ],
         "specs": [
           {
@@ -27715,9 +27715,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/industrial-digital-carpet-and-rug-inkjet-printers-1.jpg",
+        "mainImage": "/api/drive/images/1f1jKhuM0iTj30qCKna569udZ5PODmEvV",
         "galleryImages": [
-          "assets/products/printing-machinery/industrial-digital-carpet-and-rug-inkjet-printers-1.jpg"
+          "/api/drive/images/1f1jKhuM0iTj30qCKna569udZ5PODmEvV"
         ],
         "specs": [
           {
@@ -27760,9 +27760,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/industrial-fiber-and-uv-laser-marking-machines-1.jpg",
+        "mainImage": "/api/drive/images/1hkC2oWGQt6NpWVdQFuXxAEtvVhpGcSse",
         "galleryImages": [
-          "assets/products/printing-machinery/industrial-fiber-and-uv-laser-marking-machines-1.jpg"
+          "/api/drive/images/1hkC2oWGQt6NpWVdQFuXxAEtvVhpGcSse"
         ],
         "specs": [
           {
@@ -27805,10 +27805,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/industrial-rotary-textile-screen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/16pb_b_JpRhLqAuZJEpAbHBSHmOAz6-eu",
         "galleryImages": [
-          "assets/products/printing-machinery/industrial-rotary-textile-screen-printing-machines-1.jpg",
-          "assets/products/printing-machinery/industrial-rotary-textile-screen-printing-machines-2.jpg"
+          "/api/drive/images/16pb_b_JpRhLqAuZJEpAbHBSHmOAz6-eu",
+          "/api/drive/images/1xfsGGbSjOgJTtU3a_E7LwEZLBVNPa-3r"
         ],
         "specs": [
           {
@@ -27851,9 +27851,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/industrial-sla-stereolithography-resin-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/133sl4-twhqZqKf1W4VbokGcexgdku3Pm",
         "galleryImages": [
-          "assets/products/printing-machinery/industrial-sla-stereolithography-resin-3d-printers-1.jpg"
+          "/api/drive/images/133sl4-twhqZqKf1W4VbokGcexgdku3Pm"
         ],
         "specs": [
           {
@@ -27896,9 +27896,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/inline-folding-carton-printing-and-die-cutting-presses-1.jpg",
+        "mainImage": "/api/drive/images/1aNLzxgxSCXSdi0Ir-GtguNGrrnC3_FQ8",
         "galleryImages": [
-          "assets/products/printing-machinery/inline-folding-carton-printing-and-die-cutting-presses-1.jpg"
+          "/api/drive/images/1aNLzxgxSCXSdi0Ir-GtguNGrrnC3_FQ8"
         ],
         "specs": [
           {
@@ -27941,9 +27941,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/inline-narrow-web-and-uv-label-flexographic-machines-1.jpg",
+        "mainImage": "/api/drive/images/1DSbk37hiy8EO2P-B9_ijjOCpzMyIt2Rl",
         "galleryImages": [
-          "assets/products/printing-machinery/inline-narrow-web-and-uv-label-flexographic-machines-1.jpg"
+          "/api/drive/images/1DSbk37hiy8EO2P-B9_ijjOCpzMyIt2Rl"
         ],
         "specs": [
           {
@@ -27986,9 +27986,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/jewellery-wax-and-castable-resin-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1y2I9gLW66aEGQkFW3BjbWKAbEVG4tL-f",
         "galleryImages": [
-          "assets/products/printing-machinery/jewellery-wax-and-castable-resin-3d-printers-1.jpg"
+          "/api/drive/images/1y2I9gLW66aEGQkFW3BjbWKAbEVG4tL-f"
         ],
         "specs": [
           {
@@ -28031,9 +28031,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/laboratory-3d-bioprinting-equipment-1.jpg",
+        "mainImage": "/api/drive/images/10fM9Lze0PeC0dGS9ZlnoHiOiVjjG5I-M",
         "galleryImages": [
-          "assets/products/printing-machinery/laboratory-3d-bioprinting-equipment-1.jpg"
+          "/api/drive/images/10fM9Lze0PeC0dGS9ZlnoHiOiVjjG5I-M"
         ],
         "specs": [
           {
@@ -28076,10 +28076,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/large-and-wide-format-eco-solvent-and-vinyl-printers-1.jpg",
+        "mainImage": "/api/drive/images/1Mx1NXOONc59Ijp6lG1EU_AhxqmNHCmkW",
         "galleryImages": [
-          "assets/products/printing-machinery/large-and-wide-format-eco-solvent-and-vinyl-printers-1.jpg",
-          "assets/products/printing-machinery/large-and-wide-format-eco-solvent-and-vinyl-printers-2.jpg"
+          "/api/drive/images/1Mx1NXOONc59Ijp6lG1EU_AhxqmNHCmkW",
+          "/api/drive/images/1ywXIX9FooxXcrT3xC2-ylmNukf5oimmH"
         ],
         "specs": [
           {
@@ -28122,9 +28122,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/large-format-industrial-fdm-printers-1.jpg",
+        "mainImage": "/api/drive/images/1GwvPUiy07VecRLgyPpgo9_AbMi2q424d",
         "galleryImages": [
-          "assets/products/printing-machinery/large-format-industrial-fdm-printers-1.jpg"
+          "/api/drive/images/1GwvPUiy07VecRLgyPpgo9_AbMi2q424d"
         ],
         "specs": [
           {
@@ -28167,10 +28167,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/letterpress-platen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Sdz0pBvFedy2t_IC4ow0yyGeKIIH7cee",
         "galleryImages": [
-          "assets/products/printing-machinery/letterpress-platen-printing-machines-1.jpg",
-          "assets/products/printing-machinery/letterpress-platen-printing-machines-2.jpg"
+          "/api/drive/images/1Sdz0pBvFedy2t_IC4ow0yyGeKIIH7cee",
+          "/api/drive/images/1_6xUFnfLQJl4FBNvi2jqlA5RZxLKqK7g"
         ],
         "specs": [
           {
@@ -28213,9 +28213,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/lite3dp-gen-2-1.jpg",
+        "mainImage": "/api/drive/images/1tjqLeivnaPNt9oZ_SVOufvaxbdAYL5Ms",
         "galleryImages": [
-          "assets/products/printing-machinery/lite3dp-gen-2-1.jpg"
+          "/api/drive/images/1tjqLeivnaPNt9oZ_SVOufvaxbdAYL5Ms"
         ],
         "specs": [
           {
@@ -28258,10 +28258,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/manual-carousel-t-shirt-and-garment-screen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1e2JWm_58YVzE1bJJ6VZ2mFhJYoWvXE07",
         "galleryImages": [
-          "assets/products/printing-machinery/manual-carousel-t-shirt-and-garment-screen-printing-machines-1.jpg",
-          "assets/products/printing-machinery/manual-carousel-t-shirt-and-garment-screen-printing-machines-2.jpg"
+          "/api/drive/images/1e2JWm_58YVzE1bJJ6VZ2mFhJYoWvXE07",
+          "/api/drive/images/11zEJve0vWqNZioDLrD6OiepWqod-dDmK"
         ],
         "specs": [
           {
@@ -28304,9 +28304,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/metal-binder-jetting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Qq2_JDiF27J4mch6AO7y37WNPfX2aE-O",
         "galleryImages": [
-          "assets/products/printing-machinery/metal-binder-jetting-machines-1.jpg"
+          "/api/drive/images/1Qq2_JDiF27J4mch6AO7y37WNPfX2aE-O"
         ],
         "specs": [
           {
@@ -28349,9 +28349,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/metal-powder-handling-and-ultrasonic-recovery-systems-1.jpg",
+        "mainImage": "/api/drive/images/1tWAdXy0RiiaBJYslxxtMBw3yBdneIxAw",
         "galleryImages": [
-          "assets/products/printing-machinery/metal-powder-handling-and-ultrasonic-recovery-systems-1.jpg"
+          "/api/drive/images/1tWAdXy0RiiaBJYslxxtMBw3yBdneIxAw"
         ],
         "specs": [
           {
@@ -28394,10 +28394,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/mini-and-digital-offset-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/12EXznp1GmCiQIiKstQ9rnm7bUF676-gT",
         "galleryImages": [
-          "assets/products/printing-machinery/mini-and-digital-offset-printing-machines-1.jpg",
-          "assets/products/printing-machinery/mini-and-digital-offset-printing-machines-2.jpg"
+          "/api/drive/images/12EXznp1GmCiQIiKstQ9rnm7bUF676-gT",
+          "/api/drive/images/1KKBdAzFh3HB1T9XjdCujRNZRiOCJPhsG"
         ],
         "specs": [
           {
@@ -28440,10 +28440,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/multi-colour-rotogravure-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/19hSvMzgfLjTAURp4g3c79hNsEAyqxu8j",
         "galleryImages": [
-          "assets/products/printing-machinery/multi-colour-rotogravure-printing-machines-1.jpg",
-          "assets/products/printing-machinery/multi-colour-rotogravure-printing-machines-2.jpg"
+          "/api/drive/images/19hSvMzgfLjTAURp4g3c79hNsEAyqxu8j",
+          "/api/drive/images/1vEEO08dzgxut1U6mYCOknwA7--63UWmO"
         ],
         "specs": [
           {
@@ -28486,9 +28486,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/multi-jet-fusion-mjf-and-polymer-powder-bed-fusion-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Ep5UIKXhxlU_WiX5U4r9DK7yfSsxhP3Y",
         "galleryImages": [
-          "assets/products/printing-machinery/multi-jet-fusion-mjf-and-polymer-powder-bed-fusion-machines-1.jpg"
+          "/api/drive/images/1Ep5UIKXhxlU_WiX5U4r9DK7yfSsxhP3Y"
         ],
         "specs": [
           {
@@ -28531,10 +28531,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/on-demand-book-printing-and-perfect-binding-systems-1.jpg",
+        "mainImage": "/api/drive/images/1l0AWEWwxdaIwr8hb6qO_gX2gZmLRG4iJ",
         "galleryImages": [
-          "assets/products/printing-machinery/on-demand-book-printing-and-perfect-binding-systems-1.jpg",
-          "assets/products/printing-machinery/on-demand-book-printing-and-perfect-binding-systems-2.jpg"
+          "/api/drive/images/1l0AWEWwxdaIwr8hb6qO_gX2gZmLRG4iJ",
+          "/api/drive/images/1C-qOIRJhOeazGnlIjf0QFLxuObdnA17p"
         ],
         "specs": [
           {
@@ -28577,9 +28577,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/pcb-and-smt-stencil-screen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1UGGqcH5PEDGVeV_QA8Gh0qBMJULLOqXi",
         "galleryImages": [
-          "assets/products/printing-machinery/pcb-and-smt-stencil-screen-printing-machines-1.jpg"
+          "/api/drive/images/1UGGqcH5PEDGVeV_QA8Gh0qBMJULLOqXi"
         ],
         "specs": [
           {
@@ -28622,9 +28622,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/pad-and-tampon-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/10oLxbi1N2ww9MpnKgVhBQVNW-rm8DS0o",
         "galleryImages": [
-          "assets/products/printing-machinery/pad-and-tampon-printing-machines-1.jpg"
+          "/api/drive/images/10oLxbi1N2ww9MpnKgVhBQVNW-rm8DS0o"
         ],
         "specs": [
           {
@@ -28667,10 +28667,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/paper-bag-roll-to-roll-flexographic-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1TsdTKXVgiA5rvAFNf1-y_cz6VYJV0JDI",
         "galleryImages": [
-          "assets/products/printing-machinery/paper-bag-roll-to-roll-flexographic-printing-machines-1.jpg",
-          "assets/products/printing-machinery/paper-bag-roll-to-roll-flexographic-printing-machines-2.jpg"
+          "/api/drive/images/1TsdTKXVgiA5rvAFNf1-y_cz6VYJV0JDI",
+          "/api/drive/images/1EOsOnv40j-6CeZp01CoIM99I-v5mXgPY"
         ],
         "specs": [
           {
@@ -28713,9 +28713,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/paper-cup-and-paper-plate-roll-to-roll-flexo-presses-1.jpg",
+        "mainImage": "/api/drive/images/1RhHWzkyiYgo-h1eVuhmCORHG-hG_ZY7J",
         "galleryImages": [
-          "assets/products/printing-machinery/paper-cup-and-paper-plate-roll-to-roll-flexo-presses-1.jpg"
+          "/api/drive/images/1RhHWzkyiYgo-h1eVuhmCORHG-hG_ZY7J"
         ],
         "specs": [
           {
@@ -28758,9 +28758,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/pellet-extrusion-fgf-large-format-3d-printers-1.jpg",
+        "mainImage": "/api/drive/images/1jzC0pfMYx6dPv37lUwCIuCPmqtRIIob5",
         "galleryImages": [
-          "assets/products/printing-machinery/pellet-extrusion-fgf-large-format-3d-printers-1.jpg"
+          "/api/drive/images/1jzC0pfMYx6dPv37lUwCIuCPmqtRIIob5"
         ],
         "specs": [
           {
@@ -28803,9 +28803,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/semi-automatic-flatbed-screen-printing-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Jp4kS1CcNmQ0Rb7FLW70cyM84F-o1FdQ",
         "galleryImages": [
-          "assets/products/printing-machinery/semi-automatic-flatbed-screen-printing-machines-1.jpg"
+          "/api/drive/images/1Jp4kS1CcNmQ0Rb7FLW70cyM84F-o1FdQ"
         ],
         "specs": [
           {
@@ -28848,9 +28848,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/semi-rotary-offset-and-in-mould-label-iml-presses-1.jpg",
+        "mainImage": "/api/drive/images/1n-oR1sbh-P060lTg2f-gPMazk6k1ZiZk",
         "galleryImages": [
-          "assets/products/printing-machinery/semi-rotary-offset-and-in-mould-label-iml-presses-1.jpg"
+          "/api/drive/images/1n-oR1sbh-P060lTg2f-gPMazk6k1ZiZk"
         ],
         "specs": [
           {
@@ -28893,9 +28893,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/sheet-fed-gravure-printing-presses-1.jpg",
+        "mainImage": "/api/drive/images/1g3JIh_HFPNatgAZZzscgEr9zeM-biKek",
         "galleryImages": [
-          "assets/products/printing-machinery/sheet-fed-gravure-printing-presses-1.jpg"
+          "/api/drive/images/1g3JIh_HFPNatgAZZzscgEr9zeM-biKek"
         ],
         "specs": [
           {
@@ -28938,12 +28938,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/single-and-two-colour-sheet-fed-offset-presses-1.jpg",
+        "mainImage": "/api/drive/images/1HTInsxErhJ2T6DzHWveUuqiGXYUbZAgV",
         "galleryImages": [
-          "assets/products/printing-machinery/single-and-two-colour-sheet-fed-offset-presses-1.jpg",
-          "assets/products/printing-machinery/single-and-two-colour-sheet-fed-offset-presses-2.jpg",
-          "assets/products/printing-machinery/single-and-two-colour-sheet-fed-offset-presses-3.jpg",
-          "assets/products/printing-machinery/single-and-two-colour-sheet-fed-offset-presses-4.jpg"
+          "/api/drive/images/1HTInsxErhJ2T6DzHWveUuqiGXYUbZAgV",
+          "/api/drive/images/1TcoUpNogjQW1Utdhelj-R3Nt31t2nsGW",
+          "/api/drive/images/11WK5SP_SvYpP-TsLz_AgaIUGX4mdjfz7",
+          "/api/drive/images/1kaP-3b5Ik0XqqGBPxPJJORZ5mf3HAWlc"
         ],
         "specs": [
           {
@@ -28986,10 +28986,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/stack-type-multi-colour-flexographic-printing-presses-1.jpg",
+        "mainImage": "/api/drive/images/1R6JIvs4pBA2on4yL74VgxOzTt_5_m90K",
         "galleryImages": [
-          "assets/products/printing-machinery/stack-type-multi-colour-flexographic-printing-presses-1.jpg",
-          "assets/products/printing-machinery/stack-type-multi-colour-flexographic-printing-presses-2.jpg"
+          "/api/drive/images/1R6JIvs4pBA2on4yL74VgxOzTt_5_m90K",
+          "/api/drive/images/1an-PMTqgM_604RHHPf0ghW1SHIhzJ0wa"
         ],
         "specs": [
           {
@@ -29032,11 +29032,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/uv-and-waterless-offset-printing-and-curing-units-1.jpg",
+        "mainImage": "/api/drive/images/1Ow0rvHoEY6aa0jc8Mv7TzyZ7rjjzyeN0",
         "galleryImages": [
-          "assets/products/printing-machinery/uv-and-waterless-offset-printing-and-curing-units-1.jpg",
-          "assets/products/printing-machinery/uv-and-waterless-offset-printing-and-curing-units-2.jpg",
-          "assets/products/printing-machinery/uv-and-waterless-offset-printing-and-curing-units-3.jpg"
+          "/api/drive/images/1Ow0rvHoEY6aa0jc8Mv7TzyZ7rjjzyeN0",
+          "/api/drive/images/1uW8doH1298zE_gRcSbmXihr7ybBXkpdx",
+          "/api/drive/images/1nYFY8NqFOVke-xYQJv5hRlw7sWsZhSGD"
         ],
         "specs": [
           {
@@ -29079,9 +29079,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/uv-digital-flatbed-and-direct-to-substrate-printers-1.jpg",
+        "mainImage": "/api/drive/images/1FKqiLwZjSYU93FbtGUhJqwyhomgK-lpl",
         "galleryImages": [
-          "assets/products/printing-machinery/uv-digital-flatbed-and-direct-to-substrate-printers-1.jpg"
+          "/api/drive/images/1FKqiLwZjSYU93FbtGUhJqwyhomgK-lpl"
         ],
         "specs": [
           {
@@ -29124,9 +29124,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/ultrasonic-anilox-roller-and-printing-cylinder-cleaning-machines-1.jpg",
+        "mainImage": "/api/drive/images/1CH83BtAKsUhNpeEV4ditgnwJTnuKG323",
         "galleryImages": [
-          "assets/products/printing-machinery/ultrasonic-anilox-roller-and-printing-cylinder-cleaning-machines-1.jpg"
+          "/api/drive/images/1CH83BtAKsUhNpeEV4ditgnwJTnuKG323"
         ],
         "specs": [
           {
@@ -29169,9 +29169,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/vacuum-sintering-and-heat-treatment-furnaces-1.jpg",
+        "mainImage": "/api/drive/images/15-WGY9yP7gIjY7P2HZMDmQpneWVMQJ5z",
         "galleryImages": [
-          "assets/products/printing-machinery/vacuum-sintering-and-heat-treatment-furnaces-1.jpg"
+          "/api/drive/images/15-WGY9yP7gIjY7P2HZMDmQpneWVMQJ5z"
         ],
         "specs": [
           {
@@ -29214,9 +29214,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/vacuum-uv-screen-exposure-units-and-mesh-stretchers-1.jpg",
+        "mainImage": "/api/drive/images/1CKPkYrSuNuAlIBV2m7krydU-oxmrLMXu",
         "galleryImages": [
-          "assets/products/printing-machinery/vacuum-uv-screen-exposure-units-and-mesh-stretchers-1.jpg"
+          "/api/drive/images/1CKPkYrSuNuAlIBV2m7krydU-oxmrLMXu"
         ],
         "specs": [
           {
@@ -29259,12 +29259,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/web-fed-offset-newspaper-and-book-presses-1.jpg",
+        "mainImage": "/api/drive/images/1AnJiHbhPVk_A1mP6GVcy0sdnwtavgoEG",
         "galleryImages": [
-          "assets/products/printing-machinery/web-fed-offset-newspaper-and-book-presses-1.jpg",
-          "assets/products/printing-machinery/web-fed-offset-newspaper-and-book-presses-2.jpg",
-          "assets/products/printing-machinery/web-fed-offset-newspaper-and-book-presses-3.jpg",
-          "assets/products/printing-machinery/web-fed-offset-newspaper-and-book-presses-4.jpg"
+          "/api/drive/images/1AnJiHbhPVk_A1mP6GVcy0sdnwtavgoEG",
+          "/api/drive/images/1QkfY-bgbRuUAJ-2S0D7fzRgq33NwUdhi",
+          "/api/drive/images/1FB9qnSf0e487KucDzeRN274W6d9gzcLS",
+          "/api/drive/images/1M4r9WxUwDjRymZG7Fnt8SZrsTuxhauV3"
         ],
         "specs": [
           {
@@ -29307,10 +29307,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/wide-format-latex-wallpaper-and-vehicle-wrap-printers-1.jpg",
+        "mainImage": "/api/drive/images/1NMzBSUOo-Kdf_XcFm13SHxqEvIOCbUv1",
         "galleryImages": [
-          "assets/products/printing-machinery/wide-format-latex-wallpaper-and-vehicle-wrap-printers-1.jpg",
-          "assets/products/printing-machinery/wide-format-latex-wallpaper-and-vehicle-wrap-printers-2.jpg"
+          "/api/drive/images/1NMzBSUOo-Kdf_XcFm13SHxqEvIOCbUv1",
+          "/api/drive/images/1b3WUTqPYVrNH0wilUQqISyUmxPNrRmlB"
         ],
         "specs": [
           {
@@ -29353,10 +29353,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/wide-web-plastic-film-and-flexible-packaging-presses-1.jpg",
+        "mainImage": "/api/drive/images/1s2qVPh6W3kK1szrIse1JRYh3g3pQg6J-",
         "galleryImages": [
-          "assets/products/printing-machinery/wide-web-plastic-film-and-flexible-packaging-presses-1.jpg",
-          "assets/products/printing-machinery/wide-web-plastic-film-and-flexible-packaging-presses-2.jpg"
+          "/api/drive/images/1s2qVPh6W3kK1szrIse1JRYh3g3pQg6J-",
+          "/api/drive/images/1ficjD1I5_8XDb_bNcUXE0BLJY5Ex1tS0"
         ],
         "specs": [
           {
@@ -29399,9 +29399,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/wire-arc-additive-manufacturing-waam-systems-1.jpg",
+        "mainImage": "/api/drive/images/1NziId-9pFFo0Cw22IKWnZo4kwVHiCzzt",
         "galleryImages": [
-          "assets/products/printing-machinery/wire-arc-additive-manufacturing-waam-systems-1.jpg"
+          "/api/drive/images/1NziId-9pFFo0Cw22IKWnZo4kwVHiCzzt"
         ],
         "specs": [
           {
@@ -29444,9 +29444,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/double-sided-6-printing-1.jpg",
+        "mainImage": "/api/drive/images/175NW97IWonwUmGMArSYVTYVRDfLzfUZc",
         "galleryImages": [
-          "assets/products/printing-machinery/double-sided-6-printing-1.jpg"
+          "/api/drive/images/175NW97IWonwUmGMArSYVTYVRDfLzfUZc"
         ],
         "specs": [
           {
@@ -29489,9 +29489,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/printing-machinery/ybrid-flatbed-and-roll-to-roll-uv-printers-1.jpg",
+        "mainImage": "/api/drive/images/1_2WpniFtGHcJxV9zyzHYgglA9gW0LTa0",
         "galleryImages": [
-          "assets/products/printing-machinery/ybrid-flatbed-and-roll-to-roll-uv-printers-1.jpg"
+          "/api/drive/images/1_2WpniFtGHcJxV9zyzHYgglA9gW0LTa0"
         ],
         "specs": [
           {
@@ -29539,7 +29539,7 @@ export const CATEGORIES = [
     "introText": "Hospital clinical systems and heavy industrial cleaning units covering anaesthesia workstations, diagnostic chemistry/visual field analyzers, DEXA densitometers, and high-pressure boiler tube descalers.",
     "metaDescription": "Hospital clinical systems and heavy industrial cleaning units covering anaesthesia workstations, diagnostic chemistry/visual field analyzers, DEXA densitometers, and high-pressure boiler tube descalers.",
     "freightNote": "Anti-Shock Foam Crating with Calibration Certificate & Spare Probe Kits",
-    "fallbackHeroImage": "assets/products/medical-cleaning/anaesthesia-workstation-machines-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1qU_zwazvIbSt7FWouHz0ilYm3K-3u04_",
     "models": [
       {
         "id": "medical-cleaning-anaesthesia-workstation-machines",
@@ -29549,9 +29549,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/anaesthesia-workstation-machines-1.jpg",
+        "mainImage": "/api/drive/images/1qU_zwazvIbSt7FWouHz0ilYm3K-3u04_",
         "galleryImages": [
-          "assets/products/medical-cleaning/anaesthesia-workstation-machines-1.jpg"
+          "/api/drive/images/1qU_zwazvIbSt7FWouHz0ilYm3K-3u04_"
         ],
         "specs": [
           {
@@ -29594,9 +29594,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/auto-refractometers-and-keratometers-ark-1.jpg",
+        "mainImage": "/api/drive/images/15Nun6n-7GyM0VjZc1O1Eyqx9s7fSO0XO",
         "galleryImages": [
-          "assets/products/medical-cleaning/auto-refractometers-and-keratometers-ark-1.jpg"
+          "/api/drive/images/15Nun6n-7GyM0VjZc1O1Eyqx9s7fSO0XO"
         ],
         "specs": [
           {
@@ -29639,9 +29639,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/automated-urine-chemistry-strip-analyzers-1.jpg",
+        "mainImage": "/api/drive/images/17541BeJa1cdYoavk9NDMmZEIbQi5lKS-",
         "galleryImages": [
-          "assets/products/medical-cleaning/automated-urine-chemistry-strip-analyzers-1.jpg"
+          "/api/drive/images/17541BeJa1cdYoavk9NDMmZEIbQi5lKS-"
         ],
         "specs": [
           {
@@ -29684,9 +29684,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/automated-visual-field-analyzers-perimeters-1.jpg",
+        "mainImage": "/api/drive/images/1n56cMrD9ALZQ010d3lmk2CW16AKmeTXh",
         "galleryImages": [
-          "assets/products/medical-cleaning/automated-visual-field-analyzers-perimeters-1.jpg"
+          "/api/drive/images/1n56cMrD9ALZQ010d3lmk2CW16AKmeTXh"
         ],
         "specs": [
           {
@@ -29729,11 +29729,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/boiler-condenser-and-heat-exchanger-tube-descaling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1ROwBknL6jVdQVeWoQ7pHoe53ZXmI12PN",
         "galleryImages": [
-          "assets/products/medical-cleaning/boiler-condenser-and-heat-exchanger-tube-descaling-machines-1.jpg",
-          "assets/products/medical-cleaning/boiler-condenser-and-heat-exchanger-tube-descaling-machines-2.jpg",
-          "assets/products/medical-cleaning/boiler-condenser-and-heat-exchanger-tube-descaling-machines-3.jpg"
+          "/api/drive/images/1ROwBknL6jVdQVeWoQ7pHoe53ZXmI12PN",
+          "/api/drive/images/1I5RtMT_Yhn_iMb54ctfs4ysz0Z6zmGXB",
+          "/api/drive/images/1xtqpL3z6H7pmbuenYeXso-VS_Dl2Fp7r"
         ],
         "specs": [
           {
@@ -29776,9 +29776,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/bone-densitometry-machines-dexa-1.jpg",
+        "mainImage": "/api/drive/images/1zi6K8AKIxZ9liaYhM6wiRQe1Qbhco6xO",
         "galleryImages": [
-          "assets/products/medical-cleaning/bone-densitometry-machines-dexa-1.jpg"
+          "/api/drive/images/1zi6K8AKIxZ9liaYhM6wiRQe1Qbhco6xO"
         ],
         "specs": [
           {
@@ -29821,10 +29821,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/c-arm-x-ray-and-surgical-fluoroscopy-machines-1.jpg",
+        "mainImage": "/api/drive/images/1He3X9iVL7O1-DMbq1zZYQuH0Y3f7LD2X",
         "galleryImages": [
-          "assets/products/medical-cleaning/c-arm-x-ray-and-surgical-fluoroscopy-machines-1.jpg",
-          "assets/products/medical-cleaning/c-arm-x-ray-and-surgical-fluoroscopy-machines-2.jpg"
+          "/api/drive/images/1He3X9iVL7O1-DMbq1zZYQuH0Y3f7LD2X",
+          "/api/drive/images/1iF3jW5-HlydTcumVXO08SnK_PW2QNy5B"
         ],
         "specs": [
           {
@@ -29867,9 +29867,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/cpap-and-bipap-non-invasive-ventilation-machines-1.jpg",
+        "mainImage": "/api/drive/images/1oeRqkOdZ67BJ8O1Ozmv3NHUsOK3NQNbH",
         "galleryImages": [
-          "assets/products/medical-cleaning/cpap-and-bipap-non-invasive-ventilation-machines-1.jpg"
+          "/api/drive/images/1oeRqkOdZ67BJ8O1Ozmv3NHUsOK3NQNbH"
         ],
         "specs": [
           {
@@ -29912,10 +29912,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/cardiac-catheterization-cath-lab-and-angiography-systems-1.jpg",
+        "mainImage": "/api/drive/images/105gjOU-TqIqFVb6lKaSgAF_cfAZAdE3J",
         "galleryImages": [
-          "assets/products/medical-cleaning/cardiac-catheterization-cath-lab-and-angiography-systems-1.jpg",
-          "assets/products/medical-cleaning/cardiac-catheterization-cath-lab-and-angiography-systems-2.jpg"
+          "/api/drive/images/105gjOU-TqIqFVb6lKaSgAF_cfAZAdE3J",
+          "/api/drive/images/1beEwKWCuxVJ9Asrc4e8Dt6H4beAsxlHl"
         ],
         "specs": [
           {
@@ -29958,9 +29958,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/cardiac-treadmill-stress-test-systems-tmt-1.jpg",
+        "mainImage": "/api/drive/images/1I9bdoFTPkX52KzX7LzTxHOvvaLW8_jJT",
         "galleryImages": [
-          "assets/products/medical-cleaning/cardiac-treadmill-stress-test-systems-tmt-1.jpg"
+          "/api/drive/images/1I9bdoFTPkX52KzX7LzTxHOvvaLW8_jJT"
         ],
         "specs": [
           {
@@ -30003,10 +30003,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/ceiling-mounted-led-shadowless-surgical-lights-1.jpg",
+        "mainImage": "/api/drive/images/16evSmKw20o1mQI4dLe30bqOiRDA8iUWK",
         "galleryImages": [
-          "assets/products/medical-cleaning/ceiling-mounted-led-shadowless-surgical-lights-1.jpg",
-          "assets/products/medical-cleaning/ceiling-mounted-led-shadowless-surgical-lights-2.jpg"
+          "/api/drive/images/16evSmKw20o1mQI4dLe30bqOiRDA8iUWK",
+          "/api/drive/images/1FEPaN62tl6x9hHlO6dS8cTqgEgD22i6e"
         ],
         "specs": [
           {
@@ -30049,10 +30049,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/cervical-and-lumbar-traction-therapy-tables-1.jpg",
+        "mainImage": "/api/drive/images/1TE_jfRfevl5CDPybG2UvcIQKVg7YjWhI",
         "galleryImages": [
-          "assets/products/medical-cleaning/cervical-and-lumbar-traction-therapy-tables-1.jpg",
-          "assets/products/medical-cleaning/cervical-and-lumbar-traction-therapy-tables-2.jpg"
+          "/api/drive/images/1TE_jfRfevl5CDPybG2UvcIQKVg7YjWhI",
+          "/api/drive/images/1TBfhdV6dK2aD3oRjlT6GP0cZZoC7emtF"
         ],
         "specs": [
           {
@@ -30095,9 +30095,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/channel-resting-and-portable-ecg-machines-1.jpg",
+        "mainImage": "/api/drive/images/18bHAFBKYrJh8qjbvabZx3BKZcjiWA-K1",
         "galleryImages": [
-          "assets/products/medical-cleaning/channel-resting-and-portable-ecg-machines-1.jpg"
+          "/api/drive/images/18bHAFBKYrJh8qjbvabZx3BKZcjiWA-K1"
         ],
         "specs": [
           {
@@ -30140,9 +30140,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/class-ii-biosafety-and-laminar-air-flow-cabinets-1.jpg",
+        "mainImage": "/api/drive/images/1kcPIDHo63-fU9p6l7XnruV77HNmopIXK",
         "galleryImages": [
-          "assets/products/medical-cleaning/class-ii-biosafety-and-laminar-air-flow-cabinets-1.jpg"
+          "/api/drive/images/1kcPIDHo63-fU9p6l7XnruV77HNmopIXK"
         ],
         "specs": [
           {
@@ -30185,11 +30185,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/commercial-carpet-sofa-and-upholstery-spray-extraction-machines-1.jpg",
+        "mainImage": "/api/drive/images/1iYp9-lpCRMAWixtvHpT6fEgmviZ-2YN1",
         "galleryImages": [
-          "assets/products/medical-cleaning/commercial-carpet-sofa-and-upholstery-spray-extraction-machines-1.jpg",
-          "assets/products/medical-cleaning/commercial-carpet-sofa-and-upholstery-spray-extraction-machines-2.jpg",
-          "assets/products/medical-cleaning/commercial-carpet-sofa-and-upholstery-spray-extraction-machines-3.jpg"
+          "/api/drive/images/1iYp9-lpCRMAWixtvHpT6fEgmviZ-2YN1",
+          "/api/drive/images/1jgrzTcQ0mUTQO_doX4_mw7LFe6L2Xymq",
+          "/api/drive/images/1A2NMe5-v4krx8EzPwS-BydjL1lO8B8g0"
         ],
         "specs": [
           {
@@ -30232,11 +30232,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/commercial-escalator-and-travelator-step-cleaning-machines-1.jpg",
+        "mainImage": "/api/drive/images/1K5TYsjdTiiMa0cCXzPAJM6aeQzgN-Zk-",
         "galleryImages": [
-          "assets/products/medical-cleaning/commercial-escalator-and-travelator-step-cleaning-machines-1.jpg",
-          "assets/products/medical-cleaning/commercial-escalator-and-travelator-step-cleaning-machines-2.jpg",
-          "assets/products/medical-cleaning/commercial-escalator-and-travelator-step-cleaning-machines-3.jpg"
+          "/api/drive/images/1K5TYsjdTiiMa0cCXzPAJM6aeQzgN-Zk-",
+          "/api/drive/images/1fjHymELyAYu-af5ZZXuUtnx6IixjGHG_",
+          "/api/drive/images/1OF_YnbuuI9FVvAVh9-DZbKPOW4WSrJLo"
         ],
         "specs": [
           {
@@ -30279,9 +30279,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/continuous-passive-motion-cpm-machines-1.jpg",
+        "mainImage": "/api/drive/images/1yHcxgO7AxPgbLSxLTl9wobUJLTCudrw9",
         "galleryImages": [
-          "assets/products/medical-cleaning/continuous-passive-motion-cpm-machines-1.jpg"
+          "/api/drive/images/1yHcxgO7AxPgbLSxLTl9wobUJLTCudrw9"
         ],
         "specs": [
           {
@@ -30324,9 +30324,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/defibrillators-and-automated-external-defibrillators-aed-1.jpg",
+        "mainImage": "/api/drive/images/1sDr2nQU6cMPefCDKmUyQVcB1KCOGf2bA",
         "galleryImages": [
-          "assets/products/medical-cleaning/defibrillators-and-automated-external-defibrillators-aed-1.jpg"
+          "/api/drive/images/1sDr2nQU6cMPefCDKmUyQVcB1KCOGf2bA"
         ],
         "specs": [
           {
@@ -30369,10 +30369,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/digital-and-portable-x-ray-machines-1.jpg",
+        "mainImage": "/api/drive/images/11VHuSituk0T7gR-0mu51a3kxuwTLvK6z",
         "galleryImages": [
-          "assets/products/medical-cleaning/digital-and-portable-x-ray-machines-1.jpg",
-          "assets/products/medical-cleaning/digital-and-portable-x-ray-machines-2.jpg"
+          "/api/drive/images/11VHuSituk0T7gR-0mu51a3kxuwTLvK6z",
+          "/api/drive/images/1XCDITf-9SjlFWfLaYG12Gre-AtiT8MIE"
         ],
         "specs": [
           {
@@ -30415,9 +30415,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/digital-mammography-machines-1.jpg",
+        "mainImage": "/api/drive/images/108EoxLmon6HRWK9yIlLv6YnzggHj-088",
         "galleryImages": [
-          "assets/products/medical-cleaning/digital-mammography-machines-1.jpg"
+          "/api/drive/images/108EoxLmon6HRWK9yIlLv6YnzggHj-088"
         ],
         "specs": [
           {
@@ -30460,10 +30460,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/electric-and-icu-hospital-beds-1.jpg",
+        "mainImage": "/api/drive/images/1Tr1-glRX-vzBE8XH08UpFVciEwz8x4iu",
         "galleryImages": [
-          "assets/products/medical-cleaning/electric-and-icu-hospital-beds-1.jpg",
-          "assets/products/medical-cleaning/electric-and-icu-hospital-beds-2.jpg"
+          "/api/drive/images/1Tr1-glRX-vzBE8XH08UpFVciEwz8x4iu",
+          "/api/drive/images/1YDzKhBST-5wpakjhxe7rdLd_jN6kV4ba"
         ],
         "specs": [
           {
@@ -30506,10 +30506,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/electric-patient-lifting-machines-and-hoists-1.jpg",
+        "mainImage": "/api/drive/images/1q9zZCwYniDGp6uWXc2t491aBoR05a6Fe",
         "galleryImages": [
-          "assets/products/medical-cleaning/electric-patient-lifting-machines-and-hoists-1.jpg",
-          "assets/products/medical-cleaning/electric-patient-lifting-machines-and-hoists-2.jpg"
+          "/api/drive/images/1q9zZCwYniDGp6uWXc2t491aBoR05a6Fe",
+          "/api/drive/images/1a2fu-YAayF2L6-g9_3Y3XSRbg25PHTnL"
         ],
         "specs": [
           {
@@ -30552,11 +30552,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/electric-sectional-cable-and-rod-drain-cleaning-machines-1.jpg",
+        "mainImage": "/api/drive/images/19s6-SFDkXkdGDBonJqmR_NLOM37WEDPp",
         "galleryImages": [
-          "assets/products/medical-cleaning/electric-sectional-cable-and-rod-drain-cleaning-machines-1.jpg",
-          "assets/products/medical-cleaning/electric-sectional-cable-and-rod-drain-cleaning-machines-2.jpg",
-          "assets/products/medical-cleaning/electric-sectional-cable-and-rod-drain-cleaning-machines-3.jpg"
+          "/api/drive/images/19s6-SFDkXkdGDBonJqmR_NLOM37WEDPp",
+          "/api/drive/images/1ReSqf9WN9OOOzKP0quOJDW0xVtojuDHD",
+          "/api/drive/images/1CyB6xl4fL1zPHsTIoIwYC5PK3QHJ4D9y"
         ],
         "specs": [
           {
@@ -30599,9 +30599,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/electrosurgical-units-esu-and-diathermy-machines-1.jpg",
+        "mainImage": "/api/drive/images/144_uoffcx3xA7AwP-5P5g5rIxelG_dm5",
         "galleryImages": [
-          "assets/products/medical-cleaning/electrosurgical-units-esu-and-diathermy-machines-1.jpg"
+          "/api/drive/images/144_uoffcx3xA7AwP-5P5g5rIxelG_dm5"
         ],
         "specs": [
           {
@@ -30644,10 +30644,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/folding-electric-and-manual-wheelchairs-1.jpg",
+        "mainImage": "/api/drive/images/1FjbNp_ajd3B-MOGoXrclWmzngHs4gC6I",
         "galleryImages": [
-          "assets/products/medical-cleaning/folding-electric-and-manual-wheelchairs-1.jpg",
-          "assets/products/medical-cleaning/folding-electric-and-manual-wheelchairs-2.jpg"
+          "/api/drive/images/1FjbNp_ajd3B-MOGoXrclWmzngHs4gC6I",
+          "/api/drive/images/1DNLVdJua9hVIkkvkWG4M4NCOD_TESfrq"
         ],
         "specs": [
           {
@@ -30690,11 +30690,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/high-pressure-washers-and-water-jet-cleaners-1.jpg",
+        "mainImage": "/api/drive/images/1fPxhVJykbYw8kimVWngCShDLSs6twwYF",
         "galleryImages": [
-          "assets/products/medical-cleaning/high-pressure-washers-and-water-jet-cleaners-1.jpg",
-          "assets/products/medical-cleaning/high-pressure-washers-and-water-jet-cleaners-2.jpg",
-          "assets/products/medical-cleaning/high-pressure-washers-and-water-jet-cleaners-3.jpg"
+          "/api/drive/images/1fPxhVJykbYw8kimVWngCShDLSs6twwYF",
+          "/api/drive/images/14HC3oEeHbjBRtyVNSqznvGD_br91qTcR",
+          "/api/drive/images/1ohbvEF8wYvIu6p6azHEFfKqnjFe6FlKE"
         ],
         "specs": [
           {
@@ -30737,9 +30737,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/hospital-bedside-lockers-and-overbed-tables-1.jpg",
+        "mainImage": "/api/drive/images/1DKZgLvR2WucwQh3Ess3xBHPY5f0gS5fY",
         "galleryImages": [
-          "assets/products/medical-cleaning/hospital-bedside-lockers-and-overbed-tables-1.jpg"
+          "/api/drive/images/1DKZgLvR2WucwQh3Ess3xBHPY5f0gS5fY"
         ],
         "specs": [
           {
@@ -30782,9 +30782,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/hospital-bedside-vital-signs-monitors-1.jpg",
+        "mainImage": "/api/drive/images/1NCBMsL8KwcPGu1Xc1LDetRBUBWVZIBrS",
         "galleryImages": [
-          "assets/products/medical-cleaning/hospital-bedside-vital-signs-monitors-1.jpg"
+          "/api/drive/images/1NCBMsL8KwcPGu1Xc1LDetRBUBWVZIBrS"
         ],
         "specs": [
           {
@@ -30827,9 +30827,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/hospital-stretchers-and-patient-transfer-trolleys-1.jpg",
+        "mainImage": "/api/drive/images/1LWWD-mKQbVWQu8FUBCum2cxbrKFwIn1p",
         "galleryImages": [
-          "assets/products/medical-cleaning/hospital-stretchers-and-patient-transfer-trolleys-1.jpg"
+          "/api/drive/images/1LWWD-mKQbVWQu8FUBCum2cxbrKFwIn1p"
         ],
         "specs": [
           {
@@ -30872,9 +30872,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/icu-multiparameter-patient-and-ecg-monitors-1.jpg",
+        "mainImage": "/api/drive/images/1sxaW9NThevWaMU6G4DdUb7rPmrRjx5JA",
         "galleryImages": [
-          "assets/products/medical-cleaning/icu-multiparameter-patient-and-ecg-monitors-1.jpg"
+          "/api/drive/images/1sxaW9NThevWaMU6G4DdUb7rPmrRjx5JA"
         ],
         "specs": [
           {
@@ -30917,10 +30917,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/industrial-sand-blasting-cabinets-and-parts-washing-machines-1.jpg",
+        "mainImage": "/api/drive/images/12AFzo7Nejb3bUCLvg3LYinHBOMDQIoT-",
         "galleryImages": [
-          "assets/products/medical-cleaning/industrial-sand-blasting-cabinets-and-parts-washing-machines-1.jpg",
-          "assets/products/medical-cleaning/industrial-sand-blasting-cabinets-and-parts-washing-machines-2.jpg"
+          "/api/drive/images/12AFzo7Nejb3bUCLvg3LYinHBOMDQIoT-",
+          "/api/drive/images/1_SgieCQPe04jNdkXdj9gPsCn2iUoUZ8r"
         ],
         "specs": [
           {
@@ -30963,9 +30963,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/intra-aortic-balloon-pumps-iabp-1.jpg",
+        "mainImage": "/api/drive/images/1WZpHcW8bIjDK7j4327OnxxsB7sosnvCF",
         "galleryImages": [
-          "assets/products/medical-cleaning/intra-aortic-balloon-pumps-iabp-1.jpg"
+          "/api/drive/images/1WZpHcW8bIjDK7j4327OnxxsB7sosnvCF"
         ],
         "specs": [
           {
@@ -31008,9 +31008,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/laparoscopy-endoscopy-and-arthroscopy-towers-1.jpg",
+        "mainImage": "/api/drive/images/1gNlmc3fDDH-zZHDw_rja-IoEJr8oTwWD",
         "galleryImages": [
-          "assets/products/medical-cleaning/laparoscopy-endoscopy-and-arthroscopy-towers-1.jpg"
+          "/api/drive/images/1gNlmc3fDDH-zZHDw_rja-IoEJr8oTwWD"
         ],
         "specs": [
           {
@@ -31053,10 +31053,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/mri-and-ct-scan-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Y9nWKYWWnRx8embhE3Xl3rHu04Rmo2wJ",
         "galleryImages": [
-          "assets/products/medical-cleaning/mri-and-ct-scan-machines-1.jpg",
-          "assets/products/medical-cleaning/mri-and-ct-scan-machines-2.jpg"
+          "/api/drive/images/1Y9nWKYWWnRx8embhE3Xl3rHu04Rmo2wJ",
+          "/api/drive/images/14MkIWe2Tn-9S38hoOjJAPTLKDxAe41GO"
         ],
         "specs": [
           {
@@ -31099,9 +31099,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/mechanical-and-portable-icu-ventilators-1.jpg",
+        "mainImage": "/api/drive/images/1nTc6xAgLRKWfF8mG6AiEDhyBtwwiKynw",
         "galleryImages": [
-          "assets/products/medical-cleaning/mechanical-and-portable-icu-ventilators-1.jpg"
+          "/api/drive/images/1nTc6xAgLRKWfF8mG6AiEDhyBtwwiKynw"
         ],
         "specs": [
           {
@@ -31144,9 +31144,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/medical-gas-pipeline-systems-mgps-1.jpg",
+        "mainImage": "/api/drive/images/1st3p8Gj4KOjMwNEraaKk_vrMk3o5UEIN",
         "galleryImages": [
-          "assets/products/medical-cleaning/medical-gas-pipeline-systems-mgps-1.jpg"
+          "/api/drive/images/1st3p8Gj4KOjMwNEraaKk_vrMk3o5UEIN"
         ],
         "specs": [
           {
@@ -31189,9 +31189,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/medical-instrument-trolleys-and-emergency-crash-carts-1.jpg",
+        "mainImage": "/api/drive/images/10x11i6AP8G2OrKO6QM6--wXrOZuUuNwL",
         "galleryImages": [
-          "assets/products/medical-cleaning/medical-instrument-trolleys-and-emergency-crash-carts-1.jpg"
+          "/api/drive/images/10x11i6AP8G2OrKO6QM6--wXrOZuUuNwL"
         ],
         "specs": [
           {
@@ -31234,9 +31234,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/medical-oxygen-concentrators-and-flowmeters-1.jpg",
+        "mainImage": "/api/drive/images/1mQ-jP_9QHR0HhLTJ70rMY2xQuF6PQM9D",
         "galleryImages": [
-          "assets/products/medical-cleaning/medical-oxygen-concentrators-and-flowmeters-1.jpg"
+          "/api/drive/images/1mQ-jP_9QHR0HhLTJ70rMY2xQuF6PQM9D"
         ],
         "specs": [
           {
@@ -31279,9 +31279,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/oct-scanners-and-non-mydriatic-fundus-cameras-1.jpg",
+        "mainImage": "/api/drive/images/1t9W-3GkKqYeE_FYtDFbZvzSlBvGX7kOy",
         "galleryImages": [
-          "assets/products/medical-cleaning/oct-scanners-and-non-mydriatic-fundus-cameras-1.jpg"
+          "/api/drive/images/1t9W-3GkKqYeE_FYtDFbZvzSlBvGX7kOy"
         ],
         "specs": [
           {
@@ -31324,9 +31324,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/opg-dental-panoramic-x-ray-machines-1.jpg",
+        "mainImage": "/api/drive/images/1a96GsgpZWmn7vHCZ8DiN80Gs52wpO_t9",
         "galleryImages": [
-          "assets/products/medical-cleaning/opg-dental-panoramic-x-ray-machines-1.jpg"
+          "/api/drive/images/1a96GsgpZWmn7vHCZ8DiN80Gs52wpO_t9"
         ],
         "specs": [
           {
@@ -31369,9 +31369,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/oil-free-medical-air-compressors-1.jpg",
+        "mainImage": "/api/drive/images/1EZ_sZ1I3Gk7SKKUP8pj49tYHbxJQwwHn",
         "galleryImages": [
-          "assets/products/medical-cleaning/oil-free-medical-air-compressors-1.jpg"
+          "/api/drive/images/1EZ_sZ1I3Gk7SKKUP8pj49tYHbxJQwwHn"
         ],
         "specs": [
           {
@@ -31414,9 +31414,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/operating-theatre-ceiling-pendant-systems-1.jpg",
+        "mainImage": "/api/drive/images/1ZYHp7fOKixXqP4bbqAPbqO537OwLzlJF",
         "galleryImages": [
-          "assets/products/medical-cleaning/operating-theatre-ceiling-pendant-systems-1.jpg"
+          "/api/drive/images/1ZYHp7fOKixXqP4bbqAPbqO537OwLzlJF"
         ],
         "specs": [
           {
@@ -31459,9 +31459,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/operation-theatre-ot-surgical-tables-1.jpg",
+        "mainImage": "/api/drive/images/1LTlmv_pKx2g_lzqZ7OTBhIG3D9xenh_q",
         "galleryImages": [
-          "assets/products/medical-cleaning/operation-theatre-ot-surgical-tables-1.jpg"
+          "/api/drive/images/1LTlmv_pKx2g_lzqZ7OTBhIG3D9xenh_q"
         ],
         "specs": [
           {
@@ -31504,9 +31504,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/ophthalmic-refraction-chair-and-stand-units-1.jpg",
+        "mainImage": "/api/drive/images/1k2lHwcUlVkDiq_Do75kISLk5J-m5_BkO",
         "galleryImages": [
-          "assets/products/medical-cleaning/ophthalmic-refraction-chair-and-stand-units-1.jpg"
+          "/api/drive/images/1k2lHwcUlVkDiq_Do75kISLk5J-m5_BkO"
         ],
         "specs": [
           {
@@ -31549,9 +31549,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/pet-pet-ct-and-spect-nuclear-medicine-scanners-1.jpg",
+        "mainImage": "/api/drive/images/1x4cMdHMt84FYDlZcXe-wAp_QAAlDGLVS",
         "galleryImages": [
-          "assets/products/medical-cleaning/pet-pet-ct-and-spect-nuclear-medicine-scanners-1.jpg"
+          "/api/drive/images/1x4cMdHMt84FYDlZcXe-wAp_QAAlDGLVS"
         ],
         "specs": [
           {
@@ -31594,10 +31594,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/physiotherapy-parallel-bars-and-gait-training-systems-1.jpg",
+        "mainImage": "/api/drive/images/1az2hKqAKcRLFHwoNmoywjuif40ML7ATq",
         "galleryImages": [
-          "assets/products/medical-cleaning/physiotherapy-parallel-bars-and-gait-training-systems-1.jpg",
-          "assets/products/medical-cleaning/physiotherapy-parallel-bars-and-gait-training-systems-2.jpg"
+          "/api/drive/images/1az2hKqAKcRLFHwoNmoywjuif40ML7ATq",
+          "/api/drive/images/17T1U6CviYwkrq9U8O8AvrIBlI2b_ltds"
         ],
         "specs": [
           {
@@ -31640,10 +31640,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/ride-on-and-walk-behind-scrubber-dryers-1.jpg",
+        "mainImage": "/api/drive/images/1w9-8IckZ4gM_4FaItxhdDcWKOsnJmKkI",
         "galleryImages": [
-          "assets/products/medical-cleaning/ride-on-and-walk-behind-scrubber-dryers-1.jpg",
-          "assets/products/medical-cleaning/ride-on-and-walk-behind-scrubber-dryers-2.jpg"
+          "/api/drive/images/1w9-8IckZ4gM_4FaItxhdDcWKOsnJmKkI",
+          "/api/drive/images/13DrEcS50ogRMv2Kt9XwuXtvp6yzxNVaU"
         ],
         "specs": [
           {
@@ -31686,10 +31686,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/ride-on-floor-sweeping-machines-1.jpg",
+        "mainImage": "/api/drive/images/1nvspTexZGXX0bSdjG4aCtHjOYyt3K4RG",
         "galleryImages": [
-          "assets/products/medical-cleaning/ride-on-floor-sweeping-machines-1.jpg",
-          "assets/products/medical-cleaning/ride-on-floor-sweeping-machines-2.jpg"
+          "/api/drive/images/1nvspTexZGXX0bSdjG4aCtHjOYyt3K4RG",
+          "/api/drive/images/1DPHAEFWD-pp9YWCrXwKKFiDEC1FL8yed"
         ],
         "specs": [
           {
@@ -31732,10 +31732,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/scrubbers-and-burnishers-1.jpg",
+        "mainImage": "/api/drive/images/1DUypzYRMH6GVbEkjtSGZhXp5T6CnduMS",
         "galleryImages": [
-          "assets/products/medical-cleaning/scrubbers-and-burnishers-1.jpg",
-          "assets/products/medical-cleaning/scrubbers-and-burnishers-2.jpg"
+          "/api/drive/images/1DUypzYRMH6GVbEkjtSGZhXp5T6CnduMS",
+          "/api/drive/images/1bmHK8L4XpxjzBySo5Mbo0-oMU3ThjP1Q"
         ],
         "specs": [
           {
@@ -31778,9 +31778,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/slit-lamp-biomicroscopes-1.jpg",
+        "mainImage": "/api/drive/images/1SKltPaqqe91fT7uoozkYgKnDgIItlALI",
         "galleryImages": [
-          "assets/products/medical-cleaning/slit-lamp-biomicroscopes-1.jpg"
+          "/api/drive/images/1SKltPaqqe91fT7uoozkYgKnDgIItlALI"
         ],
         "specs": [
           {
@@ -31823,9 +31823,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/surgical-and-portable-suction-aspirator-units-1.jpg",
+        "mainImage": "/api/drive/images/1yBq2qRxvqW3AgL_g36rR3gY89I44A5VM",
         "galleryImages": [
-          "assets/products/medical-cleaning/surgical-and-portable-suction-aspirator-units-1.jpg"
+          "/api/drive/images/1yBq2qRxvqW3AgL_g36rR3gY89I44A5VM"
         ],
         "specs": [
           {
@@ -31868,9 +31868,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/surgical-drills-bone-cutting-saws-and-instrument-sets-1.jpg",
+        "mainImage": "/api/drive/images/1BbfECyV8xforWeTQug8p6FqdAgIvXNQ9",
         "galleryImages": [
-          "assets/products/medical-cleaning/surgical-drills-bone-cutting-saws-and-instrument-sets-1.jpg"
+          "/api/drive/images/1BbfECyV8xforWeTQug8p6FqdAgIvXNQ9"
         ],
         "specs": [
           {
@@ -31913,9 +31913,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/surgical-instrument-cabinets-1.jpg",
+        "mainImage": "/api/drive/images/10FQtYL3Mrs58egdk5epgYLUuZj1V9mhh",
         "galleryImages": [
-          "assets/products/medical-cleaning/surgical-instrument-cabinets-1.jpg"
+          "/api/drive/images/10FQtYL3Mrs58egdk5epgYLUuZj1V9mhh"
         ],
         "specs": [
           {
@@ -31958,9 +31958,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/surgical-operating-microscopes-1.jpg",
+        "mainImage": "/api/drive/images/16VlaoMGNhDavMuvsvPwSc_dYcJOL1Heb",
         "galleryImages": [
-          "assets/products/medical-cleaning/surgical-operating-microscopes-1.jpg"
+          "/api/drive/images/16VlaoMGNhDavMuvsvPwSc_dYcJOL1Heb"
         ],
         "specs": [
           {
@@ -32003,9 +32003,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/syringe-and-volumetric-infusion-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1AdXVeVHh4As5U9A7KXBQQyafGGqJzgv5",
         "galleryImages": [
-          "assets/products/medical-cleaning/syringe-and-volumetric-infusion-pumps-1.jpg"
+          "/api/drive/images/1AdXVeVHh4As5U9A7KXBQQyafGGqJzgv5"
         ],
         "specs": [
           {
@@ -32048,9 +32048,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/trailer-and-truck-mounted-high-pressure-sewer-jetting-machines-1.jpg",
+        "mainImage": "/api/drive/images/1l_aqMoXWdzGVXg8IgW1RtKt7k0V8A7ou",
         "galleryImages": [
-          "assets/products/medical-cleaning/trailer-and-truck-mounted-high-pressure-sewer-jetting-machines-1.jpg"
+          "/api/drive/images/1l_aqMoXWdzGVXg8IgW1RtKt7k0V8A7ou"
         ],
         "specs": [
           {
@@ -32093,9 +32093,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/ultrasound-1.jpg",
+        "mainImage": "/api/drive/images/1CupRlbZVM57rGEz4ZDq4qlEu4n9AlVn0",
         "galleryImages": [
-          "assets/products/medical-cleaning/ultrasound-1.jpg"
+          "/api/drive/images/1CupRlbZVM57rGEz4ZDq4qlEu4n9AlVn0"
         ],
         "specs": [
           {
@@ -32138,9 +32138,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/washers-and-water-jet-cleaners-1.jpg",
+        "mainImage": "/api/drive/images/1U6lCPxF2J8T_pTplqnz2eNMYcJ6s9bDG",
         "galleryImages": [
-          "assets/products/medical-cleaning/washers-and-water-jet-cleaners-1.jpg"
+          "/api/drive/images/1U6lCPxF2J8T_pTplqnz2eNMYcJ6s9bDG"
         ],
         "specs": [
           {
@@ -32183,9 +32183,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/wet-and-dry-vacuum-cleaners-1.jpg",
+        "mainImage": "/api/drive/images/1NxO-SqxKFOSBHlZMv6wQPU4wB626LGZj",
         "galleryImages": [
-          "assets/products/medical-cleaning/wet-and-dry-vacuum-cleaners-1.jpg"
+          "/api/drive/images/1NxO-SqxKFOSBHlZMv6wQPU4wB626LGZj"
         ],
         "specs": [
           {
@@ -32228,9 +32228,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/medical-cleaning/wet-sand-blasting-cabin-1.jpg",
+        "mainImage": "/api/drive/images/1X_aqLMFHU6AaC9zJdzcuZkuMMfr-5ykt",
         "galleryImages": [
-          "assets/products/medical-cleaning/wet-sand-blasting-cabin-1.jpg"
+          "/api/drive/images/1X_aqLMFHU6AaC9zJdzcuZkuMMfr-5ykt"
         ],
         "specs": [
           {
@@ -32278,7 +32278,7 @@ export const CATEGORIES = [
     "introText": "Turnkey circular economy systems covering biomass/agricultural shredders, anaerobic biogas digesters, biomedical waste autoclaves, commercial organic food waste composters (OWCs), and e-waste lines.",
     "metaDescription": "Turnkey circular economy systems covering biomass/agricultural shredders, anaerobic biogas digesters, biomedical waste autoclaves, commercial organic food waste composters (OWCs), and e-waste lines.",
     "freightNote": "Feedstock Throughput Trial & Modular Skid/Container Shipment",
-    "fallbackHeroImage": "assets/products/recycling-waste/agricultural-and-biomass-shredders-chippers-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/16RFdZkais5Pw1e9p4HdNUfo4_XxvJWZ0",
     "models": [
       {
         "id": "recycling-waste-agricultural-and-biomass-shredders-chippers",
@@ -32288,11 +32288,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/agricultural-and-biomass-shredders-chippers-1.jpg",
+        "mainImage": "/api/drive/images/16RFdZkais5Pw1e9p4HdNUfo4_XxvJWZ0",
         "galleryImages": [
-          "assets/products/recycling-waste/agricultural-and-biomass-shredders-chippers-1.jpg",
-          "assets/products/recycling-waste/agricultural-and-biomass-shredders-chippers-2.jpg",
-          "assets/products/recycling-waste/agricultural-and-biomass-shredders-chippers-3.jpg"
+          "/api/drive/images/16RFdZkais5Pw1e9p4HdNUfo4_XxvJWZ0",
+          "/api/drive/images/168afG1ZBha1uqhjtVRP-z0rNNvAaQ-vu",
+          "/api/drive/images/1hPK8P3EUqnDiYh11OYROE665ZAAfYRYm"
         ],
         "specs": [
           {
@@ -32335,9 +32335,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/biogas-and-anaerobic-digestion-plants-1.jpg",
+        "mainImage": "/api/drive/images/10xT_C3Ss8eQNTtbdZv9_woXUHNaT61FW",
         "galleryImages": [
-          "assets/products/recycling-waste/biogas-and-anaerobic-digestion-plants-1.jpg"
+          "/api/drive/images/10xT_C3Ss8eQNTtbdZv9_woXUHNaT61FW"
         ],
         "specs": [
           {
@@ -32380,9 +32380,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/biomedical-waste-autoclaves-and-shredders-1.jpg",
+        "mainImage": "/api/drive/images/1iEoKP6zAabTIiKJGlrLopmdDJa_peUTb",
         "galleryImages": [
-          "assets/products/recycling-waste/biomedical-waste-autoclaves-and-shredders-1.jpg"
+          "/api/drive/images/1iEoKP6zAabTIiKJGlrLopmdDJa_peUTb"
         ],
         "specs": [
           {
@@ -32425,10 +32425,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/commercial-food-waste-composters-owcs-1.jpg",
+        "mainImage": "/api/drive/images/17KYNRDSuOHqFg0uq9KOcrMgRYrtrTdet",
         "galleryImages": [
-          "assets/products/recycling-waste/commercial-food-waste-composters-owcs-1.jpg",
-          "assets/products/recycling-waste/commercial-food-waste-composters-owcs-2.jpg"
+          "/api/drive/images/17KYNRDSuOHqFg0uq9KOcrMgRYrtrTdet",
+          "/api/drive/images/1jAaiL76n85ocW0CN2Q7C8wXPtIqj_2er"
         ],
         "specs": [
           {
@@ -32471,12 +32471,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/dewatering-screw-presses-1.jpg",
+        "mainImage": "/api/drive/images/1_yhKB0pIJybe-c4kXCGvY7wGJHnU0wae",
         "galleryImages": [
-          "assets/products/recycling-waste/dewatering-screw-presses-1.jpg",
-          "assets/products/recycling-waste/dewatering-screw-presses-2.jpg",
-          "assets/products/recycling-waste/dewatering-screw-presses-3.jpg",
-          "assets/products/recycling-waste/dewatering-screw-presses-4.jpg"
+          "/api/drive/images/1_yhKB0pIJybe-c4kXCGvY7wGJHnU0wae",
+          "/api/drive/images/1Ja87UAwxM_Y7EsRE4PPFGkKjkwzfWkdx",
+          "/api/drive/images/19CeWemIwgNpOxaoGghVT-L2iTqqPGAGH",
+          "/api/drive/images/1vE9X7NQKqcud7a1B6zjBtdN-BR2Ct3OD"
         ],
         "specs": [
           {
@@ -32519,11 +32519,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/e-waste-and-pcb-recycling-lines-1.jpg",
+        "mainImage": "/api/drive/images/1YLOzrB-dIXs8m4YEfsN092RJEMHCatmX",
         "galleryImages": [
-          "assets/products/recycling-waste/e-waste-and-pcb-recycling-lines-1.jpg",
-          "assets/products/recycling-waste/e-waste-and-pcb-recycling-lines-2.jpg",
-          "assets/products/recycling-waste/e-waste-and-pcb-recycling-lines-3.jpg"
+          "/api/drive/images/1YLOzrB-dIXs8m4YEfsN092RJEMHCatmX",
+          "/api/drive/images/1H-5ksF4l3jmY97wSqXj4b3eI_e3LRfn1",
+          "/api/drive/images/1oajalQUU5DzBG9QQNfGwX2DHdbQDEaOU"
         ],
         "specs": [
           {
@@ -32566,10 +32566,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/extrusion-and-pelletizing-lines-1.jpg",
+        "mainImage": "/api/drive/images/1HBRO4Hgra93xYekUgINNhfHwD2OtQnzT",
         "galleryImages": [
-          "assets/products/recycling-waste/extrusion-and-pelletizing-lines-1.jpg",
-          "assets/products/recycling-waste/extrusion-and-pelletizing-lines-2.jpg"
+          "/api/drive/images/1HBRO4Hgra93xYekUgINNhfHwD2OtQnzT",
+          "/api/drive/images/1uBI_arF61efA9oyyltirZWd79mPF1wtE"
         ],
         "specs": [
           {
@@ -32612,11 +32612,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/metal-recycling-machinery-1.jpg",
+        "mainImage": "/api/drive/images/1hjJ7D_1DHZmF9oiN2tjyq7iD7YPmrSdk",
         "galleryImages": [
-          "assets/products/recycling-waste/metal-recycling-machinery-1.jpg",
-          "assets/products/recycling-waste/metal-recycling-machinery-2.jpg",
-          "assets/products/recycling-waste/metal-recycling-machinery-3.jpg"
+          "/api/drive/images/1hjJ7D_1DHZmF9oiN2tjyq7iD7YPmrSdk",
+          "/api/drive/images/1ZJAwa_yKWjzUeippXHJ1mqW2OUO5JF4j",
+          "/api/drive/images/1Wtvc12cKyPp4FUHAYhRE-txIglJWVhPH"
         ],
         "specs": [
           {
@@ -32659,9 +32659,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/pp-pe-film-washing-recycling-line-1.jpg",
+        "mainImage": "/api/drive/images/13X1Cpvml3uwYDkZfHiLwAprdZ7dY03G3",
         "galleryImages": [
-          "assets/products/recycling-waste/pp-pe-film-washing-recycling-line-1.jpg"
+          "/api/drive/images/13X1Cpvml3uwYDkZfHiLwAprdZ7dY03G3"
         ],
         "specs": [
           {
@@ -32704,9 +32704,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/plastic-resolution-plant-1.jpg",
+        "mainImage": "/api/drive/images/1Egkv-l9leGPeaiJ9BMwYuqqAyECWqx2u",
         "galleryImages": [
-          "assets/products/recycling-waste/plastic-resolution-plant-1.jpg"
+          "/api/drive/images/1Egkv-l9leGPeaiJ9BMwYuqqAyECWqx2u"
         ],
         "specs": [
           {
@@ -32749,9 +32749,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/plastic-washing-line-1.jpg",
+        "mainImage": "/api/drive/images/1U3yJXt2yGfJE8wZRBjY-UT-u1_y6-qSn",
         "galleryImages": [
-          "assets/products/recycling-waste/plastic-washing-line-1.jpg"
+          "/api/drive/images/1U3yJXt2yGfJE8wZRBjY-UT-u1_y6-qSn"
         ],
         "specs": [
           {
@@ -32794,12 +32794,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/shredders-granulators-and-crushers-1.jpg",
+        "mainImage": "/api/drive/images/1SorYZQuvd4SLj4iZe1m3KqFN_HdDLXQX",
         "galleryImages": [
-          "assets/products/recycling-waste/shredders-granulators-and-crushers-1.jpg",
-          "assets/products/recycling-waste/shredders-granulators-and-crushers-2.jpg",
-          "assets/products/recycling-waste/shredders-granulators-and-crushers-3.jpg",
-          "assets/products/recycling-waste/shredders-granulators-and-crushers-4.jpg"
+          "/api/drive/images/1SorYZQuvd4SLj4iZe1m3KqFN_HdDLXQX",
+          "/api/drive/images/1FetGe1woo2eEM2WeXr9bMMLF2fzUR-Az",
+          "/api/drive/images/1pA0UZK1PAoGZSvBUw0tS69vslyruERzT",
+          "/api/drive/images/1QRaRkqhcQK-t0QO7RF5GA4wmcrX6ytFr"
         ],
         "specs": [
           {
@@ -32842,10 +32842,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/sorting-screens-separators-and-composting-systems-1.jpg",
+        "mainImage": "/api/drive/images/1QYAWpAGdG3RtpiNIiPM_s2bpFeq76r3k",
         "galleryImages": [
-          "assets/products/recycling-waste/sorting-screens-separators-and-composting-systems-1.jpg",
-          "assets/products/recycling-waste/sorting-screens-separators-and-composting-systems-2.jpg"
+          "/api/drive/images/1QYAWpAGdG3RtpiNIiPM_s2bpFeq76r3k",
+          "/api/drive/images/1Ws7TBzSK56F6d3JAXNr41ZOwjrS1PYT7"
         ],
         "specs": [
           {
@@ -32888,10 +32888,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/thermal-sludge-dryers-1.jpg",
+        "mainImage": "/api/drive/images/1UOi4f5vdydKWNjxInzSd3r_gGILecXEH",
         "galleryImages": [
-          "assets/products/recycling-waste/thermal-sludge-dryers-1.jpg",
-          "assets/products/recycling-waste/thermal-sludge-dryers-2.jpg"
+          "/api/drive/images/1UOi4f5vdydKWNjxInzSd3r_gGILecXEH",
+          "/api/drive/images/1RuGNcEokA1_qFjGOJJOO9GwnJrASUm8d"
         ],
         "specs": [
           {
@@ -32934,10 +32934,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/tire-recycling-and-crumb-rubber-lines-1.jpg",
+        "mainImage": "/api/drive/images/110nglPuJKcDDQuwmMZHUdLMBL6-hhkVR",
         "galleryImages": [
-          "assets/products/recycling-waste/tire-recycling-and-crumb-rubber-lines-1.jpg",
-          "assets/products/recycling-waste/tire-recycling-and-crumb-rubber-lines-2.jpg"
+          "/api/drive/images/110nglPuJKcDDQuwmMZHUdLMBL6-hhkVR",
+          "/api/drive/images/1gMYQXcOePlwWYhCeN6aXCKmin0nhmqsL"
         ],
         "specs": [
           {
@@ -32980,10 +32980,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/recycling-waste/wastewater-sludge-dewatering-presses-1.jpg",
+        "mainImage": "/api/drive/images/13eXlukTwapb5mcVYW99pZZY8SFG-M1qq",
         "galleryImages": [
-          "assets/products/recycling-waste/wastewater-sludge-dewatering-presses-1.jpg",
-          "assets/products/recycling-waste/wastewater-sludge-dewatering-presses-2.jpg"
+          "/api/drive/images/13eXlukTwapb5mcVYW99pZZY8SFG-M1qq",
+          "/api/drive/images/1XZhrJ1kPVmJyH7GAfV-xN-t81vLFgY_C"
         ],
         "specs": [
           {
@@ -33031,7 +33031,7 @@ export const CATEGORIES = [
     "introText": "Commercial cargo, insulated reefer trucks, city electric & CNG transit buses, ambulances & mobile medical clinics, airport ground-support equipment, and industrial ATVs/UTVs.",
     "metaDescription": "Commercial cargo, insulated reefer trucks, city electric & CNG transit buses, ambulances & mobile medical clinics, airport ground-support equipment, and industrial ATVs/UTVs.",
     "freightNote": "VIN & Upfitting Check, Reefer Insulation & Direct Port Ro-Ro Freight",
-    "fallbackHeroImage": "assets/products/commercial-vehicles/atvs-utvs-and-electric-golf-carts-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/1gwnrBTceTrgQUdaCQWekz5XwygdX8ov3",
     "models": [
       {
         "id": "commercial-vehicles-atvs-utvs-and-electric-golf-carts",
@@ -33041,10 +33041,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/atvs-utvs-and-electric-golf-carts-1.jpg",
+        "mainImage": "/api/drive/images/1gwnrBTceTrgQUdaCQWekz5XwygdX8ov3",
         "galleryImages": [
-          "assets/products/commercial-vehicles/atvs-utvs-and-electric-golf-carts-1.jpg",
-          "assets/products/commercial-vehicles/atvs-utvs-and-electric-golf-carts-2.jpg"
+          "/api/drive/images/1gwnrBTceTrgQUdaCQWekz5XwygdX8ov3",
+          "/api/drive/images/1rmvZNt8iKpNU-Fs19igAbxQuhLlBz6e6"
         ],
         "specs": [
           {
@@ -33087,11 +33087,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/airport-ground-support-and-specialized-vehicles-1.jpg",
+        "mainImage": "/api/drive/images/1seG1qGt7ts_NPPDPkr4DWsrWR_Fi6j1r",
         "galleryImages": [
-          "assets/products/commercial-vehicles/airport-ground-support-and-specialized-vehicles-1.jpg",
-          "assets/products/commercial-vehicles/airport-ground-support-and-specialized-vehicles-2.jpg",
-          "assets/products/commercial-vehicles/airport-ground-support-and-specialized-vehicles-3.jpg"
+          "/api/drive/images/1seG1qGt7ts_NPPDPkr4DWsrWR_Fi6j1r",
+          "/api/drive/images/12JRJLDgy_o3ouPX0XLqIBAWjdaDGkNsI",
+          "/api/drive/images/1Q77wL3NiVijFrAN2X6i-ZKwuO3nfNd-U"
         ],
         "specs": [
           {
@@ -33134,12 +33134,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/ambulance-and-mobile-medical-vans-1.jpg",
+        "mainImage": "/api/drive/images/1eIUPbQ434BN6xHvEBkeqfgpY6k7mZevA",
         "galleryImages": [
-          "assets/products/commercial-vehicles/ambulance-and-mobile-medical-vans-1.jpg",
-          "assets/products/commercial-vehicles/ambulance-and-mobile-medical-vans-2.jpg",
-          "assets/products/commercial-vehicles/ambulance-and-mobile-medical-vans-3.jpg",
-          "assets/products/commercial-vehicles/ambulance-and-mobile-medical-vans-4.jpg"
+          "/api/drive/images/1eIUPbQ434BN6xHvEBkeqfgpY6k7mZevA",
+          "/api/drive/images/1XpxMJw2xwK0s6v2PJFUEmNGpU_lO4BpJ",
+          "/api/drive/images/174yjtcNWQy5rNcEM4QJoTotXvbGRa57O",
+          "/api/drive/images/1NnJXIswrkDcLHoMmYg0MwuRFTC2sJskb"
         ],
         "specs": [
           {
@@ -33182,11 +33182,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/box-cargo-and-refrigerated-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1mtcMBnDLV4eE8Buuexl8uIorolsi5kXI",
         "galleryImages": [
-          "assets/products/commercial-vehicles/box-cargo-and-refrigerated-trucks-1.jpg",
-          "assets/products/commercial-vehicles/box-cargo-and-refrigerated-trucks-2.jpg",
-          "assets/products/commercial-vehicles/box-cargo-and-refrigerated-trucks-3.jpg"
+          "/api/drive/images/1mtcMBnDLV4eE8Buuexl8uIorolsi5kXI",
+          "/api/drive/images/1m3M1mwZ0f-8-xmCwYRmZKnE6Cg1GPTaZ",
+          "/api/drive/images/1i_Yv1EtG9q-TJthU6fMctQPi1lYBCZ5w"
         ],
         "specs": [
           {
@@ -33229,12 +33229,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/cargo-panel-delivery-and-refrigerated-vans-1.jpg",
+        "mainImage": "/api/drive/images/1OmZg42HMTTJK6LOVUUap4YQTlC114AGA",
         "galleryImages": [
-          "assets/products/commercial-vehicles/cargo-panel-delivery-and-refrigerated-vans-1.jpg",
-          "assets/products/commercial-vehicles/cargo-panel-delivery-and-refrigerated-vans-2.jpg",
-          "assets/products/commercial-vehicles/cargo-panel-delivery-and-refrigerated-vans-3.jpg",
-          "assets/products/commercial-vehicles/cargo-panel-delivery-and-refrigerated-vans-4.jpg"
+          "/api/drive/images/1OmZg42HMTTJK6LOVUUap4YQTlC114AGA",
+          "/api/drive/images/1LOI7nz7lHB8NdEpGZaDRFpCvpcrKGVSy",
+          "/api/drive/images/1ohGBXMwpSjqavBbctECbZF2laH55BSo8",
+          "/api/drive/images/16IcH339dL5hau73cbb7xvFOWHLGudJH8"
         ],
         "specs": [
           {
@@ -33277,9 +33277,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/city-low-floor-and-electric-cng-bus-1.jpg",
+        "mainImage": "/api/drive/images/1mBoU7yG4lGqwFGh8JV71h_M7wDrZC4oj",
         "galleryImages": [
-          "assets/products/commercial-vehicles/city-low-floor-and-electric-cng-bus-1.jpg"
+          "/api/drive/images/1mBoU7yG4lGqwFGh8JV71h_M7wDrZC4oj"
         ],
         "specs": [
           {
@@ -33322,9 +33322,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/city-low-floor-and-electric-cng-bus-x-1.jpg",
+        "mainImage": "/api/drive/images/1safEBv4DzQJznlkwSGQuuC1dmDqI3PDu",
         "galleryImages": [
-          "assets/products/commercial-vehicles/city-low-floor-and-electric-cng-bus-x-1.jpg"
+          "/api/drive/images/1safEBv4DzQJznlkwSGQuuC1dmDqI3PDu"
         ],
         "specs": [
           {
@@ -33367,10 +33367,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/concrete-mixers-tankers-and-utility-fleets-1.jpg",
+        "mainImage": "/api/drive/images/149nygjj3YRw-XJcSxTC7YyhymzJzuEof",
         "galleryImages": [
-          "assets/products/commercial-vehicles/concrete-mixers-tankers-and-utility-fleets-1.jpg",
-          "assets/products/commercial-vehicles/concrete-mixers-tankers-and-utility-fleets-2.jpg"
+          "/api/drive/images/149nygjj3YRw-XJcSxTC7YyhymzJzuEof",
+          "/api/drive/images/1MOj-XlLRZxdnZvcj3lajOl6wDP6Q_HtW"
         ],
         "specs": [
           {
@@ -33413,12 +33413,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/container-skeletal-and-side-wall-trailers-1.jpg",
+        "mainImage": "/api/drive/images/1iThgyZUxj4jWTwzqz-O452lfslnusj1U",
         "galleryImages": [
-          "assets/products/commercial-vehicles/container-skeletal-and-side-wall-trailers-1.jpg",
-          "assets/products/commercial-vehicles/container-skeletal-and-side-wall-trailers-2.jpg",
-          "assets/products/commercial-vehicles/container-skeletal-and-side-wall-trailers-3.jpg",
-          "assets/products/commercial-vehicles/container-skeletal-and-side-wall-trailers-4.jpg"
+          "/api/drive/images/1iThgyZUxj4jWTwzqz-O452lfslnusj1U",
+          "/api/drive/images/1Xjd6vC4J_1GXz_D7zUJzYqKR-bEC7nsm",
+          "/api/drive/images/1Ra4jZ7y1ZYck0RueKvuQGdN-L9_aNsXZ",
+          "/api/drive/images/1m6DusBhOQUP7_3F5R-zGdPbKBZ-haCmN"
         ],
         "specs": [
           {
@@ -33461,11 +33461,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/crane-recovery-and-utility-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1J3RwIpTotILW8HCwzeCtFY54xMagA09W",
         "galleryImages": [
-          "assets/products/commercial-vehicles/crane-recovery-and-utility-trucks-1.jpg",
-          "assets/products/commercial-vehicles/crane-recovery-and-utility-trucks-2.jpg",
-          "assets/products/commercial-vehicles/crane-recovery-and-utility-trucks-3.jpg"
+          "/api/drive/images/1J3RwIpTotILW8HCwzeCtFY54xMagA09W",
+          "/api/drive/images/1RwLUeuB9iITS6lSzhk9bkt1LeaL51GMw",
+          "/api/drive/images/1Rd0CchVA6I0VW0q6lYjERhZNUZD5w55x"
         ],
         "specs": [
           {
@@ -33508,11 +33508,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/double-decker-and-articulated-buses-1.jpg",
+        "mainImage": "/api/drive/images/1K57HHTw1hAYkWm_vZc62zAXWPUy_8tso",
         "galleryImages": [
-          "assets/products/commercial-vehicles/double-decker-and-articulated-buses-1.jpg",
-          "assets/products/commercial-vehicles/double-decker-and-articulated-buses-2.jpg",
-          "assets/products/commercial-vehicles/double-decker-and-articulated-buses-3.jpg"
+          "/api/drive/images/1K57HHTw1hAYkWm_vZc62zAXWPUy_8tso",
+          "/api/drive/images/1SrUGoMJ1uCsKW3tRrEQ1bVvERBGSd4ZK",
+          "/api/drive/images/1ztoWQZ3iOoDyV5sRcbMeleh_SVefqaC4"
         ],
         "specs": [
           {
@@ -33555,10 +33555,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/electric-and-hydrogen-buses-1.jpg",
+        "mainImage": "/api/drive/images/1oj-Ytwe8ADX3frqumTLYTpX2cFVoHY8k",
         "galleryImages": [
-          "assets/products/commercial-vehicles/electric-and-hydrogen-buses-1.jpg",
-          "assets/products/commercial-vehicles/electric-and-hydrogen-buses-2.jpg"
+          "/api/drive/images/1oj-Ytwe8ADX3frqumTLYTpX2cFVoHY8k",
+          "/api/drive/images/1ziL0VuaeRqAkmcQW-LQJTHEFFYFHZIq1"
         ],
         "specs": [
           {
@@ -33601,10 +33601,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/electric-cargo-vans-passenger-vans-and-three-wheelers-1.jpg",
+        "mainImage": "/api/drive/images/1xc3yEvo3DZpDrlvKcTDFjd2hvKhldO3y",
         "galleryImages": [
-          "assets/products/commercial-vehicles/electric-cargo-vans-passenger-vans-and-three-wheelers-1.jpg",
-          "assets/products/commercial-vehicles/electric-cargo-vans-passenger-vans-and-three-wheelers-2.jpg"
+          "/api/drive/images/1xc3yEvo3DZpDrlvKcTDFjd2hvKhldO3y",
+          "/api/drive/images/1K4u6Ti8RO5-RMUQAifr0tDM_qb-A3AD4"
         ],
         "specs": [
           {
@@ -33647,10 +33647,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/electric-heavy-medium-and-light-commercial-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1-UIAM379JVto3UzEDKf7jP1knTfzw7Wh",
         "galleryImages": [
-          "assets/products/commercial-vehicles/electric-heavy-medium-and-light-commercial-trucks-1.jpg",
-          "assets/products/commercial-vehicles/electric-heavy-medium-and-light-commercial-trucks-2.jpg"
+          "/api/drive/images/1-UIAM379JVto3UzEDKf7jP1knTfzw7Wh",
+          "/api/drive/images/1KJg1F_YBF6gktHANXCpIgwml4Dvuqep9"
         ],
         "specs": [
           {
@@ -33693,11 +33693,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/fire-fighting-and-airport-crash-tenders-1.jpg",
+        "mainImage": "/api/drive/images/119KvYXucwRQPFZxV422VXE4qp5U8Lplq",
         "galleryImages": [
-          "assets/products/commercial-vehicles/fire-fighting-and-airport-crash-tenders-1.jpg",
-          "assets/products/commercial-vehicles/fire-fighting-and-airport-crash-tenders-2.jpg",
-          "assets/products/commercial-vehicles/fire-fighting-and-airport-crash-tenders-3.jpg"
+          "/api/drive/images/119KvYXucwRQPFZxV422VXE4qp5U8Lplq",
+          "/api/drive/images/1erf7iF5-HTle-LnkU-5a4zNSrvbHqH76",
+          "/api/drive/images/17uQJBmjDT5_TffDbvxft6Rhm1jpVKz0W"
         ],
         "specs": [
           {
@@ -33740,13 +33740,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-1.jpg",
+        "mainImage": "/api/drive/images/13M-hyDB6EoqgO_Dy2dNJ0KS2sHNzmPYf",
         "galleryImages": [
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-1.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-2.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-3.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-4.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-extendable-trailers-5.jpg"
+          "/api/drive/images/13M-hyDB6EoqgO_Dy2dNJ0KS2sHNzmPYf",
+          "/api/drive/images/1Clj0cjt07V7JDYfdKGafWGgHhAR8G9pR",
+          "/api/drive/images/12XE02_uYNfldw7cilFse4QSWSk0sGCuC",
+          "/api/drive/images/1sYBm9J1J_rAkVt9_cewoY7s7WeBDpAa2",
+          "/api/drive/images/1n0x_bHXxLO2-u04qY0R9ML5sS-fCgNmh"
         ],
         "specs": [
           {
@@ -33789,12 +33789,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/flatbed-low-bed-and-heavy-machinery-trailers-1.jpg",
+        "mainImage": "/api/drive/images/1A5HKegC4GZ3PnD9OnL6TI35lWs_wUepQ",
         "galleryImages": [
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-heavy-machinery-trailers-1.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-heavy-machinery-trailers-2.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-heavy-machinery-trailers-3.jpg",
-          "assets/products/commercial-vehicles/flatbed-low-bed-and-heavy-machinery-trailers-4.jpg"
+          "/api/drive/images/1A5HKegC4GZ3PnD9OnL6TI35lWs_wUepQ",
+          "/api/drive/images/1n9E-nelqaEE2Dl7mhCMvz-3v96Ej_Frz",
+          "/api/drive/images/1yDPXof0Ip3M32XgDzDH3unPsBpoqveRV",
+          "/api/drive/images/149iEc5hnmCw2fl2F5GCY2GrLR9wHP-z7"
         ],
         "specs": [
           {
@@ -33837,13 +33837,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1X4YzNV85Xvvsq3rk7UO7vcqJpcpmHiV6",
         "galleryImages": [
-          "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-1.jpg",
-          "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-2.jpg",
-          "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-3.jpg",
-          "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-4.jpg",
-          "assets/products/commercial-vehicles/garbage-compactors-and-municipal-trucks-5.jpg"
+          "/api/drive/images/1X4YzNV85Xvvsq3rk7UO7vcqJpcpmHiV6",
+          "/api/drive/images/1gyn-MNAYk2d9nysVOhAwMReIxdjJPnxD",
+          "/api/drive/images/1XCdpbJu_XZQ0TLT3Td-ZhF7cH684DN5C",
+          "/api/drive/images/1yLuE3KcMliMkzF0Z2PXbuQeahJym5o68",
+          "/api/drive/images/1yT2aOfJ74DvY5hdE_QBPwuWnH4ZDGxMv"
         ],
         "specs": [
           {
@@ -33886,11 +33886,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/hydraulic-modular-and-multi-axle-heavy-haul-trailers-1.jpg",
+        "mainImage": "/api/drive/images/1jRXBvgPABqJAy9cSRXHg1uNc0SLYOv0_",
         "galleryImages": [
-          "assets/products/commercial-vehicles/hydraulic-modular-and-multi-axle-heavy-haul-trailers-1.jpg",
-          "assets/products/commercial-vehicles/hydraulic-modular-and-multi-axle-heavy-haul-trailers-2.jpg",
-          "assets/products/commercial-vehicles/hydraulic-modular-and-multi-axle-heavy-haul-trailers-3.jpg"
+          "/api/drive/images/1jRXBvgPABqJAy9cSRXHg1uNc0SLYOv0_",
+          "/api/drive/images/1qfBElT5YZQNDEXgt2Ktr419bc79HiNB8",
+          "/api/drive/images/1y_4MEGEvd0FLt_-eA8A9dokpmrFDqVzc"
         ],
         "specs": [
           {
@@ -33933,9 +33933,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/intercity-luxury-sleeper-and-tourist-coaches-1.jpg",
+        "mainImage": "/api/drive/images/1DsQPPGZuOO6916cgRF-FoCezcmDzVrX8",
         "galleryImages": [
-          "assets/products/commercial-vehicles/intercity-luxury-sleeper-and-tourist-coaches-1.jpg"
+          "/api/drive/images/1DsQPPGZuOO6916cgRF-FoCezcmDzVrX8"
         ],
         "specs": [
           {
@@ -33978,11 +33978,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/light-ambulance-and-recovery-vehicles-1.jpg",
+        "mainImage": "/api/drive/images/1jdcCMEGE2k6o2EDXuTzeR53S5IlOljGX",
         "galleryImages": [
-          "assets/products/commercial-vehicles/light-ambulance-and-recovery-vehicles-1.jpg",
-          "assets/products/commercial-vehicles/light-ambulance-and-recovery-vehicles-2.jpg",
-          "assets/products/commercial-vehicles/light-ambulance-and-recovery-vehicles-3.jpg"
+          "/api/drive/images/1jdcCMEGE2k6o2EDXuTzeR53S5IlOljGX",
+          "/api/drive/images/1BJ6TqdUOlOVkHVI2yHgTbsIumLHqOg00",
+          "/api/drive/images/1cuio0e-6IU6eyHNHojrH3H5vp-IC1XR9"
         ],
         "specs": [
           {
@@ -34025,14 +34025,14 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1dNpexP3s8qiGaocBHB-rvu5422F2pQTY",
         "galleryImages": [
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-1.jpg",
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-2.jpg",
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-3.jpg",
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-4.jpg",
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-5.jpg",
-          "assets/products/commercial-vehicles/light-tipper-dump-and-flatbed-trucks-6.jpg"
+          "/api/drive/images/1dNpexP3s8qiGaocBHB-rvu5422F2pQTY",
+          "/api/drive/images/1Ob3Zu_VJrjvIL70HikUql9qobMtWAps0",
+          "/api/drive/images/1C8Kj7iOGL1VcKklMzGhB3Lpx-r0pDPN6",
+          "/api/drive/images/1IvyZq7np0D9BRBFge6cV1w2ezgTxKKKK",
+          "/api/drive/images/11LZIYXLApzpKPpl8l3eDmqaaDfyHFHfn",
+          "/api/drive/images/16Vr4886SLYRIu8ALTUXORb_GBnVZXTO6"
         ],
         "specs": [
           {
@@ -34075,12 +34075,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/mini-box-container-and-delivery-vehicles-1.jpg",
+        "mainImage": "/api/drive/images/1UXy6MPnXjMgJZxevOMysaXsP2cwNhPrs",
         "galleryImages": [
-          "assets/products/commercial-vehicles/mini-box-container-and-delivery-vehicles-1.jpg",
-          "assets/products/commercial-vehicles/mini-box-container-and-delivery-vehicles-2.jpg",
-          "assets/products/commercial-vehicles/mini-box-container-and-delivery-vehicles-3.jpg",
-          "assets/products/commercial-vehicles/mini-box-container-and-delivery-vehicles-4.jpg"
+          "/api/drive/images/1UXy6MPnXjMgJZxevOMysaXsP2cwNhPrs",
+          "/api/drive/images/13QF0I4xwsGEY3buNw_MNIFODuhmXORjz",
+          "/api/drive/images/1Ywi8_pvEB3eCrnpyQZ5CJyfFDSDBEIcN",
+          "/api/drive/images/1RBMFKBpiCUqxPRXy50FikrD19KsRYj-J"
         ],
         "specs": [
           {
@@ -34123,12 +34123,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/mini-box-delivery-and-refrigerated-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1k6v2y7NNw4KNuUNjo1S4JXfK61jLQmwI",
         "galleryImages": [
-          "assets/products/commercial-vehicles/mini-box-delivery-and-refrigerated-trucks-1.jpg",
-          "assets/products/commercial-vehicles/mini-box-delivery-and-refrigerated-trucks-2.jpg",
-          "assets/products/commercial-vehicles/mini-box-delivery-and-refrigerated-trucks-3.jpg",
-          "assets/products/commercial-vehicles/mini-box-delivery-and-refrigerated-trucks-4.jpg"
+          "/api/drive/images/1k6v2y7NNw4KNuUNjo1S4JXfK61jLQmwI",
+          "/api/drive/images/1yW3W4ORvfT9LuU29LyiNwE0zBwcmkzvG",
+          "/api/drive/images/13GcbOLGh7CW5Tbx5Smvo8vwGsA47UkxM",
+          "/api/drive/images/15cNO9o5rXBdNTjx6dyyx3oXwTI5hoS0y"
         ],
         "specs": [
           {
@@ -34171,10 +34171,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/mini-tipper-and-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1U2PsWiIVjqcwy1BY4MCR9UC1UB-_Br9A",
         "galleryImages": [
-          "assets/products/commercial-vehicles/mini-tipper-and-dump-trucks-1.jpg",
-          "assets/products/commercial-vehicles/mini-tipper-and-dump-trucks-2.jpg"
+          "/api/drive/images/1U2PsWiIVjqcwy1BY4MCR9UC1UB-_Br9A",
+          "/api/drive/images/1S2Knh35_dFttKzca51U4ErYk1CgfzU-3"
         ],
         "specs": [
           {
@@ -34217,12 +34217,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/mini-micro-and-small-cargo-pickups-1.jpg",
+        "mainImage": "/api/drive/images/1e7eLkVfghv0FbDQxTJz9JznIIirn7-sl",
         "galleryImages": [
-          "assets/products/commercial-vehicles/mini-micro-and-small-cargo-pickups-1.jpg",
-          "assets/products/commercial-vehicles/mini-micro-and-small-cargo-pickups-2.jpg",
-          "assets/products/commercial-vehicles/mini-micro-and-small-cargo-pickups-3.jpg",
-          "assets/products/commercial-vehicles/mini-micro-and-small-cargo-pickups-4.jpg"
+          "/api/drive/images/1e7eLkVfghv0FbDQxTJz9JznIIirn7-sl",
+          "/api/drive/images/15Qp3oHvhDaDIk_mSpGTT2ybKsfqYgtNs",
+          "/api/drive/images/17wpOsXvCLyPyprtvg_6gw6c5nwo3_rY_",
+          "/api/drive/images/1w5b7a1A-MOuIR_RkF23LjbYfvSCjbZL8"
         ],
         "specs": [
           {
@@ -34265,12 +34265,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/mobile-food-canteen-and-workshop-vans-1.jpg",
+        "mainImage": "/api/drive/images/1NUzw8_zWJvb2uPzcFRmKmUGIyMEFsirs",
         "galleryImages": [
-          "assets/products/commercial-vehicles/mobile-food-canteen-and-workshop-vans-1.jpg",
-          "assets/products/commercial-vehicles/mobile-food-canteen-and-workshop-vans-2.jpg",
-          "assets/products/commercial-vehicles/mobile-food-canteen-and-workshop-vans-3.jpg",
-          "assets/products/commercial-vehicles/mobile-food-canteen-and-workshop-vans-4.jpg"
+          "/api/drive/images/1NUzw8_zWJvb2uPzcFRmKmUGIyMEFsirs",
+          "/api/drive/images/1GkTekB0GXeIqufoOIiB9QwSpJ5WJbetx",
+          "/api/drive/images/10kNY_OFrNZVBV7xkz3NCi9HS5NNtzfyC",
+          "/api/drive/images/18-DBv_d1GfTcdUtefGiPMyZjF8rq7LCi"
         ],
         "specs": [
           {
@@ -34313,12 +34313,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/municipal-sanitation-road-sweeper-and-sewer-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1VJPASXyP57Bt3js0SST6WSx8BZkGy0oi",
         "galleryImages": [
-          "assets/products/commercial-vehicles/municipal-sanitation-road-sweeper-and-sewer-trucks-1.jpg",
-          "assets/products/commercial-vehicles/municipal-sanitation-road-sweeper-and-sewer-trucks-2.jpg",
-          "assets/products/commercial-vehicles/municipal-sanitation-road-sweeper-and-sewer-trucks-3.jpg",
-          "assets/products/commercial-vehicles/municipal-sanitation-road-sweeper-and-sewer-trucks-4.jpg"
+          "/api/drive/images/1VJPASXyP57Bt3js0SST6WSx8BZkGy0oi",
+          "/api/drive/images/1aDmeoaat2XFqBnrYQNQLByIISIC-mX9n",
+          "/api/drive/images/1lIshFDP81tuH-WPJ2TPoUZRbGz_MSahM",
+          "/api/drive/images/1ObjlSH8qbNsNyc55gd9lLe_pRAb8G4tZ"
         ],
         "specs": [
           {
@@ -34361,9 +34361,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/school-college-and-staff-buses-1.jpg",
+        "mainImage": "/api/drive/images/1RMvrTuOO6a745fbOEC4dHUhRnOgwLiS6",
         "galleryImages": [
-          "assets/products/commercial-vehicles/school-college-and-staff-buses-1.jpg"
+          "/api/drive/images/1RMvrTuOO6a745fbOEC4dHUhRnOgwLiS6"
         ],
         "specs": [
           {
@@ -34406,14 +34406,14 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1l-bE0BOxFNBdY7qC_buCsKKrqgQQYFvm",
         "galleryImages": [
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-1.jpg",
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-2.jpg",
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-3.jpg",
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-4.jpg",
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-5.jpg",
-          "assets/products/commercial-vehicles/single-and-double-cabin-pickup-trucks-6.jpg"
+          "/api/drive/images/1l-bE0BOxFNBdY7qC_buCsKKrqgQQYFvm",
+          "/api/drive/images/1J9HhDG-PYmQUyfQrCFFwMi0ogbrqvKlT",
+          "/api/drive/images/1stywRWLtpfUKr2kDSrJMpW89OuKsUQlu",
+          "/api/drive/images/1euy-Azt_pnTyuLjOll9MCoMhFUSTnDq7",
+          "/api/drive/images/1kkgmOMXPSQxUy0rhh20GQIm9vG3nvdGI",
+          "/api/drive/images/1iRRHmfDIfKb0ttcI_ZZhiniUK_cxzbhU"
         ],
         "specs": [
           {
@@ -34456,13 +34456,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-1.jpg",
+        "mainImage": "/api/drive/images/1TbPDhCtGpxojOdRX2WHZUVuqXtlQTiRL",
         "galleryImages": [
-          "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-1.jpg",
-          "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-2.jpg",
-          "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-3.jpg",
-          "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-4.jpg",
-          "assets/products/commercial-vehicles/tanker-refrigerated-and-specialty-trailers-5.jpg"
+          "/api/drive/images/1TbPDhCtGpxojOdRX2WHZUVuqXtlQTiRL",
+          "/api/drive/images/1zCJ-8DsHQPa3EJcuB8PoGQf9QucVRNbC",
+          "/api/drive/images/1Gv-eY2GqeegeHrm-7h5mAENYzbcpg_v8",
+          "/api/drive/images/1T5q9P1wXxoVfXzI8yGTAHxOCzg3zey2H",
+          "/api/drive/images/1OUAOzo6XY94WF6PiNjUGjG-IZdiAV3Vx"
         ],
         "specs": [
           {
@@ -34505,14 +34505,14 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/tankers-and-bulk-carriers-1.jpg",
+        "mainImage": "/api/drive/images/1aQUZQrTCDNQ5N_s9Zs3-VZIUytta9bBj",
         "galleryImages": [
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-1.jpg",
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-2.jpg",
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-3.jpg",
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-4.jpg",
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-5.jpg",
-          "assets/products/commercial-vehicles/tankers-and-bulk-carriers-6.jpg"
+          "/api/drive/images/1aQUZQrTCDNQ5N_s9Zs3-VZIUytta9bBj",
+          "/api/drive/images/1z-wcFHX7j-E-yLmt0vPst3gLRoG_N07_",
+          "/api/drive/images/1LMA8PfiZKC14VHbn7ChC_Sy6CnDLy2HH",
+          "/api/drive/images/1TFU0oeRtHqDsxMJF3EJGBlSKLDeQI7VZ",
+          "/api/drive/images/1zZfGdWkLjSrbXZzGYD3HuMFmXFbA6dKP",
+          "/api/drive/images/11u_dkcJtho1XuZFjMu_SDYWUEyhDQ1ck"
         ],
         "specs": [
           {
@@ -34555,9 +34555,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/three-wheeler-cargo-loaders-and-electric-carts-1.jpg",
+        "mainImage": "/api/drive/images/1ERer5o2NEcjVRD5ri8_sW_96UPkHekNY",
         "galleryImages": [
-          "assets/products/commercial-vehicles/three-wheeler-cargo-loaders-and-electric-carts-1.jpg"
+          "/api/drive/images/1ERer5o2NEcjVRD5ri8_sW_96UPkHekNY"
         ],
         "specs": [
           {
@@ -34600,10 +34600,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/tipper-and-dump-trucks-1.jpg",
+        "mainImage": "/api/drive/images/1c3pRpFdB1WHA-O3oNDuWeqx4-QhQHaw8",
         "galleryImages": [
-          "assets/products/commercial-vehicles/tipper-and-dump-trucks-1.jpg",
-          "assets/products/commercial-vehicles/tipper-and-dump-trucks-2.jpg"
+          "/api/drive/images/1c3pRpFdB1WHA-O3oNDuWeqx4-QhQHaw8",
+          "/api/drive/images/15t3zmaHbFvIPIFQJ47zz2MK8IAMpQ_8_"
         ],
         "specs": [
           {
@@ -34646,9 +34646,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/tipper-dump-and-platform-trucks-1.jpg",
+        "mainImage": "/api/drive/images/16YWLppqKgg7yjTeJNyDDzF21TkGKSMtV",
         "galleryImages": [
-          "assets/products/commercial-vehicles/tipper-dump-and-platform-trucks-1.jpg"
+          "/api/drive/images/16YWLppqKgg7yjTeJNyDDzF21TkGKSMtV"
         ],
         "specs": [
           {
@@ -34691,12 +34691,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/tractor-heads-prime-movers-and-multi-axle-rigs-1.jpg",
+        "mainImage": "/api/drive/images/1yxmERIWPp1qDlqg-1ejAh7LK41LvNzDn",
         "galleryImages": [
-          "assets/products/commercial-vehicles/tractor-heads-prime-movers-and-multi-axle-rigs-1.jpg",
-          "assets/products/commercial-vehicles/tractor-heads-prime-movers-and-multi-axle-rigs-2.jpg",
-          "assets/products/commercial-vehicles/tractor-heads-prime-movers-and-multi-axle-rigs-3.jpg",
-          "assets/products/commercial-vehicles/tractor-heads-prime-movers-and-multi-axle-rigs-4.jpg"
+          "/api/drive/images/1yxmERIWPp1qDlqg-1ejAh7LK41LvNzDn",
+          "/api/drive/images/1wK4cSo7VXJ_qYKPYb_Tn6LHDw2lDQm3x",
+          "/api/drive/images/1ybzax6Q2_hkwk4gFzE8VrE7Uu1TFSpaE",
+          "/api/drive/images/1EOyh2a1F_kEhDkuc74ftda5yvZTs55th"
         ],
         "specs": [
           {
@@ -34739,9 +34739,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/commercial-vehicles/transit-buses-1.jpg",
+        "mainImage": "/api/drive/images/1TTn9KkyRXxjQraAjxdx4eqWQKARZMKw2",
         "galleryImages": [
-          "assets/products/commercial-vehicles/transit-buses-1.jpg"
+          "/api/drive/images/1TTn9KkyRXxjQraAjxdx4eqWQKARZMKw2"
         ],
         "specs": [
           {
@@ -34789,7 +34789,7 @@ export const CATEGORIES = [
     "introText": "Industrial power tools, alloy lifting chain blocks, alternators & starter motors, angle grinders, benchtop drill presses, belt sanders, joiners, and contractor workshop hardware.",
     "metaDescription": "Industrial power tools, alloy lifting chain blocks, alternators & starter motors, angle grinders, benchtop drill presses, belt sanders, joiners, and contractor workshop hardware.",
     "freightNote": "Bulk Workshop Tool-Crib Kitting & Export Palletized Dispatch",
-    "fallbackHeroImage": "assets/products/power-tools/alloy-lifting-chains-hooks-and-pulley-blocks-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/11BBT2BR4m7KofErPA3kc1wwwt2IC_Tme",
     "models": [
       {
         "id": "power-tools-alloy-lifting-chains-hooks-and-pulley-blocks",
@@ -34799,10 +34799,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/alloy-lifting-chains-hooks-and-pulley-blocks-1.jpg",
+        "mainImage": "/api/drive/images/11BBT2BR4m7KofErPA3kc1wwwt2IC_Tme",
         "galleryImages": [
-          "assets/products/power-tools/alloy-lifting-chains-hooks-and-pulley-blocks-1.jpg",
-          "assets/products/power-tools/alloy-lifting-chains-hooks-and-pulley-blocks-2.jpg"
+          "/api/drive/images/11BBT2BR4m7KofErPA3kc1wwwt2IC_Tme",
+          "/api/drive/images/1N2lde-IX0uaYMy8ngeq9JW91qt7wbeAd"
         ],
         "specs": [
           {
@@ -34845,11 +34845,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/alternators-and-starter-motors-1.jpg",
+        "mainImage": "/api/drive/images/1_QnHuJQfrGeoPsBsExDF-Au7Bw0bFH-c",
         "galleryImages": [
-          "assets/products/power-tools/alternators-and-starter-motors-1.jpg",
-          "assets/products/power-tools/alternators-and-starter-motors-2.jpg",
-          "assets/products/power-tools/alternators-and-starter-motors-3.jpg"
+          "/api/drive/images/1_QnHuJQfrGeoPsBsExDF-Au7Bw0bFH-c",
+          "/api/drive/images/1N6_nR3IbfRCCFLVMBtUptNKXM-jUHuQd",
+          "/api/drive/images/1qR-oGuyExMrOrw3jOZo7a_9Jp0vte0rp"
         ],
         "specs": [
           {
@@ -34892,10 +34892,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/angle-grinders-1.jpg",
+        "mainImage": "/api/drive/images/1I6sOUBW9hsWJDsn9VC7lnGi6o2ZGBPNM",
         "galleryImages": [
-          "assets/products/power-tools/angle-grinders-1.jpg",
-          "assets/products/power-tools/angle-grinders-2.jpg"
+          "/api/drive/images/1I6sOUBW9hsWJDsn9VC7lnGi6o2ZGBPNM",
+          "/api/drive/images/1c23LRXOlPk6CNwIArNKpv9LpyrInwwFO"
         ],
         "specs": [
           {
@@ -34938,11 +34938,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/belt-sanders-1.jpg",
+        "mainImage": "/api/drive/images/1AejhOVLHkEQ20pgaycgLtyirI8wv6UuD",
         "galleryImages": [
-          "assets/products/power-tools/belt-sanders-1.jpg",
-          "assets/products/power-tools/belt-sanders-2.jpg",
-          "assets/products/power-tools/belt-sanders-3.jpg"
+          "/api/drive/images/1AejhOVLHkEQ20pgaycgLtyirI8wv6UuD",
+          "/api/drive/images/1IYNRwbaxJAYT_ZabKTwegGe3YtzZ5GCy",
+          "/api/drive/images/1IcHAjP9-D0ZuFSohKaPINy-VH6w19gcs"
         ],
         "specs": [
           {
@@ -34985,10 +34985,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/benchtop-drill-presses-1.jpg",
+        "mainImage": "/api/drive/images/16hbE18iKGPHC3JrgDyv0qgX0cAK5aXKJ",
         "galleryImages": [
-          "assets/products/power-tools/benchtop-drill-presses-1.jpg",
-          "assets/products/power-tools/benchtop-drill-presses-2.jpg"
+          "/api/drive/images/16hbE18iKGPHC3JrgDyv0qgX0cAK5aXKJ",
+          "/api/drive/images/1C_JFtgI5WkhPh16RAxqRb8uV2AxO7aI5"
         ],
         "specs": [
           {
@@ -35031,10 +35031,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/biscuit-and-plate-joiners-1.jpg",
+        "mainImage": "/api/drive/images/1JKRW3constJr33dMopFTpWUHQIXDJdGB",
         "galleryImages": [
-          "assets/products/power-tools/biscuit-and-plate-joiners-1.jpg",
-          "assets/products/power-tools/biscuit-and-plate-joiners-2.jpg"
+          "/api/drive/images/1JKRW3constJr33dMopFTpWUHQIXDJdGB",
+          "/api/drive/images/1r4_kQ3uV8K5x3Soib84ZvTB3NQrzcsx8"
         ],
         "specs": [
           {
@@ -35077,11 +35077,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/bolts-nuts-and-washers-1.jpg",
+        "mainImage": "/api/drive/images/1jvfh7XhrGvET8jCE3u3OzzyzjF6CVkIf",
         "galleryImages": [
-          "assets/products/power-tools/bolts-nuts-and-washers-1.jpg",
-          "assets/products/power-tools/bolts-nuts-and-washers-2.jpg",
-          "assets/products/power-tools/bolts-nuts-and-washers-3.jpg"
+          "/api/drive/images/1jvfh7XhrGvET8jCE3u3OzzyzjF6CVkIf",
+          "/api/drive/images/1iVzLtVo2Vu-SCjHH3Pz9-QDHhv-lTHEH",
+          "/api/drive/images/1n1N-W-YbGvMvhtNwv1j96OfzzlJnsT6H"
         ],
         "specs": [
           {
@@ -35124,10 +35124,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/circular-saws-1.jpg",
+        "mainImage": "/api/drive/images/1ytTWmxIhW_Mi-pf9TG4SDrXJKFbOecUk",
         "galleryImages": [
-          "assets/products/power-tools/circular-saws-1.jpg",
-          "assets/products/power-tools/circular-saws-2.jpg"
+          "/api/drive/images/1ytTWmxIhW_Mi-pf9TG4SDrXJKFbOecUk",
+          "/api/drive/images/1AeWfvoG5GPVaS6defCFLsWDKMPq6BnoU"
         ],
         "specs": [
           {
@@ -35170,10 +35170,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/complete-diesel-petrol-and-cng-engines-1.jpg",
+        "mainImage": "/api/drive/images/1_GDuVjhuG8r2Mu307s0j7Ukx4Fhhhfcn",
         "galleryImages": [
-          "assets/products/power-tools/complete-diesel-petrol-and-cng-engines-1.jpg",
-          "assets/products/power-tools/complete-diesel-petrol-and-cng-engines-2.jpg"
+          "/api/drive/images/1_GDuVjhuG8r2Mu307s0j7Ukx4Fhhhfcn",
+          "/api/drive/images/15UZgOAYYynyytQrBhQSQKcL4l3Fi6u6i"
         ],
         "specs": [
           {
@@ -35216,10 +35216,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/cordless-impact-drivers-1.jpg",
+        "mainImage": "/api/drive/images/1Ip82t0Cr4JWUoZ_H1YODSg6-h-t1bxNw",
         "galleryImages": [
-          "assets/products/power-tools/cordless-impact-drivers-1.jpg",
-          "assets/products/power-tools/cordless-impact-drivers-2.jpg"
+          "/api/drive/images/1Ip82t0Cr4JWUoZ_H1YODSg6-h-t1bxNw",
+          "/api/drive/images/1CFz6xcq8PQA_mGKPu0OP7MxnCbgty51m"
         ],
         "specs": [
           {
@@ -35262,9 +35262,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/cordless-impact-wrenches-1.jpg",
+        "mainImage": "/api/drive/images/1F1wnnnDP9vcg1wsCZIsy0T2x29xyGX62",
         "galleryImages": [
-          "assets/products/power-tools/cordless-impact-wrenches-1.jpg"
+          "/api/drive/images/1F1wnnnDP9vcg1wsCZIsy0T2x29xyGX62"
         ],
         "specs": [
           {
@@ -35307,9 +35307,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/cordless-pop-rivet-guns-1.jpg",
+        "mainImage": "/api/drive/images/1_jq8mackb2cEUBb-PYlLQ1bAWml7KsDF",
         "galleryImages": [
-          "assets/products/power-tools/cordless-pop-rivet-guns-1.jpg"
+          "/api/drive/images/1_jq8mackb2cEUBb-PYlLQ1bAWml7KsDF"
         ],
         "specs": [
           {
@@ -35352,14 +35352,14 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/cutting-and-grinding-power-tools-1.jpg",
+        "mainImage": "/api/drive/images/17fwRsd10aMaj1r7Mzdcq1R_Qv3JzpCU_",
         "galleryImages": [
-          "assets/products/power-tools/cutting-and-grinding-power-tools-1.jpg",
-          "assets/products/power-tools/cutting-and-grinding-power-tools-2.jpg",
-          "assets/products/power-tools/cutting-and-grinding-power-tools-3.jpg",
-          "assets/products/power-tools/cutting-and-grinding-power-tools-4.jpg",
-          "assets/products/power-tools/cutting-and-grinding-power-tools-5.jpg",
-          "assets/products/power-tools/cutting-and-grinding-power-tools-6.jpg"
+          "/api/drive/images/17fwRsd10aMaj1r7Mzdcq1R_Qv3JzpCU_",
+          "/api/drive/images/1w3bT2O9o0SkwOlbm_dpaT2eRBZZ_8q2T",
+          "/api/drive/images/1liKo_3omQ4Kz0n7K5O4rJKcijpu479Ec",
+          "/api/drive/images/1D8LkagW3utWigmOXhUpisaLk5QtPqPsH",
+          "/api/drive/images/1EbXiix5utPi-9amTz8Jl_lnU63kOguUd",
+          "/api/drive/images/1j_pcaeBZkJI7oH4BUCZ6jjhdWNfdJXs3"
         ],
         "specs": [
           {
@@ -35402,9 +35402,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/d-shackles-bow-shackles-and-connecting-links-1.jpg",
+        "mainImage": "/api/drive/images/12Vk2UOFauAcF2pQDDSsD-pBgO2vhdH3n",
         "galleryImages": [
-          "assets/products/power-tools/d-shackles-bow-shackles-and-connecting-links-1.jpg"
+          "/api/drive/images/12Vk2UOFauAcF2pQDDSsD-pBgO2vhdH3n"
         ],
         "specs": [
           {
@@ -35447,12 +35447,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/demolition-masonry-and-heavy-breakers-1.jpg",
+        "mainImage": "/api/drive/images/1noEORErsDU57PevKVtRs4O6aLCBJWZpK",
         "galleryImages": [
-          "assets/products/power-tools/demolition-masonry-and-heavy-breakers-1.jpg",
-          "assets/products/power-tools/demolition-masonry-and-heavy-breakers-2.jpg",
-          "assets/products/power-tools/demolition-masonry-and-heavy-breakers-3.jpg",
-          "assets/products/power-tools/demolition-masonry-and-heavy-breakers-4.jpg"
+          "/api/drive/images/1noEORErsDU57PevKVtRs4O6aLCBJWZpK",
+          "/api/drive/images/1FhUz1HlwqU2Nt5cXOauV7JHA8oA9wfT_",
+          "/api/drive/images/1jH0RY74QFf9sOf4vEIHgmhDfs_bg2unL",
+          "/api/drive/images/1BY0_ArqV0PN-0T-f4WxyuBrPfPmSLBaR"
         ],
         "specs": [
           {
@@ -35495,9 +35495,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/diamond-core-drilling-machines-1.jpg",
+        "mainImage": "/api/drive/images/1Kaua9eBLB8HgydyQZGR4Y_eiLVCCHirh",
         "galleryImages": [
-          "assets/products/power-tools/diamond-core-drilling-machines-1.jpg"
+          "/api/drive/images/1Kaua9eBLB8HgydyQZGR4Y_eiLVCCHirh"
         ],
         "specs": [
           {
@@ -35540,10 +35540,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/diesel-generators-1.jpg",
+        "mainImage": "/api/drive/images/12GHOnc0zHD5WGmbhgNUSTxJ0gbLcpRoF",
         "galleryImages": [
-          "assets/products/power-tools/diesel-generators-1.jpg",
-          "assets/products/power-tools/diesel-generators-2.jpg"
+          "/api/drive/images/12GHOnc0zHD5WGmbhgNUSTxJ0gbLcpRoF",
+          "/api/drive/images/13XX8uzpnb7UK6DjO6XM8ZEPIEG_YnT5Q"
         ],
         "specs": [
           {
@@ -35586,11 +35586,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/drilling-and-fastening-tools-1.jpg",
+        "mainImage": "/api/drive/images/1ntE-Y3d4OECqXpXhlpq7YIe8I_X1MRlc",
         "galleryImages": [
-          "assets/products/power-tools/drilling-and-fastening-tools-1.jpg",
-          "assets/products/power-tools/drilling-and-fastening-tools-2.jpg",
-          "assets/products/power-tools/drilling-and-fastening-tools-3.jpg"
+          "/api/drive/images/1ntE-Y3d4OECqXpXhlpq7YIe8I_X1MRlc",
+          "/api/drive/images/1hQW1WUkXM1KPCxNiYr231OVEljc6n7d4",
+          "/api/drive/images/1UOHobwbKwYyW4IYOnETwancV05DTYozB"
         ],
         "specs": [
           {
@@ -35633,10 +35633,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/electric-and-precision-screwdrivers-1.jpg",
+        "mainImage": "/api/drive/images/1NkbwtugRao7wOXRI5xEk-BOouAJUXVWT",
         "galleryImages": [
-          "assets/products/power-tools/electric-and-precision-screwdrivers-1.jpg",
-          "assets/products/power-tools/electric-and-precision-screwdrivers-2.jpg"
+          "/api/drive/images/1NkbwtugRao7wOXRI5xEk-BOouAJUXVWT",
+          "/api/drive/images/1qEWXwzAC4HdUSjaALfMIylSCYjPmAqIf"
         ],
         "specs": [
           {
@@ -35679,10 +35679,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/electric-chainsaws-and-pruning-saws-1.jpg",
+        "mainImage": "/api/drive/images/1jVUoO3jxjPskFXt-Ztk5OZSgGMO2xsuw",
         "galleryImages": [
-          "assets/products/power-tools/electric-chainsaws-and-pruning-saws-1.jpg",
-          "assets/products/power-tools/electric-chainsaws-and-pruning-saws-2.jpg"
+          "/api/drive/images/1jVUoO3jxjPskFXt-Ztk5OZSgGMO2xsuw",
+          "/api/drive/images/1B1YMpHf78vTmRfgwfO5mVdnP2-IpcYoJ"
         ],
         "specs": [
           {
@@ -35725,11 +35725,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/electric-hand-planers-1.jpg",
+        "mainImage": "/api/drive/images/1wKPiy3oHROhevdOil9Msl1pvqEZFHizI",
         "galleryImages": [
-          "assets/products/power-tools/electric-hand-planers-1.jpg",
-          "assets/products/power-tools/electric-hand-planers-2.jpg",
-          "assets/products/power-tools/electric-hand-planers-3.jpg"
+          "/api/drive/images/1wKPiy3oHROhevdOil9Msl1pvqEZFHizI",
+          "/api/drive/images/17Zj5h9PllP3mQn6yypqmd9UZ5SkBNqCc",
+          "/api/drive/images/1ywogiWLHdv67agc_mVIF-Yjl0qvb01fI"
         ],
         "specs": [
           {
@@ -35772,9 +35772,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/electric-heat-guns-and-hot-air-blowers-1.jpg",
+        "mainImage": "/api/drive/images/1GhNHoxza5-Eja5DCdrEAudlgZn9q2q87",
         "galleryImages": [
-          "assets/products/power-tools/electric-heat-guns-and-hot-air-blowers-1.jpg"
+          "/api/drive/images/1GhNHoxza5-Eja5DCdrEAudlgZn9q2q87"
         ],
         "specs": [
           {
@@ -35817,11 +35817,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/electric-leaf-blowers-and-garden-air-sweepers-1.jpg",
+        "mainImage": "/api/drive/images/1vc2wlkgQMB35jKCWExU_i3b9v-HOhwXv",
         "galleryImages": [
-          "assets/products/power-tools/electric-leaf-blowers-and-garden-air-sweepers-1.jpg",
-          "assets/products/power-tools/electric-leaf-blowers-and-garden-air-sweepers-2.jpg",
-          "assets/products/power-tools/electric-leaf-blowers-and-garden-air-sweepers-3.jpg"
+          "/api/drive/images/1vc2wlkgQMB35jKCWExU_i3b9v-HOhwXv",
+          "/api/drive/images/1TUEC36RWQZCPuepCWuLvA8u-Wvs1U4F2",
+          "/api/drive/images/1E75sDbJwJgDUdF12nmCLi6bVlIzFkSjZ"
         ],
         "specs": [
           {
@@ -35864,10 +35864,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/heat-guns-and-hot-air-blowers-1.jpg",
+        "mainImage": "/api/drive/images/1C5I9SRdfXq4QoFRjpn_XuArAx-_COgN4",
         "galleryImages": [
-          "assets/products/power-tools/heat-guns-and-hot-air-blowers-1.jpg",
-          "assets/products/power-tools/heat-guns-and-hot-air-blowers-2.jpg"
+          "/api/drive/images/1C5I9SRdfXq4QoFRjpn_XuArAx-_COgN4",
+          "/api/drive/images/1QQW84Yc2cuS_bgom-swuQpW6wqiATfGQ"
         ],
         "specs": [
           {
@@ -35910,10 +35910,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/high-pressure-washers-1.jpg",
+        "mainImage": "/api/drive/images/1ghCywIfQlWmKcGenAlcYd_SuZzehHAjJ",
         "galleryImages": [
-          "assets/products/power-tools/high-pressure-washers-1.jpg",
-          "assets/products/power-tools/high-pressure-washers-2.jpg"
+          "/api/drive/images/1ghCywIfQlWmKcGenAlcYd_SuZzehHAjJ",
+          "/api/drive/images/1iURnImkzxQ1Zip4X0YdFA6l1aPvUAWp6"
         ],
         "specs": [
           {
@@ -35956,10 +35956,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/jigsaws-1.jpg",
+        "mainImage": "/api/drive/images/1VMGCpcFLyCzL_l2x0pF_09TGgA9FI9pA",
         "galleryImages": [
-          "assets/products/power-tools/jigsaws-1.jpg",
-          "assets/products/power-tools/jigsaws-2.jpg"
+          "/api/drive/images/1VMGCpcFLyCzL_l2x0pF_09TGgA9FI9pA",
+          "/api/drive/images/1ZjdVkJULcqyvkJ6sHCqDS93kix4zquF8"
         ],
         "specs": [
           {
@@ -36002,10 +36002,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/marble-cutters-and-tile-saws-1.jpg",
+        "mainImage": "/api/drive/images/1iHDeVvyAbGh70Hilk-xbQjWZdoQsTCMG",
         "galleryImages": [
-          "assets/products/power-tools/marble-cutters-and-tile-saws-1.jpg",
-          "assets/products/power-tools/marble-cutters-and-tile-saws-2.jpg"
+          "/api/drive/images/1iHDeVvyAbGh70Hilk-xbQjWZdoQsTCMG",
+          "/api/drive/images/1vVJXBiQng-h-_fFobHqB5hfghXedx74J"
         ],
         "specs": [
           {
@@ -36048,13 +36048,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/miter-saws-and-chop-saws-1.jpg",
+        "mainImage": "/api/drive/images/1OMncP1Lya2ErMcNA-P2EGTwzFlZVuz4z",
         "galleryImages": [
-          "assets/products/power-tools/miter-saws-and-chop-saws-1.jpg",
-          "assets/products/power-tools/miter-saws-and-chop-saws-2.jpg",
-          "assets/products/power-tools/miter-saws-and-chop-saws-3.jpg",
-          "assets/products/power-tools/miter-saws-and-chop-saws-4.jpg",
-          "assets/products/power-tools/miter-saws-and-chop-saws-5.jpg"
+          "/api/drive/images/1OMncP1Lya2ErMcNA-P2EGTwzFlZVuz4z",
+          "/api/drive/images/1z_KdWFZs4mJNlCEXMIy1ZfAuSz5-ZkUz",
+          "/api/drive/images/1XJeUqP7pSaeJBpMrBM-zZT9Lg1k2-5FF",
+          "/api/drive/images/1hPklYQvWIlBoHa4Yp9yn1dzMkI073-r2",
+          "/api/drive/images/1FrA0KsyvsTO-wpwQm4ihY9dtUhedwqXC"
         ],
         "specs": [
           {
@@ -36097,11 +36097,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/plunge-wood-routers-1.jpg",
+        "mainImage": "/api/drive/images/1ztnQYXDIbTibRfGH57Ab4qXy27NeC1Vv",
         "galleryImages": [
-          "assets/products/power-tools/plunge-wood-routers-1.jpg",
-          "assets/products/power-tools/plunge-wood-routers-2.jpg",
-          "assets/products/power-tools/plunge-wood-routers-3.jpg"
+          "/api/drive/images/1ztnQYXDIbTibRfGH57Ab4qXy27NeC1Vv",
+          "/api/drive/images/1fGVzTS5fRBGREVBV1PNpShKlKXx4h2LR",
+          "/api/drive/images/1EEaKVk1Pd7Jc-Cc7fPZXAFYKOd2lXPq_"
         ],
         "specs": [
           {
@@ -36144,10 +36144,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/portable-generators-1.jpg",
+        "mainImage": "/api/drive/images/1SZCx37lzq8VGWfEKf5yQ1P5dDZkm85qs",
         "galleryImages": [
-          "assets/products/power-tools/portable-generators-1.jpg",
-          "assets/products/power-tools/portable-generators-2.jpg"
+          "/api/drive/images/1SZCx37lzq8VGWfEKf5yQ1P5dDZkm85qs",
+          "/api/drive/images/12ClDPu6cOL06Yjxs2xk5Zpnm5sJey1SW"
         ],
         "specs": [
           {
@@ -36190,10 +36190,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/portable-metal-band-saws-1.jpg",
+        "mainImage": "/api/drive/images/16cv3oMU-7at7DtQliYCDKv7RNuGfxa-Z",
         "galleryImages": [
-          "assets/products/power-tools/portable-metal-band-saws-1.jpg",
-          "assets/products/power-tools/portable-metal-band-saws-2.jpg"
+          "/api/drive/images/16cv3oMU-7at7DtQliYCDKv7RNuGfxa-Z",
+          "/api/drive/images/12RG0YSm4UcdLUIjKJ3-IesM9N9f0XlFX"
         ],
         "specs": [
           {
@@ -36236,9 +36236,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/random-orbital-sanders-1.jpg",
+        "mainImage": "/api/drive/images/14gO11poMDwyJAr9KqBhEUBiWyTwenJLI",
         "galleryImages": [
-          "assets/products/power-tools/random-orbital-sanders-1.jpg"
+          "/api/drive/images/14gO11poMDwyJAr9KqBhEUBiWyTwenJLI"
         ],
         "specs": [
           {
@@ -36281,11 +36281,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/reciprocating-saws-and-sabre-saws-1.jpg",
+        "mainImage": "/api/drive/images/18_S-eL87jSuxjEq8_OXUZo00AXMX_R6S",
         "galleryImages": [
-          "assets/products/power-tools/reciprocating-saws-and-sabre-saws-1.jpg",
-          "assets/products/power-tools/reciprocating-saws-and-sabre-saws-2.jpg",
-          "assets/products/power-tools/reciprocating-saws-and-sabre-saws-3.jpg"
+          "/api/drive/images/18_S-eL87jSuxjEq8_OXUZo00AXMX_R6S",
+          "/api/drive/images/1rqlc1-yWY-SQsq5lb8DWRQ3yvoBivYyK",
+          "/api/drive/images/1FLJG42O-EID8sJijVnY5rkc9xGkdOjx2"
         ],
         "specs": [
           {
@@ -36328,10 +36328,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/rivets-circlips-pins-and-clips-1.jpg",
+        "mainImage": "/api/drive/images/1Wr-fuB6pNqOTtPjVeJ0naoulJKIFdpfz",
         "galleryImages": [
-          "assets/products/power-tools/rivets-circlips-pins-and-clips-1.jpg",
-          "assets/products/power-tools/rivets-circlips-pins-and-clips-2.jpg"
+          "/api/drive/images/1Wr-fuB6pNqOTtPjVeJ0naoulJKIFdpfz",
+          "/api/drive/images/1fXFPLkxMPz0JffQSStFb69UQKw3-znk-"
         ],
         "specs": [
           {
@@ -36374,9 +36374,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/rotary-polishers-and-buffers-1.jpg",
+        "mainImage": "/api/drive/images/1iDqUqxOwxFXAPbd5lVPoHAXFYcYatBue",
         "galleryImages": [
-          "assets/products/power-tools/rotary-polishers-and-buffers-1.jpg"
+          "/api/drive/images/1iDqUqxOwxFXAPbd5lVPoHAXFYcYatBue"
         ],
         "specs": [
           {
@@ -36419,10 +36419,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/sanding-woodworking-and-workshop-tools-1.jpg",
+        "mainImage": "/api/drive/images/1kG-R-hU4fAE2QgT2V_okorwrj1UEPEHY",
         "galleryImages": [
-          "assets/products/power-tools/sanding-woodworking-and-workshop-tools-1.jpg",
-          "assets/products/power-tools/sanding-woodworking-and-workshop-tools-2.jpg"
+          "/api/drive/images/1kG-R-hU4fAE2QgT2V_okorwrj1UEPEHY",
+          "/api/drive/images/1_N3fdE7DpWz_dJUNd2WfXmZ8671sYm_3"
         ],
         "specs": [
           {
@@ -36465,9 +36465,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/screws-wood-metal-and-drywall-1.jpg",
+        "mainImage": "/api/drive/images/1q5pBANHLAO_j8PK4Cd-nSglLL6D9e24u",
         "galleryImages": [
-          "assets/products/power-tools/screws-wood-metal-and-drywall-1.jpg"
+          "/api/drive/images/1q5pBANHLAO_j8PK4Cd-nSglLL6D9e24u"
         ],
         "specs": [
           {
@@ -36510,9 +36510,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/table-saws-and-sliding-panel-saws-1.jpg",
+        "mainImage": "/api/drive/images/1e5M8RT0rQDzH_lEm8ywmMogf0q-zhV3h",
         "galleryImages": [
-          "assets/products/power-tools/table-saws-and-sliding-panel-saws-1.jpg"
+          "/api/drive/images/1e5M8RT0rQDzH_lEm8ywmMogf0q-zhV3h"
         ],
         "specs": [
           {
@@ -36555,9 +36555,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/turnbuckles-and-tensioning-hardware-1.jpg",
+        "mainImage": "/api/drive/images/1Gr2-7sUy3VqFV318JLUg7AVsBgDkTQHl",
         "galleryImages": [
-          "assets/products/power-tools/turnbuckles-and-tensioning-hardware-1.jpg"
+          "/api/drive/images/1Gr2-7sUy3VqFV318JLUg7AVsBgDkTQHl"
         ],
         "specs": [
           {
@@ -36600,10 +36600,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/power-tools/wall-anchors-and-expansion-fixings-1.jpg",
+        "mainImage": "/api/drive/images/1bLdJmhZME69DbLOduXkE-hKLXfI28BYT",
         "galleryImages": [
-          "assets/products/power-tools/wall-anchors-and-expansion-fixings-1.jpg",
-          "assets/products/power-tools/wall-anchors-and-expansion-fixings-2.jpg"
+          "/api/drive/images/1bLdJmhZME69DbLOduXkE-hKLXfI28BYT",
+          "/api/drive/images/12HdlAd2dvAKeEmgo7jYXUX_ix_rwt-uy"
         ],
         "specs": [
           {
@@ -36651,7 +36651,7 @@ export const CATEGORIES = [
     "introText": "Guaranteed OEM & aftermarket mechanical subassemblies including batteries & wiring harnesses, air brake calipers & discs, heavy clutches & flywheels, differential axles, and drive shafts.",
     "metaDescription": "Guaranteed OEM & aftermarket mechanical subassemblies including batteries & wiring harnesses, air brake calipers & discs, heavy clutches & flywheels, differential axles, and drive shafts.",
     "freightNote": "Emergency Air-Freight & Consolidated Spare-Parts Container Fulfillment",
-    "fallbackHeroImage": "assets/products/components-parts/batteries-and-wiring-harnesses-1.jpg",
+    "fallbackHeroImage": "/api/drive/images/14iQJgzJlCrulsR4ljnr6hnnz1l5pF479",
     "models": [
       {
         "id": "components-parts-batteries-and-wiring-harnesses",
@@ -36661,10 +36661,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/batteries-and-wiring-harnesses-1.jpg",
+        "mainImage": "/api/drive/images/14iQJgzJlCrulsR4ljnr6hnnz1l5pF479",
         "galleryImages": [
-          "assets/products/components-parts/batteries-and-wiring-harnesses-1.jpg",
-          "assets/products/components-parts/batteries-and-wiring-harnesses-2.jpg"
+          "/api/drive/images/14iQJgzJlCrulsR4ljnr6hnnz1l5pF479",
+          "/api/drive/images/13j5NIF6FcZ5-_sY1fcmGahxbGyDogUjL"
         ],
         "specs": [
           {
@@ -36707,11 +36707,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/brake-discs-drums-and-pads-1.jpg",
+        "mainImage": "/api/drive/images/18WrII95VYZcz9SGmGvvOljWiT-XOSBui",
         "galleryImages": [
-          "assets/products/components-parts/brake-discs-drums-and-pads-1.jpg",
-          "assets/products/components-parts/brake-discs-drums-and-pads-2.jpg",
-          "assets/products/components-parts/brake-discs-drums-and-pads-3.jpg"
+          "/api/drive/images/18WrII95VYZcz9SGmGvvOljWiT-XOSBui",
+          "/api/drive/images/150u7ZEWe-dOY9eNfhqWBeC8Na-3VI6UL",
+          "/api/drive/images/1VSkpik8odHWfmk3D-L2C0RyPGbk7sT5d"
         ],
         "specs": [
           {
@@ -36754,12 +36754,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/calipers-brake-shoes-and-air-brake-systems-1.jpg",
+        "mainImage": "/api/drive/images/1VORpVm8eIT8eGBJBy0WhJ7VD7IzpZcZR",
         "galleryImages": [
-          "assets/products/components-parts/calipers-brake-shoes-and-air-brake-systems-1.jpg",
-          "assets/products/components-parts/calipers-brake-shoes-and-air-brake-systems-2.jpg",
-          "assets/products/components-parts/calipers-brake-shoes-and-air-brake-systems-3.jpg",
-          "assets/products/components-parts/calipers-brake-shoes-and-air-brake-systems-4.jpg"
+          "/api/drive/images/1VORpVm8eIT8eGBJBy0WhJ7VD7IzpZcZR",
+          "/api/drive/images/1JK1DH7DRkwRuDNKX6n-GHwtY8qpbWBEX",
+          "/api/drive/images/1PnMbwWkt3nLpyQ8CLyrVDS__-z4DnJge",
+          "/api/drive/images/1Yc1gwGlG8NS0d8uUFoyhvVdUH0akWXyB"
         ],
         "specs": [
           {
@@ -36802,12 +36802,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/clutches-and-flywheels-1.jpg",
+        "mainImage": "/api/drive/images/1Azz5rg6_FHrsISZmFl9lzlrtCadjmdqO",
         "galleryImages": [
-          "assets/products/components-parts/clutches-and-flywheels-1.jpg",
-          "assets/products/components-parts/clutches-and-flywheels-2.jpg",
-          "assets/products/components-parts/clutches-and-flywheels-3.jpg",
-          "assets/products/components-parts/clutches-and-flywheels-4.jpg"
+          "/api/drive/images/1Azz5rg6_FHrsISZmFl9lzlrtCadjmdqO",
+          "/api/drive/images/1BCQJxqzWiJS33vB0RoVLCgjNVOGij27x",
+          "/api/drive/images/1delyazJIoBexFzQ5GON_FNbVpfsSUm_n",
+          "/api/drive/images/1mDUEwsJb-4YCECJ5sRP8ayYCfpKgKaoV"
         ],
         "specs": [
           {
@@ -36850,11 +36850,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/differential-assemblies-and-axles-1.jpg",
+        "mainImage": "/api/drive/images/1yin6XHRkcxgW5xazlclYmbc3JsxM5eeZ",
         "galleryImages": [
-          "assets/products/components-parts/differential-assemblies-and-axles-1.jpg",
-          "assets/products/components-parts/differential-assemblies-and-axles-2.jpg",
-          "assets/products/components-parts/differential-assemblies-and-axles-3.jpg"
+          "/api/drive/images/1yin6XHRkcxgW5xazlclYmbc3JsxM5eeZ",
+          "/api/drive/images/12WsTGY1pURhS9tn5fj16CcY-erM9WlUm",
+          "/api/drive/images/1Ye63Jspw_gcpLtl0cCiS45NzXXVzZrG1"
         ],
         "specs": [
           {
@@ -36897,10 +36897,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/drive-shafts-propeller-shafts-and-transfer-cases-1.jpg",
+        "mainImage": "/api/drive/images/1pbjqBD2R3zTIoGHL_L5p1ft67Y1adTaz",
         "galleryImages": [
-          "assets/products/components-parts/drive-shafts-propeller-shafts-and-transfer-cases-1.jpg",
-          "assets/products/components-parts/drive-shafts-propeller-shafts-and-transfer-cases-2.jpg"
+          "/api/drive/images/1pbjqBD2R3zTIoGHL_L5p1ft67Y1adTaz",
+          "/api/drive/images/1Hh_iRN-5PzYliXj4Pu4KViN3kE0TdKfX"
         ],
         "specs": [
           {
@@ -36943,12 +36943,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/engine-blocks-and-cylinder-heads-1.jpg",
+        "mainImage": "/api/drive/images/1TVJAOMfeGLb6JcE9MU6e-Co_rWD6SoIw",
         "galleryImages": [
-          "assets/products/components-parts/engine-blocks-and-cylinder-heads-1.jpg",
-          "assets/products/components-parts/engine-blocks-and-cylinder-heads-2.jpg",
-          "assets/products/components-parts/engine-blocks-and-cylinder-heads-3.jpg",
-          "assets/products/components-parts/engine-blocks-and-cylinder-heads-4.jpg"
+          "/api/drive/images/1TVJAOMfeGLb6JcE9MU6e-Co_rWD6SoIw",
+          "/api/drive/images/1DSYTNHfd1v9HbG23qqfEdAStGda4ht60",
+          "/api/drive/images/1I6z5cBEjVIIELGbbEBd6wszfyGhsz_en",
+          "/api/drive/images/1Pzj16Lac4DryEGNS76YuA7-OA2vCX8nA"
         ],
         "specs": [
           {
@@ -36991,13 +36991,13 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/ground-engaging-tools-1.jpg",
+        "mainImage": "/api/drive/images/14ordtiilShIlY-wVZ9dk7v40IglvlYuE",
         "galleryImages": [
-          "assets/products/components-parts/ground-engaging-tools-1.jpg",
-          "assets/products/components-parts/ground-engaging-tools-2.jpg",
-          "assets/products/components-parts/ground-engaging-tools-3.jpg",
-          "assets/products/components-parts/ground-engaging-tools-4.jpg",
-          "assets/products/components-parts/ground-engaging-tools-5.jpg"
+          "/api/drive/images/14ordtiilShIlY-wVZ9dk7v40IglvlYuE",
+          "/api/drive/images/1obLWz-QoMBzQRY0ywkfFt-3xbDYSrIex",
+          "/api/drive/images/1GaZVIZD7gFx5XDvHFlow46-q4OJSI20C",
+          "/api/drive/images/17KKXuYT82rCPYajCth5EnNcmCKj_CTRE",
+          "/api/drive/images/1UCrHq6w4UkvWLo9JIHHFa0bS43oqCWkD"
         ],
         "specs": [
           {
@@ -37040,10 +37040,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/harvester-thresher-and-seeder-spare-parts-1.jpg",
+        "mainImage": "/api/drive/images/18U2eHi0oGMSWGiSzUl_fJcKKkxZHzQtH",
         "galleryImages": [
-          "assets/products/components-parts/harvester-thresher-and-seeder-spare-parts-1.jpg",
-          "assets/products/components-parts/harvester-thresher-and-seeder-spare-parts-2.jpg"
+          "/api/drive/images/18U2eHi0oGMSWGiSzUl_fJcKKkxZHzQtH",
+          "/api/drive/images/1ECUHQnsIEwPO4nqOCUWR84ykUexJcUfK"
         ],
         "specs": [
           {
@@ -37086,11 +37086,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/hydraulic-system-and-swing-components-1.jpg",
+        "mainImage": "/api/drive/images/1MmXxQtJWeRdz3cAQ0HAU8tJ0VFYUcJlU",
         "galleryImages": [
-          "assets/products/components-parts/hydraulic-system-and-swing-components-1.jpg",
-          "assets/products/components-parts/hydraulic-system-and-swing-components-2.jpg",
-          "assets/products/components-parts/hydraulic-system-and-swing-components-3.jpg"
+          "/api/drive/images/1MmXxQtJWeRdz3cAQ0HAU8tJ0VFYUcJlU",
+          "/api/drive/images/1PYqewD5FEZ6Qwx1wfouokeMWq_Aymih4",
+          "/api/drive/images/10EvKUEcfnTZwJWcdgdOBrKKYqH1uNGOK"
         ],
         "specs": [
           {
@@ -37133,11 +37133,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/irrigation-and-crop-sprayer-accessories-1.jpg",
+        "mainImage": "/api/drive/images/1Y6xb2Ly1mtQnqs2DLzqYeFGZL3BEtgTe",
         "galleryImages": [
-          "assets/products/components-parts/irrigation-and-crop-sprayer-accessories-1.jpg",
-          "assets/products/components-parts/irrigation-and-crop-sprayer-accessories-2.jpg",
-          "assets/products/components-parts/irrigation-and-crop-sprayer-accessories-3.jpg"
+          "/api/drive/images/1Y6xb2Ly1mtQnqs2DLzqYeFGZL3BEtgTe",
+          "/api/drive/images/1IqFCxJncQbhlYFNoTBpL85R4WaIZtjBy",
+          "/api/drive/images/1s1qJyJaCUEvjI-i1IHJqw6a7GdxStMvq"
         ],
         "specs": [
           {
@@ -37180,11 +37180,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/manual-and-automatic-gearboxes-1.jpg",
+        "mainImage": "/api/drive/images/1CEPvMR7ZF8Gu3qAJl6ufnugWGxUsqWun",
         "galleryImages": [
-          "assets/products/components-parts/manual-and-automatic-gearboxes-1.jpg",
-          "assets/products/components-parts/manual-and-automatic-gearboxes-2.jpg",
-          "assets/products/components-parts/manual-and-automatic-gearboxes-3.jpg"
+          "/api/drive/images/1CEPvMR7ZF8Gu3qAJl6ufnugWGxUsqWun",
+          "/api/drive/images/1_8v-GSUioFOlsHQzrZ8OnTROqdD1D4Pq",
+          "/api/drive/images/1GFy0MLxNG_bgE9blFw6XUEz_KuKDAUdG"
         ],
         "specs": [
           {
@@ -37227,11 +37227,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/material-handling-cnc-tooling-and-fasteners-1.jpg",
+        "mainImage": "/api/drive/images/1aM3dXsMtsY0bUfZFDV_Omg_75soX72DB",
         "galleryImages": [
-          "assets/products/components-parts/material-handling-cnc-tooling-and-fasteners-1.jpg",
-          "assets/products/components-parts/material-handling-cnc-tooling-and-fasteners-2.jpg",
-          "assets/products/components-parts/material-handling-cnc-tooling-and-fasteners-3.jpg"
+          "/api/drive/images/1aM3dXsMtsY0bUfZFDV_Omg_75soX72DB",
+          "/api/drive/images/1YPVBBL3ZOKtlezfh2koFvWgpRzROe-44",
+          "/api/drive/images/1JSO6Bw1rZV9xvh64z6IT0Tr12njt1ZbA"
         ],
         "specs": [
           {
@@ -37274,10 +37274,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/motors-pumps-and-industrial-gearboxes-1.jpg",
+        "mainImage": "/api/drive/images/12vX7YFCyWlU6rFsb-YlP_ZG1q_14IPl6",
         "galleryImages": [
-          "assets/products/components-parts/motors-pumps-and-industrial-gearboxes-1.jpg",
-          "assets/products/components-parts/motors-pumps-and-industrial-gearboxes-2.jpg"
+          "/api/drive/images/12vX7YFCyWlU6rFsb-YlP_ZG1q_14IPl6",
+          "/api/drive/images/1tlwh04UcnzZ75nGbajzCAv7tYETOOIM4"
         ],
         "specs": [
           {
@@ -37320,12 +37320,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/pistons-connecting-rods-crankshafts-and-camshafts-1.jpg",
+        "mainImage": "/api/drive/images/1ANnZyEFmEzCU159pnOZYEw7c3lp7e2i0",
         "galleryImages": [
-          "assets/products/components-parts/pistons-connecting-rods-crankshafts-and-camshafts-1.jpg",
-          "assets/products/components-parts/pistons-connecting-rods-crankshafts-and-camshafts-2.jpg",
-          "assets/products/components-parts/pistons-connecting-rods-crankshafts-and-camshafts-3.jpg",
-          "assets/products/components-parts/pistons-connecting-rods-crankshafts-and-camshafts-4.jpg"
+          "/api/drive/images/1ANnZyEFmEzCU159pnOZYEw7c3lp7e2i0",
+          "/api/drive/images/1s-nTQEx_wI0fKmW2RCpWNTnJa89KYzdT",
+          "/api/drive/images/1ssMHiMEWPa6vYTtLoN06RX9xWGKPv170",
+          "/api/drive/images/1MXR1fQB1uMHb8jZqdqN74TX3G7N2roBh"
         ],
         "specs": [
           {
@@ -37368,11 +37368,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/pneumatic-fluid-power-and-process-valves-1.jpg",
+        "mainImage": "/api/drive/images/1xg-5AVAP93FSgKsk1PJOi6p_icrR5EDi",
         "galleryImages": [
-          "assets/products/components-parts/pneumatic-fluid-power-and-process-valves-1.jpg",
-          "assets/products/components-parts/pneumatic-fluid-power-and-process-valves-2.jpg",
-          "assets/products/components-parts/pneumatic-fluid-power-and-process-valves-3.jpg"
+          "/api/drive/images/1xg-5AVAP93FSgKsk1PJOi6p_icrR5EDi",
+          "/api/drive/images/1RBeCxDYaeMlJ4vxRu-ZvM-uMcGPVJVth",
+          "/api/drive/images/1dY-pVMh9NlRTGVU3he8EN8WIvnVPkouL"
         ],
         "specs": [
           {
@@ -37415,10 +37415,10 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/power-transmission-and-motion-control-parts-1.jpg",
+        "mainImage": "/api/drive/images/1TcCpk-Eoh5eJUwtLKv2Ilox9rB83-hXG",
         "galleryImages": [
-          "assets/products/components-parts/power-transmission-and-motion-control-parts-1.jpg",
-          "assets/products/components-parts/power-transmission-and-motion-control-parts-2.jpg"
+          "/api/drive/images/1TcCpk-Eoh5eJUwtLKv2Ilox9rB83-hXG",
+          "/api/drive/images/1tTtBYvbBNzli2FoIHHd4geJmOMrWCoIJ"
         ],
         "specs": [
           {
@@ -37461,9 +37461,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/rock-breaker-drilling-and-crusher-wear-parts-1.jpg",
+        "mainImage": "/api/drive/images/1saYJJ2N9438hksUpJL5ZLbNSg-ZfwgBo",
         "galleryImages": [
-          "assets/products/components-parts/rock-breaker-drilling-and-crusher-wear-parts-1.jpg"
+          "/api/drive/images/1saYJJ2N9438hksUpJL5ZLbNSg-ZfwgBo"
         ],
         "specs": [
           {
@@ -37506,9 +37506,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/seals-gaskets-o-rings-and-fasteners-1.jpg",
+        "mainImage": "/api/drive/images/1uByTAYaMPQaRJrLRLl2lnu_QmJnJf3z_",
         "galleryImages": [
-          "assets/products/components-parts/seals-gaskets-o-rings-and-fasteners-1.jpg"
+          "/api/drive/images/1uByTAYaMPQaRJrLRLl2lnu_QmJnJf3z_"
         ],
         "specs": [
           {
@@ -37551,11 +37551,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/shock-absorbers-leaf-springs-and-coil-springs-1.jpg",
+        "mainImage": "/api/drive/images/1hjmMcdaV0j8OZo-DzabsLku9F8_3x4Qt",
         "galleryImages": [
-          "assets/products/components-parts/shock-absorbers-leaf-springs-and-coil-springs-1.jpg",
-          "assets/products/components-parts/shock-absorbers-leaf-springs-and-coil-springs-2.jpg",
-          "assets/products/components-parts/shock-absorbers-leaf-springs-and-coil-springs-3.jpg"
+          "/api/drive/images/1hjmMcdaV0j8OZo-DzabsLku9F8_3x4Qt",
+          "/api/drive/images/1VwiAZH4Fb6FqKQjs7fpbE6WGV40iXtbi",
+          "/api/drive/images/1jd3zQhJDrygx85oIllDB-kT7tb6VpvPd"
         ],
         "specs": [
           {
@@ -37598,11 +37598,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/steering-systems-and-power-steering-pumps-1.jpg",
+        "mainImage": "/api/drive/images/1qjk14-_6cTue7f0_iI_r8o4UEkiNZzKr",
         "galleryImages": [
-          "assets/products/components-parts/steering-systems-and-power-steering-pumps-1.jpg",
-          "assets/products/components-parts/steering-systems-and-power-steering-pumps-2.jpg",
-          "assets/products/components-parts/steering-systems-and-power-steering-pumps-3.jpg"
+          "/api/drive/images/1qjk14-_6cTue7f0_iI_r8o4UEkiNZzKr",
+          "/api/drive/images/1qRFeC-BMJ9rn11bNYsp8WnTSQATkVBpA",
+          "/api/drive/images/1Y3aaGtSJZo_kVcZN2pLz2ZH2p9Nr1bpB"
         ],
         "specs": [
           {
@@ -37645,11 +37645,11 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/tillage-and-soil-preparation-spare-parts-1.jpg",
+        "mainImage": "/api/drive/images/1Tep10mDfjlj1oVY09Ak9953GPvzpmKIz",
         "galleryImages": [
-          "assets/products/components-parts/tillage-and-soil-preparation-spare-parts-1.jpg",
-          "assets/products/components-parts/tillage-and-soil-preparation-spare-parts-2.jpg",
-          "assets/products/components-parts/tillage-and-soil-preparation-spare-parts-3.jpg"
+          "/api/drive/images/1Tep10mDfjlj1oVY09Ak9953GPvzpmKIz",
+          "/api/drive/images/1-e65EYfWnhBnM2rrBcTaSZVomEHM_SXv",
+          "/api/drive/images/1rZjaTLzHYGx-EWUJuyadwwEvj-P_WKgB"
         ],
         "specs": [
           {
@@ -37692,9 +37692,9 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/trcator-spare-part-1.jpg",
+        "mainImage": "/api/drive/images/1x05NneNI6RcDFD4TbAYi9allZ6Q96swL",
         "galleryImages": [
-          "assets/products/components-parts/trcator-spare-part-1.jpg"
+          "/api/drive/images/1x05NneNI6RcDFD4TbAYi9allZ6Q96swL"
         ],
         "specs": [
           {
@@ -37737,12 +37737,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/turbochargers-fuel-injectors-radiators-and-pumps-1.jpg",
+        "mainImage": "/api/drive/images/14RO-71UO2tmJ0hTo-mqsv9X4TxWFuHQS",
         "galleryImages": [
-          "assets/products/components-parts/turbochargers-fuel-injectors-radiators-and-pumps-1.jpg",
-          "assets/products/components-parts/turbochargers-fuel-injectors-radiators-and-pumps-2.jpg",
-          "assets/products/components-parts/turbochargers-fuel-injectors-radiators-and-pumps-3.jpg",
-          "assets/products/components-parts/turbochargers-fuel-injectors-radiators-and-pumps-4.jpg"
+          "/api/drive/images/14RO-71UO2tmJ0hTo-mqsv9X4TxWFuHQS",
+          "/api/drive/images/183sFqx1cVuXQYQDmrprw5sbT65dP9udy",
+          "/api/drive/images/1U751-T1V9jR1Pw3dSt1ZHZA45s7GZ878",
+          "/api/drive/images/104sqAREViRiqn2dVOv4LkqMnZqYv4Y7T"
         ],
         "specs": [
           {
@@ -37785,12 +37785,12 @@ export const CATEGORIES = [
         "numericPrice": null,
         "priceTier": "Custom Industrial Quotation",
         "videoCode": null,
-        "mainImage": "assets/products/components-parts/undercarriage-parts-excavators-dozers-and-crawler-cranes-1.jpg",
+        "mainImage": "/api/drive/images/1DOaUGuNHnKKQA0iD8L8r2IpT-EQS06rH",
         "galleryImages": [
-          "assets/products/components-parts/undercarriage-parts-excavators-dozers-and-crawler-cranes-1.jpg",
-          "assets/products/components-parts/undercarriage-parts-excavators-dozers-and-crawler-cranes-2.jpg",
-          "assets/products/components-parts/undercarriage-parts-excavators-dozers-and-crawler-cranes-3.jpg",
-          "assets/products/components-parts/undercarriage-parts-excavators-dozers-and-crawler-cranes-4.jpg"
+          "/api/drive/images/1DOaUGuNHnKKQA0iD8L8r2IpT-EQS06rH",
+          "/api/drive/images/1bsBMHWlIqzFF5kYXCfoI0gB9VSACeHe-",
+          "/api/drive/images/1-m9UlGmLofu2K2XTyezmZKttrOs0m5sR",
+          "/api/drive/images/1-ihNu2TgmVa6X_GsExA1NTBTjWr4Shgj"
         ],
         "specs": [
           {

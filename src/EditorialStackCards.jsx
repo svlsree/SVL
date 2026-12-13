@@ -20,7 +20,8 @@ const DIVISION_META = [
   { slug: "recycling-waste", title: "Recycling & Waste Management Equipment", icon: "fas fa-recycle" },
   { slug: "commercial-vehicles", title: "Automobiles & Commercial Vehicles", icon: "fas fa-truck" },
   { slug: "power-tools", title: "Hardware, Power Tools & Equipments", icon: "fas fa-screwdriver-wrench" },
-  { slug: "components-parts", title: "Components, Accessories & Spare Parts", icon: "fas fa-cogs" }
+  { slug: "components-parts", title: "Components, Accessories & Spare Parts", icon: "fas fa-cogs" },
+  { slug: "other-equipments", title: "Other Equipments", icon: "fas fa-cubes" }
 ];
 
 function wrapOffset(offset, halfWidth) {
@@ -39,7 +40,14 @@ function DivisionMarqueeRow({ cat, meta, isModalOpenRef, onSelectProduct }) {
   const manualPauseUntilRef = useRef(0);
 
   const models = cat.models || [];
-  const items = models.length > 0 ? [...models, ...models] : [];
+  let items = [];
+  if (models.length > 0) {
+    const unit = [...models];
+    while (unit.length < 6) {
+      unit.push(...models);
+    }
+    items = [...unit, ...unit];
+  }
 
   useEffect(() => {
     let rafId = 0;
@@ -458,14 +466,13 @@ export function EditorialStackSection() {
       </div>
 
       {liveCats
-        .filter((cat) => cat.slug !== "other-equipments")
+        .filter((cat) => Array.isArray(cat.models) && cat.models.length > 0)
         .map((cat) => {
         const meta = DIVISION_META.find((m) => m.slug === cat.slug) || {
           slug: cat.slug,
           title: cat.title,
           icon: "fas fa-gears"
         };
-        if (!cat.models?.length) return null;
         return (
           <DivisionMarqueeRow
             key={cat.slug}

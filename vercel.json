@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "proxy": {
     "entrypoint": "proxy.ts",
-    "matcher": ["/", "/admin"]
+    "matcher": ["/", "/admin", "/api/:path*"]
   },
   "services": {
     "app": {
@@ -128,7 +128,7 @@
     {
       "source": "/(css|js)/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
       ]
     }
   ]

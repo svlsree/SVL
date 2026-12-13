@@ -67,8 +67,8 @@ function invalidateCachedImage(fileId) {
 
 function buildPublicImageUrl(fileId) {
   const cleanId = encodeURIComponent(String(fileId || '').trim());
-  const rel = `/api/drive/images/${cleanId}`;
-  return env.backendPublicUrl ? `${env.backendPublicUrl}${rel}` : rel;
+  if (!cleanId) return '';
+  return `/api/drive/images/${cleanId}`;
 }
 
 function getDriveClient() {
