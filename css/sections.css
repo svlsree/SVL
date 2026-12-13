@@ -1982,6 +1982,33 @@
   display: none;
 }
 
+.svl-floating-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%) translateY(16px);
+  z-index: 100000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: rgba(8, 22, 38, 0.96);
+  border: 1px solid rgba(34, 197, 94, 0.55);
+  color: #86EFAC;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.48);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.svl-floating-toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
 .site-footer {
   background: rgba(3, 10, 20, 0.78);
   backdrop-filter: blur(8px);

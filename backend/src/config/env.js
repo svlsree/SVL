@@ -66,6 +66,13 @@ const env = {
     ...splitOrigins(process.env.FRONTEND_URL),
     ...splitOrigins(process.env.ADMIN_FRONTEND_URL)
   ],
+  customerSiteUrl: (
+    process.env.CUSTOMER_SITE_URL ||
+    splitOrigins(process.env.FRONTEND_URL).find(
+      (u) => !u.includes('localhost') && !u.includes('127.0.0.1')
+    ) ||
+    'https://www.svlmachines.com'
+  ).replace(/\/+$/, ''),
 
   captchaProvider: (process.env.CAPTCHA_PROVIDER || 'none').trim().toLowerCase(),
   captchaSecretKey: (process.env.CAPTCHA_SECRET_KEY || '').trim(),

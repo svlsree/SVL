@@ -91,7 +91,7 @@ async function runSeed() {
     is_active: true
   }));
 
-  // Ensure 11th folder category exists in DB (inactive on storefront until admin activates it)
+  // Ensure 11th folder category exists in DB (visibility on storefront is restricted to quote dropdown + products page when populated)
   categoryRows.push({
     code: '11',
     name: 'Other Equipments',
@@ -103,7 +103,7 @@ async function runSeed() {
     fallback_hero_image: categories[0]?.fallbackHeroImage || '',
     drive_folder_name: folderNameBySlug.get('other-equipments') || '11) Other Equipments',
     display_order: 11,
-    is_active: false
+    is_active: true
   });
 
   const { data: upsertedCats, error: catErr } = await sb

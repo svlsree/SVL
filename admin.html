@@ -39,7 +39,7 @@
           </p>
         </div>
 
-        <form id="admin-login-form" class="admin-auth-form" autocomplete="on" novalidate>
+        <form id="admin-login-form" class="admin-auth-form" autocomplete="off" novalidate>
           <div class="admin-field">
             <label for="admin-login-id">Administrator Email</label>
             <div class="admin-input-wrap">
@@ -48,8 +48,8 @@
                 type="email"
                 id="admin-login-id"
                 name="email"
-                placeholder="admin@svlmachines.com"
-                autocomplete="email"
+                placeholder=""
+                autocomplete="off"
                 spellcheck="false"
                 required
               >
@@ -85,25 +85,6 @@
           <button type="submit" class="admin-btn-primary admin-btn-full" id="admin-login-submit">
             <i class="fas fa-right-to-bracket" aria-hidden="true"></i>
             <span>Sign In to Admin Portal</span>
-          </button>
-
-          <button type="button" class="admin-inline-link-btn" id="admin-forgot-pw-btn" style="align-self:flex-end;margin-top:4px;">
-            Reset password via email
-          </button>
-        </form>
-
-        <!-- Password Recovery Form (shown only when opening a Supabase password recovery link) -->
-        <form id="admin-reset-pw-form" class="admin-auth-form" hidden novalidate>
-          <div class="admin-field">
-            <label for="admin-new-password">New Administrator Password</label>
-            <div class="admin-input-wrap">
-              <i class="fas fa-key" aria-hidden="true"></i>
-              <input type="password" id="admin-new-password" minlength="10" placeholder="Minimum 10 characters" required>
-            </div>
-          </div>
-          <button type="submit" class="admin-btn-primary admin-btn-full">
-            <i class="fas fa-check" aria-hidden="true"></i>
-            <span>Save New Password</span>
           </button>
         </form>
 

@@ -12,18 +12,42 @@ function escapeHtml(str) {
     .replaceAll("'", '&#39;');
 }
 
+function resolveProductPageUrl(quote) {
+  const baseUrl = (env.customerSiteUrl || 'https://www.svlmachines.com').replace(/\/+$/, '');
+  const raw = String(quote?.product_url || '').trim();
+
+  if (/^https?:\/\//i.test(raw)) {
+    return raw;
+  }
+  if (raw) {
+    const cleanRel = raw.replace(/^\/+/, '');
+    if (cleanRel.startsWith('product.html')) {
+      return `${baseUrl}/${cleanRel}`;
+    }
+  }
+  if (quote?.category_slug && quote?.product_slug) {
+    return `${baseUrl}/product.html?cat=${encodeURIComponent(quote.category_slug)}&id=${encodeURIComponent(quote.product_slug)}`;
+  }
+  return '';
+}
+
+function buildQuotationEmailSubject(quote) {
+  return `${quote?.request_code || 'Quotation Request'} — SVL Machines`;
+}
+
 function buildQuotationEmailHtml(quote) {
   const submittedAt = new Date(quote.created_at || Date.now()).toLocaleString('en-IN', {
     dateStyle: 'medium',
     timeStyle: 'short',
     timeZone: 'Asia/Kolkata'
   });
+  const productPageUrl = resolveProductPageUrl(quote);
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>New Quotation Request — SVL Machines</title>
+  <title>${escapeHtml(buildQuotationEmailSubject(quote))}</title>
 </head>
 <body style="margin:0;padding:24px;background:#0a1628;font-family:'Segoe UI',Arial,sans-serif;color:#e2e8f0;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;margin:0 auto;background:#0f2038;border:1px solid #1e3a5f;border-radius:12px;overflow:hidden;">
@@ -61,23 +85,29 @@ function buildQuotationEmailHtml(quote) {
             <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#ffffff;font-size:14px;">${escapeHtml(quote.phone)}</td>
           </tr>
           <tr>
-            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#94a3b8;font-size:13px;">Requested Product</td>
-            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#ffffff;font-weight:600;font-size:14px;">${escapeHtml(quote.product)}</td>
-          </tr>
-          <tr>
-            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#94a3b8;font-size:13px;">Category</td>
+            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#94a3b8;font-size:13px;">Product Category</td>
             <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#cbd5e1;font-size:14px;">${escapeHtml(quote.category_title || 'General Inquiry')}</td>
           </tr>
+          <tr>
+            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#94a3b8;font-size:13px;">Product Name</td>
+            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#ffffff;font-weight:600;font-size:14px;">${escapeHtml(quote.product)}</td>
+          </tr>
+          ${
+            productPageUrl
+              ? `<tr>
+            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;color:#94a3b8;font-size:13px;">Product Link</td>
+            <td style="padding:10px 0;border-bottom:1px solid #1e3a5f;font-size:14px;">
+              <a href="${escapeHtml(productPageUrl)}" target="_blank" rel="noopener noreferrer" style="color:#20b8f0;font-weight:600;text-decoration:underline;">Open Product Page &rarr;</a>
+              <div style="margin-top:4px;font-size:12px;color:#94a3b8;word-break:break-all;">${escapeHtml(productPageUrl)}</div>
+            </td>
+          </tr>`
+              : ''
+          }
           <tr>
             <td style="padding:12px 0 0;color:#94a3b8;font-size:13px;vertical-align:top;">Message / Requirements</td>
             <td style="padding:12px 0 0;color:#e2e8f0;font-size:14px;line-height:1.55;">${escapeHtml(quote.message || 'No additional notes provided.').replace(/\n/g, '<br>')}</td>
           </tr>
         </table>
-      </td>
-    </tr>
-    <tr>
-      <td style="padding:16px 28px;background:#081426;color:#94a3b8;font-size:12px;border-top:1px solid #1e3a5f;">
-        Source: ${escapeHtml(quote.source || 'Website Quote Form')} &bull; Saved in Supabase (${escapeHtml(quote.request_code)})
       </td>
     </tr>
   </table>
@@ -154,7 +184,7 @@ async function sendQuotationNotification(quote) {
     };
   }
 
-  const subject = 'New Quotation Request — SVL Machines';
+  const subject = buildQuotationEmailSubject(quote);
   const html = buildQuotationEmailHtml(quote);
   const replyTo = quote.email || undefined;
 
@@ -183,5 +213,7 @@ async function sendQuotationNotification(quote) {
 
 module.exports = {
   sendQuotationNotification,
-  buildQuotationEmailHtml
+  buildQuotationEmailHtml,
+  buildQuotationEmailSubject,
+  resolveProductPageUrl
 };

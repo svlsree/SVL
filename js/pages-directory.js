@@ -14,20 +14,29 @@ const countLabel = document.getElementById("dir-count-label");
 
 function renderDirectory(query = "") {
   const q = query.trim().toLowerCase();
-  const filtered = getLiveCategories().filter((cat) => {
+  const liveCats = getLiveCategories();
+  const standardCats = liveCats.filter((c) => c.slug !== "other-equipments");
+  const otherCat = liveCats.find((c) => c.slug === "other-equipments");
+  const hasOtherProducts = Boolean(otherCat && Array.isArray(otherCat.models) && otherCat.models.length > 0);
+
+  const matchesQuery = (cat) => {
     if (!q) return true;
     const matchCat = `${cat.title} ${cat.tagline} ${cat.introText}`.toLowerCase().includes(q);
-    const matchModels = cat.models.some((m) => m.name.toLowerCase().includes(q));
+    const matchModels = (cat.models || []).some((m) => m.name.toLowerCase().includes(q));
     return matchCat || matchModels;
-  });
+  };
+
+  const filtered = standardCats.filter(matchesQuery);
+  const showOtherCard = hasOtherProducts && matchesQuery(otherCat);
+  const visibleCats = showOtherCard ? [...filtered, otherCat] : filtered;
 
   if (countLabel) {
-    const totalListings = filtered.reduce((acc, c) => acc + c.models.length, 0);
-    countLabel.textContent = `${filtered.length} Product Categories • ${totalListings} Products`;
+    const totalListings = visibleCats.reduce((acc, c) => acc + c.models.length, 0);
+    countLabel.textContent = `${visibleCats.length} Product Categories • ${totalListings} Products`;
   }
 
   if (!gridEl) return;
-  if (!filtered.length) {
+  if (!visibleCats.length) {
     gridEl.innerHTML = `<div class="catalog-empty-state"><p>No product categories matched "${escapeHtml(query)}".</p><button type="button" class="catalog-reset-btn" id="dir-reset-btn">Clear Filter</button></div>`;
     const resetBtn = document.getElementById("dir-reset-btn");
     if (resetBtn && filterInput) {
@@ -39,7 +48,7 @@ function renderDirectory(query = "") {
     return;
   }
 
-  gridEl.innerHTML = filtered
+  const standardCardsHtml = filtered
     .map((cat) => {
       const topModels = cat.models.slice(0, 3);
       return `
@@ -88,6 +97,29 @@ function renderDirectory(query = "") {
       `;
     })
     .join("");
+
+  const otherCardHtml = showOtherCard
+    ? `
+        <article class="dir-cat-card">
+          <div class="dir-cat-header">
+            <span class="dir-cat-code">PRODUCT CATEGORY ${escapeHtml(otherCat.code || "11")}</span>
+            <span class="dir-cat-count">${otherCat.models.length} Product${otherCat.models.length > 1 ? "s" : ""}</span>
+          </div>
+          <div class="dir-cat-heading">
+            <h2 class="dir-cat-title"><a href="${buildCategoryUrl(otherCat.slug)}">${escapeHtml(otherCat.title || "Other Equipments")}</a></h2>
+            <p class="dir-cat-tagline">Click to see products</p>
+          </div>
+          <div class="dir-cat-footer">
+            <a href="${buildCategoryUrl(otherCat.slug)}" class="dir-cat-cta">
+              <span>Click to see products</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      `
+    : "";
+
+  gridEl.innerHTML = standardCardsHtml + otherCardHtml;
   attachImageFallback(gridEl);
 }
 

@@ -3,7 +3,8 @@ import {
   buildCategoryUrl,
   buildProductUrl
 } from "./slv-catalog.js";
-import { escapeHtml, initSharedShell, addSavedQuoteItem } from "./shared-shell.js";
+import { escapeHtml, initSharedShell, addSavedQuoteItem, showQuoteSuccessToast } from "./shared-shell.js";
+import { buildAbsoluteProductUrl } from "./svl-api.js";
 import {
   attachImageFallback,
   getLiveProductByParams,
@@ -146,8 +147,7 @@ if (pdpForm) {
     }
 
     try {
-      addSavedQuoteItem(currentProduct.name);
-      const res = await submitQuoteRequest({
+      await submitQuoteRequest({
         source: "Product Specification Page",
         customerName: buyer,
         companyName,
@@ -159,16 +159,18 @@ if (pdpForm) {
         productCategory: currentCategory.title,
         productCategorySlug: currentCategory.slug,
         productImage: currentImages[0] || currentProduct.mainImage || currentCategory.fallbackHeroImage,
-        productUrl: buildProductUrl(currentCategory.slug, currentProduct.id),
+        productUrl: buildAbsoluteProductUrl(currentCategory.slug, currentProduct.id),
         message: buyerNotes,
         website_hp: websiteHp
       });
 
+      addSavedQuoteItem(currentProduct.name);
       if (pdpStatus) {
-        pdpStatus.hidden = false;
-        pdpStatus.textContent = `Quotation request (${res.requestCode}) registered for "${currentProduct.name}". Call ${COMPANY.phone} for immediate dispatch terms.`;
+        pdpStatus.hidden = true;
+        pdpStatus.textContent = "";
       }
       pdpForm.reset();
+      showQuoteSuccessToast("Quote request sent.");
     } catch (err) {
       if (pdpStatus) {
         pdpStatus.hidden = false;

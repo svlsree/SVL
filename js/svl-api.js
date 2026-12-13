@@ -24,10 +24,20 @@ export function getCustomerPortalUrl() {
   if (typeof window !== "undefined") {
     const h = String(window.location.hostname || "").toLowerCase();
     if (h === "adminsree.svlmachines.com" || h === "admin.svlmachines.com") {
-      return "https://svlmachines.com/";
+      return "https://www.svlmachines.com/";
     }
   }
   return "index.html";
+}
+
+export function buildAbsoluteProductUrl(catSlug, prodId) {
+  const { customerSiteUrl } = getRuntimeConfig();
+  let base = customerSiteUrl;
+  if (!base && typeof window !== "undefined") {
+    base = isAdminSubdomainHost() ? "https://www.svlmachines.com" : window.location.origin;
+  }
+  base = String(base || "https://www.svlmachines.com").replace(/\/+$/, "");
+  return `${base}/product.html?cat=${encodeURIComponent(catSlug)}&id=${encodeURIComponent(prodId)}`;
 }
 
 export function resolveMediaUrl(url) {

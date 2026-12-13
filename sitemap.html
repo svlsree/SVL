@@ -105,7 +105,7 @@
     `;
 
     function renderSitemapGrid() {
-      const CATEGORIES = getLiveCategories();
+      const CATEGORIES = getLiveCategories().filter((c) => c.slug !== "other-equipments");
       const catCards = CATEGORIES.map((c) => {
         const topTen = c.models.slice(0, VISIBLE_LIMIT);
         const remainingCount = Math.max(0, c.models.length - VISIBLE_LIMIT);

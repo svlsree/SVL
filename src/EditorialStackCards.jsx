@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import { buildProductUrl } from "../js/slv-catalog.js";
-import { addSavedQuoteItem } from "../js/shared-shell.js";
+import { buildAbsoluteProductUrl } from "../js/svl-api.js";
+import { addSavedQuoteItem, showQuoteSuccessToast } from "../js/shared-shell.js";
 import { getLiveCategories, submitQuoteRequest, subscribeStoreChanges } from "../js/svl-store.js";
 
 const DIVISION_META = [
@@ -195,12 +195,10 @@ function ProductQuickModal({ selection, onClose }) {
   const [buyerDesc, setBuyerDesc] = useState("");
   const [websiteHp, setWebsiteHp] = useState("");
   const [submitting, setSubmitting] = useState(false);
-  const [submittedMsg, setSubmittedMsg] = useState("");
   const [submitErr, setSubmitErr] = useState("");
 
   useEffect(() => {
     setActiveImg(images[0]);
-    setSubmittedMsg("");
     setSubmitErr("");
   }, [selection]);
 
@@ -215,11 +213,9 @@ function ProductQuickModal({ selection, onClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setSubmitting(true);
-    setSubmittedMsg("");
     setSubmitErr("");
     try {
-      addSavedQuoteItem(selection.model.name);
-      const res = await submitQuoteRequest({
+      await submitQuoteRequest({
         source: "Homepage Product Quick Modal",
         customerName: buyerName.trim() || "Buyer",
         companyName: buyerCompany.trim(),
@@ -231,18 +227,17 @@ function ProductQuickModal({ selection, onClose }) {
         productCategory: selection.cat.title,
         productCategorySlug: selection.cat.slug,
         productImage: activeImg || selection.model.mainImage || selection.cat.fallbackHeroImage,
-        productUrl: buildProductUrl(selection.cat.slug, selection.model.id),
+        productUrl: buildAbsoluteProductUrl(selection.cat.slug, selection.model.id),
         message: buyerDesc.trim(),
         website_hp: websiteHp
       });
-      setSubmittedMsg(
-        `Quote request (${res.requestCode}) sent for "${selection.model.name}". We will contact ${buyerName.trim() || "you"} shortly.`
-      );
+      addSavedQuoteItem(selection.model.name);
       setBuyerName("");
       setBuyerCompany("");
       setBuyerEmail("");
       setBuyerPhone("");
       setBuyerDesc("");
+      showQuoteSuccessToast("Quote request sent.");
     } catch (err) {
       setSubmitErr(err.message || "Failed to send quotation request.");
     } finally {
@@ -382,12 +377,6 @@ function ProductQuickModal({ selection, onClose }) {
                 {submitErr}
               </div>
             )}
-
-            {submittedMsg && (
-              <div className="svl-quick-quote-status" role="status">
-                {submittedMsg}
-              </div>
-            )}
           </form>
         </div>
       </div>
@@ -418,7 +407,9 @@ export function EditorialStackSection() {
         </div>
       </div>
 
-      {liveCats.map((cat) => {
+      {liveCats
+        .filter((cat) => cat.slug !== "other-equipments")
+        .map((cat) => {
         const meta = DIVISION_META.find((m) => m.slug === cat.slug) || {
           slug: cat.slug,
           title: cat.title,

@@ -1,4 +1,5 @@
-import { escapeHtml, initSharedShell } from "./shared-shell.js";
+import { escapeHtml, initSharedShell, showQuoteSuccessToast } from "./shared-shell.js";
+import { buildAbsoluteProductUrl } from "./svl-api.js";
 import {
   attachImageFallback,
   getLiveCategories,
@@ -54,25 +55,32 @@ const leadershipGridEl = document.getElementById("leadership-grid");
 
 function renderHomeLiveSections() {
   const liveCats = getLiveCategories();
+  const homeCats = liveCats.filter((c) => c.slug !== "other-equipments");
+  const otherCat = liveCats.find((c) => c.slug === "other-equipments") || {
+    code: "11",
+    slug: "other-equipments",
+    title: "Other Equipments"
+  };
+  const quoteDropdownCats = [...homeCats, otherCat];
 
-  // Sync homepage 10 category overview titles
+  // Sync homepage 10 category overview titles (never include other-equipments on homepage)
   document.querySelectorAll("#services-overview .svl-service-box").forEach((box) => {
     const href = box.getAttribute("href") || "";
     const slugMatch = href.match(/cat=([^&]+)/);
     if (!slugMatch) return;
-    const cat = liveCats.find((c) => c.slug === decodeURIComponent(slugMatch[1]));
+    const cat = homeCats.find((c) => c.slug === decodeURIComponent(slugMatch[1]));
     const h3 = box.querySelector("h3");
     if (cat && h3) h3.textContent = cat.title;
   });
 
-  // Sync quote category dropdown
+  // Sync quote category dropdown (includes 11. Other Equipments at the end)
   if (quoteCategorySelect) {
     const prevVal = quoteCategorySelect.value;
     quoteCategorySelect.innerHTML =
       `<option value="" disabled ${prevVal ? "" : "selected"}>Product Category</option>` +
-      liveCats
+      quoteDropdownCats
         .map(
-          (c) => `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.title)}</option>`
+          (c) => `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.code || "11")}. ${escapeHtml(c.title)}</option>`
         )
         .join("");
     if (prevVal) quoteCategorySelect.value = prevVal;
@@ -134,7 +142,12 @@ if (quoteForm) {
     }
 
     try {
-      const res = await submitQuoteRequest({
+      const catObj = getLiveCategories().find((c) => c.slug === catSlug);
+      const matchedProduct = modelRef
+        ? (catObj?.models || []).find((m) => m.name.toLowerCase() === modelRef.toLowerCase())
+        : null;
+
+      await submitQuoteRequest({
         source: "Homepage Quote Form",
         customerName: name,
         companyName,
@@ -142,16 +155,20 @@ if (quoteForm) {
         phone,
         productCategorySlug: catSlug,
         productCategory: catText.replace(/^\d+\.\s*/, ""),
+        productId: matchedProduct?.dbId,
+        productSlug: matchedProduct?.id,
         productName: modelRef || `${catText.replace(/^\d+\.\s*/, "")} Inquiry`,
+        productUrl: matchedProduct ? buildAbsoluteProductUrl(catSlug, matchedProduct.id) : "",
         message: notes,
         website_hp: websiteHp
       });
 
       if (quoteStatusMsg) {
-        quoteStatusMsg.hidden = false;
-        quoteStatusMsg.textContent = `Quotation request (${res.requestCode}) submitted for ${name}. Our engineering desk will respond shortly.`;
+        quoteStatusMsg.hidden = true;
+        quoteStatusMsg.textContent = "";
       }
       quoteForm.reset();
+      showQuoteSuccessToast("Quote request sent.");
     } catch (err) {
       if (quoteStatusMsg) {
         quoteStatusMsg.hidden = false;

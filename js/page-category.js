@@ -84,7 +84,10 @@ function syncCategoryHeaderAndSelect() {
   if (pageTitle) pageTitle.textContent = activeCat.title;
   if (pageIntro) pageIntro.textContent = activeCat.introText || activeCat.metaDescription;
   if (switchSelect) {
-    switchSelect.innerHTML = CATEGORIES.map(
+    const visibleSwitchCats = CATEGORIES.filter(
+      (c) => c.slug !== "other-equipments" || c.models.length > 0 || c.slug === activeCat.slug
+    );
+    switchSelect.innerHTML = visibleSwitchCats.map(
       (c) => `<option value="${escapeHtml(c.slug)}" ${c.slug === activeCat.slug ? "selected" : ""}>${escapeHtml(c.code)}. ${escapeHtml(c.title)} (${c.models.length})</option>`
     ).join("");
   }

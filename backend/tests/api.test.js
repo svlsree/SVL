@@ -2,6 +2,11 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const http = require('node:http');
 const { createApp } = require('../src/server');
+const { env } = require('../src/config/env');
+const {
+  buildQuotationEmailHtml,
+  buildQuotationEmailSubject
+} = require('../src/services/emailService');
 
 function startTestServer() {
   const app = createApp();
@@ -106,4 +111,35 @@ test('POST /api/quotations/submit validates fields and triggers honeypot safely'
   } finally {
     server.close();
   }
+});
+
+test('Quotation email uses request code in subject, includes product link, and omits Supabase footer', () => {
+  const quote = {
+    request_code: 'REQ-20261213-1903',
+    source: 'Homepage Product Quick Modal',
+    customer_name: 'Ramesh',
+    company_name: 'SVL Client',
+    email: 'buyer@example.com',
+    phone: '+91 9876543210',
+    category_slug: 'power-tools',
+    category_title: 'Hardware, Power Tools & Equipments',
+    product_slug: 'power-tools-alternators-and-starter-motors',
+    product: 'Alternators and Starter Motors',
+    product_url: 'product.html?cat=power-tools&id=power-tools-alternators-and-starter-motors',
+    message: 'Need 5 units',
+    created_at: '2026-12-13T10:00:00.000Z'
+  };
+
+  const subject = buildQuotationEmailSubject(quote);
+  assert.equal(subject, 'REQ-20261213-1903 — SVL Machines');
+
+  const html = buildQuotationEmailHtml(quote);
+  assert.equal(html.includes('Saved in Supabase'), false);
+  assert.equal(html.includes('Source:'), false);
+  assert.equal(html.includes('Hardware, Power Tools &amp; Equipments'), true);
+  assert.equal(html.includes('Alternators and Starter Motors'), true);
+  assert.equal(
+    html.includes(`${env.customerSiteUrl}/product.html?cat=power-tools&amp;id=power-tools-alternators-and-starter-motors`),
+    true
+  );
 });

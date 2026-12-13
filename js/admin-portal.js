@@ -3,7 +3,6 @@ import {
   apiFetch,
   getCustomerPortalUrl,
   getSupabaseClient,
-  isAdminSubdomainHost,
   openGoogleDrivePicker,
   resolveMediaUrl
 } from "./svl-api.js";
@@ -47,7 +46,6 @@ const uiState = {
 const authScreen = document.getElementById("admin-auth-screen");
 const workspaceEl = document.getElementById("admin-workspace");
 const loginForm = document.getElementById("admin-login-form");
-const resetPwForm = document.getElementById("admin-reset-pw-form");
 const loginIdInput = document.getElementById("admin-login-id");
 const loginPwInput = document.getElementById("admin-login-password");
 const loginErrEl = document.getElementById("admin-auth-error");
@@ -208,46 +206,6 @@ loginForm?.addEventListener("submit", async (e) => {
   }
 });
 
-document.getElementById("admin-forgot-pw-btn")?.addEventListener("click", async () => {
-  const sb = getSupabaseClient();
-  if (!sb) return showAuthError("Supabase client is not configured.");
-  const email = (loginIdInput?.value || "").trim().toLowerCase();
-  if (!email) {
-    return showAuthError("Enter your administrator email address above, then click Reset password.");
-  }
-  try {
-    const resetRedirectTo = isAdminSubdomainHost()
-      ? `${window.location.origin}/`
-      : `${window.location.origin}/admin.html`;
-    const { error } = await sb.auth.resetPasswordForEmail(email, {
-      redirectTo: resetRedirectTo
-    });
-    if (error) throw error;
-    showAuthInfo(`Password reset link sent to ${email} if it is registered.`);
-  } catch (err) {
-    showAuthError(err.message || "Could not send password reset email.");
-  }
-});
-
-resetPwForm?.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const sb = getSupabaseClient();
-  const newPw = document.getElementById("admin-new-password")?.value || "";
-  if (newPw.length < 10) {
-    return showAuthError("Password must be at least 10 characters.");
-  }
-  try {
-    const { error } = await sb.auth.updateUser({ password: newPw });
-    if (error) throw error;
-    resetPwForm.hidden = true;
-    loginForm.hidden = false;
-    showAuthInfo("Password updated. Entering Admin Portal...");
-    await verifyAndEnterWorkspace();
-  } catch (err) {
-    showAuthError(err.message || "Failed to update password.");
-  }
-});
-
 document.getElementById("admin-logout-btn")?.addEventListener("click", logoutAdmin);
 document.getElementById("admin-topbar-logout-btn")?.addEventListener("click", logoutAdmin);
 
@@ -266,7 +224,14 @@ async function loadAllAdminData() {
   ]);
 
   if (dashRes.status === "fulfilled") uiState.dashboard = dashRes.value;
-  if (catRes.status === "fulfilled") uiState.categories = catRes.value.categories || [];
+  if (catRes.status === "fulfilled") {
+    const rawCats = catRes.value.categories || [];
+    uiState.categories = [...rawCats].sort((a, b) => {
+      if (a.slug === "other-equipments" && b.slug !== "other-equipments") return 1;
+      if (b.slug === "other-equipments" && a.slug !== "other-equipments") return -1;
+      return Number(a.displayOrder ?? 0) - Number(b.displayOrder ?? 0);
+    });
+  }
   if (prodRes.status === "fulfilled") uiState.products = prodRes.value.products || [];
   if (profRes.status === "fulfilled") uiState.profiles = profRes.value.profiles || [];
   if (galRes.status === "fulfilled") uiState.galleryItems = galRes.value.items || [];
@@ -2046,19 +2011,6 @@ function renderAllSections() {
   renderProfilesSection();
   renderGallerySection();
   renderRequestsSection();
-}
-
-const sb = getSupabaseClient();
-if (sb) {
-  sb.auth.onAuthStateChange((event) => {
-    if (event === "PASSWORD_RECOVERY") {
-      if (authScreen) authScreen.hidden = false;
-      if (workspaceEl) workspaceEl.hidden = true;
-      if (loginForm) loginForm.hidden = true;
-      if (resetPwForm) resetPwForm.hidden = false;
-      showAuthInfo("Set your new administrator password below.");
-    }
-  });
 }
 
 verifyAndEnterWorkspace();

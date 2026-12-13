@@ -230,6 +230,15 @@ router.post('/submit', quoteSubmitLimiter, async (req, res) => {
     }
   ];
 
+  const rawProductUrl = String(v.productUrl || '').trim();
+  const normalizedProductUrl = /^https?:\/\//i.test(rawProductUrl)
+    ? rawProductUrl
+    : rawProductUrl.replace(/^\/+/, '').startsWith('product.html')
+      ? `${env.customerSiteUrl}/${rawProductUrl.replace(/^\/+/, '')}`
+      : productSlug && categorySlug
+        ? `${env.customerSiteUrl}/product.html?cat=${encodeURIComponent(categorySlug)}&id=${encodeURIComponent(productSlug)}`
+        : rawProductUrl;
+
   const { data: inserted, error: insertErr } = await sb
     .from('quotation_requests')
     .insert({
@@ -247,7 +256,7 @@ router.post('/submit', quoteSubmitLimiter, async (req, res) => {
       product_slug: productSlug,
       product: requestedProduct,
       product_image: v.productImage || '',
-      product_url: v.productUrl || '',
+      product_url: normalizedProductUrl,
       message: messageText,
       messages: initialMessages,
       status: 'New',

@@ -14,6 +14,26 @@ export function escapeHtml(str) {
     .replaceAll("'", "&#39;");
 }
 
+let quoteToastTimer = null;
+export function showQuoteSuccessToast(message = "Quote request sent.") {
+  if (typeof document === "undefined") return;
+  let toast = document.getElementById("svl-floating-toast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.id = "svl-floating-toast";
+    toast.className = "svl-floating-toast";
+    toast.setAttribute("role", "status");
+    toast.setAttribute("aria-live", "polite");
+    document.body.appendChild(toast);
+  }
+  toast.innerHTML = `<i class="fas fa-circle-check" aria-hidden="true"></i><span>${escapeHtml(message)}</span>`;
+  toast.classList.add("is-visible");
+  window.clearTimeout(quoteToastTimer);
+  quoteToastTimer = window.setTimeout(() => {
+    toast.classList.remove("is-visible");
+  }, 2000);
+}
+
 function getNavItems(activeNav) {
   return [
     { key: "home", label: "Home", href: "index.html" },
@@ -131,7 +151,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
 
   function renderFooterCategories() {
     if (!footerSlot) return;
-    const liveCats = getLiveCategories();
+    const liveCats = getLiveCategories().filter((c) => c.slug !== "other-equipments");
     const quickCats = liveCats.slice(0, 5)
       .map(
         (cat) =>
@@ -151,7 +171,7 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   }
 
   if (footerSlot) {
-    const liveCats = getLiveCategories();
+    const liveCats = getLiveCategories().filter((c) => c.slug !== "other-equipments");
     const quickCats = liveCats.slice(0, 5)
       .map(
         (cat) =>
