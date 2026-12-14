@@ -7,7 +7,10 @@ const {
   buildQuotationEmailHtml,
   buildQuotationEmailSubject
 } = require('../src/services/emailService');
-const { buildPublicImageUrl } = require('../src/services/driveService');
+const {
+  buildPublicImageUrl,
+  sanitizeProductFolderName
+} = require('../src/services/driveService');
 
 function startTestServer() {
   const app = createApp();
@@ -151,4 +154,22 @@ test('buildPublicImageUrl returns same-origin proxy path without exposing backen
   const url = buildPublicImageUrl('1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e');
   assert.equal(url, '/api/drive/images/1Mol_aZ8PcdzQ6u8qBeWFUZpU9nSN7f7e');
   assert.equal(url.includes('onrender.com'), false);
+});
+
+test('sanitizeProductFolderName cleans reserved folder characters and enforces fallback', () => {
+  assert.equal(sanitizeProductFolderName('Rice Mill / Flour: Grinder * Pro?'), 'Rice Mill Flour Grinder Pro');
+  assert.equal(sanitizeProductFolderName('   '), 'Product Images');
+  assert.equal(sanitizeProductFolderName('A'.repeat(140)).length, 110);
+});
+
+test('Invalid image stream errors do not expose internal storage vendor names', async () => {
+  const { server, baseUrl } = await startTestServer();
+  try {
+    const res = await fetch(`${baseUrl}/api/drive/images/bad`);
+    assert.equal(res.status, 400);
+    const body = await res.json();
+    assert.equal(/google\s*drive|supabase/i.test(body.error || ''), false);
+  } finally {
+    server.close();
+  }
 });

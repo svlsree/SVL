@@ -1,4 +1,5 @@
 import { escapeHtml } from "./shared-shell.js";
+import { openCropQueue } from "./admin-cropper.js";
 import {
   apiFetch,
   getCustomerPortalUrl,
@@ -21,9 +22,10 @@ const uiState = {
   productSearchQuery: "",
   showCategoryDrafts: false,
   selectedProductIds: new Set(),
-  pendingAddImages: [], // [{ fileId, url, fileName }]
-  editingProduct: null, // { dbId, slug, categorySlug, gallery: [{ fileId, url }] }
-  quickReplaceTarget: null, // { dbId, slug, categorySlug }
+  pendingAddImages: [], // [{ kind: "local", file, blob, previewUrl, fileName }]
+  editingProduct: null, // { dbId, slug, categorySlug, gallery: [{ kind, fileId?, url?, file?, previewUrl? }] }
+  quickReplaceTarget: null,
+  pendingProfileMedia: {}, // { [slot]: { kind: "local", file, previewUrl } | { kind: "clear" } }
   reqSearchQuery: "",
   reqStatusFilter: "all",
   reqCategoryFilter: "all",
@@ -107,13 +109,28 @@ function bindImageFallbacks(container) {
 }
 
 // ============================================================================
-// SUPABASE + BACKEND ADMIN AUTHENTICATION
+// AUTHENTICATION VERIFICATION
 // ============================================================================
+function revokeLocalItemUrl(item) {
+  if (item && item.kind === "local" && item.previewUrl) {
+    try {
+      URL.revokeObjectURL(item.previewUrl);
+    } catch {
+      // Ignore cleanup errors
+    }
+  }
+}
+
+function revokeLocalListUrls(list) {
+  if (!Array.isArray(list)) return;
+  for (const item of list) revokeLocalItemUrl(item);
+}
+
 async function verifyAndEnterWorkspace() {
   const sb = getSupabaseClient();
   if (!sb) {
     showAuthError(
-      "Supabase frontend configuration is missing. Check VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY."
+      "Authentication configuration is missing. Please contact your system administrator."
     );
     return false;
   }
@@ -172,7 +189,7 @@ loginForm?.addEventListener("submit", async (e) => {
   showAuthError("");
   const sb = getSupabaseClient();
   if (!sb) {
-    return showAuthError("Supabase client is not configured.");
+    return showAuthError("Authentication service is not configured.");
   }
 
   const email = (loginIdInput?.value || "").trim().toLowerCase();
@@ -270,14 +287,18 @@ document.getElementById("admin-mobile-menu-btn")?.addEventListener("click", () =
 });
 
 // ============================================================================
-// GOOGLE DRIVE IMAGE UPLOAD HELPER
+// MEDIA UPLOAD & STAGED REORDER HELPERS
 // ============================================================================
-async function uploadFileToDriveEndpoint(file, { categorySlug = "", folderKey = "", productName = "" } = {}) {
+async function uploadImageAsset(
+  file,
+  { categorySlug = "", folderKey = "", productName = "", productFolderName = "" } = {}
+) {
   const formData = new FormData();
   formData.append("image", file);
   if (categorySlug) formData.append("categorySlug", categorySlug);
   if (folderKey) formData.append("folderKey", folderKey);
   if (productName) formData.append("productName", productName);
+  if (productFolderName) formData.append("productFolderName", productFolderName);
 
   const res = await apiFetch("/api/drive/upload", {
     method: "POST",
@@ -286,9 +307,110 @@ async function uploadFileToDriveEndpoint(file, { categorySlug = "", folderKey = 
   });
   return {
     fileId: res.asset.fileId,
-    url: resolveMediaUrl(res.asset.imageUrl),
+    url: res.asset.imageUrl,
     fileName: res.asset.fileName
   };
+}
+
+async function uploadStagedGallery(list, { categorySlug, productTitle, progressEl }) {
+  const useSubfolder = list.length > 1;
+  const resolved = [];
+  let uploadCount = 0;
+  const localTotal = list.filter((x) => x.kind === "local").length;
+
+  for (let i = 0; i < list.length; i += 1) {
+    const item = list[i];
+    if (item.kind === "local" && item.file) {
+      uploadCount += 1;
+      if (progressEl) {
+        progressEl.hidden = false;
+        progressEl.textContent = `Uploading cropped image ${uploadCount} of ${localTotal}...`;
+      }
+      const asset = await uploadImageAsset(item.file, {
+        categorySlug,
+        productName: i === 0 ? productTitle : `${productTitle}-${i + 1}`,
+        productFolderName: useSubfolder ? productTitle : ""
+      });
+      resolved.push({ fileId: asset.fileId, url: asset.url });
+    } else if (item.url || item.fileId) {
+      resolved.push({ fileId: item.fileId || null, url: item.url });
+    }
+  }
+  return resolved;
+}
+
+function renderStagedMediaGrid(container, list, { allowEmpty = true, onChange } = {}) {
+  if (!container) return;
+  if (!list.length) {
+    container.innerHTML = "";
+    return;
+  }
+
+  container.innerHTML = list
+    .map((item, idx) => {
+      const thumbSrc = item.kind === "local" ? item.previewUrl : resolveMediaUrl(item.url);
+      const isPrimary = idx === 0;
+      const canRemove = allowEmpty || list.length > 1;
+      return `
+        <div class="admin-media-tile ${isPrimary ? "is-primary" : ""}">
+          <div class="admin-media-thumb-wrap">
+            <img src="${escapeHtml(thumbSrc)}" alt="Product Image ${idx + 1}">
+            <span class="admin-media-pos-badge">${isPrimary ? "#1 Primary" : `#${idx + 1}`}</span>
+            ${item.kind === "local" ? `<span class="admin-media-local-pill">CROPPED</span>` : ""}
+          </div>
+          <div class="admin-media-tile-controls">
+            <button type="button" class="admin-media-mini-btn" data-media-move="-1" data-idx="${idx}" ${idx === 0 ? "disabled" : ""} title="Move Left" aria-label="Move image left">
+              <i class="fas fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="admin-media-mini-btn" data-media-move="1" data-idx="${idx}" ${idx === list.length - 1 ? "disabled" : ""} title="Move Right" aria-label="Move image right">
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            ${
+              isPrimary
+                ? `<span class="admin-media-mini-btn" style="border-color:rgba(244,179,35,0.45);color:var(--gold);cursor:default;" title="Primary Cover"><i class="fas fa-star" aria-hidden="true"></i></span>`
+                : `<button type="button" class="admin-media-mini-btn" data-media-primary="${idx}" title="Set as Primary Cover" aria-label="Set as primary cover"><i class="fas fa-star" aria-hidden="true"></i></button>`
+            }
+            <button type="button" class="admin-media-mini-btn is-remove" data-media-remove="${idx}" ${canRemove ? "" : "disabled"} title="Remove Image" aria-label="Remove image">
+              <i class="fas fa-trash" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+
+  bindImageFallbacks(container);
+
+  container.querySelectorAll("[data-media-move]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.idx);
+      const dir = Number(btn.dataset.mediaMove);
+      const nextIdx = idx + dir;
+      if (nextIdx < 0 || nextIdx >= list.length) return;
+      const copy = [...list];
+      const [moved] = copy.splice(idx, 1);
+      copy.splice(nextIdx, 0, moved);
+      onChange?.(copy);
+    });
+  });
+
+  container.querySelectorAll("[data-media-primary]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.mediaPrimary);
+      if (idx <= 0 || idx >= list.length) return;
+      const chosen = list[idx];
+      onChange?.([chosen, ...list.filter((_, i) => i !== idx)]);
+    });
+  });
+
+  container.querySelectorAll("[data-media-remove]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.mediaRemove);
+      if (!allowEmpty && list.length <= 1) return;
+      revokeLocalItemUrl(list[idx]);
+      onChange?.(list.filter((_, i) => i !== idx));
+    });
+  });
 }
 
 // ============================================================================
@@ -353,29 +475,16 @@ function renderCategoryRail() {
 
 function renderPendingAddPreviews() {
   const strip = document.getElementById("new-prod-previews");
-  if (!strip) return;
-  if (!uiState.pendingAddImages.length) {
-    strip.innerHTML = "";
-    return;
+  const resetBtn = document.getElementById("new-prod-reset-btn");
+  if (resetBtn) {
+    resetBtn.hidden = uiState.pendingAddImages.length === 0;
   }
-  strip.innerHTML = uiState.pendingAddImages
-    .map(
-      (img, idx) => `
-      <div class="admin-thumb-chip ${idx === 0 ? "is-primary" : ""}" title="${idx === 0 ? "Primary Image" : "Gallery Image"}">
-        <img src="${escapeHtml(resolveMediaUrl(img.url))}" alt="Preview ${idx + 1}">
-        <button type="button" class="admin-thumb-remove" data-remove-idx="${idx}" aria-label="Remove image">&times;</button>
-      </div>
-    `
-    )
-    .join("");
-
-  bindImageFallbacks(strip);
-  strip.querySelectorAll(".admin-thumb-remove").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const idx = Number(btn.dataset.removeIdx);
-      uiState.pendingAddImages = uiState.pendingAddImages.filter((_, i) => i !== idx);
+  renderStagedMediaGrid(strip, uiState.pendingAddImages, {
+    allowEmpty: true,
+    onChange: (nextList) => {
+      uiState.pendingAddImages = nextList;
       renderPendingAddPreviews();
-    });
+    }
   });
 }
 
@@ -429,7 +538,7 @@ function renderProductCardsInto(grid, list, activeCat, { isDraftGrid = false, em
     .map((m) => {
       const checked = uiState.selectedProductIds.has(m.slug);
       const isHidden = m.status === "draft" || !m.isActive;
-      const badge = isHidden ? "DRAFT" : m.googleDriveFileId ? "DRIVE" : "CATALOG";
+      const badge = isHidden ? "DRAFT" : "LIVE";
       const thumb = resolveMediaUrl(m.mainImage || activeCat.fallbackHeroImage || "assets/favicon.png");
       const toggleLabel = isHidden ? "Publish" : "Hide";
       const toggleIcon = isHidden ? "globe" : "eye-slash";
@@ -519,7 +628,7 @@ function renderProductCardsInto(grid, list, activeCat, { isDraftGrid = false, em
         }
       } else if (action === "delete") {
         const ok = window.confirm(
-          `Delete "${prod.title}"? Its Google Drive image will also be removed if no other product or profile uses it.`
+          `Delete "${prod.title}" permanently from the catalog and media library?`
         );
         if (!ok) return;
         try {
@@ -549,9 +658,9 @@ function renderCatalogSection() {
   if (!activeCat) return;
 
   document.getElementById("active-cat-code").textContent = `PRODUCT CATEGORY ${activeCat.code}`;
-  document.getElementById("active-cat-drive-badge").textContent = activeCat.googleDriveFolderId
-    ? `Drive ID: ${activeCat.googleDriveFolderId.slice(0, 12)}…`
-    : "Google Drive Linked";
+  document.getElementById("active-cat-drive-badge").textContent = activeCat.isActive
+    ? "Active Category"
+    : "Hidden Category";
   document.getElementById("cat-edit-title").value = activeCat.name;
   document.getElementById("cat-edit-tagline").value = activeCat.tagline || "";
   document.getElementById("cat-edit-description").value = activeCat.description || "";
@@ -620,7 +729,7 @@ document.getElementById("admin-cat-rename-form")?.addEventListener("submit", asy
   }
 });
 
-// Add Product Image Upload (uploads directly to target category's Drive folder)
+// Add Product Image Selection & Cropper Staging (uploads only when Save Product / Save as Draft is clicked)
 document.getElementById("new-prod-category")?.addEventListener("change", (e) => {
   const chosen = uiState.categories.find((c) => c.slug === e.target.value);
   if (chosen) {
@@ -630,36 +739,40 @@ document.getElementById("new-prod-category")?.addEventListener("change", (e) => 
 
 document.getElementById("new-prod-images")?.addEventListener("change", async (e) => {
   const files = Array.from(e.target.files || []);
+  e.target.value = "";
   if (!files.length) return;
-  const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
-  const prodTitle = document.getElementById("new-prod-name")?.value.trim() || "";
-  const progEl = document.getElementById("new-prod-upload-progress");
 
   try {
-    for (let i = 0; i < files.length; i++) {
-      if (progEl) {
-        progEl.hidden = false;
-        progEl.textContent = `Uploading image ${i + 1} of ${files.length} to Google Drive...`;
-      }
-      const asset = await uploadFileToDriveEndpoint(files[i], {
-        categorySlug: catSlug,
-        productName: prodTitle ? (i === 0 ? prodTitle : `${prodTitle}-${i + 1}`) : ""
-      });
-      uiState.pendingAddImages.push(asset);
-      renderPendingAddPreviews();
-    }
-    showToast(`Uploaded ${files.length} image(s) to Google Drive.`);
+    const cropped = await openCropQueue(files, {
+      aspectRatio: 1,
+      fitMode: "contain",
+      backgroundColor: "#FFFFFF",
+      outputWidth: 960,
+      outputHeight: 960,
+      labelPrefix: "Add Product Image"
+    });
+    if (!cropped.length) return;
+    uiState.pendingAddImages = [...uiState.pendingAddImages, ...cropped];
+    renderPendingAddPreviews();
+    showToast(`Staged ${cropped.length} cropped image(s). Arrange order and click Save Product to upload.`);
   } catch (err) {
     showToast(err.message, true);
-  } finally {
-    if (progEl) progEl.hidden = true;
-    e.target.value = "";
   }
+});
+
+document.getElementById("new-prod-reset-btn")?.addEventListener("click", () => {
+  revokeLocalListUrls(uiState.pendingAddImages);
+  uiState.pendingAddImages = [];
+  document.getElementById("admin-add-product-form")?.reset();
+  const catSel = document.getElementById("new-prod-category");
+  if (catSel && uiState.selectedCategorySlug) catSel.value = uiState.selectedCategorySlug;
+  renderPendingAddPreviews();
+  showToast("Cleared staged product form and images.");
 });
 
 document.getElementById("new-prod-preview-btn")?.addEventListener("click", () => {
   if (!uiState.pendingAddImages.length) {
-    return showToast("Please upload a product photo first to preview.", true);
+    return showToast("Please select and crop a product image first to preview.", true);
   }
   const catSlug = document.getElementById("new-prod-category")?.value || uiState.selectedCategorySlug;
   const cat = uiState.categories.find((c) => c.slug === catSlug);
@@ -669,7 +782,7 @@ document.getElementById("new-prod-preview-btn")?.addEventListener("click", () =>
     priceLabel: document.getElementById("new-prod-price")?.value.trim() || "Price on Request",
     description: document.getElementById("new-prod-desc")?.value.trim() || "",
     status: document.getElementById("new-prod-status")?.value || "published",
-    imageUrl: uiState.pendingAddImages[0].url
+    gallery: uiState.pendingAddImages
   });
 });
 
@@ -686,15 +799,27 @@ async function submitNewProduct(forcedStatus = null) {
     return showToast("Product title is required.", true);
   }
   if (!uiState.pendingAddImages.length) {
-    return showToast("Please upload a product image to Google Drive first.", true);
+    return showToast("Please select and crop at least one product image first.", true);
   }
 
   const submitBtn = document.getElementById("new-prod-submit-btn");
   const draftBtn = document.getElementById("new-prod-save-draft-btn");
+  const progEl = document.getElementById("new-prod-upload-progress");
   if (submitBtn) submitBtn.disabled = true;
   if (draftBtn) draftBtn.disabled = true;
 
   try {
+    const uploadedGallery = await uploadStagedGallery(uiState.pendingAddImages, {
+      categorySlug: catSlug,
+      productTitle: title,
+      progressEl: progEl
+    });
+
+    if (progEl) {
+      progEl.hidden = false;
+      progEl.textContent = "Saving product details...";
+    }
+
     await apiFetch("/api/products/create", {
       method: "POST",
       auth: true,
@@ -705,15 +830,14 @@ async function submitNewProduct(forcedStatus = null) {
         description,
         status,
         ...(orderVal >= 1 ? { displayOrder: orderVal } : {}),
-        googleDriveFileId: uiState.pendingAddImages[0].fileId || null,
-        imageUrl: uiState.pendingAddImages[0].url,
-        galleryImages: uiState.pendingAddImages.map((img) => ({
-          fileId: img.fileId || null,
-          url: img.url
-        })),
+        googleDriveFileId: uploadedGallery[0].fileId || null,
+        imageUrl: uploadedGallery[0].url,
+        galleryImages: uploadedGallery,
         cleanupOnFail: true
       }
     });
+
+    revokeLocalListUrls(uiState.pendingAddImages);
     form?.reset();
     uiState.pendingAddImages = [];
     renderPendingAddPreviews();
@@ -721,13 +845,14 @@ async function submitNewProduct(forcedStatus = null) {
     if (status === "draft") uiState.showCategoryDrafts = true;
     showToast(
       status === "draft"
-        ? `Saved "${title}" to Saved Drafts in Google Drive.`
-        : `Published "${title}" to live storefront & Google Drive.`
+        ? `Saved "${title}" to Saved Drafts.`
+        : `Published "${title}" to live storefront.`
     );
     await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
   } finally {
+    if (progEl) progEl.hidden = true;
     if (submitBtn) submitBtn.disabled = false;
     if (draftBtn) draftBtn.disabled = false;
   }
@@ -812,7 +937,7 @@ document.getElementById("admin-bulk-delete-btn")?.addEventListener("click", asyn
   }
 });
 
-// Quick Replace Primary Image
+// Quick Replace Image from Product Card -> Crop first, then stage into Edit Modal for Save / Cancel
 document.getElementById("quick-replace-image-input")?.addEventListener("change", async (e) => {
   const file = e.target.files?.[0];
   const target = uiState.quickReplaceTarget;
@@ -821,39 +946,54 @@ document.getElementById("quick-replace-image-input")?.addEventListener("change",
   if (!file || !target) return;
 
   try {
-    const cat = uiState.categories.find((c) => c.id === target.categoryId);
-    const asset = await uploadFileToDriveEndpoint(file, {
-      categorySlug: cat?.slug || uiState.selectedCategorySlug,
-      productName: target.title
+    const cropped = await openCropQueue([file], {
+      aspectRatio: 1,
+      fitMode: "contain",
+      backgroundColor: "#FFFFFF",
+      outputWidth: 960,
+      outputHeight: 960,
+      labelPrefix: `Replace Primary • ${target.title}`
     });
-    await apiFetch(`/api/products/${encodeURIComponent(target.slug)}`, {
-      method: "PATCH",
-      auth: true,
-      body: {
-        googleDriveFileId: asset.fileId,
-        imageUrl: asset.url
-      }
-    });
-    showToast(`Replaced primary image for "${target.title}" in Google Drive.`);
-    await loadAllAdminData();
+    if (!cropped.length) return;
+    openEditProductModal(target, { stagedPrimary: cropped[0] });
+    showToast("Cropped photo staged as Primary. Click Save Changes to apply.");
   } catch (err) {
     showToast(err.message, true);
   }
 });
 
 // ============================================================================
-// EDIT PRODUCT MODAL & PREVIEW
+// EDIT PRODUCT MODAL & PREVIEW (DEFERRED UPLOAD UNTIL SAVE CHANGES)
 // ============================================================================
 const editProdModal = document.getElementById("admin-edit-product-modal");
 const previewModal = document.getElementById("admin-preview-modal");
 
-function openPreviewModal({ title, categoryTitle, priceLabel, description, status, imageUrl }) {
+function getMediaPreviewUrl(item) {
+  if (!item) return "assets/favicon.png";
+  return item.kind === "local" ? item.previewUrl : resolveMediaUrl(item.url || "assets/favicon.png");
+}
+
+function openPreviewModal({ title, categoryTitle, priceLabel, description, status, gallery = [], imageUrl = "" }) {
   const body = document.getElementById("preview-modal-body");
   if (!body || !previewModal) return;
+  const primarySrc = gallery.length ? getMediaPreviewUrl(gallery[0]) : resolveMediaUrl(imageUrl || "assets/favicon.png");
+  const extraThumbs =
+    gallery.length > 1
+      ? `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">${gallery
+          .map(
+            (g, i) =>
+              `<img src="${escapeHtml(getMediaPreviewUrl(g))}" alt="Thumb ${i + 1}" style="width:44px;height:44px;object-fit:contain;background:#fff;border-radius:6px;padding:2px;border:1px solid ${i === 0 ? "var(--gold)" : "var(--line-strong)"};">`
+          )
+          .join("")}</div>`
+      : "";
+
   body.innerHTML = `
     <div style="display:grid;grid-template-columns:minmax(180px,240px) 1fr;gap:18px;align-items:start;">
-      <div style="border-radius:12px;overflow:hidden;border:1px solid var(--line-strong);background:#08162a;">
-        <img src="${escapeHtml(resolveMediaUrl(imageUrl))}" alt="${escapeHtml(title)}" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block;">
+      <div>
+        <div style="border-radius:12px;overflow:hidden;border:1px solid var(--line-strong);background:#fff;padding:8px;">
+          <img src="${escapeHtml(primarySrc)}" alt="${escapeHtml(title)}" style="width:100%;aspect-ratio:1/1;object-fit:contain;display:block;">
+        </div>
+        ${extraThumbs}
       </div>
       <div>
         <span class="admin-kicker">${escapeHtml(categoryTitle)} &bull; ${escapeHtml(String(status).toUpperCase())}</span>
@@ -874,49 +1014,26 @@ document.getElementById("preview-modal-close")?.addEventListener("click", () => 
 function renderEditProductGallery() {
   const grid = document.getElementById("edit-prod-gallery-grid");
   if (!grid || !uiState.editingProduct) return;
-  const gallery = uiState.editingProduct.gallery;
-  grid.innerHTML = gallery
-    .map(
-      (item, idx) => `
-      <div class="admin-edit-gal-item ${idx === 0 ? "is-primary" : ""}">
-        <img src="${escapeHtml(resolveMediaUrl(item.url))}" alt="Gallery ${idx + 1}" title="${idx === 0 ? "Primary image" : "Click to set primary"}" data-set-primary="${idx}">
-        ${
-          gallery.length > 1
-            ? `<button type="button" class="admin-thumb-remove" data-remove-gal="${idx}" aria-label="Remove image">&times;</button>`
-            : ""
-        }
-      </div>
-    `
-    )
-    .join("");
-
-  bindImageFallbacks(grid);
-  grid.querySelectorAll("[data-set-primary]").forEach((img) => {
-    img.addEventListener("click", () => {
-      const idx = Number(img.dataset.setPrimary);
-      if (idx <= 0) return;
-      const g = uiState.editingProduct.gallery;
-      const chosen = g[idx];
-      uiState.editingProduct.gallery = [chosen, ...g.filter((_, i) => i !== idx)];
+  renderStagedMediaGrid(grid, uiState.editingProduct.gallery, {
+    allowEmpty: false,
+    onChange: (nextGallery) => {
+      if (!uiState.editingProduct) return;
+      uiState.editingProduct.gallery = nextGallery;
       renderEditProductGallery();
-    });
-  });
-
-  grid.querySelectorAll("[data-remove-gal]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const idx = Number(btn.dataset.removeGal);
-      if (uiState.editingProduct.gallery.length <= 1) return;
-      uiState.editingProduct.gallery = uiState.editingProduct.gallery.filter((_, i) => i !== idx);
-      renderEditProductGallery();
-    });
+    }
   });
 }
 
-function openEditProductModal(prod) {
+function openEditProductModal(prod, { stagedPrimary = null } = {}) {
+  if (uiState.editingProduct) {
+    revokeLocalListUrls(uiState.editingProduct.gallery);
+  }
   const cat = uiState.categories.find((c) => c.id === prod.categoryId);
-  const gallery = Array.isArray(prod.galleryEntries) && prod.galleryEntries.length
-    ? prod.galleryEntries.map((g) => ({ fileId: g.fileId || null, url: g.url }))
-    : [{ fileId: prod.googleDriveFileId || null, url: prod.mainImage || cat?.fallbackHeroImage || "" }];
+  const remoteGallery = Array.isArray(prod.galleryEntries) && prod.galleryEntries.length
+    ? prod.galleryEntries.map((g) => ({ kind: "remote", fileId: g.fileId || null, url: g.url }))
+    : [{ kind: "remote", fileId: prod.googleDriveFileId || null, url: prod.mainImage || cat?.fallbackHeroImage || "" }];
+
+  const gallery = stagedPrimary ? [stagedPrimary, ...remoteGallery.slice(1)] : remoteGallery;
 
   uiState.editingProduct = {
     dbId: prod.dbId,
@@ -932,17 +1049,22 @@ function openEditProductModal(prod) {
   document.getElementById("edit-prod-status").value = prod.status || "published";
   document.getElementById("edit-prod-order").value = String(prod.displayOrder ?? 0);
   document.getElementById("edit-prod-desc").value = prod.description || "";
+  const progEl = document.getElementById("edit-prod-save-progress");
+  if (progEl) progEl.hidden = true;
   renderEditProductGallery();
   if (editProdModal) editProdModal.hidden = false;
 }
 
-function closeEditProductModal() {
+function closeEditProductModal({ cleanupLocal = true } = {}) {
+  if (cleanupLocal && uiState.editingProduct) {
+    revokeLocalListUrls(uiState.editingProduct.gallery);
+  }
   if (editProdModal) editProdModal.hidden = true;
   uiState.editingProduct = null;
 }
 
-document.getElementById("edit-prod-modal-close")?.addEventListener("click", closeEditProductModal);
-document.getElementById("edit-prod-cancel-btn")?.addEventListener("click", closeEditProductModal);
+document.getElementById("edit-prod-modal-close")?.addEventListener("click", () => closeEditProductModal());
+document.getElementById("edit-prod-cancel-btn")?.addEventListener("click", () => closeEditProductModal());
 editProdModal?.addEventListener("click", (e) => {
   if (e.target === editProdModal) closeEditProductModal();
 });
@@ -951,17 +1073,20 @@ document.getElementById("edit-prod-replace-primary")?.addEventListener("change",
   const file = e.target.files?.[0];
   e.target.value = "";
   if (!file || !uiState.editingProduct) return;
-  const catSlug = document.getElementById("edit-prod-category")?.value || uiState.editingProduct.categorySlug;
-  const prodName = document.getElementById("edit-prod-name")?.value.trim() || "";
   try {
-    const asset = await uploadFileToDriveEndpoint(file, {
-      categorySlug: catSlug,
-      productName: prodName
+    const cropped = await openCropQueue([file], {
+      aspectRatio: 1,
+      fitMode: "contain",
+      backgroundColor: "#FFFFFF",
+      outputWidth: 960,
+      outputHeight: 960,
+      labelPrefix: "Replace Primary Image"
     });
-    const rest = uiState.editingProduct.gallery.slice(1);
-    uiState.editingProduct.gallery = [asset, ...rest];
+    if (!cropped.length || !uiState.editingProduct) return;
+    revokeLocalItemUrl(uiState.editingProduct.gallery[0]);
+    uiState.editingProduct.gallery = [cropped[0], ...uiState.editingProduct.gallery.slice(1)];
     renderEditProductGallery();
-    showToast("Replacement image uploaded to Google Drive.");
+    showToast("Cropped primary image staged. Click Save Changes to apply.");
   } catch (err) {
     showToast(err.message, true);
   }
@@ -971,19 +1096,19 @@ document.getElementById("edit-prod-add-gallery")?.addEventListener("change", asy
   const files = Array.from(e.target.files || []);
   e.target.value = "";
   if (!files.length || !uiState.editingProduct) return;
-  const catSlug = document.getElementById("edit-prod-category")?.value || uiState.editingProduct.categorySlug;
-  const prodName = document.getElementById("edit-prod-name")?.value.trim() || "";
   try {
-    for (let i = 0; i < files.length; i++) {
-      const idxNum = uiState.editingProduct.gallery.length + 1;
-      const asset = await uploadFileToDriveEndpoint(files[i], {
-        categorySlug: catSlug,
-        productName: prodName ? `${prodName}-${idxNum}` : ""
-      });
-      uiState.editingProduct.gallery.push(asset);
-    }
+    const cropped = await openCropQueue(files, {
+      aspectRatio: 1,
+      fitMode: "contain",
+      backgroundColor: "#FFFFFF",
+      outputWidth: 960,
+      outputHeight: 960,
+      labelPrefix: "Add Product Image"
+    });
+    if (!cropped.length || !uiState.editingProduct) return;
+    uiState.editingProduct.gallery = [...uiState.editingProduct.gallery, ...cropped];
     renderEditProductGallery();
-    showToast(`Added ${files.length} gallery image(s) to Google Drive.`);
+    showToast(`Staged ${cropped.length} new image(s). Reorder and click Save Changes to apply.`);
   } catch (err) {
     showToast(err.message, true);
   }
@@ -999,7 +1124,7 @@ document.getElementById("edit-prod-preview-btn")?.addEventListener("click", () =
     priceLabel: document.getElementById("edit-prod-price")?.value.trim() || "Price on Request",
     description: document.getElementById("edit-prod-desc")?.value.trim() || "",
     status: document.getElementById("edit-prod-status")?.value || "published",
-    imageUrl: uiState.editingProduct.gallery[0]?.url || "assets/favicon.png"
+    gallery: uiState.editingProduct.gallery
   });
 });
 
@@ -1008,15 +1133,40 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
   if (!uiState.editingProduct) return;
 
   const { slug, gallery } = uiState.editingProduct;
-  const primary = gallery[0] || {};
+  const nextTitle = document.getElementById("edit-prod-name")?.value.trim();
   const nextCategorySlug = document.getElementById("edit-prod-category")?.value;
+  const saveBtn = document.getElementById("edit-prod-save-btn");
+  const cancelBtn = document.getElementById("edit-prod-cancel-btn");
+  const progEl = document.getElementById("edit-prod-save-progress");
+
+  if (!nextTitle) {
+    return showToast("Product title is required.", true);
+  }
+  if (!gallery.length) {
+    return showToast("At least one product image is required.", true);
+  }
+
+  if (saveBtn) saveBtn.disabled = true;
+  if (cancelBtn) cancelBtn.disabled = true;
 
   try {
+    const resolvedGallery = await uploadStagedGallery(gallery, {
+      categorySlug: nextCategorySlug,
+      productTitle: nextTitle,
+      progressEl: progEl
+    });
+
+    if (progEl) {
+      progEl.hidden = false;
+      progEl.textContent = "Saving product updates...";
+    }
+
+    const primary = resolvedGallery[0] || {};
     await apiFetch(`/api/products/${encodeURIComponent(slug)}`, {
       method: "PATCH",
       auth: true,
       body: {
-        title: document.getElementById("edit-prod-name")?.value.trim(),
+        title: nextTitle,
         categorySlug: nextCategorySlug,
         priceLabel: document.getElementById("edit-prod-price")?.value.trim() || "Price on Request",
         status: document.getElementById("edit-prod-status")?.value || "published",
@@ -1024,14 +1174,19 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
         description: document.getElementById("edit-prod-desc")?.value.trim() || "",
         googleDriveFileId: primary.fileId || null,
         imageUrl: primary.url || "",
-        galleryImages: gallery.map((g) => ({ fileId: g.fileId || null, url: g.url }))
+        galleryImages: resolvedGallery
       }
     });
-    closeEditProductModal();
-    showToast("Product updated in Supabase & Google Drive.");
+
+    closeEditProductModal({ cleanupLocal: true });
+    showToast(`Saved changes to "${nextTitle}".`);
     await loadAllAdminData();
   } catch (err) {
     showToast(err.message, true);
+  } finally {
+    if (progEl) progEl.hidden = true;
+    if (saveBtn) saveBtn.disabled = false;
+    if (cancelBtn) cancelBtn.disabled = false;
   }
 });
 
@@ -1051,7 +1206,15 @@ function renderProfilesSection() {
   grid.innerHTML = uiState.profiles
     .map((p) => {
       const slot = p.slot;
-      const imgUrl = resolveMediaUrl(p.image || p.imageUrl || "");
+      const pending = uiState.pendingProfileMedia[slot] || null;
+      const savedImgUrl = resolveMediaUrl(p.image || p.imageUrl || "");
+      const imgUrl =
+        pending?.kind === "clear"
+          ? ""
+          : pending?.kind === "local"
+            ? pending.previewUrl
+            : savedImgUrl;
+
       return `
         <form class="admin-profile-editor" data-profile-slot="${slot}">
           <div class="admin-card-head" style="margin-bottom:4px;">
@@ -1069,12 +1232,17 @@ function renderProfilesSection() {
                 : `<div class="admin-profile-empty-photo"><i class="fas fa-user-tie" aria-hidden="true"></i><span>No photo set</span></div>`
             }
             <span class="admin-profile-pill-preview">${escapeHtml(p.pill)}</span>
+            ${
+              pending
+                ? `<span class="admin-profile-pending-tag">${pending.kind === "clear" ? "REMOVED (UNSAVED)" : "CROPPED (UNSAVED)"}</span>`
+                : ""
+            }
           </div>
 
-          <div class="admin-profile-photo-actions" style="flex-wrap:wrap;">
+          <div class="admin-profile-photo-actions">
             <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
-              <i class="fas fa-camera" aria-hidden="true"></i>
-              <span>Upload Photo</span>
+              <i class="fas fa-crop-simple" aria-hidden="true"></i>
+              <span>Select &amp; Crop Photo</span>
               <input type="file" accept="image/png,image/jpeg,image/webp" data-prof-photo-input="${slot}" hidden>
             </label>
             <button type="button" class="admin-btn-danger admin-btn-sm" data-prof-clear-photo="${slot}" ${imgUrl ? "" : "disabled"}>
@@ -1119,10 +1287,13 @@ function renderProfilesSection() {
             <input type="text" id="prof-tags-${slot}" value="${escapeHtml((p.tags || []).join(", "))}">
           </div>
 
-          <button type="submit" class="admin-btn-primary admin-btn-full">
-            <i class="fas fa-floppy-disk" aria-hidden="true"></i>
-            <span>Save Profile ${slot}</span>
-          </button>
+          <div class="admin-profile-footer-btns">
+            <button type="button" class="admin-btn-ghost" data-prof-cancel="${slot}">Cancel</button>
+            <button type="submit" class="admin-btn-primary">
+              <i class="fas fa-floppy-disk" aria-hidden="true"></i>
+              <span>Save Profile ${slot}</span>
+            </button>
+          </div>
         </form>
       `;
     })
@@ -1151,22 +1322,19 @@ function renderProfilesSection() {
       inp.value = "";
       if (!file) return;
       try {
-        const fields = readProfileFields(slot);
-        const asset = await uploadFileToDriveEndpoint(file, {
-          folderKey: FOLDER_KEY_BY_SLOT[slot],
-          productName: fields.name || `leadership-slot-${slot}`
+        const cropped = await openCropQueue([file], {
+          aspectRatio: 4 / 3.4,
+          fitMode: "cover",
+          backgroundColor: "#0B1A2E",
+          outputWidth: 960,
+          outputHeight: 816,
+          labelPrefix: `Leadership Portrait ${slot}`
         });
-        await apiFetch(`/api/leadership/${slot}`, {
-          method: "PATCH",
-          auth: true,
-          body: {
-            ...fields,
-            googleDriveFileId: asset.fileId,
-            imageUrl: asset.url
-          }
-        });
-        showToast(`Uploaded photo for Leadership Profile ${slot} to Google Drive.`);
-        await loadAllAdminData();
+        if (!cropped.length) return;
+        revokeLocalItemUrl(uiState.pendingProfileMedia[slot]);
+        uiState.pendingProfileMedia[slot] = cropped[0];
+        renderProfilesSection();
+        showToast(`Cropped photo staged for Profile ${slot}. Click Save Profile to apply.`);
       } catch (err) {
         showToast(err.message, true);
       }
@@ -1174,24 +1342,22 @@ function renderProfilesSection() {
   });
 
   grid.querySelectorAll("[data-prof-clear-photo]").forEach((btn) => {
-    btn.addEventListener("click", async () => {
+    btn.addEventListener("click", () => {
       const slot = Number(btn.dataset.profClearPhoto);
-      if (!window.confirm(`Remove photo from Profile Card ${slot}?`)) return;
-      try {
-        await apiFetch(`/api/leadership/${slot}`, {
-          method: "PATCH",
-          auth: true,
-          body: {
-            ...readProfileFields(slot),
-            googleDriveFileId: null,
-            imageUrl: ""
-          }
-        });
-        showToast(`Removed photo from Profile Card ${slot}.`);
-        await loadAllAdminData();
-      } catch (err) {
-        showToast(err.message, true);
-      }
+      revokeLocalItemUrl(uiState.pendingProfileMedia[slot]);
+      uiState.pendingProfileMedia[slot] = { kind: "clear" };
+      renderProfilesSection();
+      showToast(`Photo marked for removal on Profile ${slot}. Click Save Profile to apply.`);
+    });
+  });
+
+  grid.querySelectorAll("[data-prof-cancel]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slot = Number(btn.dataset.profCancel);
+      revokeLocalItemUrl(uiState.pendingProfileMedia[slot]);
+      delete uiState.pendingProfileMedia[slot];
+      renderProfilesSection();
+      showToast(`Discarded unsaved edits on Profile ${slot}.`);
     });
   });
 
@@ -1199,16 +1365,46 @@ function renderProfilesSection() {
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const slot = Number(form.dataset.profileSlot);
+      const pending = uiState.pendingProfileMedia[slot];
+      const fields = readProfileFields(slot);
+      const saveBtn = form.querySelector('button[type="submit"]');
+      if (saveBtn) saveBtn.disabled = true;
+
       try {
+        let mediaPatch = {};
+        if (pending?.kind === "local" && pending.file) {
+          const asset = await uploadImageAsset(pending.file, {
+            folderKey: FOLDER_KEY_BY_SLOT[slot],
+            productName: fields.name || `leadership-slot-${slot}`
+          });
+          mediaPatch = {
+            googleDriveFileId: asset.fileId,
+            imageUrl: asset.url
+          };
+        } else if (pending?.kind === "clear") {
+          mediaPatch = {
+            googleDriveFileId: null,
+            imageUrl: ""
+          };
+        }
+
         await apiFetch(`/api/leadership/${slot}`, {
           method: "PATCH",
           auth: true,
-          body: readProfileFields(slot)
+          body: {
+            ...fields,
+            ...mediaPatch
+          }
         });
+
+        revokeLocalItemUrl(pending);
+        delete uiState.pendingProfileMedia[slot];
         showToast(`Saved Leadership Profile ${slot}.`);
         await loadAllAdminData();
       } catch (err) {
         showToast(err.message, true);
+      } finally {
+        if (saveBtn) saveBtn.disabled = false;
       }
     });
   });
@@ -1302,7 +1498,7 @@ function renderRequestsSection() {
       <article class="admin-stat-card">
         <span class="admin-stat-label">Total Quotations</span>
         <strong class="admin-stat-value tabular-nums">${all.length}</strong>
-        <span class="admin-stat-sub">Stored in Supabase</span>
+        <span class="admin-stat-sub">All website inquiries</span>
       </article>
       <article class="admin-stat-card">
         <span class="admin-stat-label">New Inquiries</span>
@@ -1599,8 +1795,13 @@ document.getElementById("req-detail-close")?.addEventListener("click", () => {
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
+    const cropModal = document.getElementById("admin-crop-modal");
+    if (cropModal && !cropModal.hidden) return;
+    if (previewModal && !previewModal.hidden) {
+      previewModal.hidden = true;
+      return;
+    }
     closeEditProductModal();
-    if (previewModal) previewModal.hidden = true;
     if (reqDetailModal) reqDetailModal.hidden = true;
   }
 });

@@ -115,6 +115,7 @@ router.post('/upload', requireAdmin, (req, res, next) => {
 
     const categorySlug = String(req.body?.categorySlug || '').trim();
     const folderKey = String(req.body?.folderKey || '').trim();
+    const productFolderName = String(req.body?.productFolderName || '').trim();
     const customName = String(req.body?.productName || req.body?.assetName || '').trim();
     let categoryName = String(req.body?.categoryName || '').trim();
 
@@ -137,6 +138,7 @@ router.post('/upload', requireAdmin, (req, res, next) => {
       folderKey,
       categorySlug,
       categoryName,
+      productFolderName,
       customName
     });
 

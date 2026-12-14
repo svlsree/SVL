@@ -306,7 +306,7 @@ router.post('/submit', quoteSubmitLimiter, async (req, res) => {
 
 router.get('/', requireAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { status, categorySlug, source, search } = req.query;
   let query = sb
@@ -346,7 +346,7 @@ async function findQuotationByParam(sb, idOrCode) {
 
 router.patch('/:id', requireAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const parsed = updateQuoteSchema.safeParse(req.body || {});
   if (!parsed.success) {
@@ -389,7 +389,7 @@ router.patch('/:id', requireAdmin, async (req, res) => {
 
 router.post('/:id/retry-email', requireAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { data: existing, error: findErr } = await findQuotationByParam(sb, req.params.id);
   if (findErr || !existing) {
@@ -434,7 +434,7 @@ router.post('/:id/retry-email', requireAdmin, async (req, res) => {
 
 router.delete('/:id', requireAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { data: existing } = await findQuotationByParam(sb, req.params.id);
   if (!existing) {

@@ -73,7 +73,7 @@ function buildPublicImageUrl(fileId) {
 
 function getDriveClient() {
   if (!env.googleClientId || !env.googleClientSecret || !env.googleRefreshToken) {
-    const err = new Error('Google Drive OAuth credentials are not configured on the backend.');
+    const err = new Error('Media storage service is temporarily unavailable.');
     err.status = 503;
     throw err;
   }
@@ -252,29 +252,51 @@ async function ensureFolderHierarchy() {
   return folderMap;
 }
 
-async function resolveTargetFolder({ folderKey, categorySlug, categoryName }) {
+function sanitizeProductFolderName(title) {
+  const cleaned = String(title || '')
+    .replace(/[\\/:*?"<>|]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 110);
+  return cleaned || 'Product Images';
+}
+
+async function resolveTargetFolder({ folderKey, categorySlug, categoryName, productFolderName = '' }) {
   const folderMap = await ensureFolderHierarchy();
   const sb = getSupabaseAdmin();
 
   if (categorySlug) {
-    if (folderMap.categories[categorySlug]) {
+    let categoryFolderId = folderMap.categories[categorySlug];
+    if (!categoryFolderId) {
+      const { drive } = getDriveClient();
+      const folderName = categoryName || categorySlug;
+      categoryFolderId = await findOrCreateFolder(drive, folderName, folderMap.root);
+      folderMap.categories[categorySlug] = categoryFolderId;
+      await saveStoredFolderMap(folderMap);
+      if (sb) {
+        await sb
+          .from('categories')
+          .update({ google_drive_folder_id: categoryFolderId })
+          .eq('slug', categorySlug);
+      }
+    }
+
+    const cleanSubName = productFolderName ? sanitizeProductFolderName(productFolderName) : '';
+    if (cleanSubName) {
+      const { drive } = getDriveClient();
+      const productSubId = await findOrCreateFolder(drive, cleanSubName, categoryFolderId);
       return {
-        folderId: folderMap.categories[categorySlug],
-        folderKey: `category:${categorySlug}`
+        folderId: productSubId,
+        categoryFolderId,
+        folderKey: `category:${categorySlug}:product`
       };
     }
-    const { drive } = getDriveClient();
-    const folderName = categoryName || categorySlug;
-    const newId = await findOrCreateFolder(drive, folderName, folderMap.root);
-    folderMap.categories[categorySlug] = newId;
-    await saveStoredFolderMap(folderMap);
-    if (sb) {
-      await sb
-        .from('categories')
-        .update({ google_drive_folder_id: newId })
-        .eq('slug', categorySlug);
-    }
-    return { folderId: newId, folderKey: `category:${categorySlug}` };
+
+    return {
+      folderId: categoryFolderId,
+      categoryFolderId,
+      folderKey: `category:${categorySlug}`
+    };
   }
 
   if (folderKey && folderMap.leadership[folderKey]) {
@@ -335,6 +357,7 @@ async function uploadImageToDrive({
   folderKey,
   categorySlug,
   categoryName,
+  productFolderName,
   customName,
   targetFolderId,
   targetFolderKey
@@ -358,7 +381,8 @@ async function uploadImageToDrive({
     const resolved = await resolveTargetFolder({
       folderKey,
       categorySlug,
-      categoryName
+      categoryName,
+      productFolderName
     });
     folderId = resolved.folderId;
     resolvedKey = resolved.folderKey;
@@ -444,7 +468,7 @@ async function listDriveImages({ folderId, folderKey, categorySlug, query, pageT
   if (targetFolderId && !allApprovedFolderIds.has(targetFolderId)) {
     const valid = await isFolderInsideSvlTree(drive, targetFolderId, folderMap.root);
     if (!valid) {
-      const err = new Error('Requested folder is outside the approved SVL Machines Drive library.');
+      const err = new Error('Requested folder is outside the approved SVL Machines media library.');
       err.status = 403;
       throw err;
     }
@@ -530,13 +554,13 @@ async function registerPickerSelection({ fileId, folderKey = 'picker_selected' }
   });
 
   if (!meta.data || meta.data.trashed) {
-    const err = new Error('Selected Google Drive file does not exist or is trashed.');
+    const err = new Error('Selected media file does not exist or is trashed.');
     err.status = 404;
     throw err;
   }
 
   if (!String(meta.data.mimeType || '').startsWith('image/')) {
-    const err = new Error('Selected Google Drive file is not a supported image.');
+    const err = new Error('Selected media file is not a supported image.');
     err.status = 400;
     throw err;
   }
@@ -550,7 +574,7 @@ async function registerPickerSelection({ fileId, folderKey = 'picker_selected' }
     }
   }
   if (!inSvlTree) {
-    const err = new Error('Please choose an image from inside the "SVL Machines" Google Drive folder.');
+    const err = new Error('Please choose an image from inside the "SVL Machines" media library.');
     err.status = 403;
     throw err;
   }
@@ -637,7 +661,7 @@ async function isApprovedFileId(fileId) {
 async function streamApprovedDriveImage(fileId, req, res) {
   const cleanId = String(fileId || '').trim();
   if (!/^[a-zA-Z0-9_-]{8,128}$/.test(cleanId)) {
-    return res.status(400).json({ ok: false, error: 'Invalid Google Drive file ID.' });
+    return res.status(400).json({ ok: false, error: 'Invalid image ID.' });
   }
 
   const approved = await isApprovedFileId(cleanId);
@@ -672,13 +696,13 @@ async function streamApprovedDriveImage(fileId, req, res) {
   } catch (err) {
     const code = err?.code || err?.response?.status;
     if (code === 404) {
-      return res.status(404).json({ ok: false, error: 'Image not found in Google Drive.' });
+      return res.status(404).json({ ok: false, error: 'Image not found.' });
     }
     throw err;
   }
 
   if (meta.data?.trashed) {
-    return res.status(404).json({ ok: false, error: 'Image has been deleted from Google Drive.' });
+    return res.status(404).json({ ok: false, error: 'Image has been deleted.' });
   }
 
   const mimeType = meta.data?.mimeType || approved.mime_type || 'image/jpeg';
@@ -704,7 +728,7 @@ async function streamApprovedDriveImage(fileId, req, res) {
   return mediaRes.data.on('error', (streamErr) => {
     logger.error('drive_image_stream_error', { fileId: cleanId, message: streamErr.message });
     if (!res.headersSent) {
-      res.status(502).json({ ok: false, error: 'Failed to stream image from Google Drive.' });
+      res.status(502).json({ ok: false, error: 'Failed to stream image.' });
     } else {
       res.destroy();
     }
@@ -771,7 +795,54 @@ async function queueSyncOperation(operationType, targetId, payload = {}, lastErr
   return data;
 }
 
-async function safeDeleteDriveFile(fileId, exclude = {}) {
+async function cleanupEmptyProductSubfolders(drive, parentFolderIds = []) {
+  const candidates = Array.from(new Set((parentFolderIds || []).filter(Boolean)));
+  if (!candidates.length) return;
+
+  const folderMap = await ensureFolderHierarchy();
+  const categoryFolderIds = new Set(Object.values(folderMap.categories || {}).filter(Boolean));
+  const protectedIds = new Set([
+    folderMap.root,
+    folderMap.leadershipRoot,
+    folderMap.websiteGallery,
+    folderMap.otherImages,
+    ...categoryFolderIds,
+    ...Object.values(folderMap.leadership || {})
+  ].filter(Boolean));
+
+  for (const folderId of candidates) {
+    if (protectedIds.has(folderId)) continue;
+    try {
+      const meta = await drive.files.get({
+        fileId: folderId,
+        fields: 'id, mimeType, parents, trashed'
+      });
+      if (
+        !meta.data ||
+        meta.data.trashed ||
+        meta.data.mimeType !== 'application/vnd.google-apps.folder'
+      ) {
+        continue;
+      }
+      const isChildOfCategory = (meta.data.parents || []).some((pid) => categoryFolderIds.has(pid));
+      if (!isChildOfCategory) continue;
+
+      const children = await drive.files.list({
+        q: `'${escapeDriveQueryValue(folderId)}' in parents and trashed = false`,
+        fields: 'files(id)',
+        pageSize: 1,
+        spaces: 'drive'
+      });
+      if (!children.data?.files?.length) {
+        await drive.files.delete({ fileId: folderId });
+      }
+    } catch (err) {
+      logger.warn('drive_cleanup_subfolder_warning', { folderId, message: err.message });
+    }
+  }
+}
+
+async function safeDeleteDriveFile(fileId, exclude = {}, { cleanEmptyFolder = true } = {}) {
   const cleanId = String(fileId || '').trim();
   if (!cleanId) return { deleted: false, reason: 'empty_file_id' };
 
@@ -783,6 +854,15 @@ async function safeDeleteDriveFile(fileId, exclude = {}) {
   const sb = getSupabaseAdmin();
   try {
     const { drive } = getDriveClient();
+    let previousParents = [];
+    if (cleanEmptyFolder) {
+      try {
+        const meta = await drive.files.get({ fileId: cleanId, fields: 'id, parents' });
+        previousParents = meta.data?.parents || [];
+      } catch {
+        previousParents = [];
+      }
+    }
     try {
       await drive.files.delete({ fileId: cleanId });
     } catch (err) {
@@ -792,6 +872,9 @@ async function safeDeleteDriveFile(fileId, exclude = {}) {
     invalidateCachedImage(cleanId);
     if (sb) {
       await sb.from('drive_assets').delete().eq('google_drive_file_id', cleanId);
+    }
+    if (cleanEmptyFolder && previousParents.length) {
+      await cleanupEmptyProductSubfolders(drive, previousParents);
     }
     return { deleted: true, fileId: cleanId };
   } catch (err) {
@@ -838,7 +921,7 @@ async function renameDriveFile(fileId, newTitle) {
   }
 }
 
-async function moveDriveFileToCategory(fileId, categorySlug, categoryName) {
+async function moveDriveFileToCategory(fileId, categorySlug, categoryName, productFolderName = '') {
   const cleanId = String(fileId || '').trim();
   if (!cleanId || !categorySlug) return { moved: false, reason: 'missing_params' };
 
@@ -846,7 +929,8 @@ async function moveDriveFileToCategory(fileId, categorySlug, categoryName) {
     const { drive } = getDriveClient();
     const { folderId, folderKey } = await resolveTargetFolder({
       categorySlug,
-      categoryName
+      categoryName,
+      productFolderName
     });
     const meta = await drive.files.get({
       fileId: cleanId,
@@ -857,7 +941,7 @@ async function moveDriveFileToCategory(fileId, categorySlug, categoryName) {
     }
     const currentParents = meta.data.parents || [];
     if (currentParents.includes(folderId) && currentParents.length === 1) {
-      return { moved: true, fileId: cleanId, folderId, unchanged: true };
+      return { moved: true, fileId: cleanId, folderId, unchanged: true, previousParents: currentParents };
     }
     const removeParents = currentParents.filter((p) => p !== folderId).join(',');
     await drive.files.update({
@@ -876,10 +960,27 @@ async function moveDriveFileToCategory(fileId, categorySlug, categoryName) {
         })
         .eq('google_drive_file_id', cleanId);
     }
-    return { moved: true, fileId: cleanId, folderId };
+    const leftParents = currentParents.filter((p) => p !== folderId);
+    if (leftParents.length) {
+      await cleanupEmptyProductSubfolders(drive, leftParents);
+    }
+    return { moved: true, fileId: cleanId, folderId, previousParents: leftParents };
   } catch (err) {
     logger.warn('drive_move_failed', { fileId: cleanId, categorySlug, message: err.message });
     return { moved: false, error: err.message };
+  }
+}
+
+async function syncProductMediaStructure(row, category, fileIds = []) {
+  if (!category || !Array.isArray(fileIds) || !fileIds.length) return;
+  const productFolderName = fileIds.length > 1 ? row.title : '';
+  const categoryName = category.drive_folder_name || category.name;
+
+  for (let i = 0; i < fileIds.length; i += 1) {
+    const fid = fileIds[i];
+    await moveDriveFileToCategory(fid, category.slug, categoryName, productFolderName);
+    const targetName = i === 0 ? row.title : `${row.title}-${i + 1}`;
+    await renameDriveFile(fid, targetName);
   }
 }
 
@@ -888,7 +989,7 @@ async function getShortLivedPickerToken() {
   const tokenRes = await oauth2Client.getAccessToken();
   const accessToken = typeof tokenRes === 'string' ? tokenRes : tokenRes?.token;
   if (!accessToken) {
-    const err = new Error('Unable to obtain a short-lived Google OAuth access token.');
+    const err = new Error('Unable to obtain a temporary media access token.');
     err.status = 502;
     throw err;
   }
@@ -903,13 +1004,17 @@ module.exports = {
   DRIVE_ROOT_NAME,
   CATEGORY_FOLDER_DEFINITIONS,
   LEADERSHIP_SUBFOLDERS,
+  getDriveClient,
   buildPublicImageUrl,
   buildSafeAssetFileName,
+  sanitizeProductFolderName,
   ensureFolderHierarchy,
   resolveTargetFolder,
   uploadImageToDrive,
   renameDriveFile,
   moveDriveFileToCategory,
+  syncProductMediaStructure,
+  cleanupEmptyProductSubfolders,
   listDriveImages,
   registerPickerSelection,
   streamApprovedDriveImage,

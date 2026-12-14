@@ -49,7 +49,7 @@ function formatProfile(row) {
 
 router.get('/', async (_req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { data, error } = await sb
     .from('leadership_profiles')
@@ -71,7 +71,7 @@ router.get('/', async (_req, res) => {
 
 async function handleUpdateLeadership(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const payload = { ...req.body };
   if (req.params.slot !== undefined) {

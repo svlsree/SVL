@@ -13,7 +13,7 @@ const router = express.Router();
 
 router.get('/dashboard', requireAdmin, async (_req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const [
     catCountRes,
@@ -66,7 +66,7 @@ router.get('/dashboard', requireAdmin, async (_req, res) => {
 
 router.get('/sync-operations', requireAdmin, async (_req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { data, error } = await sb
     .from('drive_sync_operations')
@@ -80,7 +80,7 @@ router.get('/sync-operations', requireAdmin, async (_req, res) => {
 
 router.post('/reconcile', requireAdmin, async (_req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { data: pending } = await sb
     .from('drive_sync_operations')

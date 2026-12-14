@@ -4,11 +4,10 @@ const { attachOptionalAdmin, getSupabaseAdmin, requireAdmin } = require('../lib/
 const {
   buildPublicImageUrl,
   ensureFolderHierarchy,
-  moveDriveFileToCategory,
   queueSyncOperation,
-  renameDriveFile,
   resolveTargetFolder,
-  safeDeleteDriveFile
+  safeDeleteDriveFile,
+  syncProductMediaStructure
 } = require('../services/driveService');
 const logger = require('../lib/logger');
 
@@ -180,7 +179,7 @@ async function fetchAllProductRows(sb, { includeDrafts = false, categoryId = nul
 router.get('/categories', attachOptionalAdmin, async (req, res) => {
   res.setHeader('Cache-Control', 'no-store, max-age=0');
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const includeInactive = Boolean(req.admin && req.query.includeInactive === 'true');
   let catQuery = sb
@@ -243,7 +242,7 @@ router.post('/categories', requireAdmin, async (_req, res) => {
 
 async function handleUpdateCategory(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const idOrSlug = req.params.id;
   const isNumeric = /^\d+$/.test(String(idOrSlug));
@@ -388,26 +387,16 @@ async function reorderCategoryProducts(sb, categoryId, movedProductId = null, ta
   }
 }
 
-async function syncProductDriveMetadata(row, category, { movedCategory = false, renamedTitle = false, fileIdsReplaced = false } = {}) {
+async function syncProductDriveMetadata(row, category) {
   const fileIds = collectProductFileIds(row);
-  if (!fileIds.length) return;
-
-  for (let i = 0; i < fileIds.length; i++) {
-    const fid = fileIds[i];
-    if (movedCategory && category) {
-      await moveDriveFileToCategory(fid, category.slug, category.drive_folder_name || category.name);
-    }
-    if (renamedTitle || fileIdsReplaced) {
-      const targetName = i === 0 ? row.title : `${row.title}-${i + 1}`;
-      await renameDriveFile(fid, targetName);
-    }
-  }
+  if (!fileIds.length || !category) return;
+  await syncProductMediaStructure(row, category, fileIds);
 }
 
 router.get('/products', attachOptionalAdmin, async (req, res) => {
   res.setHeader('Cache-Control', 'no-store, max-age=0');
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const includeDrafts = Boolean(req.admin && req.query.includeDrafts === 'true');
   const categorySlug = String(req.query.category || req.query.categorySlug || '').trim();
@@ -445,7 +434,7 @@ router.get('/products', attachOptionalAdmin, async (req, res) => {
 
 router.get('/products/:id', attachOptionalAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const row = await findProductRow(sb, req.params.id);
   if (!row) return res.status(404).json({ ok: false, error: 'Product not found.' });
@@ -464,7 +453,7 @@ router.get('/products/:id', attachOptionalAdmin, async (req, res) => {
 
 async function handleCreateProduct(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const parsed = productPayloadSchema.safeParse(req.body || {});
   if (!parsed.success) {
@@ -546,7 +535,7 @@ async function handleCreateProduct(req, res) {
 
 async function handleUpdateProduct(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const parsed = productPayloadSchema.safeParse(req.body || {});
   if (!parsed.success) {
@@ -646,10 +635,7 @@ async function handleUpdateProduct(req, res) {
     .maybeSingle();
 
   const movedCategory = existing.category_id !== updated.category_id;
-  const renamedTitle = existing.title !== updated.title;
-  const fileIdsReplaced = oldIds.some((id) => !newIdSet.has(id)) || collectProductFileIds(updated).some((id) => !oldIds.includes(id));
-
-  await syncProductDriveMetadata(updated, category, { movedCategory, renamedTitle, fileIdsReplaced });
+  await syncProductDriveMetadata(updated, category);
 
   if (movedCategory) {
     await reorderCategoryProducts(sb, existing.category_id, null, null);
@@ -704,7 +690,7 @@ const bulkStatusSchema = z.object({
 
 async function handleBulkStatus(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const parsed = bulkStatusSchema.safeParse(req.body || {});
   if (!parsed.success) {
@@ -743,7 +729,7 @@ async function handleBulkStatus(req, res) {
 
 async function handleDeleteProduct(req, res) {
   const sb = getSupabaseAdmin();
-  if (!sb) return res.status(503).json({ ok: false, error: 'Supabase not configured.' });
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const singleKey = req.params.id || req.body?.id || req.body?.slug;
   const bulkKeys = Array.isArray(req.body?.ids) ? req.body.ids : singleKey ? [singleKey] : [];

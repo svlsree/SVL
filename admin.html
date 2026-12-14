@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>SVL Admin Console — Secure CMS &amp; Google Drive Portal</title>
+  <title>SVL Admin Console — Catalog &amp; Storefront Portal</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
 
@@ -18,7 +18,7 @@
 </head>
 <body class="admin-body">
   <!-- ========================================================================
-       ADMIN LOGIN GATE (SUPABASE AUTH + BACKEND ADMIN VERIFICATION)
+       ADMIN LOGIN GATE (AUTHORIZED ADMIN ACCESS)
        ======================================================================== -->
   <section class="admin-auth-screen" id="admin-auth-screen" aria-label="Admin Portal Login">
     <div class="admin-auth-shell">
@@ -32,10 +32,10 @@
 
       <div class="admin-auth-card">
         <div class="admin-auth-head">
-          <span class="admin-kicker">SVL ADMIN CONSOLE &bull; SUPABASE AUTHENTICATED</span>
+          <span class="admin-kicker">SVL ADMIN CONSOLE &bull; AUTHORIZED ACCESS</span>
           <h1 id="admin-auth-heading">Sign In to Manage Storefront</h1>
           <p id="admin-auth-subcopy">
-            Authorized administrator access only. Sessions are verified against Supabase Auth and backend admin role checks.
+            Authorized administrator access only. Sign in with your verified SVL administrator credentials.
           </p>
         </div>
 
@@ -112,7 +112,7 @@
           <img src="SVL Logo.png" alt="SVL Machines">
           <div>
             <strong>SVL Admin Portal</strong>
-            <span>CMS &bull; Drive &bull; Supabase</span>
+            <span>Catalog &bull; Orders &bull; Media</span>
           </div>
         </div>
 
@@ -206,7 +206,7 @@
                   <span class="admin-kicker" id="active-cat-code">PRODUCT CATEGORY 01</span>
                   <h3>Edit Category</h3>
                 </div>
-                <span class="admin-permanent-note" id="active-cat-drive-badge">Google Drive Linked</span>
+                <span class="admin-permanent-note" id="active-cat-drive-badge">Active Category</span>
               </div>
 
               <div class="admin-form-grid-2">
@@ -251,7 +251,7 @@
             <form class="admin-card admin-add-product-card" id="admin-add-product-form">
               <div class="admin-card-head">
                 <div>
-                  <span class="admin-kicker">ADD PRODUCT &bull; STORED IN GOOGLE DRIVE &amp; SUPABASE</span>
+                  <span class="admin-kicker">ADD PRODUCT &bull; STOREFRONT &amp; MEDIA LIBRARY</span>
                   <h3>Add New Product</h3>
                 </div>
                 <span class="admin-target-cat-pill" id="add-prod-target-cat">Agricultural &amp; Farm Equipment</span>
@@ -294,20 +294,24 @@
               </div>
 
               <div class="admin-field">
-                <label>Product Images (Uploaded Directly to Google Drive)</label>
-                <div class="admin-upload-actions-bar" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+                <label>Product Images (Select to Crop, Arrange Order &amp; Save Product)</label>
+                <div class="admin-upload-actions-bar">
                   <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
-                    <i class="fas fa-cloud-arrow-up" aria-hidden="true"></i>
-                    <span>Upload Image</span>
+                    <i class="fas fa-crop-simple" aria-hidden="true"></i>
+                    <span>Select &amp; Crop Images</span>
                     <input type="file" id="new-prod-images" accept="image/png,image/jpeg,image/webp" multiple hidden>
                   </label>
                   <button type="button" class="admin-btn-ghost admin-btn-sm" id="new-prod-preview-btn">
                     <i class="fas fa-eye" aria-hidden="true"></i>
                     <span>Preview Before Saving</span>
                   </button>
+                  <button type="button" class="admin-btn-ghost admin-btn-sm" id="new-prod-reset-btn" hidden>
+                    <i class="fas fa-rotate-left" aria-hidden="true"></i>
+                    <span>Cancel / Clear</span>
+                  </button>
                 </div>
                 <div id="new-prod-upload-progress" class="admin-progress-text" hidden></div>
-                <div class="admin-preview-strip" id="new-prod-previews"></div>
+                <div class="admin-media-order-grid" id="new-prod-previews"></div>
               </div>
 
               <div class="admin-card-actions-end" style="gap:8px;">
@@ -369,7 +373,7 @@
 
               <div class="admin-products-meta">
                 <span id="admin-prod-count-label">Showing 0 live products</span>
-                <span>Images are stored in Google Drive; replacing or removing updates Drive automatically.</span>
+                <span>All product images and edits apply only after saving.</span>
               </div>
 
               <div class="admin-product-grid" id="admin-product-grid"></div>
@@ -387,7 +391,7 @@
             <span class="admin-kicker">HOMEPAGE EXECUTIVE LEADERSHIP (#LEADERSHIP)</span>
             <h3>Edit the 3 Permanent Leadership Profiles</h3>
             <p>
-              Upload photos into Google Drive (<code>SVL Machines/Leadership Profiles/</code>) or pick existing Drive photos, edit names, designations, descriptions, tags, and display order.
+              Upload and crop leadership portraits, preview changes, and click Save Profile to publish updates to the website.
             </p>
           </div>
         </div>
@@ -530,21 +534,23 @@
         </div>
 
         <div class="admin-field">
-          <label>Gallery &amp; Primary Product Image (Google Drive)</label>
-          <div class="admin-edit-gallery-actions" style="flex-wrap:wrap;">
+          <label>Product Gallery &amp; Primary Image (Reorder or Crop; Click Save Changes to Apply)</label>
+          <div class="admin-edit-gallery-actions">
             <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>Replace Primary (Upload)</span>
+              <i class="fas fa-crop-simple" aria-hidden="true"></i>
+              <span>Replace Primary (Crop)</span>
               <input type="file" id="edit-prod-replace-primary" accept="image/png,image/jpeg,image/webp" hidden>
             </label>
             <label class="admin-btn-ghost admin-btn-sm admin-file-btn">
               <i class="fas fa-plus" aria-hidden="true"></i>
-              <span>Add Gallery Images</span>
+              <span>Add &amp; Crop Images</span>
               <input type="file" id="edit-prod-add-gallery" accept="image/png,image/jpeg,image/webp" multiple hidden>
             </label>
           </div>
-          <div class="admin-edit-gallery-grid" id="edit-prod-gallery-grid"></div>
+          <div class="admin-media-order-grid" id="edit-prod-gallery-grid"></div>
         </div>
+
+        <div id="edit-prod-save-progress" class="admin-progress-text" hidden></div>
 
         <div class="admin-modal-footer">
           <button type="button" class="admin-btn-ghost" id="edit-prod-preview-btn">
@@ -552,7 +558,7 @@
             <span>Preview</span>
           </button>
           <button type="button" class="admin-btn-ghost" id="edit-prod-cancel-btn">Cancel</button>
-          <button type="submit" class="admin-btn-primary">
+          <button type="submit" class="admin-btn-primary" id="edit-prod-save-btn">
             <i class="fas fa-floppy-disk" aria-hidden="true"></i>
             <span>Save Changes</span>
           </button>
@@ -576,6 +582,77 @@
         </button>
       </div>
       <div class="admin-modal-body" id="preview-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: DEDICATED IMAGE CROPPER (ZOOM + MOVE + ASPECT RATIO PREVIEW)
+       ======================================================================== -->
+  <div class="admin-modal-backdrop admin-crop-backdrop" id="admin-crop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="crop-modal-title">
+    <div class="admin-modal-card admin-modal-card-lg admin-crop-card">
+      <div class="admin-modal-header">
+        <div>
+          <span class="admin-kicker" id="crop-modal-kicker">CROP IMAGE</span>
+          <h3 id="crop-modal-title">Adjust Framing &amp; Zoom</h3>
+        </div>
+        <button type="button" class="admin-modal-close" id="crop-modal-close" aria-label="Close cropper">
+          <i class="fas fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="admin-modal-body">
+        <div class="admin-crop-workspace">
+          <div class="admin-crop-stage-col">
+            <div class="admin-crop-canvas-wrap" id="crop-canvas-wrap">
+              <canvas id="crop-main-canvas"></canvas>
+              <div class="admin-crop-grid-overlay" aria-hidden="true"></div>
+            </div>
+            <p class="admin-crop-hint">
+              <i class="fas fa-hand-pointer" aria-hidden="true"></i>
+              <span>Drag to move image &bull; Mouse wheel or slider to zoom &bull; Arrow keys to fine-tune</span>
+            </p>
+          </div>
+
+          <div class="admin-crop-sidebar">
+            <div class="admin-crop-badge" id="crop-aspect-label">Square 1:1 Product Frame</div>
+
+            <div class="admin-crop-preview-box">
+              <span class="admin-crop-sub-label">Result Preview</span>
+              <canvas id="crop-preview-canvas"></canvas>
+            </div>
+
+            <div class="admin-field">
+              <div class="admin-crop-zoom-head">
+                <label for="crop-zoom-range">Zoom</label>
+                <span class="tabular-nums" id="crop-zoom-value">100%</span>
+              </div>
+              <div class="admin-crop-zoom-row">
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="crop-zoom-out-btn" aria-label="Zoom out">
+                  <i class="fas fa-minus" aria-hidden="true"></i>
+                </button>
+                <input type="range" id="crop-zoom-range" class="admin-crop-range" min="0.75" max="4" step="0.02" value="1">
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="crop-zoom-in-btn" aria-label="Zoom in">
+                  <i class="fas fa-plus" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="admin-btn-ghost admin-btn-sm admin-btn-full" id="crop-reset-btn">
+              <i class="fas fa-arrows-to-dot" aria-hidden="true"></i>
+              <span>Reset Alignment</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-modal-footer">
+          <button type="button" class="admin-btn-ghost" id="crop-skip-btn" hidden>Skip</button>
+          <button type="button" class="admin-btn-ghost" id="crop-cancel-btn">Cancel</button>
+          <button type="button" class="admin-btn-primary" id="crop-accept-btn">
+            <i class="fas fa-check" aria-hidden="true"></i>
+            <span>Okay</span>
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
