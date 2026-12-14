@@ -96,8 +96,12 @@ export async function openCropQueue(files, options = {}) {
     throw new Error("Image cropper controls are unavailable.");
   }
 
-  const viewW = aspectRatio >= 1 ? CANVAS_MAX_BOX : Math.round(CANVAS_MAX_BOX * aspectRatio);
-  const viewH = aspectRatio >= 1 ? Math.round(CANVAS_MAX_BOX / aspectRatio) : CANVAS_MAX_BOX;
+  const maxBox = Math.min(
+    CANVAS_MAX_BOX,
+    Math.max(230, (window.innerWidth || CANVAS_MAX_BOX) - 76)
+  );
+  const viewW = aspectRatio >= 1 ? maxBox : Math.round(maxBox * aspectRatio);
+  const viewH = aspectRatio >= 1 ? Math.round(maxBox / aspectRatio) : maxBox;
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
   mainCanvas.width = Math.round(viewW * dpr);

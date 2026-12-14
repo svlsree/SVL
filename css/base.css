@@ -259,6 +259,8 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 7px;
+  white-space: nowrap;
+  flex-shrink: 0;
   background: #F4F8FF;
   color: #1E3A8A;
   border: 1px solid rgba(7, 92, 203, 0.22);
@@ -521,10 +523,13 @@ ul {
   top: 100%;
   left: 0;
   right: 0;
+  max-height: calc(100dvh - var(--nav-height));
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: #061224;
   border-bottom: 1px solid var(--line-cyan);
   box-shadow: 0 28px 64px rgba(0, 0, 0, 0.85);
-  padding: 16px 20px 24px;
+  padding: 14px 16px calc(22px + env(safe-area-inset-bottom));
   z-index: 999;
 }
 
@@ -725,4 +730,66 @@ ul {
   font-size: 12px;
   color: var(--text-muted);
   margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 60px;
+  }
+  .container {
+    padding-inline: 14px;
+  }
+  #page-content {
+    padding-top: calc(var(--nav-height) + 44px);
+  }
+  .top-bar {
+    max-height: 56px;
+  }
+  .top-bar-inner {
+    min-height: 36px;
+    padding-block: 4px;
+    gap: 8px;
+  }
+  .top-bar .contact-info {
+    gap: 3px 10px;
+    font-size: 11px;
+    min-width: 0;
+  }
+  .rfq-pill-btn {
+    padding: 4px 10px;
+    min-height: 30px;
+    font-size: 11.5px;
+  }
+  .header-inner {
+    gap: 10px;
+  }
+  .brand-logo img {
+    height: 36px;
+  }
+  .icon-btn,
+  .hamburger-btn {
+    width: 42px;
+    height: 42px;
+  }
+  .hero-section {
+    min-height: auto;
+    padding-block: 26px 34px;
+  }
+  .hero-kicker {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .hero-title {
+    font-size: clamp(2rem, 8.8vw, 2.75rem);
+    margin-bottom: 14px;
+  }
+  .hero-cta-row {
+    gap: 10px;
+  }
+  .hero-cta-row > a {
+    width: 100%;
+    min-height: 46px;
+    justify-content: center;
+  }
 }

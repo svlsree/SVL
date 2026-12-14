@@ -472,8 +472,20 @@ function switchAdminTab(tabName) {
 document.querySelectorAll(".admin-nav-btn").forEach((btn) => {
   btn.addEventListener("click", () => switchAdminTab(btn.dataset.adminTab));
 });
-document.getElementById("admin-mobile-menu-btn")?.addEventListener("click", () => {
-  document.getElementById("admin-sidebar")?.classList.toggle("is-open");
+const adminSidebarEl = document.getElementById("admin-sidebar");
+const adminMenuBtnEl = document.getElementById("admin-mobile-menu-btn");
+adminMenuBtnEl?.addEventListener("click", (e) => {
+  e.stopPropagation();
+  adminSidebarEl?.classList.toggle("is-open");
+});
+document.addEventListener("click", (e) => {
+  if (
+    adminSidebarEl?.classList.contains("is-open") &&
+    !adminSidebarEl.contains(e.target) &&
+    !adminMenuBtnEl?.contains(e.target)
+  ) {
+    adminSidebarEl.classList.remove("is-open");
+  }
 });
 
 // ============================================================================

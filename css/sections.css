@@ -2474,17 +2474,20 @@
     display: none;
   }
   .top-bar .contact-info {
-    gap: 10px;
-    font-size: 11.5px;
+    gap: 3px 10px;
+    font-size: 11px;
   }
   .hero-metrics,
   .reach-stats,
   .dual-meta-grid,
   .form-grid-2,
   .leadership-grid,
-  .footer-grid,
-  .footer-cat-list {
+  .footer-grid {
     grid-template-columns: 1fr;
+  }
+  .footer-cat-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 12px;
   }
   .icon-dock-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2492,6 +2495,106 @@
   .stage-bottom-hud {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .ed-dispatch-card {
+    padding: 18px 16px;
+    border-radius: 18px;
+  }
+  .ed-cover-stage {
+    gap: 6px;
+  }
+  .ed-arrow-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .ed-cta-group {
+    width: 100%;
+  }
+  .ed-cta-group > * {
+    flex: 1 1 130px;
+    min-height: 44px;
+    justify-content: center;
+  }
+  .svl-marquee-title {
+    font-size: clamp(1.15rem, 4.8vw, 1.45rem);
+  }
+  .svl-marquee-item {
+    width: 176px;
+  }
+  .svl-marquee-img-box {
+    height: 128px;
+  }
+  .svl-quick-modal-backdrop {
+    padding: 10px;
+  }
+  .svl-quick-modal-card {
+    padding: 16px;
+    border-radius: 16px;
+    gap: 14px;
+  }
+  .svl-quick-modal-close {
+    width: 40px;
+    height: 40px;
+  }
+  .svl-quick-modal-media {
+    max-height: 200px;
+  }
+  .svl-quick-thumb-btn {
+    width: 48px;
+    height: 48px;
+  }
+  .svl-quick-field input,
+  .svl-quick-field textarea,
+  .form-field input,
+  .form-field select,
+  .form-field textarea,
+  .search-modal-top input {
+    font-size: 16px;
+  }
+  .quote-form {
+    padding: 18px 16px;
+  }
+  .search-modal {
+    padding: 12px 10px;
+  }
+  .search-modal-card {
+    padding: 14px;
+  }
+  .search-close-btn {
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .search-results {
+    max-height: 68dvh;
+  }
+  .search-result-item {
+    padding: 10px;
+    gap: 10px;
+  }
+  .svl-floating-toast {
+    max-width: calc(100vw - 24px);
+    bottom: max(18px, env(safe-area-inset-bottom));
+    font-size: 13px;
+    padding: 10px 16px;
+    text-align: center;
+  }
+  .site-footer {
+    padding-top: 38px;
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .footer-grid {
+    gap: 22px;
+    padding-bottom: 24px;
+  }
+  .footer-cat-list a,
+  .footer-links-list a {
+    display: inline-block;
+    padding-block: 5px;
+    font-size: 12.5px;
+  }
+  .footer-social-row a {
+    width: 40px;
+    height: 40px;
   }
 }
 

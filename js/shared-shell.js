@@ -372,16 +372,27 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   const mobileDrawer = document.getElementById("mobile-drawer");
   const hamburgerBtn = document.getElementById("hamburger-btn");
   if (hamburgerBtn && mobileDrawer) {
-    hamburgerBtn.addEventListener("click", () => {
+    const closeDrawer = () => {
+      if (!mobileDrawer.classList.contains("is-open")) return;
+      mobileDrawer.classList.remove("is-open");
+      hamburgerBtn.setAttribute("aria-expanded", "false");
+    };
+    hamburgerBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const open = !mobileDrawer.classList.contains("is-open");
       mobileDrawer.classList.toggle("is-open", open);
       hamburgerBtn.setAttribute("aria-expanded", String(open));
     });
     mobileDrawer.querySelectorAll("a").forEach((a) => {
-      a.addEventListener("click", () => {
-        mobileDrawer.classList.remove("is-open");
-        hamburgerBtn.setAttribute("aria-expanded", "false");
-      });
+      a.addEventListener("click", closeDrawer);
+    });
+    document.addEventListener("click", (e) => {
+      if (!mobileDrawer.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+        closeDrawer();
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeDrawer();
     });
   }
 
