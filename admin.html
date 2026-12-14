@@ -197,56 +197,8 @@
             <div class="admin-cat-list" id="admin-cat-list"></div>
           </div>
 
-          <!-- Right Area: Category Edit + Add Product + Product Grid -->
+          <!-- Right Area: Add Product + Product Grid -->
           <div class="admin-cat-stage">
-            <!-- Category Details Card -->
-            <form class="admin-card admin-cat-edit-card" id="admin-cat-rename-form">
-              <div class="admin-card-head">
-                <div>
-                  <span class="admin-kicker" id="active-cat-code">PRODUCT CATEGORY 01</span>
-                  <h3>Edit Category</h3>
-                </div>
-                <span class="admin-permanent-note" id="active-cat-drive-badge">Active Category</span>
-              </div>
-
-              <div class="admin-form-grid-2">
-                <div class="admin-field">
-                  <label for="cat-edit-title">Category Name</label>
-                  <input type="text" id="cat-edit-title" required>
-                </div>
-                <div class="admin-field">
-                  <label for="cat-edit-tagline">Category Subtitle / Tagline</label>
-                  <input type="text" id="cat-edit-tagline">
-                </div>
-              </div>
-
-              <div class="admin-form-grid-2" style="margin-top:10px;">
-                <div class="admin-field">
-                  <label for="cat-edit-description">Category Description</label>
-                  <input type="text" id="cat-edit-description">
-                </div>
-                <div class="admin-form-grid-2">
-                  <div class="admin-field">
-                    <label for="cat-edit-order">Display Order</label>
-                    <input type="number" id="cat-edit-order" min="1" max="11">
-                  </div>
-                  <div class="admin-field" style="display:flex;align-items:flex-end;">
-                    <label class="admin-toggle-line" style="margin:0;">
-                      <input type="checkbox" id="cat-edit-active" checked>
-                      <span>Active on Website</span>
-                    </label>
-                  </div>
-                </div>
-              </div>
-
-              <div class="admin-card-actions-end" style="gap:8px;">
-                <button type="submit" class="admin-btn-primary">
-                  <i class="fas fa-floppy-disk" aria-hidden="true"></i>
-                  <span>Save Category</span>
-                </button>
-              </div>
-            </form>
-
             <!-- Add New Product Form Card -->
             <form class="admin-card admin-add-product-card" id="admin-add-product-form">
               <div class="admin-card-head">
@@ -281,8 +233,8 @@
                   <div class="admin-field">
                     <label for="new-prod-status">Publish Status</label>
                     <select id="new-prod-status" class="admin-select">
-                      <option value="published">Published (Live)</option>
-                      <option value="draft">Save as Draft</option>
+                      <option value="published">Published</option>
+                      <option value="draft">Draft</option>
                     </select>
                   </div>
                 </div>
@@ -310,7 +262,15 @@
                     <span>Cancel / Clear</span>
                   </button>
                 </div>
-                <div id="new-prod-upload-progress" class="admin-progress-text" hidden></div>
+                <div id="new-prod-progress-box" class="admin-process-box" hidden aria-live="polite">
+                  <div class="admin-process-head">
+                    <span id="new-prod-progress-label" class="admin-process-label">Preparing...</span>
+                    <span id="new-prod-progress-pct" class="admin-process-pct tabular-nums">0%</span>
+                  </div>
+                  <div class="admin-process-track">
+                    <div id="new-prod-progress-fill" class="admin-process-fill"></div>
+                  </div>
+                </div>
                 <div class="admin-media-order-grid" id="new-prod-previews"></div>
               </div>
 
@@ -550,7 +510,15 @@
           <div class="admin-media-order-grid" id="edit-prod-gallery-grid"></div>
         </div>
 
-        <div id="edit-prod-save-progress" class="admin-progress-text" hidden></div>
+        <div id="edit-prod-progress-box" class="admin-process-box" hidden aria-live="polite">
+          <div class="admin-process-head">
+            <span id="edit-prod-progress-label" class="admin-process-label">Preparing...</span>
+            <span id="edit-prod-progress-pct" class="admin-process-pct tabular-nums">0%</span>
+          </div>
+          <div class="admin-process-track">
+            <div id="edit-prod-progress-fill" class="admin-process-fill"></div>
+          </div>
+        </div>
 
         <div class="admin-modal-footer">
           <button type="button" class="admin-btn-ghost" id="edit-prod-preview-btn">
@@ -671,6 +639,44 @@
         </button>
       </div>
       <div class="admin-modal-body" id="req-detail-body"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL: CONFIRMATION & REAL-TIME ACTION PROCESS
+       ======================================================================== -->
+  <div class="admin-modal-backdrop admin-confirm-backdrop" id="admin-confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="admin-modal-card admin-confirm-card">
+      <div class="admin-modal-header">
+        <div>
+          <span class="admin-kicker" id="confirm-modal-kicker">CONFIRM ACTION</span>
+          <h3 id="confirm-modal-title">Confirm Product Action</h3>
+        </div>
+        <button type="button" class="admin-modal-close" id="confirm-modal-close" aria-label="Close confirmation">
+          <i class="fas fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="admin-modal-body">
+        <p class="admin-confirm-msg" id="confirm-modal-message">Are you sure you want to continue?</p>
+
+        <div id="confirm-modal-progress-box" class="admin-process-box" hidden aria-live="polite">
+          <div class="admin-process-head">
+            <span id="confirm-modal-progress-label" class="admin-process-label">Processing...</span>
+            <span id="confirm-modal-progress-pct" class="admin-process-pct tabular-nums">0%</span>
+          </div>
+          <div class="admin-process-track">
+            <div id="confirm-modal-progress-fill" class="admin-process-fill"></div>
+          </div>
+        </div>
+
+        <div class="admin-confirm-error" id="confirm-modal-error" hidden role="alert"></div>
+
+        <div class="admin-modal-footer">
+          <button type="button" class="admin-btn-ghost" id="confirm-modal-cancel-btn">Cancel</button>
+          <button type="button" class="admin-btn-primary" id="confirm-modal-okay-btn">Okay</button>
+        </div>
+      </div>
     </div>
   </div>
 

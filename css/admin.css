@@ -294,7 +294,7 @@ textarea:focus-visible {
    ========================================================================== */
 .admin-app {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-columns: 248px minmax(0, 1fr);
   min-height: 100dvh;
 }
 
@@ -619,8 +619,8 @@ textarea:focus-visible {
    ========================================================================== */
 .admin-catalog-layout {
   display: grid;
-  grid-template-columns: 310px minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: 274px minmax(0, 1fr);
+  gap: 18px;
   align-items: start;
 }
 
@@ -628,10 +628,10 @@ textarea:focus-visible {
   background: rgba(8, 22, 42, 0.88);
   border: 1px solid var(--line-strong);
   border-radius: 16px;
-  padding: 16px;
+  padding: 12px;
   position: sticky;
-  top: 20px;
-  max-height: calc(100dvh - 40px);
+  top: 16px;
+  max-height: calc(100dvh - 32px);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -642,11 +642,12 @@ textarea:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 12px;
+  flex-shrink: 0;
+  margin-bottom: 10px;
 }
 
 .admin-panel-head h3 {
-  font-size: 15px;
+  font-size: 14.5px;
   color: var(--white);
 }
 
@@ -663,18 +664,20 @@ textarea:focus-visible {
 .admin-cat-list {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 5px;
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+  scrollbar-gutter: stable;
   padding-right: 6px;
+  padding-bottom: 10px;
   scrollbar-width: thin;
-  scrollbar-color: rgba(32, 184, 240, 0.55) rgba(255, 255, 255, 0.06);
+  scrollbar-color: rgba(32, 184, 240, 0.72) rgba(255, 255, 255, 0.06);
 }
 
 .admin-cat-list::-webkit-scrollbar {
-  width: 6px;
+  width: 7px;
 }
 
 .admin-cat-list::-webkit-scrollbar-track {
@@ -683,12 +686,12 @@ textarea:focus-visible {
 }
 
 .admin-cat-list::-webkit-scrollbar-thumb {
-  background: rgba(32, 184, 240, 0.55);
+  background: rgba(32, 184, 240, 0.72);
   border-radius: 999px;
 }
 
 .admin-cat-list::-webkit-scrollbar-thumb:hover {
-  background: rgba(32, 184, 240, 0.85);
+  background: rgba(32, 184, 240, 0.95);
 }
 
 .admin-cat-btn {
@@ -696,10 +699,10 @@ textarea:focus-visible {
   align-items: center;
   justify-content: space-between;
   flex-shrink: 0;
-  gap: 10px;
+  gap: 8px;
   width: 100%;
-  padding: 10px 12px;
-  border-radius: 11px;
+  padding: 7px 10px;
+  border-radius: 9px;
   border: 1px solid var(--line-subtle);
   background: rgba(4, 13, 26, 0.72);
   color: var(--text-body);
@@ -719,16 +722,17 @@ textarea:focus-visible {
 
 .admin-cat-btn-title {
   display: block;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--gold);
-  line-height: 1.3;
+  line-height: 1.25;
 }
 
 .admin-cat-btn-code {
   display: block;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 9.5px;
+  line-height: 1.15;
   color: var(--text-muted);
 }
 
@@ -737,7 +741,7 @@ textarea:focus-visible {
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  padding: 4px 8px;
+  padding: 3px 7px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
   color: var(--white);
@@ -2054,10 +2058,122 @@ textarea:focus-visible {
   border: 1px solid rgba(239, 68, 68, 0.35);
 }
 
+@media (max-height: 600px) {
+  .admin-cat-rail {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+  .admin-cat-list {
+    overflow-y: visible;
+    padding-right: 0;
+  }
+}
+
 .admin-progress-text {
   font-size: 12.5px;
   color: var(--cyan);
   margin: 4px 0 8px;
+}
+
+.admin-process-box {
+  margin-top: 8px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: rgba(4, 13, 26, 0.9);
+  border: 1px solid rgba(32, 184, 240, 0.36);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-process-box.is-done {
+  border-color: rgba(34, 197, 94, 0.55);
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.admin-process-box.is-error {
+  border-color: rgba(239, 68, 68, 0.55);
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.admin-process-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.admin-process-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.admin-process-box.is-done .admin-process-label {
+  color: #86EFAC;
+}
+
+.admin-process-box.is-error .admin-process-label {
+  color: #FCA5A5;
+}
+
+.admin-process-pct {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--cyan);
+}
+
+.admin-process-box.is-done .admin-process-pct {
+  color: #86EFAC;
+}
+
+.admin-process-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.admin-process-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--svl-blue-bright), var(--cyan));
+  transition: width 0.22s ease;
+}
+
+.admin-process-box.is-done .admin-process-fill {
+  background: #22C55E;
+}
+
+.admin-process-box.is-error .admin-process-fill {
+  background: #EF4444;
+}
+
+.admin-confirm-backdrop {
+  z-index: 190;
+}
+
+.admin-confirm-card {
+  width: min(460px, 100%);
+}
+
+.admin-confirm-msg {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-body);
+}
+
+.admin-confirm-error {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #FCA5A5;
+  font-size: 13px;
 }
 
 @media (max-width: 900px) {

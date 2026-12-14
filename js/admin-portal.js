@@ -2,6 +2,7 @@ import { escapeHtml } from "./shared-shell.js";
 import { openCropQueue } from "./admin-cropper.js";
 import {
   apiFetch,
+  apiUploadWithProgress,
   getCustomerPortalUrl,
   getSupabaseClient,
   resolveMediaUrl
@@ -67,6 +68,195 @@ function showToast(msg, isError = false) {
   toastTimer = window.setTimeout(() => {
     toastEl.hidden = true;
   }, 4200);
+}
+
+/**
+ * Real-time process tracker bound to a `.admin-process-box` element.
+ * Shows actual stage labels and completion percentages without fake delays.
+ */
+function createProcessTracker(boxEl) {
+  let hideTimer = null;
+  const labelEl = boxEl?.querySelector(".admin-process-label");
+  const pctEl = boxEl?.querySelector(".admin-process-pct");
+  const fillEl = boxEl?.querySelector(".admin-process-fill");
+
+  const applyState = (label, pct) => {
+    if (!boxEl) return;
+    const clamped = Math.max(0, Math.min(100, Math.round(Number(pct) || 0)));
+    boxEl.hidden = false;
+    if (labelEl) labelEl.textContent = String(label || "");
+    if (pctEl) pctEl.textContent = `${clamped}%`;
+    if (fillEl) fillEl.style.width = `${clamped}%`;
+  };
+
+  return {
+    start(label, pct = 0) {
+      window.clearTimeout(hideTimer);
+      if (!boxEl) return;
+      boxEl.classList.remove("is-done", "is-error");
+      applyState(label, pct);
+    },
+    update(label, pct) {
+      if (!boxEl) return;
+      boxEl.classList.remove("is-done", "is-error");
+      applyState(label, pct);
+    },
+    done(label, { autoHideMs = 0 } = {}) {
+      window.clearTimeout(hideTimer);
+      if (!boxEl) return;
+      boxEl.classList.remove("is-error");
+      boxEl.classList.add("is-done");
+      applyState(label, 100);
+      if (autoHideMs > 0) {
+        hideTimer = window.setTimeout(() => {
+          boxEl.hidden = true;
+          boxEl.classList.remove("is-done");
+        }, autoHideMs);
+      }
+    },
+    fail(label) {
+      window.clearTimeout(hideTimer);
+      if (!boxEl) return;
+      boxEl.classList.remove("is-done");
+      boxEl.classList.add("is-error");
+      applyState(label || "Action failed.", 100);
+    },
+    hide() {
+      window.clearTimeout(hideTimer);
+      if (!boxEl) return;
+      boxEl.hidden = true;
+      boxEl.classList.remove("is-done", "is-error");
+      if (fillEl) fillEl.style.width = "0%";
+      if (pctEl) pctEl.textContent = "0%";
+    }
+  };
+}
+
+let confirmBusy = false;
+
+/**
+ * Displays a confirmation popup before executing destructive or visibility changes.
+ * Transitions smoothly into an inline real-time progress bar after Okay is clicked.
+ */
+function openConfirmActionModal({
+  kicker = "CONFIRM ACTION",
+  title = "Confirm Action",
+  message = "Are you sure you want to continue?",
+  confirmLabel = "Okay",
+  confirmDanger = false,
+  task
+}) {
+  const modalEl = document.getElementById("admin-confirm-modal");
+  const kickerEl = document.getElementById("confirm-modal-kicker");
+  const titleEl = document.getElementById("confirm-modal-title");
+  const msgEl = document.getElementById("confirm-modal-message");
+  const progBoxEl = document.getElementById("confirm-modal-progress-box");
+  const errEl = document.getElementById("confirm-modal-error");
+  const cancelBtn = document.getElementById("confirm-modal-cancel-btn");
+  const okayBtn = document.getElementById("confirm-modal-okay-btn");
+  const closeBtn = document.getElementById("confirm-modal-close");
+
+  if (!modalEl || !okayBtn || !cancelBtn || !closeBtn) {
+    return Promise.resolve({ confirmed: false });
+  }
+
+  const tracker = createProcessTracker(progBoxEl);
+  tracker.hide();
+  confirmBusy = false;
+
+  if (kickerEl) kickerEl.textContent = kicker;
+  if (titleEl) titleEl.textContent = title;
+  if (msgEl) msgEl.textContent = message;
+  if (errEl) {
+    errEl.hidden = true;
+    errEl.textContent = "";
+  }
+
+  cancelBtn.disabled = false;
+  cancelBtn.textContent = "Cancel";
+  closeBtn.disabled = false;
+  okayBtn.hidden = false;
+  okayBtn.disabled = false;
+  okayBtn.textContent = confirmLabel;
+  okayBtn.className = confirmDanger ? "admin-btn-danger" : "admin-btn-primary";
+  modalEl.hidden = false;
+  okayBtn.focus();
+
+  return new Promise((resolve) => {
+    const cleanup = () => {
+      cancelBtn.removeEventListener("click", onCancel);
+      closeBtn.removeEventListener("click", onCancel);
+      okayBtn.removeEventListener("click", onOkay);
+      modalEl.removeEventListener("click", onBackdrop);
+      document.removeEventListener("keydown", onEsc, true);
+    };
+
+    const finish = (payload) => {
+      cleanup();
+      confirmBusy = false;
+      tracker.hide();
+      modalEl.hidden = true;
+      resolve(payload);
+    };
+
+    const onCancel = () => {
+      if (confirmBusy) return;
+      finish({ confirmed: false });
+    };
+
+    const onBackdrop = (e) => {
+      if (e.target === modalEl && !confirmBusy) {
+        onCancel();
+      }
+    };
+
+    const onEsc = (e) => {
+      if (e.key === "Escape" && !modalEl.hidden) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (!confirmBusy) onCancel();
+      }
+    };
+
+    const onOkay = async () => {
+      if (confirmBusy) return;
+      confirmBusy = true;
+      cancelBtn.disabled = true;
+      closeBtn.disabled = true;
+      okayBtn.disabled = true;
+      if (errEl) {
+        errEl.hidden = true;
+        errEl.textContent = "";
+      }
+
+      if (typeof task !== "function") {
+        finish({ confirmed: true });
+        return;
+      }
+
+      try {
+        const result = await task(tracker);
+        finish({ confirmed: true, result });
+      } catch (err) {
+        confirmBusy = false;
+        tracker.fail("Operation failed");
+        if (errEl) {
+          errEl.hidden = false;
+          errEl.textContent = err.message || "Unable to complete action.";
+        }
+        cancelBtn.disabled = false;
+        cancelBtn.textContent = "Close";
+        closeBtn.disabled = false;
+        okayBtn.hidden = true;
+      }
+    };
+
+    cancelBtn.addEventListener("click", onCancel);
+    closeBtn.addEventListener("click", onCancel);
+    okayBtn.addEventListener("click", onOkay);
+    modalEl.addEventListener("click", onBackdrop);
+    document.addEventListener("keydown", onEsc, true);
+  });
 }
 
 function showAuthError(msg) {
@@ -291,7 +481,7 @@ document.getElementById("admin-mobile-menu-btn")?.addEventListener("click", () =
 // ============================================================================
 async function uploadImageAsset(
   file,
-  { categorySlug = "", folderKey = "", productName = "", productFolderName = "" } = {}
+  { categorySlug = "", folderKey = "", productName = "", productFolderName = "", onProgress = null } = {}
 ) {
   const formData = new FormData();
   formData.append("image", file);
@@ -300,10 +490,9 @@ async function uploadImageAsset(
   if (productName) formData.append("productName", productName);
   if (productFolderName) formData.append("productFolderName", productFolderName);
 
-  const res = await apiFetch("/api/drive/upload", {
-    method: "POST",
+  const res = await apiUploadWithProgress("/api/drive/upload", formData, {
     auth: true,
-    body: formData
+    onProgress
   });
   return {
     fileId: res.asset.fileId,
@@ -312,24 +501,33 @@ async function uploadImageAsset(
   };
 }
 
-async function uploadStagedGallery(list, { categorySlug, productTitle, progressEl }) {
+async function uploadStagedGallery(list, { categorySlug, productTitle, tracker, startPct = 0, spanPct = 70 }) {
   const useSubfolder = list.length > 1;
   const resolved = [];
   let uploadCount = 0;
-  const localTotal = list.filter((x) => x.kind === "local").length;
+  const localTotal = list.filter((x) => x.kind === "local" && x.file).length;
 
   for (let i = 0; i < list.length; i += 1) {
     const item = list[i];
     if (item.kind === "local" && item.file) {
       uploadCount += 1;
-      if (progressEl) {
-        progressEl.hidden = false;
-        progressEl.textContent = `Uploading cropped image ${uploadCount} of ${localTotal}...`;
-      }
+      const currentNum = uploadCount;
+      const sliceBase = startPct + ((currentNum - 1) / localTotal) * spanPct;
+      const sliceSpan = spanPct / localTotal;
+
+      tracker?.update(`Uploading image ${currentNum} of ${localTotal}...`, sliceBase);
+
       const asset = await uploadImageAsset(item.file, {
         categorySlug,
         productName: i === 0 ? productTitle : `${productTitle}-${i + 1}`,
-        productFolderName: useSubfolder ? productTitle : ""
+        productFolderName: useSubfolder ? productTitle : "",
+        onProgress: (ratio) => {
+          const pct = Math.min(startPct + spanPct, sliceBase + ratio * sliceSpan);
+          tracker?.update(
+            `Uploading image ${currentNum} of ${localTotal} (${Math.round(ratio * 100)}%)...`,
+            pct
+          );
+        }
       });
       resolved.push({ fileId: asset.fileId, url: asset.url });
     } else if (item.url || item.fileId) {
@@ -471,6 +669,17 @@ function renderCategoryRail() {
       renderCatalogSection();
     });
   });
+
+  const activeBtn = listEl.querySelector(".admin-cat-btn.is-active");
+  if (activeBtn && listEl.scrollHeight > listEl.clientHeight) {
+    const top = activeBtn.offsetTop;
+    const bottom = top + activeBtn.offsetHeight;
+    if (top < listEl.scrollTop) {
+      listEl.scrollTop = top;
+    } else if (bottom > listEl.scrollTop + listEl.clientHeight) {
+      listEl.scrollTop = bottom - listEl.clientHeight;
+    }
+  }
 }
 
 function renderPendingAddPreviews() {
@@ -611,37 +820,55 @@ function renderProductCardsInto(grid, list, activeCat, { isDraftGrid = false, em
         }
       } else if (action === "toggle-pub") {
         const nextStatus = prod.status === "published" && prod.isActive ? "draft" : "published";
-        try {
-          await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
-            method: "PATCH",
-            auth: true,
-            body: { status: nextStatus, isActive: true }
-          });
-          showToast(
-            nextStatus === "draft"
-              ? `Moved "${prod.title}" to Saved Drafts.`
-              : `Published "${prod.title}" to live storefront.`
-          );
-          await loadAllAdminData();
-        } catch (err) {
-          showToast(err.message, true);
-        }
+        const isHiding = nextStatus === "draft";
+        await openConfirmActionModal({
+          kicker: isHiding ? "HIDE PRODUCT" : "PUBLISH PRODUCT",
+          title: isHiding ? "Hide Product from Storefront?" : "Publish Product to Live Storefront?",
+          message: isHiding
+            ? `Hide "${prod.title}" from the live website and move it into Saved Drafts?`
+            : `Publish "${prod.title}" to make it live on the website catalog?`,
+          confirmLabel: "Okay",
+          confirmDanger: false,
+          task: async (tracker) => {
+            tracker.start(isHiding ? "Hiding product..." : "Publishing product...", 30);
+            await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
+              method: "PATCH",
+              auth: true,
+              body: { status: nextStatus, isActive: true }
+            });
+            tracker.update(
+              isHiding ? "Moving to Saved Drafts..." : "Updating live catalog...",
+              78
+            );
+            await loadAllAdminData();
+            tracker.done(isHiding ? "Hidden in Drafts" : "Published");
+            showToast(
+              isHiding
+                ? `Moved "${prod.title}" to Saved Drafts.`
+                : `Published "${prod.title}" to live storefront.`
+            );
+          }
+        });
       } else if (action === "delete") {
-        const ok = window.confirm(
-          `Delete "${prod.title}" permanently from the catalog and media library?`
-        );
-        if (!ok) return;
-        try {
-          await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
-            method: "DELETE",
-            auth: true
-          });
-          uiState.selectedProductIds.delete(prod.slug);
-          showToast(`Deleted "${prod.title}".`);
-          await loadAllAdminData();
-        } catch (err) {
-          showToast(err.message, true);
-        }
+        await openConfirmActionModal({
+          kicker: "DELETE PRODUCT",
+          title: "Delete Product Permanently?",
+          message: `Permanently delete "${prod.title}" and its stored product images? This cannot be undone.`,
+          confirmLabel: "Okay",
+          confirmDanger: true,
+          task: async (tracker) => {
+            tracker.start("Deleting product and removing images...", 30);
+            await apiFetch(`/api/products/${encodeURIComponent(prod.slug)}`, {
+              method: "DELETE",
+              auth: true
+            });
+            uiState.selectedProductIds.delete(prod.slug);
+            tracker.update("Refreshing catalog...", 78);
+            await loadAllAdminData();
+            tracker.done("Deleted");
+            showToast(`Deleted "${prod.title}".`);
+          }
+        });
       }
     });
   });
@@ -657,16 +884,8 @@ function renderCatalogSection() {
   const activeCat = getSelectedCategory();
   if (!activeCat) return;
 
-  document.getElementById("active-cat-code").textContent = `PRODUCT CATEGORY ${activeCat.code}`;
-  document.getElementById("active-cat-drive-badge").textContent = activeCat.isActive
-    ? "Active Category"
-    : "Hidden Category";
-  document.getElementById("cat-edit-title").value = activeCat.name;
-  document.getElementById("cat-edit-tagline").value = activeCat.tagline || "";
-  document.getElementById("cat-edit-description").value = activeCat.description || "";
-  document.getElementById("cat-edit-order").value = String(activeCat.displayOrder ?? 0);
-  document.getElementById("cat-edit-active").checked = Boolean(activeCat.isActive);
-  document.getElementById("add-prod-target-cat").textContent = activeCat.name;
+  const targetCatEl = document.getElementById("add-prod-target-cat");
+  if (targetCatEl) targetCatEl.textContent = activeCat.name;
 
   const { allDrafts, liveVisible, draftVisible } = getCategoryVisibleSlices(activeCat);
 
@@ -705,35 +924,14 @@ function renderCatalogSection() {
   updateSelectionUi(uiState.showCategoryDrafts ? [...liveVisible, ...draftVisible] : liveVisible);
 }
 
-// Edit Category
-document.getElementById("admin-cat-rename-form")?.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const activeCat = getSelectedCategory();
-  if (!activeCat) return;
-  try {
-    await apiFetch(`/api/categories/${encodeURIComponent(activeCat.slug)}`, {
-      method: "PATCH",
-      auth: true,
-      body: {
-        name: document.getElementById("cat-edit-title")?.value.trim(),
-        tagline: document.getElementById("cat-edit-tagline")?.value.trim(),
-        description: document.getElementById("cat-edit-description")?.value.trim(),
-        displayOrder: Number(document.getElementById("cat-edit-order")?.value || 0),
-        isActive: Boolean(document.getElementById("cat-edit-active")?.checked)
-      }
-    });
-    showToast("Category saved.");
-    await loadAllAdminData();
-  } catch (err) {
-    showToast(err.message, true);
-  }
-});
-
 // Add Product Image Selection & Cropper Staging (uploads only when Save Product / Save as Draft is clicked)
+const newProdTracker = createProcessTracker(document.getElementById("new-prod-progress-box"));
+
 document.getElementById("new-prod-category")?.addEventListener("change", (e) => {
   const chosen = uiState.categories.find((c) => c.slug === e.target.value);
-  if (chosen) {
-    document.getElementById("add-prod-target-cat").textContent = chosen.name;
+  const targetCatEl = document.getElementById("add-prod-target-cat");
+  if (chosen && targetCatEl) {
+    targetCatEl.textContent = chosen.name;
   }
 });
 
@@ -763,6 +961,7 @@ document.getElementById("new-prod-images")?.addEventListener("change", async (e)
 document.getElementById("new-prod-reset-btn")?.addEventListener("click", () => {
   revokeLocalListUrls(uiState.pendingAddImages);
   uiState.pendingAddImages = [];
+  newProdTracker.hide();
   document.getElementById("admin-add-product-form")?.reset();
   const catSel = document.getElementById("new-prod-category");
   if (catSel && uiState.selectedCategorySlug) catSel.value = uiState.selectedCategorySlug;
@@ -804,21 +1003,31 @@ async function submitNewProduct(forcedStatus = null) {
 
   const submitBtn = document.getElementById("new-prod-submit-btn");
   const draftBtn = document.getElementById("new-prod-save-draft-btn");
-  const progEl = document.getElementById("new-prod-upload-progress");
   if (submitBtn) submitBtn.disabled = true;
   if (draftBtn) draftBtn.disabled = true;
 
-  try {
-    const uploadedGallery = await uploadStagedGallery(uiState.pendingAddImages, {
-      categorySlug: catSlug,
-      productTitle: title,
-      progressEl: progEl
-    });
+  const isDraft = status === "draft";
+  const localCount = uiState.pendingAddImages.filter((x) => x.kind === "local" && x.file).length;
 
-    if (progEl) {
-      progEl.hidden = false;
-      progEl.textContent = "Saving product details...";
+  try {
+    let uploadedGallery;
+    if (localCount > 0) {
+      newProdTracker.start("Uploading product images...", 4);
+      uploadedGallery = await uploadStagedGallery(uiState.pendingAddImages, {
+        categorySlug: catSlug,
+        productTitle: title,
+        tracker: newProdTracker,
+        startPct: 4,
+        spanPct: 68
+      });
+    } else {
+      uploadedGallery = await uploadStagedGallery(uiState.pendingAddImages, {
+        categorySlug: catSlug,
+        productTitle: title
+      });
     }
+
+    newProdTracker.update(isDraft ? "Saving product as draft..." : "Saving product details...", 78);
 
     await apiFetch("/api/products/create", {
       method: "POST",
@@ -837,22 +1046,27 @@ async function submitNewProduct(forcedStatus = null) {
       }
     });
 
+    newProdTracker.update(isDraft ? "Updating Saved Drafts..." : "Publishing to live storefront...", 92);
+
     revokeLocalListUrls(uiState.pendingAddImages);
     form?.reset();
     uiState.pendingAddImages = [];
     renderPendingAddPreviews();
     uiState.selectedCategorySlug = catSlug;
-    if (status === "draft") uiState.showCategoryDrafts = true;
+    if (isDraft) uiState.showCategoryDrafts = true;
+
+    await loadAllAdminData();
+    newProdTracker.done(isDraft ? "Saved as Draft" : "Published", { autoHideMs: 2600 });
+
     showToast(
-      status === "draft"
+      isDraft
         ? `Saved "${title}" to Saved Drafts.`
         : `Published "${title}" to live storefront.`
     );
-    await loadAllAdminData();
   } catch (err) {
+    newProdTracker.fail(err.message || "Failed to save product.");
     showToast(err.message, true);
   } finally {
-    if (progEl) progEl.hidden = true;
     if (submitBtn) submitBtn.disabled = false;
     if (draftBtn) draftBtn.disabled = false;
   }
@@ -897,23 +1111,38 @@ document.getElementById("admin-clear-sel-btn")?.addEventListener("click", () => 
 async function handleBulkVisibility(targetStatus) {
   const ids = Array.from(uiState.selectedProductIds);
   if (!ids.length) return;
-  try {
-    const res = await apiFetch("/api/products/bulk-status", {
-      method: "POST",
-      auth: true,
-      body: { ids, status: targetStatus }
-    });
-    uiState.selectedProductIds.clear();
-    if (targetStatus === "draft") uiState.showCategoryDrafts = true;
-    showToast(
-      targetStatus === "draft"
-        ? `Moved ${res.updatedCount} selected product(s) to Saved Drafts.`
-        : `Published ${res.updatedCount} selected product(s) to live storefront.`
-    );
-    await loadAllAdminData();
-  } catch (err) {
-    showToast(err.message, true);
-  }
+  const isHiding = targetStatus === "draft";
+
+  await openConfirmActionModal({
+    kicker: isHiding ? "HIDE SELECTED" : "PUBLISH SELECTED",
+    title: isHiding ? `Hide ${ids.length} Selected Product(s)?` : `Unhide & Publish ${ids.length} Product(s)?`,
+    message: isHiding
+      ? `Hide ${ids.length} selected product(s) from the live storefront and move them into Saved Drafts?`
+      : `Publish ${ids.length} selected product(s) to make them visible on the live storefront?`,
+    confirmLabel: "Okay",
+    confirmDanger: false,
+    task: async (tracker) => {
+      tracker.start(
+        isHiding ? `Hiding ${ids.length} product(s)...` : `Publishing ${ids.length} product(s)...`,
+        30
+      );
+      const res = await apiFetch("/api/products/bulk-status", {
+        method: "POST",
+        auth: true,
+        body: { ids, status: targetStatus }
+      });
+      uiState.selectedProductIds.clear();
+      if (isHiding) uiState.showCategoryDrafts = true;
+      tracker.update(isHiding ? "Updating Saved Drafts..." : "Updating live storefront...", 78);
+      await loadAllAdminData();
+      tracker.done(isHiding ? "Hidden in Drafts" : "Published");
+      showToast(
+        isHiding
+          ? `Moved ${res.updatedCount} selected product(s) to Saved Drafts.`
+          : `Published ${res.updatedCount} selected product(s) to live storefront.`
+      );
+    }
+  });
 }
 
 document.getElementById("admin-bulk-hide-btn")?.addEventListener("click", () => handleBulkVisibility("draft"));
@@ -922,19 +1151,27 @@ document.getElementById("admin-bulk-unhide-btn")?.addEventListener("click", () =
 document.getElementById("admin-bulk-delete-btn")?.addEventListener("click", async () => {
   const ids = Array.from(uiState.selectedProductIds);
   if (!ids.length) return;
-  if (!window.confirm(`Delete ${ids.length} selected product(s)?`)) return;
-  try {
-    const res = await apiFetch("/api/products/bulk-delete", {
-      method: "POST",
-      auth: true,
-      body: { ids }
-    });
-    uiState.selectedProductIds.clear();
-    showToast(`Deleted ${res.deletedCount} product(s).`);
-    await loadAllAdminData();
-  } catch (err) {
-    showToast(err.message, true);
-  }
+
+  await openConfirmActionModal({
+    kicker: "BULK DELETE",
+    title: `Delete ${ids.length} Selected Product(s)?`,
+    message: `Permanently delete ${ids.length} selected product(s) and their unused product images? This cannot be undone.`,
+    confirmLabel: "Okay",
+    confirmDanger: true,
+    task: async (tracker) => {
+      tracker.start(`Deleting ${ids.length} product(s)...`, 30);
+      const res = await apiFetch("/api/products/bulk-delete", {
+        method: "POST",
+        auth: true,
+        body: { ids }
+      });
+      uiState.selectedProductIds.clear();
+      tracker.update("Refreshing catalog...", 78);
+      await loadAllAdminData();
+      tracker.done("Deleted");
+      showToast(`Deleted ${res.deletedCount} product(s).`);
+    }
+  });
 });
 
 // Quick Replace Image from Product Card -> Crop first, then stage into Edit Modal for Save / Cancel
@@ -962,9 +1199,7 @@ document.getElementById("quick-replace-image-input")?.addEventListener("change",
   }
 });
 
-// ============================================================================
-// EDIT PRODUCT MODAL & PREVIEW (DEFERRED UPLOAD UNTIL SAVE CHANGES)
-// ============================================================================
+const editProdTracker = createProcessTracker(document.getElementById("edit-prod-progress-box"));
 const editProdModal = document.getElementById("admin-edit-product-modal");
 const previewModal = document.getElementById("admin-preview-modal");
 
@@ -1049,8 +1284,7 @@ function openEditProductModal(prod, { stagedPrimary = null } = {}) {
   document.getElementById("edit-prod-status").value = prod.status || "published";
   document.getElementById("edit-prod-order").value = String(prod.displayOrder ?? 0);
   document.getElementById("edit-prod-desc").value = prod.description || "";
-  const progEl = document.getElementById("edit-prod-save-progress");
-  if (progEl) progEl.hidden = true;
+  editProdTracker.hide();
   renderEditProductGallery();
   if (editProdModal) editProdModal.hidden = false;
 }
@@ -1059,6 +1293,7 @@ function closeEditProductModal({ cleanupLocal = true } = {}) {
   if (cleanupLocal && uiState.editingProduct) {
     revokeLocalListUrls(uiState.editingProduct.gallery);
   }
+  editProdTracker.hide();
   if (editProdModal) editProdModal.hidden = true;
   uiState.editingProduct = null;
 }
@@ -1137,7 +1372,8 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
   const nextCategorySlug = document.getElementById("edit-prod-category")?.value;
   const saveBtn = document.getElementById("edit-prod-save-btn");
   const cancelBtn = document.getElementById("edit-prod-cancel-btn");
-  const progEl = document.getElementById("edit-prod-save-progress");
+  const nextStatus = document.getElementById("edit-prod-status")?.value || "published";
+  const isDraft = nextStatus === "draft";
 
   if (!nextTitle) {
     return showToast("Product title is required.", true);
@@ -1149,16 +1385,26 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
   if (saveBtn) saveBtn.disabled = true;
   if (cancelBtn) cancelBtn.disabled = true;
 
-  try {
-    const resolvedGallery = await uploadStagedGallery(gallery, {
-      categorySlug: nextCategorySlug,
-      productTitle: nextTitle,
-      progressEl: progEl
-    });
+  const localCount = gallery.filter((x) => x.kind === "local" && x.file).length;
 
-    if (progEl) {
-      progEl.hidden = false;
-      progEl.textContent = "Saving product updates...";
+  try {
+    let resolvedGallery;
+    if (localCount > 0) {
+      editProdTracker.start("Uploading new product images...", 4);
+      resolvedGallery = await uploadStagedGallery(gallery, {
+        categorySlug: nextCategorySlug,
+        productTitle: nextTitle,
+        tracker: editProdTracker,
+        startPct: 4,
+        spanPct: 62
+      });
+      editProdTracker.update("Saving product changes...", 74);
+    } else {
+      editProdTracker.start("Saving product changes...", 35);
+      resolvedGallery = await uploadStagedGallery(gallery, {
+        categorySlug: nextCategorySlug,
+        productTitle: nextTitle
+      });
     }
 
     const primary = resolvedGallery[0] || {};
@@ -1169,7 +1415,7 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
         title: nextTitle,
         categorySlug: nextCategorySlug,
         priceLabel: document.getElementById("edit-prod-price")?.value.trim() || "Price on Request",
-        status: document.getElementById("edit-prod-status")?.value || "published",
+        status: nextStatus,
         displayOrder: Number(document.getElementById("edit-prod-order")?.value || 0),
         description: document.getElementById("edit-prod-desc")?.value.trim() || "",
         googleDriveFileId: primary.fileId || null,
@@ -1178,13 +1424,16 @@ document.getElementById("admin-edit-product-form")?.addEventListener("submit", a
       }
     });
 
+    editProdTracker.update(isDraft ? "Updating Saved Drafts..." : "Publishing updates...", 90);
+    await loadAllAdminData();
+    editProdTracker.done(isDraft ? "Saved as Draft" : "Published");
+
     closeEditProductModal({ cleanupLocal: true });
     showToast(`Saved changes to "${nextTitle}".`);
-    await loadAllAdminData();
   } catch (err) {
+    editProdTracker.fail(err.message || "Unable to save changes.");
     showToast(err.message, true);
   } finally {
-    if (progEl) progEl.hidden = true;
     if (saveBtn) saveBtn.disabled = false;
     if (cancelBtn) cancelBtn.disabled = false;
   }
@@ -1768,18 +2017,25 @@ function openRequestDetailModal(reqId) {
   });
 
   body.querySelector("#detail-delete-req-btn")?.addEventListener("click", async () => {
-    if (!window.confirm(`Delete quote request ${req.id}?`)) return;
-    try {
-      await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}`, {
-        method: "DELETE",
-        auth: true
-      });
-      reqDetailModal.hidden = true;
-      showToast(`Deleted request ${req.id}.`);
-      await loadAllAdminData();
-    } catch (err) {
-      showToast(err.message, true);
-    }
+    await openConfirmActionModal({
+      kicker: "DELETE REQUEST",
+      title: "Delete Quotation Request?",
+      message: `Permanently delete quotation request ${req.id}? This cannot be undone.`,
+      confirmLabel: "Okay",
+      confirmDanger: true,
+      task: async (tracker) => {
+        tracker.start("Deleting quotation request...", 35);
+        await apiFetch(`/api/quotations/${encodeURIComponent(req.id)}`, {
+          method: "DELETE",
+          auth: true
+        });
+        reqDetailModal.hidden = true;
+        tracker.update("Refreshing quotation requests...", 80);
+        await loadAllAdminData();
+        tracker.done("Deleted");
+        showToast(`Deleted request ${req.id}.`);
+      }
+    });
   });
 
   body.querySelector("#detail-done-btn")?.addEventListener("click", () => {
@@ -1795,6 +2051,8 @@ document.getElementById("req-detail-close")?.addEventListener("click", () => {
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
+    const confirmModal = document.getElementById("admin-confirm-modal");
+    if (confirmModal && !confirmModal.hidden) return;
     const cropModal = document.getElementById("admin-crop-modal");
     if (cropModal && !cropModal.hidden) return;
     if (previewModal && !previewModal.hidden) {

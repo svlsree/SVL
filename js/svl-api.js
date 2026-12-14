@@ -129,6 +129,62 @@ export async function apiFetch(path, options = {}) {
   return json;
 }
 
+export async function apiUploadWithProgress(path, formData, { auth = false, onProgress } = {}) {
+  let token = "";
+  if (auth) {
+    token = await getAdminAccessToken();
+    if (!token) {
+      throw new Error("Admin session expired. Please sign in again.");
+    }
+  }
+
+  return new Promise((resolve, reject) => {
+    const xhr = new XMLHttpRequest();
+    xhr.open("POST", buildApiUrl(path));
+    if (token) {
+      xhr.setRequestHeader("Authorization", `Bearer ${token}`);
+    }
+
+    if (xhr.upload && typeof onProgress === "function") {
+      xhr.upload.addEventListener("progress", (evt) => {
+        if (evt.lengthComputable && evt.total > 0) {
+          onProgress(Math.min(1, evt.loaded / evt.total));
+        }
+      });
+    }
+
+    xhr.addEventListener("load", () => {
+      const text = xhr.responseText || "";
+      let json = null;
+      try {
+        json = text ? JSON.parse(text) : {};
+      } catch {
+        json = { ok: false, error: text || `HTTP ${xhr.status}` };
+      }
+
+      if (xhr.status < 200 || xhr.status >= 300 || json?.ok === false) {
+        const err = new Error(json?.error || `Request failed (${xhr.status})`);
+        err.status = xhr.status;
+        err.payload = json;
+        reject(err);
+        return;
+      }
+
+      if (typeof onProgress === "function") onProgress(1);
+      resolve(json);
+    });
+
+    xhr.addEventListener("error", () => {
+      reject(new Error("Network error while uploading image."));
+    });
+    xhr.addEventListener("abort", () => {
+      reject(new Error("Image upload cancelled."));
+    });
+
+    xhr.send(formData);
+  });
+}
+
 let gapiPromise = null;
 function loadGoogleGapi() {
   if (gapiPromise) return gapiPromise;
