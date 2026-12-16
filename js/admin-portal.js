@@ -1,12 +1,22 @@
 import { escapeHtml } from "./shared-shell.js";
 import { openCropQueue } from "./admin-cropper.js";
 import {
+  SCRATCH_TOKEN_STORAGE_KEY,
   apiFetch,
   apiUploadWithProgress,
   getCustomerPortalUrl,
   getSupabaseClient,
+  isScratchAdminRoute,
   resolveMediaUrl
 } from "./svl-api.js";
+import {
+  broadcastMaintenanceSync,
+  computeMaintenanceViewState,
+  fetchMaintenanceStatus,
+  formatCountdownParts,
+  initMaintenanceGate,
+  openMaintenancePreviewModal
+} from "./svl-maintenance.js";
 import { REQUEST_STATUSES, notifyStoreChange } from "./svl-store.js";
 
 // ============================================================================
@@ -316,7 +326,194 @@ function revokeLocalListUrls(list) {
   for (const item of list) revokeLocalItemUrl(item);
 }
 
+const IS_SCRATCH_ADMIN = isScratchAdminRoute();
+let adminMaintController = null;
+let scratchMaintBarBound = false;
+let scratchMaintRaw = { enabled: false };
+let scratchClockOffsetMs = 0;
+let scratchMaintTickTimer = null;
+
+function configureLoginFormForMode() {
+  if (!IS_SCRATCH_ADMIN) return;
+  const labelEl = document.querySelector('label[for="admin-login-id"]');
+  const iconEl = loginIdInput?.parentElement?.querySelector("i");
+  if (labelEl) labelEl.textContent = "Username";
+  if (iconEl) iconEl.className = "fas fa-user";
+  if (loginIdInput) {
+    loginIdInput.type = "text";
+    loginIdInput.name = "username";
+    loginIdInput.placeholder = "";
+  }
+  if (loginPwInput) {
+    loginPwInput.placeholder = "Enter password";
+  }
+}
+
+configureLoginFormForMode();
+
+function updateScratchMaintBarUi() {
+  const barEl = document.getElementById("admin-maintenance-bar");
+  const badgeEl = document.getElementById("admin-maint-status-badge");
+  const metaEl = document.getElementById("admin-maint-meta-text");
+  const toggleBtn = document.getElementById("admin-maint-toggle-btn");
+  if (!barEl) return;
+
+  const view = computeMaintenanceViewState(scratchMaintRaw, scratchClockOffsetMs);
+  barEl.classList.toggle("is-active-maint", view.enabled && !view.isLocked);
+  barEl.classList.toggle("is-locked-maint", view.isLocked);
+
+  if (toggleBtn) {
+    toggleBtn.className = view.enabled ? "admin-btn-maint-off" : "admin-btn-maint-on";
+    toggleBtn.innerHTML = view.enabled
+      ? '<i class="fas fa-power-off" aria-hidden="true"></i><span>Under Maintenance: Turn Off</span>'
+      : '<i class="fas fa-screwdriver-wrench" aria-hidden="true"></i><span>Under Maintenance: Turn On</span>';
+  }
+
+  if (!view.enabled || view.phase === "off") {
+    if (badgeEl) {
+      badgeEl.className = "admin-status-badge is-ok";
+      badgeEl.textContent = "OFF • Live Site Active";
+    }
+    if (metaEl) {
+      metaEl.textContent =
+        "Storefront pages and admin portal are operating normally. Turning on Under Maintenance shows a closable 7-day notice (with live timer during the final 1 day) before locking all pages.";
+    }
+    return;
+  }
+
+  const parts = formatCountdownParts(view.remainingMs);
+  if (view.phase === "notice") {
+    if (badgeEl) {
+      badgeEl.className = "admin-status-badge is-warn";
+      badgeEl.textContent = `ON • 7-Day Notice (${view.daysRemainingCeil}d left)`;
+    }
+    if (metaEl) {
+      metaEl.textContent = `Scheduled maintenance notice is visible across the site (closable). Last 1-day countdown timer starts automatically before ${view.formattedStartDate}.`;
+    }
+  } else if (view.phase === "final_day") {
+    if (badgeEl) {
+      badgeEl.className = "admin-status-badge is-warn tabular-nums";
+      badgeEl.textContent = `ON • Final 1-Day Timer (${parts.hh}:${parts.mm}:${parts.ss})`;
+    }
+    if (metaEl) {
+      metaEl.textContent = `Final 24-hour countdown is active (${parts.hh}h ${parts.mm}m ${parts.ss}s until ${view.formattedStartDate}). Visitors can still dismiss until the timer reaches 00:00:00.`;
+    }
+  } else {
+    if (badgeEl) {
+      badgeEl.className = "admin-status-badge is-err";
+      badgeEl.textContent = "ON • Site Locked Permanently";
+    }
+    if (metaEl) {
+      metaEl.textContent =
+        "Maintenance timer completed. Close buttons are disabled and all pages (plus adminsree.svlmachines.com after login) remain locked until you turn Under Maintenance off here.";
+    }
+  }
+}
+
+async function refreshScratchMaintenanceBar() {
+  if (!IS_SCRATCH_ADMIN) return;
+  const res = await fetchMaintenanceStatus();
+  scratchMaintRaw = res.raw || { enabled: false };
+  scratchClockOffsetMs = res.clockOffsetMs || 0;
+  updateScratchMaintBarUi();
+}
+
+function initScratchMaintenanceBar() {
+  const barEl = document.getElementById("admin-maintenance-bar");
+  if (!IS_SCRATCH_ADMIN || !barEl) return;
+  barEl.hidden = false;
+
+  if (!scratchMaintBarBound) {
+    scratchMaintBarBound = true;
+
+    barEl.querySelectorAll("[data-maint-preview]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openMaintenancePreviewModal(btn.dataset.maintPreview || "notice");
+      });
+    });
+
+    document.getElementById("admin-maint-toggle-btn")?.addEventListener("click", async () => {
+      const nextEnabled = !computeMaintenanceViewState(scratchMaintRaw, scratchClockOffsetMs).enabled;
+      await openConfirmActionModal({
+        kicker: nextEnabled ? "ENABLE UNDER MAINTENANCE" : "RESTORE LIVE SITE",
+        title: nextEnabled ? "Turn On Under Maintenance?" : "Turn Off Under Maintenance?",
+        message: nextEnabled
+          ? "Turning on Under Maintenance displays a closable 7-day notice across all pages and adminsree.svlmachines.com after login, shows a live timer during the last 1 day, and disables closing after time expires until turned off here."
+          : "Turning off Under Maintenance will immediately remove the maintenance popup and restore normal access across all pages and portals.",
+        confirmLabel: nextEnabled ? "Turn On" : "Turn Off",
+        confirmDanger: nextEnabled,
+        task: async (tracker) => {
+          tracker.start(nextEnabled ? "Enabling under maintenance..." : "Turning off under maintenance...", 35);
+          const res = await apiFetch("/api/maintenance/toggle", {
+            method: "POST",
+            auth: true,
+            body: { enabled: nextEnabled }
+          });
+          scratchMaintRaw = res.maintenance || { enabled: nextEnabled };
+          const srvMs = Date.parse(scratchMaintRaw.serverNow);
+          scratchClockOffsetMs = Number.isFinite(srvMs) ? srvMs - Date.now() : 0;
+          broadcastMaintenanceSync(scratchMaintRaw);
+          updateScratchMaintBarUi();
+          tracker.done(nextEnabled ? "Under Maintenance Turned On" : "Under Maintenance Turned Off");
+          showToast(
+            nextEnabled
+              ? "Under Maintenance enabled (7-day notice active)."
+              : "Under Maintenance turned off. Site is live."
+          );
+        }
+      });
+    });
+  }
+
+  refreshScratchMaintenanceBar();
+  window.clearInterval(scratchMaintTickTimer);
+  scratchMaintTickTimer = window.setInterval(updateScratchMaintBarUi, 1000);
+}
+
 async function verifyAndEnterWorkspace() {
+  if (IS_SCRATCH_ADMIN) {
+    let token = "";
+    try {
+      token = window.sessionStorage?.getItem(SCRATCH_TOKEN_STORAGE_KEY) || "";
+    } catch {
+      token = "";
+    }
+    if (!token) {
+      uiState.admin = null;
+      if (authScreen) authScreen.hidden = false;
+      if (workspaceEl) workspaceEl.hidden = true;
+      return false;
+    }
+
+    try {
+      const verified = await apiFetch("/api/auth/verify", { auth: true });
+      if (!verified?.admin?.isScratchAdmin || verified.admin.role !== "maintenance_admin") {
+        throw new Error("Invalid maintenance portal credentials.");
+      }
+      uiState.admin = verified.admin;
+      const emailEl = document.getElementById("admin-session-email");
+      if (emailEl) {
+        emailEl.textContent = `${verified.admin.email} (${verified.admin.role})`;
+      }
+      if (authScreen) authScreen.hidden = true;
+      if (workspaceEl) workspaceEl.hidden = false;
+      initScratchMaintenanceBar();
+      await loadAllAdminData();
+      return true;
+    } catch (err) {
+      try {
+        window.sessionStorage?.removeItem(SCRATCH_TOKEN_STORAGE_KEY);
+      } catch {
+        // Ignore cleanup failure
+      }
+      uiState.admin = null;
+      if (authScreen) authScreen.hidden = false;
+      if (workspaceEl) workspaceEl.hidden = true;
+      showAuthError(err.message || "Your session has expired. Please sign in again.");
+      return false;
+    }
+  }
+
   const sb = getSupabaseClient();
   if (!sb) {
     showAuthError(
@@ -335,6 +532,9 @@ async function verifyAndEnterWorkspace() {
 
   try {
     const verified = await apiFetch("/api/auth/verify", { auth: true });
+    if (verified?.admin?.isScratchAdmin) {
+      throw new Error("Use standard administrator credentials for this portal.");
+    }
     uiState.admin = verified.admin;
     const emailEl = document.getElementById("admin-session-email");
     if (emailEl) {
@@ -342,11 +542,20 @@ async function verifyAndEnterWorkspace() {
     }
     if (authScreen) authScreen.hidden = true;
     if (workspaceEl) workspaceEl.hidden = false;
+    const maintBar = document.getElementById("admin-maintenance-bar");
+    if (maintBar) maintBar.hidden = true;
     await loadAllAdminData();
+    if (!adminMaintController) {
+      adminMaintController = initMaintenanceGate({ mode: "admin" });
+    } else {
+      adminMaintController.refresh();
+    }
     return true;
   } catch (err) {
     await sb.auth.signOut();
     uiState.admin = null;
+    adminMaintController?.stop();
+    adminMaintController = null;
     if (authScreen) authScreen.hidden = false;
     if (workspaceEl) workspaceEl.hidden = true;
     showAuthError(err.message || "Your account is not authorized for administrator access.");
@@ -355,9 +564,20 @@ async function verifyAndEnterWorkspace() {
 }
 
 async function logoutAdmin() {
-  const sb = getSupabaseClient();
-  if (sb) {
-    await sb.auth.signOut();
+  window.clearInterval(scratchMaintTickTimer);
+  adminMaintController?.stop();
+  adminMaintController = null;
+  if (IS_SCRATCH_ADMIN) {
+    try {
+      window.sessionStorage?.removeItem(SCRATCH_TOKEN_STORAGE_KEY);
+    } catch {
+      // Ignore cleanup failures
+    }
+  } else {
+    const sb = getSupabaseClient();
+    if (sb) {
+      await sb.auth.signOut();
+    }
   }
   uiState.admin = null;
   if (loginForm) loginForm.reset();
@@ -377,6 +597,35 @@ pwToggleBtn?.addEventListener("click", () => {
 loginForm?.addEventListener("submit", async (e) => {
   e.preventDefault();
   showAuthError("");
+
+  if (IS_SCRATCH_ADMIN) {
+    const username = (loginIdInput?.value || "").trim();
+    const password = loginPwInput?.value || "";
+    if (!username || !password) {
+      return showAuthError("Please enter both Username and Password.");
+    }
+    const submitBtn = document.getElementById("admin-login-submit");
+    if (submitBtn) submitBtn.disabled = true;
+
+    try {
+      const res = await apiFetch("/api/maintenance/login", {
+        method: "POST",
+        body: { username, password }
+      });
+      try {
+        window.sessionStorage?.setItem(SCRATCH_TOKEN_STORAGE_KEY, res.token);
+      } catch {
+        throw new Error("Session storage is unavailable in this browser.");
+      }
+      await verifyAndEnterWorkspace();
+    } catch (err) {
+      showAuthError(err.message || "Invalid username or password.");
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
+    return;
+  }
+
   const sb = getSupabaseClient();
   if (!sb) {
     return showAuthError("Authentication service is not configured.");

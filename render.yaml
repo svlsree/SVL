@@ -52,3 +52,9 @@ services:
         value: none
       - key: CAPTCHA_SECRET_KEY
         sync: false
+      - key: SCRATCH_ADMIN_USERNAME
+        sync: false
+      - key: SCRATCH_ADMIN_PASSWORD
+        sync: false
+      - key: MAINTENANCE_TOKEN_SECRET
+        sync: false

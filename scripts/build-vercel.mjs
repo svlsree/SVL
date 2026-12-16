@@ -71,6 +71,20 @@ window.__SVL_CONFIG__ = Object.freeze(${JSON.stringify(runtimeConfig, null, 2)})
 
 fs.writeFileSync(path.join(ROOT, "js", "runtime-config.js"), runtimeConfigJs, "utf8");
 
+// Generate shared Admin Portal body markup module so special routes render identical DOM without extra CORS fetches
+const adminHtmlRaw = fs.readFileSync(path.join(ROOT, "admin.html"), "utf8");
+const adminBodyMatch = adminHtmlRaw.match(/<body[^>]*>([\s\S]*?)<\/body>/i);
+if (!adminBodyMatch) {
+  throw new Error("Could not extract <body> markup from admin.html");
+}
+const adminBodyHtml = adminBodyMatch[1]
+  .replace(/<script\b[\s\S]*?<\/script>/gi, "")
+  .trim();
+const adminShellMarkupJs = `// Auto-generated from admin.html during build — DO NOT EDIT MANUALLY
+export const ADMIN_BODY_HTML = ${JSON.stringify(adminBodyHtml)};
+`;
+fs.writeFileSync(path.join(ROOT, "js", "admin-shell-markup.js"), adminShellMarkupJs, "utf8");
+
 const HTML_PAGES = [
   "index.html",
   "category.html",
@@ -151,6 +165,8 @@ const requiredInDist = [
   "js/svl-api.js",
   "js/slv-catalog.js",
   "js/svl-store.js",
+  "js/svl-maintenance.js",
+  "js/admin-shell-markup.js",
   "js/admin-portal.js",
   ...requiredVideos
 ];

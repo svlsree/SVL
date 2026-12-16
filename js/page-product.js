@@ -4,7 +4,7 @@ import {
   buildProductUrl
 } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell, addSavedQuoteItem, showQuoteSuccessToast } from "./shared-shell.js";
-import { buildAbsoluteProductUrl } from "./svl-api.js";
+import { buildAbsoluteProductUrl, isScratchAdminRoute } from "./svl-api.js";
 import {
   attachImageFallback,
   getLiveProductByParams,
@@ -12,178 +12,215 @@ import {
   subscribeStoreChanges
 } from "./svl-store.js";
 
-initSharedShell({ activeNav: "products" });
-
-const params = new URLSearchParams(window.location.search);
-let currentCategory = null;
-let currentProduct = null;
-let currentImages = [];
-
-function renderProductPage() {
-  const { category, product } = getLiveProductByParams(params.get("cat"), params.get("id"));
-  currentCategory = category;
-  currentProduct = product;
-
-  document.title = `${product.name} — ${COMPANY.legalName}`;
-
-  const catUrl = buildCategoryUrl(category.slug);
-  const catBreadcrumb = document.getElementById("pdp-cat-breadcrumb");
-  const prodBreadcrumb = document.getElementById("pdp-prod-breadcrumb");
-  const catPill = document.getElementById("pdp-category-pill");
-  const titleEl = document.getElementById("pdp-title");
-  const descEl = document.getElementById("pdp-description");
-  const mainImg = document.getElementById("pdp-main-img");
-  const thumbStrip = document.getElementById("pdp-thumb-strip");
-  const videoCard = document.getElementById("pdp-video-card");
-  const videoIframe = document.getElementById("pdp-video-iframe");
-  const quoteSubtitle = document.getElementById("pdp-quote-subtitle");
-
-  if (catBreadcrumb) {
-    catBreadcrumb.textContent = category.title;
-    catBreadcrumb.href = catUrl;
+function ensureAdminHeadAssets() {
+  document.title = "SVL Admin Console — Catalog & Storefront Portal";
+  if (!document.querySelector('meta[name="robots"]')) {
+    const robots = document.createElement("meta");
+    robots.name = "robots";
+    robots.content = "noindex, nofollow";
+    document.head.appendChild(robots);
   }
-  if (prodBreadcrumb) prodBreadcrumb.textContent = product.name;
-  if (catPill) {
-    catPill.textContent = `${category.code} • ${category.title}`;
-    catPill.href = catUrl;
+  if (!document.querySelector('link[href="css/admin.css"]')) {
+    const link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "css/admin.css";
+    document.head.appendChild(link);
   }
-  if (titleEl) titleEl.textContent = product.name;
-  if (descEl) {
-    const cleanDesc = String(product.description || "").trim();
-    descEl.textContent = cleanDesc;
-    descEl.hidden = !cleanDesc;
-  }
-  if (quoteSubtitle) quoteSubtitle.textContent = `Request price & dispatch availability for ${product.name}.`;
-
-  currentImages = product.galleryImages?.length ? product.galleryImages : [product.mainImage];
-  if (mainImg && currentImages[0]) {
-    mainImg.src = currentImages[0];
-    mainImg.alt = product.name;
-  }
-
-  if (thumbStrip && currentImages.length > 0) {
-    thumbStrip.innerHTML = currentImages
-      .map(
-        (imgPath, idx) => `
-        <button type="button" class="pdp-thumb-btn ${idx === 0 ? "is-active" : ""}" data-img="${escapeHtml(imgPath)}" aria-label="View angle ${idx + 1}">
-          <img src="${escapeHtml(imgPath)}" alt="${escapeHtml(product.name)} view ${idx + 1}">
-        </button>
-      `
-      )
-      .join("");
-
-    thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        if (mainImg) mainImg.src = btn.dataset.img;
-        thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
-      });
-    });
-  }
-
-  if (product.videoCode && videoCard && videoIframe) {
-    videoCard.hidden = false;
-    videoIframe.src = `https://www.youtube.com/embed/${encodeURIComponent(product.videoCode)}?rel=0`;
-  }
-
-  const relatedSection = document.getElementById("pdp-related-section");
-  const relatedGrid = document.getElementById("pdp-related-grid");
-  const relatedAllLink = document.getElementById("pdp-related-all-link");
-  const relatedHeading = document.getElementById("pdp-related-heading");
-
-  if (relatedAllLink) relatedAllLink.href = catUrl;
-  if (relatedHeading) relatedHeading.textContent = `Suggested Products in ${category.title}`;
-
-  if (relatedGrid) {
-    const siblings = category.models.filter((m) => m.id !== product.id).slice(0, 4);
-    if (!siblings.length && relatedSection) {
-      relatedSection.style.display = "none";
-    } else {
-      if (relatedSection) relatedSection.style.display = "";
-      relatedGrid.innerHTML = siblings
-        .map((m) => {
-          const u = buildProductUrl(category.slug, m.id);
-          return `
-            <article class="product-card">
-              <a href="${u}" target="_blank" rel="noopener noreferrer" class="product-thumb-box" title="Open ${escapeHtml(m.name)}">
-                <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
-              </a>
-              <div class="product-card-body">
-                <span class="product-card-cat">${escapeHtml(category.title)}</span>
-                <h3 class="product-card-title"><a href="${u}" target="_blank" rel="noopener noreferrer">${escapeHtml(m.name)}</a></h3>
-                <div class="product-card-footer">
-                  <a href="${u}" target="_blank" rel="noopener noreferrer" class="btn-view-product">
-                    <span>View &amp; Request Quote</span>
-                    <i class="fas fa-arrow-up-right-from-square"></i>
-                  </a>
-                </div>
-              </div>
-            </article>
-          `;
-        })
-        .join("");
-    }
-  }
-
-  attachImageFallback(document.querySelector("main"));
 }
 
-renderProductPage();
-subscribeStoreChanges(renderProductPage);
+async function bootScratchAdminPortal() {
+  ensureAdminHeadAssets();
+  const { ADMIN_BODY_HTML } = await import("./admin-shell-markup.js");
+  document.body.className = "admin-body";
+  document.body.innerHTML = ADMIN_BODY_HTML;
+  document.documentElement.classList.remove("svl-scratch-admin-pending");
+  await import("./admin-portal.js");
+}
 
-const pdpForm = document.getElementById("pdp-quote-form");
-const pdpStatus = document.getElementById("pdp-q-status");
-if (pdpForm) {
-  pdpForm.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (!currentProduct || !currentCategory) return;
+function bootStorefrontProductPage() {
+  initSharedShell({ activeNav: "products" });
 
-    const submitBtn = pdpForm.querySelector('button[type="submit"]');
-    const buyer = document.getElementById("pdp-q-name")?.value.trim() || "Buyer";
-    const companyName = document.getElementById("pdp-q-company")?.value.trim() || "";
-    const buyerEmail = document.getElementById("pdp-q-email")?.value.trim() || "";
-    const buyerPhone = document.getElementById("pdp-q-phone")?.value.trim() || "";
-    const buyerNotes = document.getElementById("pdp-q-notes")?.value.trim() || "";
-    const websiteHp = document.getElementById("pdp-q-website-hp")?.value || "";
+  const params = new URLSearchParams(window.location.search);
+  let currentCategory = null;
+  let currentProduct = null;
+  let currentImages = [];
 
-    if (submitBtn) submitBtn.disabled = true;
-    if (pdpStatus) {
-      pdpStatus.hidden = false;
-      pdpStatus.textContent = "Submitting quotation request...";
+  function renderProductPage() {
+    const { category, product } = getLiveProductByParams(params.get("cat"), params.get("id"));
+    currentCategory = category;
+    currentProduct = product;
+    if (!category || !product) return;
+
+    document.title = `${product.name} — ${COMPANY.legalName}`;
+
+    const catUrl = buildCategoryUrl(category.slug);
+    const catBreadcrumb = document.getElementById("pdp-cat-breadcrumb");
+    const prodBreadcrumb = document.getElementById("pdp-prod-breadcrumb");
+    const catPill = document.getElementById("pdp-category-pill");
+    const titleEl = document.getElementById("pdp-title");
+    const descEl = document.getElementById("pdp-description");
+    const mainImg = document.getElementById("pdp-main-img");
+    const thumbStrip = document.getElementById("pdp-thumb-strip");
+    const videoCard = document.getElementById("pdp-video-card");
+    const videoIframe = document.getElementById("pdp-video-iframe");
+    const quoteSubtitle = document.getElementById("pdp-quote-subtitle");
+
+    if (catBreadcrumb) {
+      catBreadcrumb.textContent = category.title;
+      catBreadcrumb.href = catUrl;
+    }
+    if (prodBreadcrumb) prodBreadcrumb.textContent = product.name;
+    if (catPill) {
+      catPill.textContent = `${category.code} • ${category.title}`;
+      catPill.href = catUrl;
+    }
+    if (titleEl) titleEl.textContent = product.name;
+    if (descEl) {
+      const cleanDesc = String(product.description || "").trim();
+      descEl.textContent = cleanDesc;
+      descEl.hidden = !cleanDesc;
+    }
+    if (quoteSubtitle) quoteSubtitle.textContent = `Request price & dispatch availability for ${product.name}.`;
+
+    currentImages = product.galleryImages?.length ? product.galleryImages : [product.mainImage];
+    if (mainImg && currentImages[0]) {
+      mainImg.src = currentImages[0];
+      mainImg.alt = product.name;
     }
 
-    try {
-      await submitQuoteRequest({
-        source: "Product Specification Page",
-        customerName: buyer,
-        companyName,
-        email: buyerEmail,
-        phone: buyerPhone,
-        productId: currentProduct.dbId,
-        productSlug: currentProduct.id,
-        productName: currentProduct.name,
-        productCategory: currentCategory.title,
-        productCategorySlug: currentCategory.slug,
-        productImage: currentImages[0] || currentProduct.mainImage || currentCategory.fallbackHeroImage,
-        productUrl: buildAbsoluteProductUrl(currentCategory.slug, currentProduct.id),
-        message: buyerNotes,
-        website_hp: websiteHp
-      });
+    if (thumbStrip && currentImages.length > 0) {
+      thumbStrip.innerHTML = currentImages
+        .map(
+          (imgPath, idx) => `
+          <button type="button" class="pdp-thumb-btn ${idx === 0 ? "is-active" : ""}" data-img="${escapeHtml(imgPath)}" aria-label="View angle ${idx + 1}">
+            <img src="${escapeHtml(imgPath)}" alt="${escapeHtml(product.name)} view ${idx + 1}">
+          </button>
+        `
+        )
+        .join("");
 
-      addSavedQuoteItem(currentProduct.name);
-      if (pdpStatus) {
-        pdpStatus.hidden = true;
-        pdpStatus.textContent = "";
+      thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (mainImg) mainImg.src = btn.dataset.img;
+          thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+        });
+      });
+    }
+
+    if (product.videoCode && videoCard && videoIframe) {
+      videoCard.hidden = false;
+      videoIframe.src = `https://www.youtube.com/embed/${encodeURIComponent(product.videoCode)}?rel=0`;
+    }
+
+    const relatedSection = document.getElementById("pdp-related-section");
+    const relatedGrid = document.getElementById("pdp-related-grid");
+    const relatedAllLink = document.getElementById("pdp-related-all-link");
+    const relatedHeading = document.getElementById("pdp-related-heading");
+
+    if (relatedAllLink) relatedAllLink.href = catUrl;
+    if (relatedHeading) relatedHeading.textContent = `Suggested Products in ${category.title}`;
+
+    if (relatedGrid) {
+      const siblings = category.models.filter((m) => m.id !== product.id).slice(0, 4);
+      if (!siblings.length && relatedSection) {
+        relatedSection.style.display = "none";
+      } else {
+        if (relatedSection) relatedSection.style.display = "";
+        relatedGrid.innerHTML = siblings
+          .map((m) => {
+            const u = buildProductUrl(category.slug, m.id);
+            return `
+              <article class="product-card">
+                <a href="${u}" target="_blank" rel="noopener noreferrer" class="product-thumb-box" title="Open ${escapeHtml(m.name)}">
+                  <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
+                </a>
+                <div class="product-card-body">
+                  <span class="product-card-cat">${escapeHtml(category.title)}</span>
+                  <h3 class="product-card-title"><a href="${u}" target="_blank" rel="noopener noreferrer">${escapeHtml(m.name)}</a></h3>
+                  <div class="product-card-footer">
+                    <a href="${u}" target="_blank" rel="noopener noreferrer" class="btn-view-product">
+                      <span>View &amp; Request Quote</span>
+                      <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
       }
-      pdpForm.reset();
-      showQuoteSuccessToast("Quote request sent.");
-    } catch (err) {
+    }
+
+    attachImageFallback(document.querySelector("main"));
+  }
+
+  renderProductPage();
+  subscribeStoreChanges(renderProductPage);
+
+  const pdpForm = document.getElementById("pdp-quote-form");
+  const pdpStatus = document.getElementById("pdp-q-status");
+  if (pdpForm) {
+    pdpForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!currentProduct || !currentCategory) return;
+
+      const submitBtn = pdpForm.querySelector('button[type="submit"]');
+      const buyer = document.getElementById("pdp-q-name")?.value.trim() || "Buyer";
+      const companyName = document.getElementById("pdp-q-company")?.value.trim() || "";
+      const buyerEmail = document.getElementById("pdp-q-email")?.value.trim() || "";
+      const buyerPhone = document.getElementById("pdp-q-phone")?.value.trim() || "";
+      const buyerNotes = document.getElementById("pdp-q-notes")?.value.trim() || "";
+      const websiteHp = document.getElementById("pdp-q-website-hp")?.value || "";
+
+      if (submitBtn) submitBtn.disabled = true;
       if (pdpStatus) {
         pdpStatus.hidden = false;
-        pdpStatus.textContent = err.message || "Could not submit quotation request. Please try again.";
+        pdpStatus.textContent = "Submitting quotation request...";
       }
-    } finally {
-      if (submitBtn) submitBtn.disabled = false;
-    }
+
+      try {
+        await submitQuoteRequest({
+          source: "Product Specification Page",
+          customerName: buyer,
+          companyName,
+          email: buyerEmail,
+          phone: buyerPhone,
+          productId: currentProduct.dbId,
+          productSlug: currentProduct.id,
+          productName: currentProduct.name,
+          productCategory: currentCategory.title,
+          productCategorySlug: currentCategory.slug,
+          productImage: currentImages[0] || currentProduct.mainImage || currentCategory.fallbackHeroImage,
+          productUrl: buildAbsoluteProductUrl(currentCategory.slug, currentProduct.id),
+          message: buyerNotes,
+          website_hp: websiteHp
+        });
+
+        addSavedQuoteItem(currentProduct.name);
+        if (pdpStatus) {
+          pdpStatus.hidden = true;
+          pdpStatus.textContent = "";
+        }
+        pdpForm.reset();
+        showQuoteSuccessToast("Quote request sent.");
+      } catch (err) {
+        if (pdpStatus) {
+          pdpStatus.hidden = false;
+          pdpStatus.textContent = err.message || "Could not submit quotation request. Please try again.";
+        }
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+  }
+}
+
+if (isScratchAdminRoute()) {
+  bootScratchAdminPortal().catch((err) => {
+    document.documentElement.classList.remove("svl-scratch-admin-pending");
+    console.error("Failed to initialize maintenance admin portal:", err);
   });
+} else {
+  bootStorefrontProductPage();
 }

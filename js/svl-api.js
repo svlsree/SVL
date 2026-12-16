@@ -18,9 +18,20 @@ export function getRuntimeConfig() {
   };
 }
 
+export const SCRATCH_TOKEN_STORAGE_KEY = "svl_scratch_session_token";
+
 export function isAdminSubdomainHost(hostname = typeof window !== "undefined" ? window.location.hostname : "") {
   const h = String(hostname || "").toLowerCase();
   return h.startsWith("adminsree.") || h.startsWith("admin.");
+}
+
+export function isScratchAdminRoute() {
+  if (typeof window === "undefined") return false;
+  if (isAdminSubdomainHost()) return false;
+  const pathname = String(window.location.pathname || "").toLowerCase().replace(/\/+$/, "");
+  if (pathname !== "/product" && pathname !== "/product.html") return false;
+  const params = new URLSearchParams(window.location.search || "");
+  return params.get("cat") === "power-scratch-starter-motors";
 }
 
 export function getCustomerPortalUrl() {
@@ -81,6 +92,13 @@ export function getSupabaseClient() {
 }
 
 export async function getAdminAccessToken() {
+  if (isScratchAdminRoute()) {
+    try {
+      return window.sessionStorage?.getItem(SCRATCH_TOKEN_STORAGE_KEY) || "";
+    } catch {
+      return "";
+    }
+  }
   const sb = getSupabaseClient();
   if (!sb) return "";
   const { data } = await sb.auth.getSession();

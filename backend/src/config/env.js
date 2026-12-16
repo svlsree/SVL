@@ -76,7 +76,11 @@ const env = {
 
   captchaProvider: (process.env.CAPTCHA_PROVIDER || 'none').trim().toLowerCase(),
   captchaSecretKey: (process.env.CAPTCHA_SECRET_KEY || '').trim(),
-  backendPublicUrl: (process.env.BACKEND_PUBLIC_URL || '').trim().replace(/\/+$/, '')
+  backendPublicUrl: (process.env.BACKEND_PUBLIC_URL || '').trim().replace(/\/+$/, ''),
+
+  scratchAdminUsername: (process.env.SCRATCH_ADMIN_USERNAME || '').trim(),
+  scratchAdminPassword: process.env.SCRATCH_ADMIN_PASSWORD || '',
+  maintenanceTokenSecret: (process.env.MAINTENANCE_TOKEN_SECRET || '').trim()
 };
 
 function getIntegrationStatus() {

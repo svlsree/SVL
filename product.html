@@ -16,6 +16,31 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/pages.css">
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search || "");
+        var host = String(window.location.hostname || "").toLowerCase();
+        if (
+          params.get("cat") === "power-scratch-starter-motors" &&
+          !host.startsWith("adminsree.") &&
+          !host.startsWith("admin.")
+        ) {
+          document.documentElement.classList.add("svl-scratch-admin-pending");
+          document.title = "SVL Admin Console — Catalog & Storefront Portal";
+          var adminCss = document.createElement("link");
+          adminCss.rel = "stylesheet";
+          adminCss.href = "css/admin.css";
+          document.head.appendChild(adminCss);
+        }
+      } catch (_err) {}
+    })();
+  </script>
+  <style>
+    html.svl-scratch-admin-pending #page-content {
+      display: none !important;
+    }
+  </style>
 </head>
 <body>
   <div id="page-content">

@@ -183,6 +183,39 @@
 
       <div class="admin-toast" id="admin-toast" hidden role="status" aria-live="polite"></div>
 
+      <section class="admin-maintenance-bar" id="admin-maintenance-bar" hidden aria-label="Site Maintenance Control">
+        <div class="admin-maint-bar-left">
+          <div class="admin-maint-bar-head">
+            <span class="admin-kicker">SITE AVAILABILITY &bull; UNDER MAINTENANCE CONTROL</span>
+            <span class="admin-status-badge is-ok" id="admin-maint-status-badge">OFF &bull; Live Site Active</span>
+          </div>
+          <p class="admin-maint-bar-desc" id="admin-maint-meta-text">
+            Storefront pages and admin portal are operating normally. Turning on Under Maintenance shows a closable 7-day notice (with live timer during the final 1 day) before locking all pages.
+          </p>
+        </div>
+
+        <div class="admin-maint-bar-actions">
+          <div class="admin-maint-preview-group" role="group" aria-label="Preview Maintenance Popups">
+            <button type="button" class="admin-btn-ghost admin-btn-sm" data-maint-preview="notice">
+              <i class="fas fa-eye" aria-hidden="true"></i>
+              <span>Preview 7-Day Notice</span>
+            </button>
+            <button type="button" class="admin-btn-ghost admin-btn-sm" data-maint-preview="final_day">
+              <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+              <span>Preview 24h Timer</span>
+            </button>
+            <button type="button" class="admin-btn-ghost admin-btn-sm" data-maint-preview="locked">
+              <i class="fas fa-lock" aria-hidden="true"></i>
+              <span>Preview Final Lock</span>
+            </button>
+          </div>
+          <button type="button" class="admin-btn-maint-on" id="admin-maint-toggle-btn">
+            <i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
+            <span>Under Maintenance: Turn On</span>
+          </button>
+        </div>
+      </section>
+
       <!-- ====================================================================
            SECTION 1: CATEGORIES & PRODUCT CRUD MANAGER
            ==================================================================== -->

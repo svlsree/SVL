@@ -2313,3 +2313,138 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   SCRATCH PORTAL UNDER MAINTENANCE CONTROL BAR
+   ========================================================================== */
+.admin-maintenance-bar[hidden] {
+  display: none !important;
+}
+
+.admin-maintenance-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 92% 15%, rgba(244, 179, 35, 0.12), transparent 45%),
+    linear-gradient(155deg, rgba(10, 26, 52, 0.94), rgba(5, 13, 28, 0.96));
+  border: 1px solid rgba(32, 184, 240, 0.32);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.34);
+}
+
+.admin-maintenance-bar.is-active-maint {
+  border-color: rgba(244, 179, 35, 0.48);
+}
+
+.admin-maintenance-bar.is-locked-maint {
+  border-color: rgba(239, 68, 68, 0.52);
+}
+
+.admin-maint-bar-left {
+  flex: 1 1 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-maint-bar-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-maint-bar-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.admin-maint-bar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-maint-preview-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-btn-maint-on,
+.admin-btn-maint-off {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.admin-btn-maint-on {
+  background: rgba(244, 179, 35, 0.16);
+  color: #FDE68A;
+  border: 1px solid rgba(244, 179, 35, 0.52);
+}
+
+.admin-btn-maint-on:hover {
+  background: rgba(244, 179, 35, 0.26);
+  color: var(--white);
+}
+
+.admin-btn-maint-off {
+  background: rgba(16, 185, 129, 0.18);
+  color: #86EFAC;
+  border: 1px solid rgba(34, 197, 94, 0.52);
+}
+
+.admin-btn-maint-off:hover {
+  background: rgba(16, 185, 129, 0.28);
+  color: var(--white);
+}
+
+@media (max-width: 720px) {
+  .admin-maintenance-bar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px;
+    gap: 12px;
+  }
+  .admin-maint-bar-left {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  .admin-maint-bar-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+  .admin-maint-preview-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .admin-maint-preview-group > :last-child {
+    grid-column: 1 / -1;
+  }
+  .admin-btn-maint-on,
+  .admin-btn-maint-off {
+    width: 100%;
+  }
+}

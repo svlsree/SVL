@@ -5,6 +5,7 @@ import {
 } from "./slv-catalog.js";
 import { getLiveCategories, subscribeStoreChanges } from "./svl-store.js";
 import { searchCatalog } from "./svl-search.js";
+import { initMaintenanceGate } from "./svl-maintenance.js";
 
 export function escapeHtml(str) {
   return String(str ?? "")
@@ -174,6 +175,7 @@ export function addSavedQuoteItem(name) {
 
 export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {}) {
   initImageProtection();
+  initMaintenanceGate({ mode: "storefront" });
   const headerSlot = document.getElementById("site-header-slot");
   const footerSlot = document.getElementById("site-footer-slot");
   const navItems = getNavItems(activeNav);
