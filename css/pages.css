@@ -993,6 +993,13 @@
   white-space: nowrap;
 }
 
+.sitemap-card li a span:last-child {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
 .sitemap-card li a:hover {
   background: rgba(32, 184, 240, 0.14);
   color: var(--white);
@@ -1098,6 +1105,7 @@
 .sitemap-modal-body {
   flex: 1;
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 18px 22px;
 }
 
@@ -1281,6 +1289,18 @@
   }
   .pdp-quote-inline {
     padding: 16px;
+  }
+  .sitemap-card {
+    padding: 16px;
+  }
+  .sitemap-modal-header,
+  .sitemap-modal-subbar,
+  .sitemap-modal-body {
+    padding: 12px 14px;
+  }
+  .sitemap-modal-close {
+    width: 44px;
+    height: 44px;
   }
 }
 

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Complete Sitemap — SVL Machines</title>
+  <title>Complete Storefront Sitemap — SVL Machines</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
-  <meta name="description" content="Complete storefront sitemap linking all 10 product categories with top 10 models inline and full service drawer modal.">
+  <meta name="description" content="Complete customer storefront sitemap linking all SVL Machines pages, live machinery categories, equipment models, direct contact links, and legal policies.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&family=JetBrains+Mono:wght@500;700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <link rel="stylesheet" href="css/base.css">
@@ -29,15 +29,23 @@
             <span>&raquo;</span>
             <span>Sitemap</span>
           </nav>
-          <h1 class="page-title-xl">Complete Storefront Sitemap (10 Product Categories &amp; 823 Equipment Models)</h1>
+          <h1 class="page-title-xl" id="sitemap-hero-title">Complete Storefront Sitemap</h1>
           <p class="page-lead">
-            Showing the top 10 featured products per product category cleanly inline. Click <strong>Show More</strong> on any category to inspect all products for that service in an aligned in-tab window, or click any product to open its full specification page in a new tab.
+            Full navigation index across all SVL Machines storefront pages, legal policies, and live product categories. Click <strong>Show More</strong> on any category to inspect its complete equipment lineup, or click any machine to view its specification &amp; quote page.
           </p>
         </div>
       </section>
 
       <section class="page-body-section">
         <div class="container">
+          <div class="toolbar-bar" style="margin-bottom:22px;">
+            <div class="toolbar-search">
+              <i class="fas fa-search" aria-hidden="true"></i>
+              <input type="search" id="sitemap-search-input" placeholder="Filter pages, product categories, or machinery models...">
+            </div>
+            <span id="sitemap-count-pill" class="tabular-nums" style="font-family:var(--font-mono);font-size:12px;color:var(--cyan);">Loading Catalog...</span>
+          </div>
+
           <div class="sitemap-grid" id="sitemap-grid"></div>
         </div>
       </section>
@@ -47,33 +55,33 @@
   </div>
 
   <!-- In-Tab Service Products Overlay Window -->
-  <div class="sitemap-modal-backdrop" id="sitemap-service-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sitemap-modal-title">
-    <div class="sitemap-modal-window">
+  <div class="sitemap-modal-backdrop" id="sitemap-service-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sitemap-modal-title" data-lenis-prevent>
+    <div class="sitemap-modal-window" data-lenis-prevent>
       <div class="sitemap-modal-header">
         <div>
-          <span class="dir-cat-code" id="sitemap-modal-badge">Product Category 01 / 10</span>
-          <h2 id="sitemap-modal-title" style="font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--white);margin-top:6px;line-height:1.15;">Service Title</h2>
+          <span class="dir-cat-code" id="sitemap-modal-badge">Product Category</span>
+          <h2 id="sitemap-modal-title" style="font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--white);margin-top:6px;line-height:1.15;">Category Title</h2>
         </div>
-        <button type="button" class="sitemap-modal-close" id="sitemap-modal-close" aria-label="Close service products window" title="Close">
-          <i class="fas fa-xmark"></i>
+        <button type="button" class="sitemap-modal-close" id="sitemap-modal-close" aria-label="Close category products window" title="Close">
+          <i class="fas fa-xmark" aria-hidden="true"></i>
         </button>
       </div>
 
       <div class="sitemap-modal-subbar">
         <div class="toolbar-search" style="max-width:440px;">
-          <i class="fas fa-search"></i>
+          <i class="fas fa-search" aria-hidden="true"></i>
           <input type="search" id="sitemap-modal-filter" placeholder="Search equipment inside this product category...">
         </div>
         <div style="display:flex;align-items:center;gap:12px;">
-          <span id="sitemap-modal-count" style="font-family:var(--font-mono);font-size:12px;color:var(--cyan);">0 Products</span>
+          <span id="sitemap-modal-count" class="tabular-nums" style="font-family:var(--font-mono);font-size:12px;color:var(--cyan);">0 Products</span>
           <a href="/category" id="sitemap-modal-cat-link" class="btn-banner-cat" style="padding:7px 14px;font-size:12px;">
             <span>Open Category Page</span>
-            <i class="fas fa-arrow-right"></i>
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
 
-      <div class="sitemap-modal-body">
+      <div class="sitemap-modal-body" data-lenis-prevent>
         <div class="sitemap-modal-grid" id="sitemap-modal-grid"></div>
       </div>
     </div>
@@ -82,65 +90,197 @@
   <script src="js/runtime-config.js"></script>
   <script type="module">
     import { buildCategoryUrl, buildProductUrl } from "./js/slv-catalog.js";
-    import { escapeHtml, initSharedShell } from "./js/shared-shell.js";
-    import { getLiveCategories, getLiveCategoryBySlug, subscribeStoreChanges } from "./js/svl-store.js";
+    import { escapeHtml, initSharedShell, lockPageScroll, unlockPageScroll } from "./js/shared-shell.js";
+    import {
+      attachImageFallback,
+      buildTelHref,
+      getLiveCategories,
+      getLiveCategoryBySlug,
+      getLiveSiteInfo,
+      subscribeStoreChanges
+    } from "./js/svl-store.js";
     import { scoreWeightedFields } from "./js/svl-search.js";
 
     initSharedShell({ activeNav: "sitemap" });
 
     const VISIBLE_LIMIT = 10;
+    const gridElRoot = document.getElementById("sitemap-grid");
+    const heroTitleEl = document.getElementById("sitemap-hero-title");
+    const countPillEl = document.getElementById("sitemap-count-pill");
+    const searchInputEl = document.getElementById("sitemap-search-input");
 
-    const coreCard = `
-      <div class="sitemap-card">
-        <h3>Core Website Pages</h3>
-        <ul>
-          <li><a href="/"><span>Home (Scroll Banner Showcase)</span><span>/</span></a></li>
-          <li><a href="/profile"><span>About Us &amp; Statutory Profile</span><span>/profile</span></a></li>
-          <li><a href="/products-and-services"><span>All 10 Product Categories Directory</span><span>/products-and-services</span></a></li>
-          <li><a href="/photos"><span>Machinery Photo Gallery</span><span>/photos</span></a></li>
-          <li><a href="/testimonial"><span>Customer Reviews (3.8/5)</span><span>/testimonial</span></a></li>
-          <li><a href="/corporate-video"><span>Corporate &amp; Demo Videos</span><span>/corporate-video</span></a></li>
-          <li><a href="/#quote"><span>Request Latest Price &amp; Quote</span><span>#quote</span></a></li>
-        </ul>
-      </div>
-    `;
+    function getVisibleSortedCategories() {
+      return getLiveCategories()
+        .filter((c) => Array.isArray(c.models) && c.models.length > 0)
+        .sort((a, b) => {
+          if (a.slug === "other-equipments" && b.slug !== "other-equipments") return 1;
+          if (b.slug === "other-equipments" && a.slug !== "other-equipments") return -1;
+          return Number(a.displayOrder ?? 0) - Number(b.displayOrder ?? 0);
+        });
+    }
 
-    function renderSitemapGrid() {
-      const CATEGORIES = getLiveCategories().filter((c) => c.slug !== "other-equipments");
-      const catCards = CATEGORIES.map((c) => {
-        const topTen = c.models.slice(0, VISIBLE_LIMIT);
-        const remainingCount = Math.max(0, c.models.length - VISIBLE_LIMIT);
-        return `
-          <div class="sitemap-card" data-sitemap-cat="${escapeHtml(c.slug)}">
-            <h3><a href="${buildCategoryUrl(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.title)} (${c.models.length})</a></h3>
+    function buildPlatformCards(query = "") {
+      const siteInfo = getLiveSiteInfo();
+      const telHref = buildTelHref(siteInfo.displayPhone);
+
+      const corePages = [
+        { label: "Home", path: "/", href: "/" },
+        { label: "About Us", path: "/profile", href: "/profile" },
+        { label: "Products & Services", path: "/products-and-services", href: "/products-and-services" },
+        { label: "Accessories & Attachments", path: "/category?cat=power-tools", href: buildCategoryUrl("power-tools") },
+        { label: "Components & Spare Parts", path: "/category?cat=components-parts", href: buildCategoryUrl("components-parts") },
+        { label: "Photo Gallery", path: "/photos", href: "/photos" },
+        { label: "Customer Reviews", path: "/testimonial", href: "/testimonial" },
+        { label: "Corporate Videos", path: "/corporate-video", href: "/corporate-video" },
+        { label: "Request a Quote", path: "/#quote", href: "/#quote" }
+      ];
+
+      const legalAndSupportLinks = [
+        { label: siteInfo.displayPhone, tag: "Call", href: telHref, isContact: true },
+        { label: siteInfo.displayEmail, tag: "Email", href: `mailto:${siteInfo.displayEmail}`, isContact: true },
+        { label: "Privacy Policy", tag: "/privacy-policy", href: "/privacy-policy" },
+        { label: "Terms of Service", tag: "/terms-of-service", href: "/terms-of-service" },
+        { label: "Storefront Sitemap", tag: "/sitemap", href: "/sitemap" }
+      ];
+
+      const term = query.trim();
+      const filterItem = (item) =>
+        !term ||
+        scoreWeightedFields(
+          [
+            { text: item.label, weight: 1.5, fuzzy: true },
+            { text: item.path || item.tag || "", weight: 1.2, fuzzy: true }
+          ],
+          term
+        ) > 0;
+
+      const visibleCore = corePages.filter(filterItem);
+      const visibleLegal = legalAndSupportLinks.filter(filterItem);
+
+      const coreHtml = visibleCore.length
+        ? `
+          <div class="sitemap-card">
+            <h3>Core Website Pages</h3>
             <ul>
-              ${topTen
+              ${visibleCore
                 .map(
-                  (m, idx) =>
-                    `<li><a href="${buildProductUrl(c.slug, m.id)}" target="_blank" rel="noopener noreferrer"><span>${String(idx + 1).padStart(2, "0")}. ${escapeHtml(m.name)}</span><span style="color:var(--gold);white-space:nowrap;">${escapeHtml(m.price)}</span></a></li>`
+                  (p) =>
+                    `<li><a href="${escapeHtml(p.href)}"><span>${escapeHtml(p.label)}</span><span>${escapeHtml(p.path)}</span></a></li>`
                 )
                 .join("")}
             </ul>
-            ${
-              remainingCount > 0
-                ? `<button type="button" class="btn-sitemap-more" data-show-more="${escapeHtml(c.slug)}">
-                    <i class="fas fa-grid-2"></i>
-                    <span>Show More (+${remainingCount} Products)</span>
-                  </button>`
-                : ""
-            }
           </div>
-        `;
-      }).join("");
+        `
+        : "";
 
-      document.getElementById("sitemap-grid").innerHTML = coreCard + catCards;
-      document.querySelectorAll(".btn-sitemap-more").forEach((btn) => {
+      const legalHtml = visibleLegal.length
+        ? `
+          <div class="sitemap-card">
+            <h3>Direct Contact &amp; Legal Policies</h3>
+            <ul>
+              ${visibleLegal
+                .map(
+                  (item) =>
+                    `<li><a href="${escapeHtml(item.href)}"><span>${escapeHtml(item.label)}</span><span style="color:${item.isContact ? "var(--gold)" : "inherit"};white-space:nowrap;">${escapeHtml(item.tag)}</span></a></li>`
+                )
+                .join("")}
+            </ul>
+          </div>
+        `
+        : "";
+
+      return `${coreHtml}${legalHtml}`;
+    }
+
+    function renderSitemapGrid() {
+      const visibleCats = getVisibleSortedCategories();
+      const totalProducts = visibleCats.reduce((sum, c) => sum + (c.models?.length || 0), 0);
+
+      if (heroTitleEl) {
+        heroTitleEl.textContent = `Complete Storefront Sitemap (${visibleCats.length} Product Categories & ${totalProducts} Equipment Models)`;
+      }
+      if (countPillEl) {
+        countPillEl.textContent = `${visibleCats.length} Live Categories • ${totalProducts} Models`;
+      }
+
+      const rawQuery = (searchInputEl?.value || "").trim();
+      const platformCardsHtml = buildPlatformCards(rawQuery);
+
+      const catCardsHtml = visibleCats
+        .map((c) => {
+          const catMatched =
+            !rawQuery ||
+            scoreWeightedFields(
+              [
+                { text: c.title, weight: 1.5, fuzzy: true },
+                { text: c.code, weight: 1.0, fuzzy: false }
+              ],
+              rawQuery
+            ) > 0;
+
+          const matchedModels = rawQuery
+            ? (c.models || []).filter(
+                (m) =>
+                  catMatched ||
+                  scoreWeightedFields([{ text: m.name, weight: 1.5, fuzzy: true }], rawQuery) > 0
+              )
+            : c.models || [];
+
+          if (!matchedModels.length) return "";
+
+          const displaySlice = matchedModels.slice(0, VISIBLE_LIMIT);
+          const remainingCount = Math.max(0, matchedModels.length - VISIBLE_LIMIT);
+          const totalInCat = c.models.length;
+
+          return `
+            <div class="sitemap-card" data-sitemap-cat="${escapeHtml(c.slug)}">
+              <h3><a href="${buildCategoryUrl(c.slug)}">${escapeHtml(c.code)}. ${escapeHtml(c.title)} (${totalInCat})</a></h3>
+              <ul>
+                ${displaySlice
+                  .map((m, idx) => {
+                    const hasCustomPrice = m.numericPrice || (m.price && !/price on request/i.test(m.price));
+                    const rightLabel = hasCustomPrice ? m.price : "View Spec";
+                    return `<li><a href="${buildProductUrl(c.slug, m.id)}" target="_blank" rel="noopener noreferrer"><span>${String(idx + 1).padStart(2, "0")}. ${escapeHtml(m.name)}</span><span style="color:var(--gold);white-space:nowrap;">${escapeHtml(rightLabel)}</span></a></li>`;
+                  })
+                  .join("")}
+              </ul>
+              ${
+                remainingCount > 0 || (rawQuery && totalInCat > displaySlice.length)
+                  ? `<button type="button" class="btn-sitemap-more" data-show-more="${escapeHtml(c.slug)}">
+                      <i class="fas fa-grip" aria-hidden="true"></i>
+                      <span>Show More (+${Math.max(remainingCount, totalInCat - displaySlice.length)} Products)</span>
+                    </button>`
+                  : `<a href="${buildCategoryUrl(c.slug)}" class="btn-sitemap-more" style="text-decoration:none;">
+                      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                      <span>Open ${escapeHtml(c.title)}</span>
+                    </a>`
+              }
+            </div>
+          `;
+        })
+        .join("");
+
+      const combined = `${platformCardsHtml}${catCardsHtml}`;
+      gridElRoot.innerHTML =
+        combined ||
+        `<div class="sitemap-card" style="grid-column:1/-1;text-align:center;padding:34px 20px;">
+          <p style="color:var(--text-secondary);margin-bottom:14px;">No pages, categories, or products matched &ldquo;${escapeHtml(rawQuery)}&rdquo;.</p>
+          <button type="button" class="btn-banner-cat" id="sitemap-reset-filter-btn" style="margin-inline:auto;">Clear Sitemap Filter</button>
+        </div>`;
+
+      document.getElementById("sitemap-reset-filter-btn")?.addEventListener("click", () => {
+        if (searchInputEl) searchInputEl.value = "";
+        renderSitemapGrid();
+      });
+
+      document.querySelectorAll("[data-show-more]").forEach((btn) => {
         btn.addEventListener("click", () => openServiceModal(btn.dataset.showMore, btn));
       });
     }
 
     // In-Tab Service Products Overlay Window Controller
     const modalEl = document.getElementById("sitemap-service-modal");
+    const modalBodyEl = modalEl?.querySelector(".sitemap-modal-body");
     const closeBtn = document.getElementById("sitemap-modal-close");
     const badgeEl = document.getElementById("sitemap-modal-badge");
     const titleEl = document.getElementById("sitemap-modal-title");
@@ -180,8 +320,10 @@
       }
 
       gridEl.innerHTML = filtered
-        .map(
-          ({ m, num }) => `
+        .map(({ m, num }) => {
+          const hasCustomPrice = m.numericPrice || (m.price && !/price on request/i.test(m.price));
+          const rightLabel = hasCustomPrice ? m.price : "View Specification";
+          return `
           <a href="${buildProductUrl(activeModalCat.slug, m.id)}" target="_blank" rel="noopener noreferrer" class="sitemap-modal-item">
             <div class="sitemap-modal-thumb">
               <img src="${escapeHtml(m.mainImage)}" alt="${escapeHtml(m.name)}" loading="lazy">
@@ -189,43 +331,65 @@
             <div class="sitemap-modal-info">
               <div class="sitemap-modal-num">${escapeHtml(activeModalCat.code)}-${String(num).padStart(3, "0")}</div>
               <div class="sitemap-modal-name">${escapeHtml(m.name)}</div>
-              <div class="sitemap-modal-price">${escapeHtml(m.price)}</div>
+              <div class="sitemap-modal-price">${escapeHtml(rightLabel)}</div>
             </div>
-            <i class="fas fa-arrow-up-right-from-square" style="color:var(--cyan);font-size:12px;flex-shrink:0;"></i>
+            <i class="fas fa-arrow-up-right-from-square" style="color:var(--cyan);font-size:12px;flex-shrink:0;" aria-hidden="true"></i>
           </a>
-        `
-        )
+        `;
+        })
         .join("");
+
+      attachImageFallback(gridEl);
     }
 
     function openServiceModal(slug, triggerEl) {
-      const CATEGORIES = getLiveCategories();
+      const visibleCats = getVisibleSortedCategories();
       activeModalCat = getLiveCategoryBySlug(slug);
       lastTriggerBtn = triggerEl || document.activeElement;
 
-      badgeEl.textContent = `Product Category ${activeModalCat.code} / ${String(CATEGORIES.length).padStart(2, "0")} • ${activeModalCat.models.length} Products`;
+      badgeEl.textContent = `Product Category ${activeModalCat.code} / ${String(visibleCats.length).padStart(2, "0")} • ${activeModalCat.models.length} Products`;
       titleEl.textContent = activeModalCat.title;
       catLinkEl.href = buildCategoryUrl(activeModalCat.slug);
       filterInput.value = "";
       renderModalProducts("");
 
       modalEl.hidden = false;
-      document.body.style.overflow = "hidden";
+      lockPageScroll();
       setTimeout(() => closeBtn.focus(), 40);
     }
 
     function closeServiceModal() {
       if (modalEl.hidden) return;
       modalEl.hidden = true;
-      document.body.style.overflow = "";
+      unlockPageScroll();
       if (lastTriggerBtn && typeof lastTriggerBtn.focus === "function") {
         lastTriggerBtn.focus();
       }
     }
 
+    modalEl.addEventListener(
+      "wheel",
+      (e) => {
+        if (!modalBodyEl || !modalBodyEl.contains(e.target) || modalBodyEl.scrollHeight <= modalBodyEl.clientHeight) {
+          e.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+    modalEl.addEventListener(
+      "touchmove",
+      (e) => {
+        if (!modalBodyEl || !modalBodyEl.contains(e.target) || modalBodyEl.scrollHeight <= modalBodyEl.clientHeight) {
+          e.preventDefault();
+        }
+      },
+      { passive: false }
+    );
+
     renderSitemapGrid();
     subscribeStoreChanges(renderSitemapGrid);
 
+    searchInputEl?.addEventListener("input", renderSitemapGrid);
     closeBtn.addEventListener("click", closeServiceModal);
     modalEl.addEventListener("click", (e) => {
       if (e.target === modalEl) closeServiceModal();
