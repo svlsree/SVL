@@ -3,6 +3,19 @@ import { buildApiUrl, getSupabaseClient, resolveMediaUrl } from "./svl-api.js";
 
 const REQUESTS_KEY = "svl_quote_requests_v1";
 const SYNC_CHANNEL_NAME = "svl_store_sync_v1";
+export const SITE_INFO_SYNC_KEY = "svl_site_info_sync_signal";
+
+export const DEFAULT_SITE_INFO = Object.freeze({
+  displayEmail: "info@svlmachines.com",
+  displayPhone: "+91 9019727556"
+});
+
+export function buildTelHref(phoneStr) {
+  const raw = String(phoneStr || DEFAULT_SITE_INFO.displayPhone).trim();
+  const primary = raw.split(/[\/|,•]/)[0].trim();
+  const cleaned = primary.replace(/[^+\d]/g, "");
+  return `tel:${cleaned || "+919019727556"}`;
+}
 
 export const DEFAULT_LEADERSHIP_PROFILES = Object.freeze([
   {
@@ -58,7 +71,8 @@ const remoteState = {
   hydrated: false,
   hydratingPromise: null,
   categories: null,
-  profiles: null
+  profiles: null,
+  siteInfo: null
 };
 
 export function notifyStoreChange(scope = "all") {
@@ -87,7 +101,10 @@ export function subscribeStoreChanges(callback) {
   const onCustom = (e) => callback(e.detail || { scope: "local" });
   const onChannel = (e) => {
     if (e?.data?.scope === "remote-invalidate") {
+      hydrateSiteInfo();
       hydratePublicStore({ force: true });
+    } else if (e?.data?.scope === "site-info") {
+      hydrateSiteInfo();
     }
     callback(e.data || { scope: "channel" });
   };
@@ -153,6 +170,15 @@ function normalizeRemoteProfile(p, idx) {
   };
 }
 
+function normalizeSiteInfo(raw) {
+  const email = String(raw?.displayEmail || "").trim() || DEFAULT_SITE_INFO.displayEmail;
+  const phone = String(raw?.displayPhone || "").trim() || DEFAULT_SITE_INFO.displayPhone;
+  return {
+    displayEmail: email,
+    displayPhone: phone
+  };
+}
+
 async function fetchFromBackend() {
   const init = {
     cache: "no-store",
@@ -160,22 +186,25 @@ async function fetchFromBackend() {
       ? { signal: AbortSignal.timeout(4500) }
       : {})
   };
-  const [catRes, profRes] = await Promise.all([
+  const [catRes, profRes, infoRes] = await Promise.all([
     fetch(buildApiUrl("/api/categories?withProducts=true"), init),
-    fetch(buildApiUrl("/api/leadership"), init)
+    fetch(buildApiUrl("/api/leadership"), init),
+    fetch(`${buildApiUrl("/api/site-info")}?t=${Date.now()}`, init).catch(() => null)
   ]);
   if (!catRes.ok || !profRes.ok) {
     throw new Error("Backend catalog unavailable");
   }
   const catJson = await catRes.json();
   const profJson = await profRes.json();
+  const infoJson = infoRes && infoRes.ok ? await infoRes.json().catch(() => null) : null;
   return {
     categories: Array.isArray(catJson.categories)
       ? catJson.categories.map(normalizeRemoteCategory)
       : null,
     profiles: Array.isArray(profJson.profiles)
       ? profJson.profiles.map(normalizeRemoteProfile)
-      : null
+      : null,
+    siteInfo: infoJson?.ok && infoJson?.info ? normalizeSiteInfo(infoJson.info) : null
   };
 }
 
@@ -205,7 +234,7 @@ async function fetchFromSupabaseDirect() {
   const sb = getSupabaseClient();
   if (!sb) return null;
 
-  const [catRes, prodRes, profRes] = await Promise.all([
+  const [catRes, prodRes, profRes, infoRes] = await Promise.all([
     sb
       .from("categories")
       .select("*")
@@ -218,7 +247,12 @@ async function fetchFromSupabaseDirect() {
       .select("*")
       .eq("is_active", true)
       .order("display_order", { ascending: true })
-      .order("slot", { ascending: true })
+      .order("slot", { ascending: true }),
+    sb
+      .from("content_settings")
+      .select("setting_value")
+      .eq("setting_key", "site_contact_info")
+      .maybeSingle()
   ]);
 
   if (catRes.error || prodRes.error) return null;
@@ -266,7 +300,11 @@ async function fetchFromSupabaseDirect() {
       )
     : null;
 
-  return { categories, profiles };
+  const siteInfo = infoRes?.data?.setting_value
+    ? normalizeSiteInfo(infoRes.data.setting_value)
+    : null;
+
+  return { categories, profiles, siteInfo };
 }
 
 function getCatalogFingerprint(categories) {
@@ -279,6 +317,56 @@ function getCatalogFingerprint(categories) {
           .join(",")}`
     )
     .join("|");
+}
+
+export async function hydrateSiteInfo() {
+  if (typeof window === "undefined") return null;
+  let nextInfo = null;
+  try {
+    const res = await fetch(`${buildApiUrl("/api/site-info")}?t=${Date.now()}`, {
+      cache: "no-store",
+      headers: { Accept: "application/json" }
+    });
+    if (res.ok) {
+      const json = await res.json();
+      if (json?.ok && json.info) {
+        nextInfo = normalizeSiteInfo(json.info);
+      }
+    }
+  } catch {
+    // Fall back to direct public setting read below
+  }
+
+  if (!nextInfo) {
+    try {
+      const sb = getSupabaseClient();
+      if (sb) {
+        const { data, error } = await sb
+          .from("content_settings")
+          .select("setting_value")
+          .eq("setting_key", "site_contact_info")
+          .maybeSingle();
+        if (!error && data?.setting_value) {
+          nextInfo = normalizeSiteInfo(data.setting_value);
+        }
+      }
+    } catch {
+      // Keep default site info
+    }
+  }
+
+  if (nextInfo) {
+    const prev = remoteState.siteInfo;
+    if (
+      !prev ||
+      prev.displayEmail !== nextInfo.displayEmail ||
+      prev.displayPhone !== nextInfo.displayPhone
+    ) {
+      remoteState.siteInfo = nextInfo;
+      notifyStoreChange("site-info");
+    }
+  }
+  return nextInfo;
 }
 
 export async function hydratePublicStore({ force = false } = {}) {
@@ -307,6 +395,17 @@ export async function hydratePublicStore({ force = false } = {}) {
         if (data.profiles?.length) {
           remoteState.profiles = data.profiles;
           updated = true;
+        }
+        if (data.siteInfo) {
+          const prev = remoteState.siteInfo;
+          if (
+            !prev ||
+            prev.displayEmail !== data.siteInfo.displayEmail ||
+            prev.displayPhone !== data.siteInfo.displayPhone
+          ) {
+            remoteState.siteInfo = data.siteInfo;
+            updated = true;
+          }
         }
         if (updated) {
           remoteState.hydrated = true;
@@ -341,23 +440,50 @@ export async function hydratePublicStore({ force = false } = {}) {
 }
 
 if (typeof window !== "undefined") {
+  hydrateSiteInfo();
   hydratePublicStore();
 
   let lastRehydrateAt = Date.now();
   const refreshIfStale = () => {
+    hydrateSiteInfo();
     const now = Date.now();
     if (now - lastRehydrateAt < 3000) return;
     lastRehydrateAt = now;
     hydratePublicStore({ force: true });
   };
 
-  window.addEventListener("svl:force-rehydrate", () => hydratePublicStore({ force: true }));
+  window.addEventListener("svl:force-rehydrate", () => {
+    hydrateSiteInfo();
+    hydratePublicStore({ force: true });
+  });
   window.addEventListener("focus", refreshIfStale);
+  window.addEventListener("storage", (e) => {
+    if (e.key === SITE_INFO_SYNC_KEY) {
+      hydrateSiteInfo();
+    }
+  });
   if (typeof document !== "undefined") {
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") refreshIfStale();
     });
   }
+}
+
+export function getLiveSiteInfo() {
+  if (remoteState.siteInfo) {
+    return { ...remoteState.siteInfo };
+  }
+  return { ...DEFAULT_SITE_INFO };
+}
+
+export function broadcastSiteInfoSync() {
+  try {
+    window.localStorage?.setItem(SITE_INFO_SYNC_KEY, String(Date.now()));
+  } catch {
+    // Ignore storage restrictions
+  }
+  notifyStoreChange("site-info");
+  notifyStoreChange("remote-invalidate");
 }
 
 export function getLiveCategories() {

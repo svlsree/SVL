@@ -4,6 +4,7 @@ import {
   attachImageFallback,
   getLiveCategories,
   getLiveLeadershipProfiles,
+  getLiveSiteInfo,
   submitQuoteRequest,
   subscribeStoreChanges
 } from "./svl-store.js";
@@ -175,8 +176,9 @@ if (quoteForm) {
       showQuoteSuccessToast("Quote request sent.");
     } catch (err) {
       if (quoteStatusMsg) {
+        const contactPhone = getLiveSiteInfo().displayPhone;
         quoteStatusMsg.hidden = false;
-        quoteStatusMsg.textContent = err.message || "Could not submit quotation request. Please try again or call +91 8618548652.";
+        quoteStatusMsg.textContent = err.message || `Could not submit quotation request. Please try again or call ${contactPhone}.`;
       }
     } finally {
       if (submitBtn) submitBtn.disabled = false;

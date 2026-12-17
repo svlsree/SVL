@@ -17,7 +17,7 @@ import {
   initMaintenanceGate,
   openMaintenancePreviewModal
 } from "./svl-maintenance.js";
-import { REQUEST_STATUSES, notifyStoreChange } from "./svl-store.js";
+import { REQUEST_STATUSES, broadcastSiteInfoSync, notifyStoreChange } from "./svl-store.js";
 
 // ============================================================================
 // STATE
@@ -42,7 +42,11 @@ const uiState = {
   reqCategoryFilter: "all",
   reqSourceFilter: "all",
   reqSortField: "date",
-  reqSortDir: "desc"
+  reqSortDir: "desc",
+  siteInfo: {
+    displayEmail: "info@svlmachines.com",
+    displayPhone: "+91 9019727556"
+  }
 };
 
 // ============================================================================
@@ -661,11 +665,12 @@ document.getElementById("admin-topbar-logout-btn")?.addEventListener("click", lo
 // DATA LOADING
 // ============================================================================
 async function loadAllAdminData() {
-  const [catRes, prodRes, profRes, reqRes] = await Promise.allSettled([
+  const [catRes, prodRes, profRes, reqRes, infoRes] = await Promise.allSettled([
     apiFetch("/api/categories?includeInactive=true", { auth: true }),
     apiFetch("/api/products?includeDrafts=true", { auth: true }),
     apiFetch("/api/leadership"),
-    apiFetch("/api/quotations", { auth: true })
+    apiFetch("/api/quotations", { auth: true }),
+    apiFetch("/api/site-info")
   ]);
 
   if (catRes.status === "fulfilled") {
@@ -681,6 +686,12 @@ async function loadAllAdminData() {
   if (prodRes.status === "fulfilled") uiState.products = prodRes.value.products || [];
   if (profRes.status === "fulfilled") uiState.profiles = profRes.value.profiles || [];
   if (reqRes.status === "fulfilled") uiState.requests = reqRes.value.requests || [];
+  if (infoRes.status === "fulfilled" && infoRes.value?.info) {
+    uiState.siteInfo = {
+      displayEmail: infoRes.value.info.displayEmail || "info@svlmachines.com",
+      displayPhone: infoRes.value.info.displayPhone || "+91 9019727556"
+    };
+  }
 
   if (
     uiState.categories.length &&
@@ -699,7 +710,8 @@ async function loadAllAdminData() {
 const TAB_TITLES = {
   catalog: { kicker: "SECTION 01 • CATALOG MANAGEMENT", title: "Categories & Products Manager" },
   profiles: { kicker: "SECTION 02 • HOMEPAGE LEADERSHIP", title: "3 Permanent Leadership Profiles" },
-  requests: { kicker: "SECTION 03 • CUSTOMER QUOTATIONS", title: "Quote Requests & Email Portal" }
+  requests: { kicker: "SECTION 03 • CUSTOMER QUOTATIONS", title: "Quote Requests & Email Portal" },
+  info: { kicker: "SECTION 04 • PUBLIC CONTACT DETAILS", title: "Info — Display Email & Number" }
 };
 
 function switchAdminTab(tabName) {
@@ -2326,12 +2338,80 @@ document.addEventListener("keydown", (e) => {
 });
 
 // ============================================================================
+// SECTION 4: SITE INFO (DISPLAY EMAIL & DISPLAY NUMBER)
+// ============================================================================
+const infoForm = document.getElementById("admin-site-info-form");
+const infoEmailInput = document.getElementById("info-display-email");
+const infoPhoneInput = document.getElementById("info-display-phone");
+const infoPreviewEmail = document.getElementById("info-preview-email");
+const infoPreviewPhone = document.getElementById("info-preview-phone");
+const infoSaveBtn = document.getElementById("admin-info-save-btn");
+const infoProgressTracker = createProcessTracker(document.getElementById("admin-info-progress-box"));
+
+function updateInfoPreview(emailVal, phoneVal) {
+  if (infoPreviewEmail) infoPreviewEmail.textContent = (emailVal || "").trim() || "info@svlmachines.com";
+  if (infoPreviewPhone) infoPreviewPhone.textContent = (phoneVal || "").trim() || "+91 9019727556";
+}
+
+function renderInfoSection() {
+  const email = uiState.siteInfo?.displayEmail || "info@svlmachines.com";
+  const phone = uiState.siteInfo?.displayPhone || "+91 9019727556";
+  if (infoEmailInput) infoEmailInput.value = email;
+  if (infoPhoneInput) infoPhoneInput.value = phone;
+  updateInfoPreview(email, phone);
+}
+
+infoEmailInput?.addEventListener("input", () => {
+  updateInfoPreview(infoEmailInput.value, infoPhoneInput?.value);
+});
+infoPhoneInput?.addEventListener("input", () => {
+  updateInfoPreview(infoEmailInput?.value, infoPhoneInput.value);
+});
+
+infoForm?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const displayEmail = (infoEmailInput?.value || "").trim();
+  const displayPhone = (infoPhoneInput?.value || "").trim();
+  if (!displayEmail || !displayPhone) {
+    showToast("Both Display Email and Display Number are required.", true);
+    return;
+  }
+
+  if (infoSaveBtn) infoSaveBtn.disabled = true;
+  infoProgressTracker.start("Saving display email & number...", 40);
+
+  try {
+    const res = await apiFetch("/api/site-info", {
+      method: "PUT",
+      auth: true,
+      body: { displayEmail, displayPhone }
+    });
+    if (res.info) {
+      uiState.siteInfo = {
+        displayEmail: res.info.displayEmail,
+        displayPhone: res.info.displayPhone
+      };
+    }
+    renderInfoSection();
+    broadcastSiteInfoSync();
+    infoProgressTracker.done("Updated & synced across homepage!", { autoHideMs: 2600 });
+    showToast("Display Email & Number updated on storefront.");
+  } catch (err) {
+    infoProgressTracker.fail(err.message || "Failed to save contact info.");
+    showToast(err.message || "Could not save contact info.", true);
+  } finally {
+    if (infoSaveBtn) infoSaveBtn.disabled = false;
+  }
+});
+
+// ============================================================================
 // INIT
 // ============================================================================
 function renderAllSections() {
   renderCatalogSection();
   renderProfilesSection();
   renderRequestsSection();
+  renderInfoSection();
 }
 
 verifyAndEnterWorkspace();

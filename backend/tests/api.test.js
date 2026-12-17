@@ -68,6 +68,7 @@ test('Protected admin routes reject unauthenticated callers', async () => {
       { method: 'POST', path: '/api/products/bulk-status' },
       { method: 'POST', path: '/api/categories' },
       { method: 'PUT', path: '/api/leadership/update' },
+      { method: 'PUT', path: '/api/site-info' },
       { method: 'GET', path: '/api/drive/folders' }
     ];
 
@@ -169,6 +170,20 @@ test('Invalid image stream errors do not expose internal storage vendor names', 
     assert.equal(res.status, 400);
     const body = await res.json();
     assert.equal(/google\s*drive|supabase/i.test(body.error || ''), false);
+  } finally {
+    server.close();
+  }
+});
+
+test('GET /api/site-info returns public Display Email and Display Number', async () => {
+  const { server, baseUrl } = await startTestServer();
+  try {
+    const res = await fetch(`${baseUrl}/api/site-info`);
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.ok, true);
+    assert.ok(body.info?.displayEmail);
+    assert.ok(body.info?.displayPhone);
   } finally {
     server.close();
   }

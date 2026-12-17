@@ -13,6 +13,7 @@ const leadershipRoutes = require('./routes/leadership');
 const quotationRoutes = require('./routes/quotations');
 const adminRoutes = require('./routes/admin');
 const maintenanceRoutes = require('./routes/maintenance');
+const siteInfoRoutes = require('./routes/siteInfo');
 
 function createApp() {
   const app = express();
@@ -98,6 +99,7 @@ function createApp() {
   app.use('/api/quotations', quotationRoutes);
   app.use('/api/admin', adminRoutes);
   app.use('/api/maintenance', maintenanceRoutes);
+  app.use('/api', siteInfoRoutes);
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ ok: false, error: 'API route not found.' });

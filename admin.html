@@ -140,6 +140,14 @@
             </span>
             <span class="admin-nav-badge is-gold" id="nav-badge-requests">0</span>
           </button>
+
+          <button type="button" class="admin-nav-btn" data-admin-tab="info">
+            <span class="admin-nav-label">
+              <i class="fas fa-circle-info" aria-hidden="true"></i>
+              <span>Info</span>
+            </span>
+            <span class="admin-nav-badge">Live</span>
+          </button>
         </nav>
       </div>
 
@@ -469,6 +477,90 @@
           </div>
 
           <div class="admin-requests-list" id="admin-requests-list"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 4: STOREFRONT CONTACT INFO (DISPLAY EMAIL & NUMBER)
+           ==================================================================== -->
+      <section class="admin-section" id="sec-info">
+        <div class="admin-card admin-info-card">
+          <div class="admin-card-head">
+            <div>
+              <span class="admin-kicker">PUBLIC CONTACT DETAILS &bull; HOMEPAGE &amp; PORTAL</span>
+              <h3>Display Email &amp; Display Number</h3>
+              <p class="admin-info-subcopy">
+                Updates saved here immediately reflect on the customer website&rsquo;s Top Navbar, Homepage Direct Inquiry Desk, Footer, and Contact links.
+              </p>
+            </div>
+            <span class="admin-status-badge is-ok">
+              <i class="fas fa-globe" aria-hidden="true"></i>
+              <span>Synced with Storefront</span>
+            </span>
+          </div>
+
+          <form id="admin-site-info-form" class="admin-info-form">
+            <div class="admin-form-grid-2">
+              <div class="admin-field">
+                <label for="info-display-email">Display Email</label>
+                <div class="admin-input-wrap">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <input
+                    type="email"
+                    id="info-display-email"
+                    value="info@svlmachines.com"
+                    placeholder="info@svlmachines.com"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="admin-field">
+                <label for="info-display-phone">Display Number</label>
+                <div class="admin-input-wrap">
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                  <input
+                    type="text"
+                    id="info-display-phone"
+                    value="+91 9019727556"
+                    placeholder="+91 9019727556"
+                    required
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="admin-info-preview-box" aria-label="Live Homepage Contact Preview">
+              <span class="admin-kicker">LIVE HOMEPAGE &amp; PORTAL PREVIEW</span>
+              <div class="admin-info-preview-grid">
+                <div class="admin-info-preview-item">
+                  <span class="admin-info-preview-label">Direct Inquiry Desk &bull; Phone</span>
+                  <strong id="info-preview-phone">+91 9019727556</strong>
+                </div>
+                <div class="admin-info-preview-item">
+                  <span class="admin-info-preview-label">Direct Inquiry Desk &bull; Email</span>
+                  <strong id="info-preview-email">info@svlmachines.com</strong>
+                </div>
+              </div>
+            </div>
+
+            <div id="admin-info-progress-box" class="admin-process-box" hidden aria-live="polite">
+              <div class="admin-process-head">
+                <span class="admin-process-label">Saving contact details...</span>
+                <span class="admin-process-pct tabular-nums">0%</span>
+              </div>
+              <div class="admin-process-track">
+                <div class="admin-process-fill"></div>
+              </div>
+            </div>
+
+            <div class="admin-card-actions-end">
+              <button type="submit" class="admin-btn-primary" id="admin-info-save-btn">
+                <i class="fas fa-floppy-disk" aria-hidden="true"></i>
+                <span>Save Contact Info</span>
+              </button>
+            </div>
+          </form>
         </div>
       </section>
     </main>

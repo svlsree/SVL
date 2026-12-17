@@ -3,6 +3,7 @@ import {
   getSupabaseClient,
   isScratchAdminRoute
 } from "./svl-api.js";
+import { getLiveSiteInfo } from "./svl-store.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
@@ -316,8 +317,8 @@ function buildModalMarkup(viewState, { isPreview = false } = {}) {
         <span>Temporary Service Pause &bull; Operations resume once work is completed</span>
       </div>
       <div class="svl-maint-support-row">
-        <span><i class="fas fa-envelope" aria-hidden="true"></i> sales@svlmachines.com</span>
-        <span><i class="fas fa-phone" aria-hidden="true"></i> 07942550642</span>
+        <span><i class="fas fa-envelope" aria-hidden="true"></i> ${escapeText(getLiveSiteInfo().displayEmail)}</span>
+        <span><i class="fas fa-phone" aria-hidden="true"></i> ${escapeText(getLiveSiteInfo().displayPhone)}</span>
       </div>
     `;
   }

@@ -3,7 +3,7 @@ import {
   buildCategoryUrl,
   buildProductUrl
 } from "./slv-catalog.js";
-import { getLiveCategories, subscribeStoreChanges } from "./svl-store.js";
+import { buildTelHref, getLiveCategories, getLiveSiteInfo, subscribeStoreChanges } from "./svl-store.js";
 import { searchCatalog } from "./svl-search.js";
 import { initMaintenanceGate } from "./svl-maintenance.js";
 
@@ -180,6 +180,8 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
   const footerSlot = document.getElementById("site-footer-slot");
   const navItems = getNavItems(activeNav);
   const itemCount = getSavedQuoteCount();
+  const siteInfo = getLiveSiteInfo();
+  const telHref = buildTelHref(siteInfo.displayPhone);
   const quoteTargetHref = activeNav === "home" ? "#quote" : "/#quote";
 
   if (headerSlot) {
@@ -203,8 +205,8 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
       <div class="top-bar">
         <div class="container top-bar-inner">
           <div class="contact-info">
-            <a href="tel:8618548652"><i class="fas fa-phone"></i> 8618548652</a>
-            <a href="mailto:${escapeHtml(COMPANY.email)}"><i class="fas fa-envelope"></i> ${escapeHtml(COMPANY.email)}</a>
+            <a href="${escapeHtml(telHref)}" data-svl-display-phone-link data-svl-has-icon><i class="fas fa-phone"></i> <span data-svl-display-phone-text>${escapeHtml(siteInfo.displayPhone)}</span></a>
+            <a href="mailto:${escapeHtml(siteInfo.displayEmail)}" data-svl-display-email-link data-svl-has-icon><i class="fas fa-envelope"></i> <span data-svl-display-email-text>${escapeHtml(siteInfo.displayEmail)}</span></a>
           </div>
           <div class="top-bar-right">
             <div class="top-bar-socials" aria-label="Social Media Channels">
@@ -299,8 +301,8 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
               <img src="SVL Logo.png" alt="SVL Machinery and Equipment Trading India Pvt Ltd">
               <p class="footer-legal-name">SVL Machinery and Equipment Trading India Pvt Ltd</p>
               <div class="footer-contact-list">
-                <a href="tel:${escapeHtml(COMPANY.phone)}"><i class="fas fa-phone"></i> ${escapeHtml(COMPANY.phone)} / ${escapeHtml(COMPANY.mobile)}</a>
-                <a href="mailto:${escapeHtml(COMPANY.email)}"><i class="fas fa-envelope"></i> ${escapeHtml(COMPANY.email)}</a>
+                <a href="${escapeHtml(telHref)}" data-svl-display-phone-link data-svl-has-icon><i class="fas fa-phone"></i> <span data-svl-display-phone-text>${escapeHtml(siteInfo.displayPhone)}</span></a>
+                <a href="mailto:${escapeHtml(siteInfo.displayEmail)}" data-svl-display-email-link data-svl-has-icon><i class="fas fa-envelope"></i> <span data-svl-display-email-text>${escapeHtml(siteInfo.displayEmail)}</span></a>
                 <span><i class="fas fa-location-dot"></i> # 3rd Floor, No.49 A, Sri Sai Garden Layout, T C Palya Main Road, Ramurthy Nagar, Bangalore-560016.</span>
               </div>
             </div>
@@ -336,6 +338,41 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
     `;
     subscribeStoreChanges(renderFooterCategories);
   }
+
+  function applyLiveSiteInfoToDom() {
+    const info = getLiveSiteInfo();
+    const hrefPhone = buildTelHref(info.displayPhone);
+    const hrefEmail = `mailto:${info.displayEmail}`;
+
+    document.querySelectorAll("[data-svl-display-phone-link]").forEach((el) => {
+      el.setAttribute("href", hrefPhone);
+      if (el.hasAttribute("data-svl-has-icon")) {
+        const span = el.querySelector("[data-svl-display-phone-text]");
+        if (span) span.textContent = info.displayPhone;
+      } else {
+        el.textContent = info.displayPhone;
+      }
+    });
+
+    document.querySelectorAll("[data-svl-display-email-link]").forEach((el) => {
+      el.setAttribute("href", hrefEmail);
+      if (el.hasAttribute("data-svl-has-icon")) {
+        const span = el.querySelector("[data-svl-display-email-text]");
+        if (span) span.textContent = info.displayEmail;
+      } else {
+        el.textContent = info.displayEmail;
+      }
+    });
+
+    document.querySelectorAll("[data-svl-pdp-call-link]").forEach((el) => {
+      el.setAttribute("href", hrefPhone);
+      const label = el.querySelector("[data-svl-display-phone-call-text]");
+      if (label) label.textContent = `Call ${info.displayPhone}`;
+    });
+  }
+
+  applyLiveSiteInfoToDom();
+  subscribeStoreChanges(applyLiveSiteInfoToDom);
 
   // Inject shared Search Modal once
   let searchModal = document.getElementById("search-modal");
