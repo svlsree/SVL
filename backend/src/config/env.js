@@ -69,9 +69,12 @@ const env = {
   customerSiteUrl: (
     process.env.CUSTOMER_SITE_URL ||
     splitOrigins(process.env.FRONTEND_URL).find(
+      (u) => !u.includes('localhost') && !u.includes('127.0.0.1') && !u.includes('://www.')
+    ) ||
+    splitOrigins(process.env.FRONTEND_URL).find(
       (u) => !u.includes('localhost') && !u.includes('127.0.0.1')
     ) ||
-    'https://www.svlmachines.com'
+    'https://svlmachines.com'
   ).replace(/\/+$/, ''),
 
   captchaProvider: (process.env.CAPTCHA_PROVIDER || 'none').trim().toLowerCase(),

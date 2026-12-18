@@ -3,6 +3,7 @@ import {
   buildProductUrl
 } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell } from "./shared-shell.js";
+import { applyPageSeo, buildCanonicalUrl, buildCategorySeoGraph } from "./svl-seo.js";
 import {
   attachImageFallback,
   getLiveCategories,
@@ -78,7 +79,18 @@ function syncCategoryHeaderAndSelect() {
   const resolved = resolveActiveCat();
   CATEGORIES = resolved.liveCats;
   activeCat = resolved.activeCat;
-  document.title = `${activeCat.title} (${activeCat.models.length} Products) — SVL Machines`;
+  const canonicalUrl = buildCanonicalUrl(`/category?cat=${encodeURIComponent(activeCat.slug)}`);
+  const metaDesc =
+    activeCat.metaDescription ||
+    activeCat.introText ||
+    `Explore ${activeCat.models.length} industrial models under ${activeCat.title} supplied by SVL Machinery and Equipment Trading India Pvt Ltd.`;
+  applyPageSeo({
+    title: `${activeCat.title} (${activeCat.models.length} Products) — SVL Machines`,
+    description: metaDesc,
+    canonicalUrl,
+    ogImage: activeCat.fallbackHeroImage || "",
+    jsonLd: buildCategorySeoGraph({ category: activeCat, canonicalUrl })
+  });
   if (breadcrumbTitle) breadcrumbTitle.textContent = activeCat.title;
   if (pageCode) pageCode.textContent = `Product Category ${activeCat.code} / ${String(CATEGORIES.length).padStart(2, "0")} • ${activeCat.models.length} Products`;
   if (pageTagline) pageTagline.textContent = activeCat.tagline;

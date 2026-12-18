@@ -13,7 +13,7 @@ function escapeHtml(str) {
 }
 
 function resolveProductPageUrl(quote) {
-  const baseUrl = (env.customerSiteUrl || 'https://www.svlmachines.com').replace(/\/+$/, '');
+  const baseUrl = (env.customerSiteUrl || 'https://svlmachines.com').replace(/\/+$/, '');
   const raw = String(quote?.product_url || '').trim();
 
   if (/^https?:\/\//i.test(raw)) {

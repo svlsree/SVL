@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /wp-admin/
+Disallow: /*power-scratch-starter-motors
+
+Sitemap: https://svlmachines.com/sitemap.xml

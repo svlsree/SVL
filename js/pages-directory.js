@@ -124,7 +124,12 @@ function renderDirectory(query = "") {
   attachImageFallback(gridEl);
 }
 
-renderDirectory();
+const initialQuery = new URLSearchParams(window.location.search).get("q") || "";
+if (filterInput && initialQuery) {
+  filterInput.value = initialQuery;
+}
+
+renderDirectory(initialQuery);
 subscribeStoreChanges(() => renderDirectory(filterInput?.value || ""));
 if (filterInput) {
   filterInput.addEventListener("input", (e) => renderDirectory(e.target.value));

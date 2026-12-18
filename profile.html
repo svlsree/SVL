@@ -4,11 +4,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us &amp; Company Profile — SVL Machinery and Equipment Trading India Pvt Ltd</title>
+  <title>About Us &amp; Company Profile — SVL Machines</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="canonical" href="https://svlmachines.com/profile">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="description"
-    content="Company profile, supplier network, machinery sourcing and trading solutions at SVL Machinery and Equipment Trading India Pvt Ltd.">
+    content="About SVL Machinery and Equipment Trading India Pvt Ltd (Managing Director Reddamma S) in Bangalore — industrial machinery sourcing, wholesale trading, and global supply.">
+  <meta property="og:site_name" content="SVL Machines">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us &amp; Company Profile — SVL Machines">
+  <meta property="og:description" content="SVL Machinery and Equipment Trading India Pvt Ltd supplies quality heavy machinery, industrial processing systems, commercial vehicles, power tools, and OEM spare parts.">
+  <meta property="og:url" content="https://svlmachines.com/profile">
+  <meta property="og:image" content="https://svlmachines.com/SVL%20Logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Us &amp; Company Profile — SVL Machines">
+  <meta name="twitter:description" content="Company profile, corporate office details, sourcing network and export solutions at SVL Machines.">
+  <meta name="twitter:image" content="https://svlmachines.com/SVL%20Logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://svlmachines.com/profile#webpage",
+        "url": "https://svlmachines.com/profile",
+        "name": "About Us — SVL Machinery and Equipment Trading India Pvt Ltd",
+        "description": "Official corporate profile for SVL Machinery and Equipment Trading India Pvt Ltd, led by Managing Director Reddamma S in Bangalore, supplying machinery and OEM spare parts worldwide.",
+        "isPartOf": { "@id": "https://svlmachines.com/#website" },
+        "mainEntity": {
+          "@type": "Organization",
+          "name": "SVL Machinery and Equipment Trading India Pvt Ltd",
+          "alternateName": "SVL Machines",
+          "url": "https://svlmachines.com/",
+          "logo": "https://svlmachines.com/SVL%20Logo.png",
+          "founder": { "@type": "Person", "name": "Reddamma S", "jobTitle": "Managing Director" },
+          "email": "info@svlmachines.com",
+          "telephone": "+91 9019727556",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "# 3rd Floor, No. 49 A, Sri Sai Garden Layout, T C Palya Main Road, Ramurthy Nagar",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "postalCode": "560016",
+            "addressCountry": "IN"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://svlmachines.com/" },
+          { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://svlmachines.com/profile" }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,8 +163,8 @@
   <script src="js/runtime-config.js"></script>
   <script type="module" src="js/home-app.bundle.js"></script>
   <script type="module">
-    import { COMPANY } from "./js/slv-catalog.js";
     import { escapeHtml, initSharedShell } from "./js/shared-shell.js";
+    import { getLiveSiteInfo, subscribeStoreChanges } from "./js/svl-store.js";
 
     initSharedShell({ activeNav: "profile" });
 
@@ -140,15 +192,20 @@
       ["Registered Office", "# 3rd Floor, No.49 A, Sri Sai Garden Layout, T C Palya Main Road, Ramurthy Nagar, Bangalore-560016."]
     ];
 
-    const contactRows = [
-      ["Phone Number", COMPANY.phone],
-      ["Direct Mobile", COMPANY.mobile],
-      ["Official Email", COMPANY.email],
-      ["Dispatch Coverage", "PAN-India & Global Freight Networks"]
-    ];
-
     document.getElementById("prof-basic-ledger").innerHTML = renderLedger(basicRows);
-    document.getElementById("prof-contact-ledger").innerHTML = renderLedger(contactRows);
+
+    function renderProfileContact() {
+      const siteInfo = getLiveSiteInfo();
+      const contactRows = [
+        ["Display Number", siteInfo.displayPhone],
+        ["Official Email", siteInfo.displayEmail],
+        ["Dispatch Coverage", "PAN-India & Global Freight Networks"]
+      ];
+      document.getElementById("prof-contact-ledger").innerHTML = renderLedger(contactRows);
+    }
+
+    renderProfileContact();
+    subscribeStoreChanges(renderProfileContact);
   </script>
 </body>
 

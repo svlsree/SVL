@@ -316,6 +316,9 @@ export function initSharedShell({ activeNav = "home", onQuoteJump = null } = {})
                 <li><a href="${buildCategoryUrl("power-tools")}">Accessories &amp; Attachments</a></li>
                 <li><a href="${buildCategoryUrl("components-parts")}">Components &amp; Spare Parts</a></li>
                 <li><a href="${quoteTargetHref}">Request a Quote</a></li>
+                <li><a href="/sitemap">Sitemap</a></li>
+                <li><a href="/privacy-policy">Privacy Policy</a></li>
+                <li><a href="/terms-of-service">Terms of Service</a></li>
               </ul>
             </div>
 

@@ -5,6 +5,7 @@ import {
 } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell, addSavedQuoteItem, showQuoteSuccessToast } from "./shared-shell.js";
 import { buildAbsoluteProductUrl, isScratchAdminRoute } from "./svl-api.js";
+import { applyPageSeo, buildCanonicalUrl, buildProductSeoGraph } from "./svl-seo.js";
 import {
   attachImageFallback,
   getLiveProductByParams,
@@ -14,12 +15,16 @@ import {
 
 function ensureAdminHeadAssets() {
   document.title = "SVL Admin Console — Catalog & Storefront Portal";
-  if (!document.querySelector('meta[name="robots"]')) {
+  const robotsMeta = document.querySelector('meta[name="robots"]');
+  if (robotsMeta) {
+    robotsMeta.setAttribute("content", "noindex, nofollow");
+  } else {
     const robots = document.createElement("meta");
     robots.name = "robots";
     robots.content = "noindex, nofollow";
     document.head.appendChild(robots);
   }
+  document.querySelector('link[rel="canonical"]')?.remove();
   if (!document.querySelector('link[href="css/admin.css"]')) {
     const link = document.createElement("link");
     link.rel = "stylesheet";
@@ -87,6 +92,24 @@ function bootStorefrontProductPage() {
       mainImg.src = currentImages[0];
       mainImg.alt = product.name;
     }
+
+    const canonicalUrl = buildCanonicalUrl(`/product?cat=${encodeURIComponent(category.slug)}&id=${encodeURIComponent(product.id)}`);
+    const metaDesc =
+      String(product.description || "").trim() ||
+      `${product.name} in ${category.title} supplied by SVL Machinery and Equipment Trading India Pvt Ltd. Request pricing, technical specs and dispatch availability.`;
+    applyPageSeo({
+      title: `${product.name} — ${category.title} | SVL Machines`,
+      description: metaDesc,
+      canonicalUrl,
+      ogType: "product",
+      ogImage: currentImages[0] || product.mainImage || category.fallbackHeroImage || "",
+      jsonLd: buildProductSeoGraph({
+        product,
+        category,
+        canonicalUrl,
+        imageUrls: currentImages
+      })
+    });
 
     if (thumbStrip && currentImages.length > 0) {
       thumbStrip.innerHTML = currentImages

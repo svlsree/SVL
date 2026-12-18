@@ -2,7 +2,27 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "proxy": {
     "entrypoint": "proxy.ts",
-    "matcher": ["/", "/admin", "/api/:path*"]
+    "matcher": [
+      "/",
+      "/admin",
+      "/api/:path*",
+      "/cart",
+      "/cart/:path*",
+      "/checkout",
+      "/checkout/:path*",
+      "/my-account",
+      "/my-account/:path*",
+      "/comments/:path*",
+      "/feed",
+      "/feed/:path*",
+      "/wp-admin",
+      "/wp-admin/:path*",
+      "/wp-content/:path*",
+      "/wp-includes/:path*",
+      "/wp-json",
+      "/wp-json/:path*",
+      "/xmlrpc.php"
+    ]
   },
   "services": {
     "app": {
@@ -71,13 +91,13 @@
           "value": "adminsree\\.svlmachines\\.com"
         }
       ],
-      "destination": "https://www.svlmachines.com/",
-      "permanent": false
+      "destination": "https://svlmachines.com/",
+      "permanent": true
     },
     {
       "source": "/index.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap|privacy-policy|terms-of-service).html",
@@ -87,14 +107,31 @@
           "value": "adminsree\\.svlmachines\\.com"
         }
       ],
-      "destination": "https://www.svlmachines.com/:page",
-      "permanent": false
+      "destination": "https://svlmachines.com/:page",
+      "permanent": true
     },
     {
       "source": "/:page(category|product|products-and-services|profile|photos|corporate-video|testimonial|sitemap|privacy-policy|terms-of-service).html",
       "destination": "/:page",
-      "permanent": false
-    }
+      "permanent": true
+    },
+    { "source": "/contact-us", "destination": "/profile", "permanent": true },
+    { "source": "/contact-us/", "destination": "/profile", "permanent": true },
+    { "source": "/components-spare-parts", "destination": "/category?cat=components-parts", "permanent": true },
+    { "source": "/components-spare-parts/", "destination": "/category?cat=components-parts", "permanent": true },
+    { "source": "/product-category/commercial-vehicles", "destination": "/category?cat=commercial-vehicles", "permanent": true },
+    { "source": "/product-category/commercial-vehicles/", "destination": "/category?cat=commercial-vehicles", "permanent": true },
+    { "source": "/product-category/genuine-spare-parts", "destination": "/category?cat=components-parts", "permanent": true },
+    { "source": "/product-category/genuine-spare-parts/", "destination": "/category?cat=components-parts", "permanent": true },
+    { "source": "/product-category/generators", "destination": "/category?cat=power-tools", "permanent": true },
+    { "source": "/product-category/generators/", "destination": "/category?cat=power-tools", "permanent": true },
+    { "source": "/product-category/industrial-equipment", "destination": "/category?cat=industrial", "permanent": true },
+    { "source": "/product-category/industrial-equipment/", "destination": "/category?cat=industrial", "permanent": true },
+    { "source": "/product-category/industrial-machinery", "destination": "/category?cat=industrial", "permanent": true },
+    { "source": "/product-category/industrial-machinery/", "destination": "/category?cat=industrial", "permanent": true },
+    { "source": "/product-category/:slug*", "destination": "/products-and-services", "permanent": true },
+    { "source": "/sitemap_index.xml", "destination": "/sitemap.xml", "permanent": true },
+    { "source": "/wp-sitemap.xml", "destination": "/sitemap.xml", "permanent": true }
   ],
   "rewrites": [
     {
@@ -117,6 +154,20 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
       ]
     },
     {

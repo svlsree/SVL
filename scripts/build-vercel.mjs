@@ -115,10 +115,147 @@ const CATEGORY_ALIAS_PAGES = [
 
 const STATIC_ROOT_FILES = [
   ".nojekyll",
+  "robots.txt",
+  "sitemap.xml",
   "SVL Logo.png",
   "SVL-Logo-cropped.png",
   "SVL-Logo-trans.png"
 ];
+
+const CANONICAL_ORIGIN = "https://svlmachines.com";
+
+function escapeXml(str) {
+  return String(str ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&apos;");
+}
+
+async function fetchLiveSitemapCatalog(supabaseUrl, supabaseAnonKey) {
+  if (!supabaseUrl || !supabaseAnonKey) return null;
+  const headers = {
+    apikey: supabaseAnonKey,
+    Authorization: `Bearer ${supabaseAnonKey}`,
+    Accept: "application/json"
+  };
+
+  try {
+    const catRes = await fetch(
+      `${supabaseUrl.replace(/\/+$/, "")}/rest/v1/categories?select=id,slug,display_order,updated_at&is_active=eq.true&order=display_order.asc,id.asc`,
+      { headers, signal: AbortSignal.timeout(8000) }
+    );
+    if (!catRes.ok) return null;
+    const cats = await catRes.json();
+    if (!Array.isArray(cats) || !cats.length) return null;
+
+    const allProducts = [];
+    let offset = 0;
+    const pageSize = 1000;
+    while (true) {
+      const prodRes = await fetch(
+        `${supabaseUrl.replace(/\/+$/, "")}/rest/v1/products?select=category_id,slug,display_order,updated_at&is_active=eq.true&status=eq.published&order=display_order.asc,id.asc&limit=${pageSize}&offset=${offset}`,
+        { headers, signal: AbortSignal.timeout(8000) }
+      );
+      if (!prodRes.ok) break;
+      const chunk = await prodRes.json();
+      if (!Array.isArray(chunk) || !chunk.length) break;
+      allProducts.push(...chunk);
+      if (chunk.length < pageSize) break;
+      offset += pageSize;
+    }
+
+    const byCatId = new Map();
+    for (const p of allProducts) {
+      if (!p?.slug || p.slug === "power-scratch-starter-motors") continue;
+      const list = byCatId.get(p.category_id) || [];
+      list.push(p);
+      byCatId.set(p.category_id, list);
+    }
+
+    return cats
+      .map((c) => ({
+        slug: c.slug,
+        updatedAt: c.updated_at || null,
+        models: byCatId.get(c.id) || []
+      }))
+      .filter((c) => c.models.length > 0);
+  } catch {
+    return null;
+  }
+}
+
+async function generateSitemapXmlFile() {
+  const buildDateIso = new Date().toISOString().split("T")[0];
+  let categories = await fetchLiveSitemapCatalog(
+    runtimeConfig.supabaseUrl,
+    runtimeConfig.supabaseAnonKey
+  );
+
+  if (!categories) {
+    const { CATEGORIES } = await import("../js/slv-catalog.js");
+    categories = (CATEGORIES || [])
+      .filter((c) => Array.isArray(c.models) && c.models.length > 0)
+      .map((c) => ({
+        slug: c.slug,
+        updatedAt: null,
+        models: c.models.map((m) => ({ slug: m.id, updated_at: null }))
+      }));
+  }
+
+  categories.sort((a, b) => {
+    if (a.slug === "other-equipments" && b.slug !== "other-equipments") return 1;
+    if (b.slug === "other-equipments" && a.slug !== "other-equipments") return -1;
+    return 0;
+  });
+
+  const entries = [
+    { loc: `${CANONICAL_ORIGIN}/`, lastmod: buildDateIso, changefreq: "weekly", priority: "1.0" },
+    { loc: `${CANONICAL_ORIGIN}/profile`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.9" },
+    { loc: `${CANONICAL_ORIGIN}/products-and-services`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.9" },
+    { loc: `${CANONICAL_ORIGIN}/photos`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.8" },
+    { loc: `${CANONICAL_ORIGIN}/corporate-video`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.7" },
+    { loc: `${CANONICAL_ORIGIN}/testimonial`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.7" },
+    { loc: `${CANONICAL_ORIGIN}/sitemap`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.6" },
+    { loc: `${CANONICAL_ORIGIN}/privacy-policy`, lastmod: buildDateIso, changefreq: "yearly", priority: "0.3" },
+    { loc: `${CANONICAL_ORIGIN}/terms-of-service`, lastmod: buildDateIso, changefreq: "yearly", priority: "0.3" }
+  ];
+
+  for (const cat of categories) {
+    if (!cat.slug || cat.slug === "power-scratch-starter-motors") continue;
+    const catLastMod = cat.updatedAt ? String(cat.updatedAt).slice(0, 10) : buildDateIso;
+    entries.push({
+      loc: `${CANONICAL_ORIGIN}/category?cat=${encodeURIComponent(cat.slug)}`,
+      lastmod: catLastMod,
+      changefreq: "weekly",
+      priority: "0.85"
+    });
+
+    for (const model of cat.models) {
+      if (!model.slug || model.slug === "power-scratch-starter-motors") continue;
+      const prodLastMod = model.updated_at ? String(model.updated_at).slice(0, 10) : catLastMod;
+      entries.push({
+        loc: `${CANONICAL_ORIGIN}/product?cat=${encodeURIComponent(cat.slug)}&id=${encodeURIComponent(model.slug)}`,
+        lastmod: prodLastMod,
+        changefreq: "monthly",
+        priority: "0.75"
+      });
+    }
+  }
+
+  const xmlBody = entries
+    .map(
+      (u) => `  <url>\n    <loc>${escapeXml(u.loc)}</loc>\n    <lastmod>${escapeXml(u.lastmod)}</lastmod>\n    <changefreq>${escapeXml(u.changefreq)}</changefreq>\n    <priority>${escapeXml(u.priority)}</priority>\n  </url>`
+    )
+    .join("\n");
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${xmlBody}\n</urlset>\n`;
+  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
+  return entries.length;
+}
+
+const sitemapUrlCount = await generateSitemapXmlFile();
 
 const STATIC_DIRS = ["css", "js", "vendor", "assets"];
 
@@ -158,11 +295,14 @@ const requiredInDist = [
   "admin.html",
   "privacy-policy.html",
   "terms-of-service.html",
+  "robots.txt",
+  "sitemap.xml",
   "css/tailwind-hero.bundle.css",
   "js/home-app.bundle.js",
   "js/supabase-client.bundle.js",
   "js/runtime-config.js",
   "js/svl-api.js",
+  "js/svl-seo.js",
   "js/slv-catalog.js",
   "js/svl-store.js",
   "js/svl-maintenance.js",
@@ -177,4 +317,4 @@ for (const rel of requiredInDist) {
   }
 }
 
-process.stdout.write(`Frontend dist ready (${HTML_PAGES.length} pages, ${requiredVideos.length} background videos).\n`);
+process.stdout.write(`Frontend dist ready (${HTML_PAGES.length} pages, ${sitemapUrlCount} XML sitemap URLs, ${requiredVideos.length} background videos).\n`);

@@ -142,6 +142,87 @@
   to = "/category.html?cat=components-parts"
   status = 200
 
+# Legacy WordPress / WooCommerce clean SEO redirects & gone rules
+[[redirects]]
+  from = "/contact-us"
+  to = "/profile"
+  status = 301
+
+[[redirects]]
+  from = "/contact-us/"
+  to = "/profile"
+  status = 301
+
+[[redirects]]
+  from = "/components-spare-parts"
+  to = "/category?cat=components-parts"
+  status = 301
+
+[[redirects]]
+  from = "/components-spare-parts/"
+  to = "/category?cat=components-parts"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/commercial-vehicles/*"
+  to = "/category?cat=commercial-vehicles"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/genuine-spare-parts/*"
+  to = "/category?cat=components-parts"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/generators/*"
+  to = "/category?cat=power-tools"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/industrial-equipment/*"
+  to = "/category?cat=industrial"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/industrial-machinery/*"
+  to = "/category?cat=industrial"
+  status = 301
+
+[[redirects]]
+  from = "/product-category/*"
+  to = "/products-and-services"
+  status = 301
+
+[[redirects]]
+  from = "/sitemap_index.xml"
+  to = "/sitemap.xml"
+  status = 301
+
+[[redirects]]
+  from = "/wp-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+
+[[redirects]]
+  from = "/cart/*"
+  to = "/410.html"
+  status = 410
+
+[[redirects]]
+  from = "/checkout/*"
+  to = "/410.html"
+  status = 410
+
+[[redirects]]
+  from = "/my-account/*"
+  to = "/410.html"
+  status = 410
+
+[[redirects]]
+  from = "/comments/*"
+  to = "/410.html"
+  status = 410
+
 [[headers]]
   for = "/*"
   [headers.values]

@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { buildProductUrl } from "../js/slv-catalog.js";
+import { buildCategoryUrl, buildProductUrl } from "../js/slv-catalog.js";
 import { buildAbsoluteProductUrl } from "../js/svl-api.js";
 import {
   addSavedQuoteItem,
@@ -152,7 +152,11 @@ function DivisionMarqueeRow({ cat, meta, isModalOpenRef, onSelectProduct }) {
             <span className="svl-marquee-icon" aria-hidden="true">
               <i className={meta.icon} />
             </span>
-            <h2 className="svl-marquee-title">{cat.title}</h2>
+            <h2 className="svl-marquee-title">
+              <a href={buildCategoryUrl(cat.slug)} style={{ color: "inherit", textDecoration: "none" }}>
+                {cat.title}
+              </a>
+            </h2>
           </div>
         </div>
       </div>

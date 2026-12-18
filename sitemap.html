@@ -6,7 +6,41 @@
   <title>Complete Storefront Sitemap — SVL Machines</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="canonical" href="https://svlmachines.com/sitemap">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="description" content="Complete customer storefront sitemap linking all SVL Machines pages, live machinery categories, equipment models, direct contact links, and legal policies.">
+  <meta property="og:site_name" content="SVL Machines">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Complete Storefront Sitemap — SVL Machines">
+  <meta property="og:description" content="Full index of SVL Machines storefront pages, categories, and machinery specifications.">
+  <meta property="og:url" content="https://svlmachines.com/sitemap">
+  <meta property="og:image" content="https://svlmachines.com/SVL%20Logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Complete Storefront Sitemap — SVL Machines">
+  <meta name="twitter:description" content="Full index of SVL Machines storefront pages, categories, and machinery specifications.">
+  <meta name="twitter:image" content="https://svlmachines.com/SVL%20Logo.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://svlmachines.com/sitemap#webpage",
+        "url": "https://svlmachines.com/sitemap",
+        "name": "Complete Storefront Sitemap — SVL Machines",
+        "isPartOf": { "@id": "https://svlmachines.com/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://svlmachines.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Sitemap", "item": "https://svlmachines.com/sitemap" }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -136,11 +170,13 @@
       ];
 
       const legalAndSupportLinks = [
+        { label: "SVL Machinery & Equipment Trading India Pvt Ltd", tag: "About", href: "/profile" },
+        { label: "Managing Director: Reddamma S • Bangalore", tag: "Profile", href: "/profile" },
         { label: siteInfo.displayPhone, tag: "Call", href: telHref, isContact: true },
         { label: siteInfo.displayEmail, tag: "Email", href: `mailto:${siteInfo.displayEmail}`, isContact: true },
         { label: "Privacy Policy", tag: "/privacy-policy", href: "/privacy-policy" },
         { label: "Terms of Service", tag: "/terms-of-service", href: "/terms-of-service" },
-        { label: "Storefront Sitemap", tag: "/sitemap", href: "/sitemap" }
+        { label: "XML Search Sitemap", tag: "/sitemap.xml", href: "/sitemap.xml" }
       ];
 
       const term = query.trim();
