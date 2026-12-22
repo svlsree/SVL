@@ -22,9 +22,11 @@
     (function () {
       try {
         var params = new URLSearchParams(window.location.search || "");
+        var catSlug = params.get("cat") || "";
+        var prodId = params.get("id") || "";
         var host = String(window.location.hostname || "").toLowerCase();
         if (
-          params.get("cat") === "power-scratch-starter-motors" &&
+          catSlug === "power-scratch-starter-motors" &&
           !host.startsWith("adminsree.") &&
           !host.startsWith("admin.")
         ) {
@@ -34,6 +36,52 @@
           adminCss.rel = "stylesheet";
           adminCss.href = "css/admin.css";
           document.head.appendChild(adminCss);
+          return;
+        }
+
+        document.documentElement.classList.add("svl-pdp-booting");
+        window.setTimeout(function () {
+          document.documentElement.classList.remove("svl-pdp-booting");
+        }, 5000);
+
+        if (prodId) {
+          var preloadedImg = "";
+          try {
+            var rawCache = window.localStorage && window.localStorage.getItem("svl_public_store_cache_v1");
+            var invAt = Number((window.localStorage && window.localStorage.getItem("svl_catalog_invalidate_at")) || 0) || 0;
+            if (rawCache) {
+              var parsed = JSON.parse(rawCache);
+              var savedAt = Number(parsed && parsed.savedAt || 0);
+              if (parsed && Array.isArray(parsed.categories) && savedAt && (Date.now() - savedAt <= 900000) && savedAt >= invAt) {
+                for (var ci = 0; ci < parsed.categories.length; ci++) {
+                  var c = parsed.categories[ci];
+                  var models = (c && c.models) || [];
+                  for (var mi = 0; mi < models.length; mi++) {
+                    if (models[mi] && (models[mi].id === prodId || String(models[mi].dbId) === String(prodId))) {
+                      preloadedImg = models[mi].mainImage || (models[mi].galleryImages && models[mi].galleryImages[0]) || "";
+                      break;
+                    }
+                  }
+                  if (preloadedImg) break;
+                }
+              }
+            }
+          } catch (_cacheErr) {}
+
+          if (preloadedImg && /^(\/|https?:)/i.test(preloadedImg)) {
+            var preloadLink = document.createElement("link");
+            preloadLink.rel = "preload";
+            preloadLink.as = "image";
+            preloadLink.href = preloadedImg;
+            document.head.appendChild(preloadLink);
+          } else {
+            window.__svlEarlyProductFetch = fetch("/api/products/" + encodeURIComponent(prodId), {
+              cache: "no-store",
+              headers: { Accept: "application/json" }
+            })
+              .then(function (r) { return r.ok ? r.json() : null; })
+              .catch(function () { return null; });
+          }
         }
       } catch (_err) {}
     })();
@@ -41,6 +89,19 @@
   <style>
     html.svl-scratch-admin-pending #page-content {
       display: none !important;
+    }
+    html.svl-pdp-booting #pdp-category-pill,
+    html.svl-pdp-booting #pdp-title,
+    html.svl-pdp-booting #pdp-prod-breadcrumb,
+    html.svl-pdp-booting #pdp-quote-subtitle {
+      color: transparent !important;
+      background: linear-gradient(90deg, rgba(148, 163, 184, 0.14) 25%, rgba(148, 163, 184, 0.28) 50%, rgba(148, 163, 184, 0.14) 75%);
+      background-size: 200% 100%;
+      border-radius: 8px;
+      user-select: none;
+    }
+    html.svl-pdp-booting #pdp-title {
+      min-width: min(380px, 82%);
     }
   </style>
 </head>
@@ -69,8 +130,8 @@
 
             <!-- Left Column: Product Images & Multi-Angle Gallery -->
             <div class="pdp-gallery-panel">
-              <div class="pdp-main-frame">
-                <img id="pdp-main-img" src="assets/favicon.png" alt="Product Image">
+              <div class="pdp-main-frame is-image-loading" id="pdp-main-frame">
+                <img id="pdp-main-img" class="is-image-pending" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E" alt="Product Image" data-no-logo-fallback="1">
               </div>
 
               <div class="pdp-thumb-strip" id="pdp-thumb-strip" aria-label="Product Gallery Angles"></div>

@@ -8,7 +8,10 @@ import { buildAbsoluteProductUrl, isScratchAdminRoute } from "./svl-api.js";
 import { applyPageSeo, buildCanonicalUrl, buildProductSeoGraph, buildSeoProductImageUrl } from "./svl-seo.js";
 import {
   attachImageFallback,
-  getLiveProductByParams,
+  fetchSingleProductBySlug,
+  findLiveProductExact,
+  isStoreHydrated,
+  resetImageFallbackState,
   submitQuoteRequest,
   subscribeStoreChanges
 } from "./svl-store.js";
@@ -46,12 +49,78 @@ function bootStorefrontProductPage() {
   initSharedShell({ activeNav: "products" });
 
   const params = new URLSearchParams(window.location.search);
+  const requestedCat = params.get("cat");
+  const requestedId = params.get("id");
   let currentCategory = null;
   let currentProduct = null;
   let currentImages = [];
+  let singleFetchTriggered = false;
+  let activeImageSwapId = 0;
+
+  function setMainImageSrc(nextSrc, altText = "") {
+    const mainFrame = document.getElementById("pdp-main-frame");
+    const mainImg = document.getElementById("pdp-main-img");
+    if (!mainImg || !nextSrc) return;
+    if (altText) mainImg.alt = altText;
+
+    if (
+      mainImg.dataset.svlRequestedSrc === nextSrc &&
+      !mainFrame?.classList.contains("is-image-unavailable")
+    ) {
+      if (mainImg.complete && mainImg.naturalWidth > 0) {
+        mainImg.classList.remove("is-image-pending");
+        mainFrame?.classList.remove("is-image-loading", "is-image-unavailable");
+      }
+      return;
+    }
+
+    const swapId = ++activeImageSwapId;
+    mainImg.dataset.svlRequestedSrc = nextSrc;
+    resetImageFallbackState(mainImg);
+    mainFrame?.classList.remove("is-image-unavailable");
+    mainFrame?.classList.add("is-image-loading");
+    mainImg.classList.add("is-image-pending");
+
+    const revealIfReady = () => {
+      if (swapId !== activeImageSwapId) return;
+      mainImg.classList.remove("is-image-pending");
+      mainFrame?.classList.remove("is-image-loading", "is-image-unavailable");
+    };
+
+    const handleUnavailable = () => {
+      if (swapId !== activeImageSwapId) return;
+      const fallbackIdx = currentImages.findIndex((u) => u && u !== nextSrc);
+      if (fallbackIdx >= 0) {
+        setMainImageSrc(currentImages[fallbackIdx], altText);
+        return;
+      }
+      mainFrame?.classList.remove("is-image-loading");
+      mainFrame?.classList.add("is-image-unavailable");
+      mainImg.classList.add("is-image-pending");
+    };
+
+    mainImg.addEventListener("load", revealIfReady, { once: true });
+    mainImg.addEventListener("svl:image-unavailable", handleUnavailable, { once: true });
+    mainImg.src = nextSrc;
+
+    if (mainImg.complete && mainImg.naturalWidth > 0) {
+      revealIfReady();
+    }
+  }
 
   function renderProductPage() {
-    const { category, product } = getLiveProductByParams(params.get("cat"), params.get("id"));
+    const match = findLiveProductExact(requestedCat, requestedId);
+    const { category, product, exactMatch } = match;
+
+    if (!product || (!exactMatch && requestedId && !isStoreHydrated())) {
+      if (requestedId && !singleFetchTriggered) {
+        singleFetchTriggered = true;
+        fetchSingleProductBySlug(requestedId, window.__svlEarlyProductFetch || null);
+      }
+      return;
+    }
+
+    document.documentElement.classList.remove("svl-pdp-booting");
     currentCategory = category;
     currentProduct = product;
     if (!category || !product) return;
@@ -64,7 +133,6 @@ function bootStorefrontProductPage() {
     const catPill = document.getElementById("pdp-category-pill");
     const titleEl = document.getElementById("pdp-title");
     const descEl = document.getElementById("pdp-description");
-    const mainImg = document.getElementById("pdp-main-img");
     const thumbStrip = document.getElementById("pdp-thumb-strip");
     const videoCard = document.getElementById("pdp-video-card");
     const videoIframe = document.getElementById("pdp-video-iframe");
@@ -88,9 +156,9 @@ function bootStorefrontProductPage() {
     if (quoteSubtitle) quoteSubtitle.textContent = `Request price & dispatch availability for ${product.name}.`;
 
     currentImages = product.galleryImages?.length ? product.galleryImages : [product.mainImage];
-    if (mainImg && currentImages[0]) {
-      mainImg.src = currentImages[0];
-      mainImg.alt = product.name;
+    attachImageFallback(document.querySelector("main"));
+    if (currentImages[0]) {
+      setMainImageSrc(currentImages[0], product.name);
     }
 
     const canonicalUrl = buildCanonicalUrl(`/product?cat=${encodeURIComponent(category.slug)}&id=${encodeURIComponent(product.id)}`);
@@ -133,7 +201,7 @@ function bootStorefrontProductPage() {
 
       thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
-          if (mainImg) mainImg.src = btn.dataset.img;
+          setMainImageSrc(btn.dataset.img, product.name);
           thumbStrip.querySelectorAll(".pdp-thumb-btn").forEach((b) => b.classList.remove("is-active"));
           btn.classList.add("is-active");
         });

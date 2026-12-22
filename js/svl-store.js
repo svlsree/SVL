@@ -3,6 +3,9 @@ import { buildApiUrl, getSupabaseClient, resolveMediaUrl } from "./svl-api.js";
 
 const REQUESTS_KEY = "svl_quote_requests_v1";
 const SYNC_CHANNEL_NAME = "svl_store_sync_v1";
+const PUBLIC_CACHE_KEY = "svl_public_store_cache_v1";
+const CACHE_INVALIDATE_KEY = "svl_catalog_invalidate_at";
+const PUBLIC_CACHE_TTL_MS = 15 * 60 * 1000;
 export const SITE_INFO_SYNC_KEY = "svl_site_info_sync_signal";
 
 export const DEFAULT_SITE_INFO = Object.freeze({
@@ -69,14 +72,104 @@ try {
 
 const remoteState = {
   hydrated: false,
+  cachePreloaded: false,
   hydratingPromise: null,
   categories: null,
   profiles: null,
-  siteInfo: null
+  siteInfo: null,
+  singleProducts: new Map()
 };
+
+function getLastInvalidateTimestamp() {
+  if (typeof window === "undefined") return 0;
+  try {
+    return Number(window.localStorage?.getItem(CACHE_INVALIDATE_KEY) || 0) || 0;
+  } catch {
+    return 0;
+  }
+}
+
+function clearPublicStoreCache() {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage?.setItem(CACHE_INVALIDATE_KEY, String(Date.now()));
+    window.localStorage?.removeItem(PUBLIC_CACHE_KEY);
+  } catch {
+    // Ignore storage restrictions
+  }
+}
+
+function buildCompactCachePayload(categories, siteInfo) {
+  return {
+    savedAt: Date.now(),
+    siteInfo: siteInfo || null,
+    categories: (categories || []).map((c) => ({
+      id: c.id,
+      code: c.code,
+      slug: c.slug,
+      title: c.title,
+      shortName: c.shortName,
+      tagline: c.tagline,
+      introText: c.introText,
+      metaDescription: c.metaDescription,
+      accent: c.accent,
+      displayOrder: c.displayOrder,
+      fallbackHeroImage: c.fallbackHeroImage,
+      models: (c.models || []).map((m) => ({
+        id: m.id,
+        dbId: m.dbId,
+        slug: m.slug || m.id,
+        title: m.title || m.name,
+        name: m.name || m.title,
+        price: m.price,
+        priceLabel: m.priceLabel,
+        numericPrice: m.numericPrice ?? null,
+        description: m.description || "",
+        mainImage: m.mainImage || "",
+        galleryImages: Array.isArray(m.galleryImages) ? m.galleryImages : [],
+        seoImages: Array.isArray(m.seoImages) ? m.seoImages : [],
+        videoCode: m.videoCode || null
+      }))
+    }))
+  };
+}
+
+function savePublicStoreCache() {
+  if (typeof window === "undefined" || !Array.isArray(remoteState.categories) || !remoteState.categories.length) return;
+  try {
+    const payload = buildCompactCachePayload(remoteState.categories, remoteState.siteInfo);
+    window.localStorage?.setItem(PUBLIC_CACHE_KEY, JSON.stringify(payload));
+  } catch {
+    // Ignore storage quota / private mode errors
+  }
+}
+
+function loadPublicStoreCacheSync() {
+  if (typeof window === "undefined") return false;
+  try {
+    const raw = window.localStorage?.getItem(PUBLIC_CACHE_KEY);
+    if (!raw) return false;
+    const parsed = JSON.parse(raw);
+    if (!parsed || !Array.isArray(parsed.categories) || !parsed.categories.length) return false;
+    const savedAt = Number(parsed.savedAt || 0);
+    if (!savedAt || Date.now() - savedAt > PUBLIC_CACHE_TTL_MS) return false;
+    if (savedAt < getLastInvalidateTimestamp()) return false;
+
+    remoteState.categories = parsed.categories.map(normalizeRemoteCategory);
+    if (parsed.siteInfo) {
+      remoteState.siteInfo = normalizeSiteInfo(parsed.siteInfo);
+    }
+    remoteState.cachePreloaded = true;
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 export function notifyStoreChange(scope = "all") {
   if (scope === "remote-invalidate") {
+    remoteState.singleProducts.clear();
+    clearPublicStoreCache();
     try {
       window.dispatchEvent(new CustomEvent("svl:force-rehydrate"));
     } catch {
@@ -313,7 +406,7 @@ function getCatalogFingerprint(categories) {
     .map(
       (c) =>
         `${c.slug}:${c.title}:${(c.models || [])
-          .map((m) => `${m.id}:${m.name}:${m.description || ""}:${m.mainImage}`)
+          .map((m) => `${m.id}:${m.name}:${m.description || ""}:${m.mainImage}:${(m.galleryImages || []).join(";")}`)
           .join(",")}`
     )
     .join("|");
@@ -382,19 +475,23 @@ export async function hydratePublicStore({ force = false } = {}) {
 
       const applyData = (data, { preferIfAlreadyApplied = false } = {}) => {
         if (!data) return false;
-        let updated = false;
+        let changed = false;
         if (data.categories?.length) {
           const nextFp = getCatalogFingerprint(data.categories);
-          if (!appliedFromSource || (preferIfAlreadyApplied && nextFp !== currentFingerprint)) {
+          if ((!appliedFromSource && nextFp !== currentFingerprint) || (!appliedFromSource && !remoteState.cachePreloaded) || (preferIfAlreadyApplied && nextFp !== currentFingerprint)) {
+            const actuallyChanged = nextFp !== currentFingerprint;
             remoteState.categories = data.categories;
             currentFingerprint = nextFp;
             appliedFromSource = true;
-            updated = true;
+            if (actuallyChanged) changed = true;
+          } else if (nextFp === currentFingerprint) {
+            appliedFromSource = true;
           }
+          savePublicStoreCache();
         }
         if (data.profiles?.length) {
           remoteState.profiles = data.profiles;
-          updated = true;
+          changed = true;
         }
         if (data.siteInfo) {
           const prev = remoteState.siteInfo;
@@ -404,14 +501,16 @@ export async function hydratePublicStore({ force = false } = {}) {
             prev.displayPhone !== data.siteInfo.displayPhone
           ) {
             remoteState.siteInfo = data.siteInfo;
-            updated = true;
+            savePublicStoreCache();
+            changed = true;
           }
         }
-        if (updated) {
-          remoteState.hydrated = true;
+        const wasHydrated = remoteState.hydrated;
+        remoteState.hydrated = true;
+        if (changed || !wasHydrated) {
           notifyStoreChange("remote");
         }
-        return updated;
+        return changed;
       };
 
       const pSupabase = fetchFromSupabaseDirect()
@@ -429,8 +528,12 @@ export async function hydratePublicStore({ force = false } = {}) {
         .catch(() => null);
 
       await Promise.allSettled([pSupabase, pBackend]);
+      if (!remoteState.hydrated) {
+        remoteState.hydrated = true;
+        notifyStoreChange("remote");
+      }
     } catch {
-      // Keep baseline static catalog as safe fallback
+      remoteState.hydrated = true;
     } finally {
       remoteState.hydratingPromise = null;
     }
@@ -440,6 +543,7 @@ export async function hydratePublicStore({ force = false } = {}) {
 }
 
 if (typeof window !== "undefined") {
+  loadPublicStoreCacheSync();
   hydrateSiteInfo();
   hydratePublicStore();
 
@@ -508,12 +612,158 @@ export function getLiveCategoryBySlug(slug) {
   return cats.find((c) => c.slug === clean) || cats[0];
 }
 
+export function isStoreHydrated() {
+  return Boolean(remoteState.hydrated);
+}
+
 export function getLiveProductByParams(catSlug, prodId) {
-  const category = getLiveCategoryBySlug(catSlug);
-  const product =
-    (category.models || []).find((m) => m.id === prodId || String(m.dbId) === String(prodId)) ||
-    (category.models || [])[0];
+  const { category, product } = findLiveProductExact(catSlug, prodId);
   return { category, product };
+}
+
+export function findLiveProductExact(catSlug, prodId) {
+  const cats = getLiveCategories();
+  const cleanCat = catSlug ? String(catSlug).replace(/\.html?$/i, "").replace(/^\/+/, "") : "";
+  const matchedCat = cleanCat ? cats.find((c) => c.slug === cleanCat) || null : null;
+  const cachedSingle = prodId ? remoteState.singleProducts.get(String(prodId)) : null;
+
+  if (cachedSingle?.product) {
+    return {
+      category: matchedCat || cachedSingle.category || cats[0],
+      product: cachedSingle.product,
+      exactMatch: true,
+      fromRemote: true,
+      hydrated: Boolean(remoteState.hydrated)
+    };
+  }
+
+  let foundProduct = null;
+  let ownerCategory = matchedCat;
+  if (matchedCat && prodId) {
+    foundProduct =
+      (matchedCat.models || []).find((m) => m.id === prodId || String(m.dbId) === String(prodId)) || null;
+  }
+
+  if (!foundProduct && prodId) {
+    for (const c of cats) {
+      const m = (c.models || []).find((item) => item.id === prodId || String(item.dbId) === String(prodId));
+      if (m) {
+        foundProduct = m;
+        ownerCategory = c;
+        break;
+      }
+    }
+  }
+
+  const category = ownerCategory || cats[0];
+  const fallbackProduct = !prodId || remoteState.hydrated ? (category?.models || [])[0] : null;
+  return {
+    category,
+    product: foundProduct || fallbackProduct,
+    exactMatch: Boolean(foundProduct || !prodId),
+    fromRemote: Boolean(remoteState.categories),
+    hydrated: Boolean(remoteState.hydrated)
+  };
+}
+
+export async function fetchSingleProductBySlug(prodId, earlyFetchPromise = null) {
+  const cleanId = String(prodId || "").trim();
+  if (!cleanId) return null;
+
+  const normalizeSingle = (rawProd, rawCat = null) => {
+    if (!rawProd) return null;
+    const baseCat = rawCat ? normalizeRemoteCategory({ ...rawCat, models: [rawProd] }) : null;
+    const normalizedProd = baseCat?.models?.[0] || normalizeRemoteCategory({ slug: rawProd.categorySlug || "", models: [rawProd] }).models[0];
+    if (!normalizedProd) return null;
+    const entry = {
+      category: baseCat || getLiveCategoryBySlug(rawProd.categorySlug || ""),
+      product: normalizedProd
+    };
+    remoteState.singleProducts.set(cleanId, entry);
+    return entry;
+  };
+
+  const tryApi = async () => {
+    try {
+      const json = earlyFetchPromise ? await earlyFetchPromise : null;
+      if (json?.ok && json.product) {
+        const cats = getLiveCategories();
+        const catMatch = cats.find((c) => c.slug === json.product.categorySlug) || {
+          id: json.product.categoryId,
+          slug: json.product.categorySlug,
+          name: json.product.categoryTitle,
+          title: json.product.categoryTitle
+        };
+        return normalizeSingle(json.product, catMatch);
+      }
+      if (!earlyFetchPromise) {
+        const res = await fetch(buildApiUrl(`/api/products/${encodeURIComponent(cleanId)}`), {
+          cache: "no-store"
+        });
+        if (res.ok) {
+          const body = await res.json();
+          if (body?.ok && body.product) {
+            const cats = getLiveCategories();
+            const catMatch = cats.find((c) => c.slug === body.product.categorySlug) || {
+              id: body.product.categoryId,
+              slug: body.product.categorySlug,
+              name: body.product.categoryTitle,
+              title: body.product.categoryTitle
+            };
+            return normalizeSingle(body.product, catMatch);
+          }
+        }
+      }
+    } catch {
+      // Ignore transient API error and allow Supabase fallback below
+    }
+    return null;
+  };
+
+  const trySupabase = async () => {
+    try {
+      const sb = getSupabaseClient();
+      if (!sb) return null;
+      const isNumeric = /^\d+$/.test(cleanId);
+      const { data: prodRow, error } = await sb
+        .from("products")
+        .select("*")
+        .eq(isNumeric ? "id" : "slug", isNumeric ? Number(cleanId) : cleanId)
+        .eq("is_active", true)
+        .eq("status", "published")
+        .maybeSingle();
+      if (error || !prodRow) return null;
+      const { data: catRow } = await sb
+        .from("categories")
+        .select("*")
+        .eq("id", prodRow.category_id)
+        .maybeSingle();
+      return normalizeSingle(
+        {
+          ...prodRow,
+          id: prodRow.slug,
+          dbId: prodRow.id,
+          title: prodRow.title,
+          priceLabel: prodRow.price_label,
+          mainImage: prodRow.google_drive_file_id
+            ? `/api/drive/images/${encodeURIComponent(prodRow.google_drive_file_id)}`
+            : prodRow.image_url,
+          galleryImages: Array.isArray(prodRow.gallery_images)
+            ? prodRow.gallery_images.map((g) => (typeof g === "object" && g?.fileId ? `/api/drive/images/${encodeURIComponent(g.fileId)}` : g?.url || g))
+            : []
+        },
+        catRow ? { ...catRow, title: catRow.name } : null
+      );
+    } catch {
+      return null;
+    }
+  };
+
+  const hit = (await tryApi()) || (await trySupabase());
+  if (hit) {
+    notifyStoreChange("single-product");
+  }
+  return hit;
 }
 
 export function getLiveProductsFlat() {
@@ -570,14 +820,47 @@ export async function submitQuoteRequest(payload) {
   return json;
 }
 
+export function resetImageFallbackState(img) {
+  if (!img) return;
+  delete img.dataset.svlFallbackApplied;
+  delete img.dataset.svlRetryCount;
+}
+
 export function attachImageFallback(rootEl = document) {
   if (!rootEl || typeof rootEl.querySelectorAll !== "function") return;
   rootEl.querySelectorAll("img").forEach((img) => {
     if (img.dataset.svlFallbackBound === "1") return;
     img.dataset.svlFallbackBound = "1";
     img.addEventListener("error", () => {
-      if (img.dataset.svlFallbackApplied === "1") return;
+      const currentSrc = img.getAttribute("src") || "";
+      if (!currentSrc || currentSrc.startsWith("data:") || currentSrc.endsWith("assets/favicon.png")) {
+        return;
+      }
+
+      const isDriveMedia = currentSrc.includes("/api/drive/images/") || currentSrc.includes("/images/products/");
+      if (isDriveMedia && img.dataset.svlRetryCount !== "1") {
+        img.dataset.svlRetryCount = "1";
+        window.setTimeout(() => {
+          const latestSrc = img.getAttribute("src") || "";
+          if (latestSrc === currentSrc) {
+            const sep = currentSrc.includes("?") ? "&" : "?";
+            img.src = `${currentSrc}${sep}retry=1`;
+          }
+        }, 650);
+        return;
+      }
+
+      if (img.hasAttribute("data-no-logo-fallback")) {
+        img.dataset.svlFallbackApplied = "1";
+        img.dispatchEvent(new CustomEvent("svl:image-unavailable", { bubbles: true }));
+        return;
+      }
+
+      if (img.dataset.svlFallbackApplied === "1" && img.dataset.svlFallbackForSrc === currentSrc) {
+        return;
+      }
       img.dataset.svlFallbackApplied = "1";
+      img.dataset.svlFallbackForSrc = currentSrc;
       img.src = "assets/favicon.png";
       img.alt = img.alt || "SVL Machines Image Unavailable";
     });

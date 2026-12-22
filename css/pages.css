@@ -674,6 +674,40 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
+  transition: opacity 0.16s ease;
+}
+
+.pdp-main-frame img.is-image-pending {
+  opacity: 0;
+}
+
+.pdp-main-frame.is-image-loading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, #f8fafc 25%, #e2e8f0 50%, #f8fafc 75%);
+  background-size: 200% 100%;
+  animation: svlSkeletonPulse 1.15s ease-in-out infinite;
+}
+
+.pdp-main-frame.is-image-unavailable::before {
+  content: "Product Image Unavailable";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+@keyframes svlSkeletonPulse {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }
 
 .pdp-thumb-strip {
