@@ -5,6 +5,9 @@
     "matcher": [
       "/",
       "/admin",
+      "/sitemap.xml",
+      "/image-sitemap.xml",
+      "/images/:path*",
       "/api/:path*",
       "/cart",
       "/cart/:path*",
@@ -141,6 +144,12 @@
       }
     },
     {
+      "source": "/images/(.*)",
+      "destination": {
+        "service": "svl-machines-backend"
+      }
+    },
+    {
       "source": "/(.*)",
       "destination": {
         "service": "app"
@@ -160,7 +169,14 @@
       "source": "/sitemap.xml",
       "headers": [
         { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
-        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=30, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/image-sitemap.xml",
+      "headers": [
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=0, s-maxage=30, must-revalidate" }
       ]
     },
     {

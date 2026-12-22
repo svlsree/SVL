@@ -25,7 +25,7 @@ function isGoneWpPath(pathname) {
   );
 }
 
-export default function proxy(request: Request): Response {
+export default async function proxy(request: Request): Promise<Response> {
   const url = new URL(request.url);
   const rawHost =
     request.headers.get("x-forwarded-host") ||
@@ -33,6 +33,37 @@ export default function proxy(request: Request): Response {
     url.hostname ||
     "";
   const host = rawHost.split(",")[0].trim().toLowerCase();
+
+  if (url.pathname === "/sitemap.xml" || url.pathname === "/image-sitemap.xml") {
+    try {
+      const upstreamPath =
+        url.pathname === "/image-sitemap.xml" ? "/api/image-sitemap.xml" : "/api/sitemap.xml";
+      const upstreamRes = await fetch(new URL(upstreamPath, BACKEND_UPSTREAM), {
+        headers: { Accept: "application/xml" },
+        signal: AbortSignal.timeout(5500)
+      });
+      if (upstreamRes.ok) {
+        const xml = await upstreamRes.text();
+        if (xml.includes("<urlset")) {
+          return new Response(xml, {
+            status: 200,
+            headers: {
+              "Content-Type": "application/xml; charset=utf-8",
+              "Cache-Control": "public, max-age=0, s-maxage=30, must-revalidate",
+              "X-Content-Type-Options": "nosniff"
+            }
+          });
+        }
+      }
+    } catch {
+      // Fall back cleanly to static build-time XML sitemap in dist/
+    }
+    return next();
+  }
+
+  if (url.pathname.startsWith("/images/")) {
+    return rewrite(new URL(`${url.pathname}${url.search}`, BACKEND_UPSTREAM));
+  }
 
   if (url.pathname.startsWith("/api/")) {
     return rewrite(new URL(`${url.pathname}${url.search}`, BACKEND_UPSTREAM));

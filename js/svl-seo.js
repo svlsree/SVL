@@ -7,12 +7,54 @@ export function buildCanonicalUrl(pathAndQuery = "/") {
   return `${CANONICAL_ORIGIN}${normalized}`;
 }
 
+function slugifySeoToken(value, fallback = "svl-machinery") {
+  const cleaned = String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80);
+  return cleaned || fallback;
+}
+
+function extractDriveFileId(value) {
+  const raw = String(value || "").trim();
+  if (!raw) return "";
+  const apiMatch = raw.match(/\/api\/drive\/images\/([a-zA-Z0-9_-]{8,128})(?:[/?#]|$)/);
+  if (apiMatch) return apiMatch[1];
+  const seoMatch = raw.match(/\/images\/products\/([a-zA-Z0-9_-]{8,128})(?:\/|$)/);
+  if (seoMatch) return seoMatch[1];
+  return "";
+}
+
 export function resolvePublicAssetUrl(urlOrPath) {
   const raw = String(urlOrPath || "").trim();
   if (!raw) return `${CANONICAL_ORIGIN}/SVL%20Logo.png`;
-  if (/^https?:\/\//i.test(raw)) return raw;
+  if (/onrender\.com|drive\.google\.com|googleusercontent\.com/i.test(raw)) {
+    const fid = extractDriveFileId(raw);
+    return fid
+      ? `${CANONICAL_ORIGIN}/images/products/${encodeURIComponent(fid)}/svl-equipment.jpg`
+      : `${CANONICAL_ORIGIN}/SVL%20Logo.png`;
+  }
+  if (/^https?:\/\//i.test(raw)) {
+    return raw.replace(/^https?:\/\/www\.svlmachines\.com/i, CANONICAL_ORIGIN);
+  }
   const encoded = raw.startsWith("/") ? raw : `/${raw}`;
   return `${CANONICAL_ORIGIN}${encoded.replaceAll(" ", "%20")}`;
+}
+
+export function buildSeoProductImageUrl({ urlOrPath, productName = "", productSlug = "", index = 0 } = {}) {
+  const raw = String(urlOrPath || "").trim();
+  if (!raw) return `${CANONICAL_ORIGIN}/SVL%20Logo.png`;
+  if (/\/images\/products\/[a-zA-Z0-9_-]+/.test(raw) && !/onrender\.com/i.test(raw)) {
+    return resolvePublicAssetUrl(raw);
+  }
+  const fid = extractDriveFileId(raw);
+  if (fid) {
+    const token = slugifySeoToken(productName || productSlug, "svl-industrial-machinery");
+    const suffix = index > 0 ? `-${index + 1}` : "";
+    return `${CANONICAL_ORIGIN}/images/products/${encodeURIComponent(fid)}/${token}${suffix}.jpg`;
+  }
+  return resolvePublicAssetUrl(raw);
 }
 
 function upsertMeta(selectorAttr, selectorVal, content) {
@@ -130,9 +172,26 @@ export function buildCategorySeoGraph({ category, canonicalUrl }) {
 }
 
 export function buildProductSeoGraph({ product, category, canonicalUrl, imageUrls = [] }) {
-  const imgs = (imageUrls.length ? imageUrls : [product.mainImage || category.fallbackHeroImage])
-    .filter(Boolean)
-    .map(resolvePublicAssetUrl);
+  const preferredSeoList = Array.isArray(product?.seoImages) && product.seoImages.length
+    ? product.seoImages
+    : imageUrls.length
+      ? imageUrls
+      : [product.mainImage || category.fallbackHeroImage];
+
+  const imgs = Array.from(
+    new Set(
+      preferredSeoList
+        .filter(Boolean)
+        .map((urlOrPath, idx) =>
+          buildSeoProductImageUrl({
+            urlOrPath,
+            productName: product.name,
+            productSlug: product.id,
+            index: idx
+          })
+        )
+    )
+  );
 
   const cleanDesc =
     String(product.description || "").trim() ||
@@ -162,6 +221,7 @@ export function buildProductSeoGraph({ product, category, canonicalUrl, imageUrl
       {
         "@type": "Product",
         "@id": `${canonicalUrl}#product`,
+        url: canonicalUrl,
         name: product.name,
         description: cleanDesc,
         sku: product.id,

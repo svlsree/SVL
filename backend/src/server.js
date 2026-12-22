@@ -14,6 +14,7 @@ const quotationRoutes = require('./routes/quotations');
 const adminRoutes = require('./routes/admin');
 const maintenanceRoutes = require('./routes/maintenance');
 const siteInfoRoutes = require('./routes/siteInfo');
+const sitemapRoutes = require('./routes/sitemap');
 
 function createApp() {
   const app = express();
@@ -62,7 +63,15 @@ function createApp() {
       windowMs: 60 * 1000,
       max: 240,
       standardHeaders: true,
-      legacyHeaders: false
+      legacyHeaders: false,
+      skip: (req) =>
+        req.method === 'GET' &&
+        (req.path.startsWith('/api/drive/images/') ||
+          req.path.startsWith('/images/') ||
+          req.path === '/sitemap.xml' ||
+          req.path === '/image-sitemap.xml' ||
+          req.path === '/api/sitemap.xml' ||
+          req.path === '/api/image-sitemap.xml')
     })
   );
 
@@ -95,11 +104,14 @@ function createApp() {
   app.use('/api/auth', authRoutes);
   app.use('/api', catalogRoutes);
   app.use('/api/drive', driveRoutes);
+  app.use('/images', driveRoutes.seoImagesRouter);
   app.use('/api/leadership', leadershipRoutes);
   app.use('/api/quotations', quotationRoutes);
   app.use('/api/admin', adminRoutes);
   app.use('/api/maintenance', maintenanceRoutes);
   app.use('/api', siteInfoRoutes);
+  app.use('/api', sitemapRoutes);
+  app.use('/', sitemapRoutes);
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ ok: false, error: 'API route not found.' });

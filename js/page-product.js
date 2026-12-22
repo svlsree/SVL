@@ -5,7 +5,7 @@ import {
 } from "./slv-catalog.js";
 import { escapeHtml, initSharedShell, addSavedQuoteItem, showQuoteSuccessToast } from "./shared-shell.js";
 import { buildAbsoluteProductUrl, isScratchAdminRoute } from "./svl-api.js";
-import { applyPageSeo, buildCanonicalUrl, buildProductSeoGraph } from "./svl-seo.js";
+import { applyPageSeo, buildCanonicalUrl, buildProductSeoGraph, buildSeoProductImageUrl } from "./svl-seo.js";
 import {
   attachImageFallback,
   getLiveProductByParams,
@@ -97,18 +97,27 @@ function bootStorefrontProductPage() {
     const metaDesc =
       String(product.description || "").trim() ||
       `${product.name} in ${category.title} supplied by SVL Machinery and Equipment Trading India Pvt Ltd. Request pricing, technical specs and dispatch availability.`;
+    const seoGraph = buildProductSeoGraph({
+      product,
+      category,
+      canonicalUrl,
+      imageUrls: currentImages
+    });
+    const primarySeoImg =
+      seoGraph["@graph"]?.[0]?.image?.[0] ||
+      buildSeoProductImageUrl({
+        urlOrPath: currentImages[0] || product.mainImage || category.fallbackHeroImage || "",
+        productName: product.name,
+        productSlug: product.id,
+        index: 0
+      });
     applyPageSeo({
       title: `${product.name} — ${category.title} | SVL Machines`,
       description: metaDesc,
       canonicalUrl,
       ogType: "product",
-      ogImage: currentImages[0] || product.mainImage || category.fallbackHeroImage || "",
-      jsonLd: buildProductSeoGraph({
-        product,
-        category,
-        canonicalUrl,
-        imageUrls: currentImages
-      })
+      ogImage: primarySeoImg,
+      jsonLd: seoGraph
     });
 
     if (thumbStrip && currentImages.length > 0) {

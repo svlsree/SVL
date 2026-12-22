@@ -9,6 +9,8 @@ const {
   safeDeleteDriveFile,
   syncProductMediaStructure
 } = require('../services/driveService');
+const { collectProductImageRecords } = require('../lib/sitemapXmlBuilder');
+const { invalidateSitemapCache, fetchAssetMetaMap } = require('../services/sitemapService');
 const logger = require('../lib/logger');
 
 const router = express.Router();
@@ -86,7 +88,7 @@ function formatCategory(row, count = null) {
   };
 }
 
-function formatProduct(row, categoryRow = null) {
+function formatProduct(row, categoryRow = null, assetMetaMap = null) {
   const galleryEntries = normalizeGalleryEntries(
     row.gallery_images,
     row.google_drive_file_id,
@@ -95,6 +97,11 @@ function formatProduct(row, categoryRow = null) {
   const mainImage = row.google_drive_file_id
     ? buildPublicImageUrl(row.google_drive_file_id)
     : row.image_url || galleryEntries[0]?.url || categoryRow?.fallback_hero_image || '';
+  const seoImages = collectProductImageRecords({
+    product: row,
+    categoryTitle: categoryRow?.name || '',
+    assetMetaMap: assetMetaMap || new Map()
+  }).map((img) => img.loc);
 
   return {
     id: row.slug,
@@ -116,6 +123,7 @@ function formatProduct(row, categoryRow = null) {
     mainImage,
     galleryImages: galleryEntries.map((g) => g.url),
     galleryEntries,
+    seoImages,
     status: row.status,
     displayOrder: row.display_order,
     isActive: row.is_active,
@@ -201,8 +209,12 @@ router.get('/categories', attachOptionalAdmin, async (req, res) => {
   if (req.query.withProducts === 'true') {
     const includeDrafts = Boolean(req.admin && req.query.includeDrafts === 'true');
     let products;
+    let assetMetaMap = new Map();
     try {
-      products = await fetchAllProductRows(sb, { includeDrafts });
+      [products, assetMetaMap] = await Promise.all([
+        fetchAllProductRows(sb, { includeDrafts }),
+        fetchAssetMetaMap(sb)
+      ]);
     } catch (prodErr) {
       logger.error('categories_with_products_failed', { message: prodErr.message });
       return res.status(500).json({ ok: false, error: 'Failed to load products.' });
@@ -218,7 +230,7 @@ router.get('/categories', attachOptionalAdmin, async (req, res) => {
     return res.json({
       ok: true,
       categories: (categories || []).map((c) => {
-        const models = (byCat.get(c.id) || []).map((p) => formatProduct(p, c));
+        const models = (byCat.get(c.id) || []).map((p) => formatProduct(p, c, assetMetaMap));
         return {
           ...formatCategory(c, models.length),
           models
@@ -298,6 +310,7 @@ async function handleUpdateCategory(req, res) {
     return res.status(500).json({ ok: false, error: error.message });
   }
 
+  invalidateSitemapCache();
   res.json({ ok: true, category: formatCategory(updated) });
 }
 
@@ -529,6 +542,7 @@ async function handleCreateProduct(req, res) {
     v.displayOrder !== undefined && Number(v.displayOrder) >= 1 ? Number(v.displayOrder) : null
   );
   const refreshed = (await findProductRow(sb, created.id)) || created;
+  invalidateSitemapCache();
 
   res.status(201).json({ ok: true, product: formatProduct(refreshed, category) });
 }
@@ -650,6 +664,7 @@ async function handleUpdateProduct(req, res) {
   }
 
   const refreshed = (await findProductRow(sb, updated.id)) || updated;
+  invalidateSitemapCache();
 
   res.json({
     ok: true,
@@ -720,6 +735,8 @@ async function handleBulkStatus(req, res) {
     return res.status(500).json({ ok: false, error: error.message });
   }
 
+  invalidateSitemapCache();
+
   res.json({
     ok: true,
     updatedCount: foundIds.length,
@@ -750,6 +767,7 @@ async function handleDeleteProduct(req, res) {
 
   try {
     const result = await deleteProductRecords(sb, found);
+    invalidateSitemapCache();
     res.json({
       ok: true,
       deletedCount: result.deletedSlugs.length,

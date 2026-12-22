@@ -2,7 +2,25 @@
   command = "npm run build"
   publish = "dist"
 
-# Proxy API & Google Drive media requests through Render without exposing backend host
+# Proxy API, SEO image URLs, and dynamic XML sitemaps through backend without exposing upstream host
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "https://svl-kzxa.onrender.com/api/sitemap.xml"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/image-sitemap.xml"
+  to = "https://svl-kzxa.onrender.com/api/image-sitemap.xml"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/images/*"
+  to = "https://svl-kzxa.onrender.com/images/:splat"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/api/*"
   to = "https://svl-kzxa.onrender.com/api/:splat"

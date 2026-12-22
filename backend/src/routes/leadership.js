@@ -2,6 +2,7 @@ const express = require('express');
 const { z } = require('zod');
 const { getSupabaseAdmin, requireAdmin } = require('../lib/supabase');
 const { safeDeleteDriveFile, buildPublicImageUrl, renameDriveFile } = require('../services/driveService');
+const { invalidateSitemapCache } = require('../services/sitemapService');
 const logger = require('../lib/logger');
 
 const router = express.Router();
@@ -150,6 +151,8 @@ async function handleUpdateLeadership(req, res) {
   ) {
     await renameDriveFile(updated.google_drive_file_id, updated.name || `leadership-slot-${v.slot}`);
   }
+
+  invalidateSitemapCache();
 
   res.json({
     ok: true,

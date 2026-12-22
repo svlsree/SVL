@@ -164,17 +164,27 @@ router.get('/images', requireAdmin, async (req, res) => {
   }
 });
 
-// Public image delivery endpoint for approved SVL Drive library files
-router.get('/images/:fileId', async (req, res) => {
+// Public image delivery endpoint for approved SVL media library files
+async function handlePublicImageStream(req, res) {
   try {
-    await streamApprovedDriveImage(req.params.fileId, req, res);
+    await streamApprovedDriveImage(req.params.fileId, req, res, {
+      inlineFileName: req.params.seoFileName || ''
+    });
   } catch (err) {
     logger.error('drive_stream_failed', { fileId: req.params.fileId, message: err.message });
     if (!res.headersSent) {
       res.status(err.status || 500).json({ ok: false, error: 'Image could not be loaded.' });
     }
   }
-});
+}
+
+router.get('/images/products/:fileId/:seoFileName', handlePublicImageStream);
+router.get('/images/products/:fileId', handlePublicImageStream);
+router.get('/images/:fileId', handlePublicImageStream);
+
+const seoImagesRouter = express.Router();
+seoImagesRouter.get('/products/:fileId/:seoFileName', handlePublicImageStream);
+seoImagesRouter.get('/products/:fileId', handlePublicImageStream);
 
 router.delete('/delete/:fileId', requireAdmin, async (req, res) => {
   try {
@@ -188,4 +198,5 @@ router.delete('/delete/:fileId', requireAdmin, async (req, res) => {
   }
 });
 
+router.seoImagesRouter = seoImagesRouter;
 module.exports = router;

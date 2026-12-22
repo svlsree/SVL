@@ -77,6 +77,7 @@ const BLOCKED_PREFIXES = [
 
 const MIME_TYPES = {
   '.html': 'text/html',
+  '.xml': 'application/xml; charset=utf-8',
   '.js': 'text/javascript',
   '.mjs': 'text/javascript',
   '.css': 'text/css',
@@ -133,6 +134,48 @@ function proxyToBackend(req, res) {
   req.pipe(proxyReq);
 }
 
+function tryProxyXmlWithStaticFallback(reqPath, res, serveStaticFallback) {
+  const target = new URL(`/api${reqPath}`, API_PROXY_TARGET);
+  const client = target.protocol === 'https:' ? https : http;
+  let settled = false;
+
+  const proxyReq = client.get(target, { timeout: 3000 }, (proxyRes) => {
+    if (proxyRes.statusCode !== 200) {
+      proxyRes.resume();
+      if (!settled) {
+        settled = true;
+        serveStaticFallback();
+      }
+      return;
+    }
+    const chunks = [];
+    proxyRes.on('data', (chunk) => chunks.push(chunk));
+    proxyRes.on('end', () => {
+      if (settled) return;
+      settled = true;
+      const body = Buffer.concat(chunks);
+      if (!body.toString('utf8').includes('<urlset')) {
+        serveStaticFallback();
+        return;
+      }
+      res.writeHead(200, {
+        'Content-Type': 'application/xml; charset=utf-8',
+        'Content-Length': body.length,
+        'Cache-Control': 'no-cache'
+      });
+      res.end(body);
+    });
+  });
+
+  proxyReq.on('timeout', () => proxyReq.destroy());
+  proxyReq.on('error', () => {
+    if (!settled) {
+      settled = true;
+      serveStaticFallback();
+    }
+  });
+}
+
 const server = http.createServer((req, res) => {
   let reqPath;
   try {
@@ -143,8 +186,27 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (reqPath.startsWith('/api/')) {
+  if (reqPath.startsWith('/api/') || reqPath.startsWith('/images/')) {
     return proxyToBackend(req, res);
+  }
+
+  if (reqPath === '/sitemap.xml' || reqPath === '/image-sitemap.xml') {
+    const staticXmlPath = path.join(PUBLIC_DIR, reqPath.slice(1));
+    return tryProxyXmlWithStaticFallback(reqPath, res, () => {
+      fs.readFile(staticXmlPath, (err, content) => {
+        if (err) {
+          res.writeHead(404, { 'Content-Type': 'text/plain' });
+          res.end('404 Not Found');
+          return;
+        }
+        res.writeHead(200, {
+          'Content-Type': 'application/xml; charset=utf-8',
+          'Content-Length': content.length,
+          'Cache-Control': 'no-cache'
+        });
+        res.end(content);
+      });
+    });
   }
 
   if (reqPath === '/js/runtime-config.js') {

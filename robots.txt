@@ -1,4 +1,15 @@
+User-agent: Googlebot-Image
+Allow: /api/drive/images/
+Allow: /images/
+Allow: /assets/
+Allow: /SVL%20Logo.png
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /*power-scratch-starter-motors
+
 User-agent: *
+Allow: /api/drive/images/
+Allow: /images/
 Allow: /
 Disallow: /admin
 Disallow: /admin.html

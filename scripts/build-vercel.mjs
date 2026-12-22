@@ -1,5 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const { buildSitemapXml } = require("../backend/src/lib/sitemapXmlBuilder.js");
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DIST = path.join(ROOT, "dist");
@@ -117,24 +121,35 @@ const STATIC_ROOT_FILES = [
   ".nojekyll",
   "robots.txt",
   "sitemap.xml",
+  "image-sitemap.xml",
   "SVL Logo.png",
   "SVL-Logo-cropped.png",
   "SVL-Logo-trans.png"
 ];
 
-const CANONICAL_ORIGIN = "https://svlmachines.com";
-
-function escapeXml(str) {
-  return String(str ?? "")
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("'", "&apos;");
+async function fetchPaginatedSupabaseRest(baseUrl, resourcePath, headers) {
+  const all = [];
+  let offset = 0;
+  const pageSize = 1000;
+  while (true) {
+    const sep = resourcePath.includes("?") ? "&" : "?";
+    const res = await fetch(`${baseUrl}${resourcePath}${sep}limit=${pageSize}&offset=${offset}`, {
+      headers,
+      signal: AbortSignal.timeout(8000)
+    });
+    if (!res.ok) break;
+    const chunk = await res.json();
+    if (!Array.isArray(chunk) || !chunk.length) break;
+    all.push(...chunk);
+    if (chunk.length < pageSize) break;
+    offset += pageSize;
+  }
+  return all;
 }
 
 async function fetchLiveSitemapCatalog(supabaseUrl, supabaseAnonKey) {
   if (!supabaseUrl || !supabaseAnonKey) return null;
+  const baseUrl = supabaseUrl.replace(/\/+$/, "");
   const headers = {
     apikey: supabaseAnonKey,
     Authorization: `Bearer ${supabaseAnonKey}`,
@@ -142,28 +157,37 @@ async function fetchLiveSitemapCatalog(supabaseUrl, supabaseAnonKey) {
   };
 
   try {
-    const catRes = await fetch(
-      `${supabaseUrl.replace(/\/+$/, "")}/rest/v1/categories?select=id,slug,display_order,updated_at&is_active=eq.true&order=display_order.asc,id.asc`,
-      { headers, signal: AbortSignal.timeout(8000) }
-    );
+    const [catRes, allProducts, assets, profRes] = await Promise.all([
+      fetch(
+        `${baseUrl}/rest/v1/categories?select=id,slug,name,display_order,updated_at&is_active=eq.true&order=display_order.asc,id.asc`,
+        { headers, signal: AbortSignal.timeout(8000) }
+      ),
+      fetchPaginatedSupabaseRest(
+        baseUrl,
+        "/rest/v1/products?select=id,category_id,slug,title,description,google_drive_file_id,image_url,gallery_images,display_order,updated_at&is_active=eq.true&status=eq.published&order=display_order.asc,id.asc",
+        headers
+      ),
+      fetchPaginatedSupabaseRest(
+        baseUrl,
+        "/rest/v1/drive_assets?select=google_drive_file_id,file_name,mime_type",
+        headers
+      ).catch(() => []),
+      fetch(
+        `${baseUrl}/rest/v1/leadership_profiles?select=name,designation,google_drive_file_id,image_url&is_active=eq.true&order=display_order.asc,slot.asc`,
+        { headers, signal: AbortSignal.timeout(8000) }
+      ).catch(() => null)
+    ]);
+
     if (!catRes.ok) return null;
     const cats = await catRes.json();
     if (!Array.isArray(cats) || !cats.length) return null;
+    const profiles = profRes && profRes.ok ? await profRes.json().catch(() => []) : [];
 
-    const allProducts = [];
-    let offset = 0;
-    const pageSize = 1000;
-    while (true) {
-      const prodRes = await fetch(
-        `${supabaseUrl.replace(/\/+$/, "")}/rest/v1/products?select=category_id,slug,display_order,updated_at&is_active=eq.true&status=eq.published&order=display_order.asc,id.asc&limit=${pageSize}&offset=${offset}`,
-        { headers, signal: AbortSignal.timeout(8000) }
-      );
-      if (!prodRes.ok) break;
-      const chunk = await prodRes.json();
-      if (!Array.isArray(chunk) || !chunk.length) break;
-      allProducts.push(...chunk);
-      if (chunk.length < pageSize) break;
-      offset += pageSize;
+    const assetMetaMap = new Map();
+    for (const a of assets || []) {
+      if (a?.google_drive_file_id) {
+        assetMetaMap.set(a.google_drive_file_id, a);
+      }
     }
 
     const byCatId = new Map();
@@ -174,13 +198,16 @@ async function fetchLiveSitemapCatalog(supabaseUrl, supabaseAnonKey) {
       byCatId.set(p.category_id, list);
     }
 
-    return cats
-      .map((c) => ({
-        slug: c.slug,
-        updatedAt: c.updated_at || null,
-        models: byCatId.get(c.id) || []
-      }))
-      .filter((c) => c.models.length > 0);
+    return {
+      categories: cats
+        .map((c) => ({
+          ...c,
+          models: byCatId.get(c.id) || []
+        }))
+        .filter((c) => c.models.length > 0),
+      assetMetaMap,
+      profiles: Array.isArray(profiles) ? profiles : []
+    };
   } catch {
     return null;
   }
@@ -188,74 +215,54 @@ async function fetchLiveSitemapCatalog(supabaseUrl, supabaseAnonKey) {
 
 async function generateSitemapXmlFile() {
   const buildDateIso = new Date().toISOString().split("T")[0];
-  let categories = await fetchLiveSitemapCatalog(
+  let liveData = await fetchLiveSitemapCatalog(
     runtimeConfig.supabaseUrl,
     runtimeConfig.supabaseAnonKey
   );
 
-  if (!categories) {
+  if (!liveData) {
     const { CATEGORIES } = await import("../js/slv-catalog.js");
-    categories = (CATEGORIES || [])
-      .filter((c) => Array.isArray(c.models) && c.models.length > 0)
-      .map((c) => ({
-        slug: c.slug,
-        updatedAt: null,
-        models: c.models.map((m) => ({ slug: m.id, updated_at: null }))
-      }));
+    liveData = {
+      categories: (CATEGORIES || [])
+        .filter((c) => Array.isArray(c.models) && c.models.length > 0)
+        .map((c) => ({
+          slug: c.slug,
+          name: c.title,
+          display_order: c.displayOrder || 0,
+          updated_at: null,
+          models: c.models.map((m) => ({
+            slug: m.id,
+            title: m.name,
+            description: m.description || "",
+            image_url: m.mainImage,
+            gallery_images: m.galleryImages || []
+          }))
+        })),
+      assetMetaMap: new Map(),
+      profiles: []
+    };
   }
 
-  categories.sort((a, b) => {
-    if (a.slug === "other-equipments" && b.slug !== "other-equipments") return 1;
-    if (b.slug === "other-equipments" && a.slug !== "other-equipments") return -1;
-    return 0;
+  const fullSitemap = buildSitemapXml({
+    ...liveData,
+    buildDateIso,
+    productImagesOnly: false
+  });
+  const imageSitemap = buildSitemapXml({
+    ...liveData,
+    buildDateIso,
+    productImagesOnly: true
   });
 
-  const entries = [
-    { loc: `${CANONICAL_ORIGIN}/`, lastmod: buildDateIso, changefreq: "weekly", priority: "1.0" },
-    { loc: `${CANONICAL_ORIGIN}/profile`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.9" },
-    { loc: `${CANONICAL_ORIGIN}/products-and-services`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.9" },
-    { loc: `${CANONICAL_ORIGIN}/photos`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.8" },
-    { loc: `${CANONICAL_ORIGIN}/corporate-video`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.7" },
-    { loc: `${CANONICAL_ORIGIN}/testimonial`, lastmod: buildDateIso, changefreq: "monthly", priority: "0.7" },
-    { loc: `${CANONICAL_ORIGIN}/sitemap`, lastmod: buildDateIso, changefreq: "weekly", priority: "0.6" },
-    { loc: `${CANONICAL_ORIGIN}/privacy-policy`, lastmod: buildDateIso, changefreq: "yearly", priority: "0.3" },
-    { loc: `${CANONICAL_ORIGIN}/terms-of-service`, lastmod: buildDateIso, changefreq: "yearly", priority: "0.3" }
-  ];
-
-  for (const cat of categories) {
-    if (!cat.slug || cat.slug === "power-scratch-starter-motors") continue;
-    const catLastMod = cat.updatedAt ? String(cat.updatedAt).slice(0, 10) : buildDateIso;
-    entries.push({
-      loc: `${CANONICAL_ORIGIN}/category?cat=${encodeURIComponent(cat.slug)}`,
-      lastmod: catLastMod,
-      changefreq: "weekly",
-      priority: "0.85"
-    });
-
-    for (const model of cat.models) {
-      if (!model.slug || model.slug === "power-scratch-starter-motors") continue;
-      const prodLastMod = model.updated_at ? String(model.updated_at).slice(0, 10) : catLastMod;
-      entries.push({
-        loc: `${CANONICAL_ORIGIN}/product?cat=${encodeURIComponent(cat.slug)}&id=${encodeURIComponent(model.slug)}`,
-        lastmod: prodLastMod,
-        changefreq: "monthly",
-        priority: "0.75"
-      });
-    }
-  }
-
-  const xmlBody = entries
-    .map(
-      (u) => `  <url>\n    <loc>${escapeXml(u.loc)}</loc>\n    <lastmod>${escapeXml(u.lastmod)}</lastmod>\n    <changefreq>${escapeXml(u.changefreq)}</changefreq>\n    <priority>${escapeXml(u.priority)}</priority>\n  </url>`
-    )
-    .join("\n");
-
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${xmlBody}\n</urlset>\n`;
-  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
-  return entries.length;
+  fs.writeFileSync(path.join(ROOT, "sitemap.xml"), fullSitemap.xml, "utf8");
+  fs.writeFileSync(path.join(ROOT, "image-sitemap.xml"), imageSitemap.xml, "utf8");
+  return {
+    urlCount: fullSitemap.urlCount,
+    imageCount: fullSitemap.imageCount
+  };
 }
 
-const sitemapUrlCount = await generateSitemapXmlFile();
+const sitemapStats = await generateSitemapXmlFile();
 
 const STATIC_DIRS = ["css", "js", "vendor", "assets"];
 
@@ -297,6 +304,7 @@ const requiredInDist = [
   "terms-of-service.html",
   "robots.txt",
   "sitemap.xml",
+  "image-sitemap.xml",
   "css/tailwind-hero.bundle.css",
   "js/home-app.bundle.js",
   "js/supabase-client.bundle.js",
@@ -317,4 +325,4 @@ for (const rel of requiredInDist) {
   }
 }
 
-process.stdout.write(`Frontend dist ready (${HTML_PAGES.length} pages, ${sitemapUrlCount} XML sitemap URLs, ${requiredVideos.length} background videos).\n`);
+process.stdout.write(`Frontend dist ready (${HTML_PAGES.length} pages, ${sitemapStats.urlCount} XML sitemap URLs, ${sitemapStats.imageCount} indexed images, ${requiredVideos.length} background videos).\n`);

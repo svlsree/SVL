@@ -658,7 +658,18 @@ async function isApprovedFileId(fileId) {
   return null;
 }
 
-async function streamApprovedDriveImage(fileId, req, res) {
+function sanitizeInlineImageFilename(rawName, mimeType) {
+  const ext = getImageExtension(rawName, mimeType);
+  const base = String(rawName || '')
+    .replace(/\.[a-z0-9]+$/i, '')
+    .replace(/[^a-zA-Z0-9._-]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 96);
+  return `${base || 'svl-machinery'}${ext}`;
+}
+
+async function streamApprovedDriveImage(fileId, req, res, options = {}) {
   const cleanId = String(fileId || '').trim();
   if (!/^[a-zA-Z0-9_-]{8,128}$/.test(cleanId)) {
     return res.status(400).json({ ok: false, error: 'Invalid image ID.' });
@@ -678,10 +689,13 @@ async function streamApprovedDriveImage(fileId, req, res) {
 
   const cached = getCachedImage(cleanId);
   if (cached) {
+    const inlineName = sanitizeInlineImageFilename(options.inlineFileName, cached.mimeType);
     res.setHeader('Content-Type', cached.mimeType);
     res.setHeader('Content-Length', cached.buffer.length);
     res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
     res.setHeader('ETag', etag);
+    res.setHeader('Content-Disposition', `inline; filename="${inlineName}"`);
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
     return res.status(200).send(cached.buffer);
   }
@@ -707,6 +721,7 @@ async function streamApprovedDriveImage(fileId, req, res) {
 
   const mimeType = meta.data?.mimeType || approved.mime_type || 'image/jpeg';
   const fileSize = Number(meta.data?.size || 0);
+  const inlineName = sanitizeInlineImageFilename(options.inlineFileName || meta.data?.name, mimeType);
 
   const mediaRes = await drive.files.get(
     { fileId: cleanId, alt: 'media' },
@@ -716,6 +731,8 @@ async function streamApprovedDriveImage(fileId, req, res) {
   res.setHeader('Content-Type', mimeType);
   res.setHeader('Cache-Control', 'public, max-age=86400, stale-while-revalidate=604800');
   res.setHeader('ETag', etag);
+  res.setHeader('Content-Disposition', `inline; filename="${inlineName}"`);
+  res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
 
   if (Buffer.isBuffer(mediaRes.data) || mediaRes.data instanceof ArrayBuffer) {
