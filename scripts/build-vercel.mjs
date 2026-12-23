@@ -315,6 +315,7 @@ const requiredInDist = [
   "js/svl-store.js",
   "js/svl-maintenance.js",
   "js/admin-shell-markup.js",
+  "js/admin-quotes-utils.js",
   "js/admin-portal.js",
   ...requiredVideos
 ];

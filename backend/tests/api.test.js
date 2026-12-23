@@ -64,6 +64,8 @@ test('Protected admin routes reject unauthenticated callers', async () => {
       { method: 'GET', path: '/api/auth/verify' },
       { method: 'GET', path: '/api/admin/dashboard' },
       { method: 'GET', path: '/api/quotations' },
+      { method: 'POST', path: '/api/quotations/bulk-delete' },
+      { method: 'DELETE', path: '/api/quotations' },
       { method: 'POST', path: '/api/products/create' },
       { method: 'POST', path: '/api/products/bulk-status' },
       { method: 'POST', path: '/api/categories' },

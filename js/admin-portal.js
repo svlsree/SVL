@@ -18,6 +18,16 @@ import {
   openMaintenancePreviewModal
 } from "./svl-maintenance.js";
 import { REQUEST_STATUSES, broadcastSiteInfoSync, notifyStoreChange } from "./svl-store.js";
+import {
+  QUOTES_PAGE_SIZE,
+  buildCalendarMonthCells,
+  filterAndSortQuotes,
+  formatReadableDateKey,
+  groupQuotesByDate,
+  paginateQuotes,
+  pickDefaultCalendarTarget,
+  toLocalDateKey
+} from "./admin-quotes-utils.js";
 
 // ============================================================================
 // STATE
@@ -43,6 +53,14 @@ const uiState = {
   reqSourceFilter: "all",
   reqSortField: "date",
   reqSortDir: "desc",
+  reqViewMode: "list",
+  reqDateScope: "3d",
+  reqPage: 1,
+  reqSelectMode: false,
+  reqSelectedIds: new Set(),
+  reqCalYear: new Date().getFullYear(),
+  reqCalMonth: new Date().getMonth(),
+  reqSelectedDate: toLocalDateKey(new Date()),
   siteInfo: {
     displayEmail: "info@svlmachines.com",
     displayPhone: "+91 9019727556"
@@ -1972,34 +1990,201 @@ function syncSortDropdownUi() {
   });
 }
 
-function getFilteredSortedRequests() {
-  const q = uiState.reqSearchQuery.trim().toLowerCase();
-  const filtered = uiState.requests.filter((req) => {
-    if (uiState.reqStatusFilter !== "all" && req.status !== uiState.reqStatusFilter) return false;
-    if (uiState.reqCategoryFilter !== "all" && req.productCategorySlug !== uiState.reqCategoryFilter) return false;
-    if (uiState.reqSourceFilter !== "all" && req.source !== uiState.reqSourceFilter) return false;
-    if (q) {
-      const hay = `${req.id} ${req.customerName} ${req.email} ${req.phone} ${req.companyName} ${req.productName} ${req.productCategory} ${req.message}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
+function pruneStaleQuoteSelections() {
+  const validIds = new Set(uiState.requests.map((r) => r.id));
+  for (const id of Array.from(uiState.reqSelectedIds)) {
+    if (!validIds.has(id)) uiState.reqSelectedIds.delete(id);
+  }
+}
 
-  const factor = uiState.reqSortDir === "asc" ? 1 : -1;
-  return [...filtered].sort((a, b) => {
-    let cmp = 0;
-    if (uiState.reqSortField === "date") {
-      cmp = new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
-    } else if (uiState.reqSortField === "customerName") {
-      cmp = (a.customerName || "").localeCompare(b.customerName || "");
-    } else if (uiState.reqSortField === "productName") {
-      cmp = (a.productName || "").localeCompare(b.productName || "");
-    } else if (uiState.reqSortField === "productCategory") {
-      cmp = (a.productCategory || "").localeCompare(b.productCategory || "");
-    } else if (uiState.reqSortField === "status") {
-      cmp = (a.status || "").localeCompare(b.status || "");
+function syncQuoteSelectionUi(pageItems = []) {
+  pruneStaleQuoteSelections();
+  const modeBtn = document.getElementById("req-select-mode-btn");
+  const bulkBar = document.getElementById("req-bulk-bar");
+  const selectAllBtn = document.getElementById("req-select-all-btn");
+  const delBtn = document.getElementById("req-bulk-delete-btn");
+  const delCountEl = document.getElementById("req-bulk-del-count");
+
+  const active = Boolean(uiState.reqSelectMode);
+  if (modeBtn) {
+    modeBtn.hidden = active;
+    modeBtn.setAttribute("aria-pressed", String(active));
+  }
+  if (bulkBar) bulkBar.hidden = !active;
+
+  const selectedCount = uiState.reqSelectedIds.size;
+  if (delCountEl) delCountEl.textContent = String(selectedCount);
+  if (delBtn) delBtn.hidden = !active || selectedCount === 0;
+
+  if (selectAllBtn) {
+    const allPageSelected =
+      pageItems.length > 0 && pageItems.every((r) => uiState.reqSelectedIds.has(r.id));
+    const labelSpan = selectAllBtn.querySelector("span");
+    if (labelSpan) {
+      labelSpan.textContent = allPageSelected
+        ? `Unselect All (${pageItems.length})`
+        : `Select All (${pageItems.length})`;
     }
-    return cmp * factor;
+    selectAllBtn.disabled = pageItems.length === 0;
+  }
+}
+
+function syncQuoteViewControlsUi() {
+  const inCalendar = uiState.reqViewMode === "calendar";
+  const btn3d = document.getElementById("req-scope-3d-btn");
+  const btnAll = document.getElementById("req-scope-all-btn");
+  const calBtn = document.getElementById("req-calendar-toggle-btn");
+  const calPanel = document.getElementById("req-calendar-panel");
+
+  if (btn3d) {
+    const is3d = !inCalendar && uiState.reqDateScope === "3d";
+    btn3d.classList.toggle("is-active", is3d);
+    btn3d.setAttribute("aria-pressed", String(is3d));
+  }
+  if (btnAll) {
+    const isAll = !inCalendar && uiState.reqDateScope === "all";
+    btnAll.classList.toggle("is-active", isAll);
+    btnAll.setAttribute("aria-pressed", String(isAll));
+  }
+  if (calBtn) {
+    calBtn.classList.toggle("is-active", inCalendar);
+    calBtn.setAttribute("aria-pressed", String(inCalendar));
+  }
+  if (calPanel) calPanel.hidden = !inCalendar;
+}
+
+function renderCalendarPanel(baseMatched) {
+  const monthLabel = document.getElementById("req-cal-month-label");
+  const selectedBadge = document.getElementById("req-cal-selected-label");
+  const gridEl = document.getElementById("req-cal-grid");
+  if (!gridEl) return;
+
+  const grouped = groupQuotesByDate(baseMatched);
+  if (!uiState.reqSelectedDate) {
+    const picked = pickDefaultCalendarTarget(grouped);
+    uiState.reqCalYear = picked.year;
+    uiState.reqCalMonth = picked.month;
+    uiState.reqSelectedDate = picked.dateKey;
+  }
+
+  const monthDate = new Date(uiState.reqCalYear, uiState.reqCalMonth, 1);
+  if (monthLabel) {
+    monthLabel.textContent = monthDate.toLocaleDateString("en-IN", {
+      month: "long",
+      year: "numeric"
+    });
+  }
+  if (selectedBadge) {
+    const selList = grouped.get(uiState.reqSelectedDate) || [];
+    selectedBadge.textContent = `${formatReadableDateKey(uiState.reqSelectedDate)} (${selList.length})`;
+  }
+
+  const cells = buildCalendarMonthCells(uiState.reqCalYear, uiState.reqCalMonth);
+  gridEl.innerHTML = cells
+    .map((cell) => {
+      const dayQuotes = grouped.get(cell.dateKey) || [];
+      const count = dayQuotes.length;
+      const hasNew = dayQuotes.some((q) => q.status === "New");
+      const isSelected = cell.dateKey === uiState.reqSelectedDate;
+      const classes = [
+        "admin-cal-day",
+        cell.inCurrentMonth ? "" : "is-other-month",
+        cell.isToday ? "is-today" : "",
+        count > 0 ? "has-quotes" : "",
+        hasNew ? "has-new" : "",
+        isSelected ? "is-selected" : ""
+      ]
+        .filter(Boolean)
+        .join(" ");
+
+      return `
+        <button
+          type="button"
+          class="${classes}"
+          data-cal-date="${escapeHtml(cell.dateKey)}"
+          aria-pressed="${String(isSelected)}"
+          aria-label="${escapeHtml(formatReadableDateKey(cell.dateKey))}, ${count} quotation request(s)"
+        >
+          <span class="admin-cal-day-num">${cell.dayNumber}</span>
+          ${count > 0 ? `<span class="admin-cal-day-badge">${count}</span>` : ""}
+        </button>
+      `;
+    })
+    .join("");
+
+  gridEl.querySelectorAll("[data-cal-date]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const clickedKey = btn.dataset.calDate;
+      if (!clickedKey) return;
+      const [y, m] = clickedKey.split("-").map(Number);
+      if (Number.isFinite(y) && Number.isFinite(m)) {
+        uiState.reqCalYear = y;
+        uiState.reqCalMonth = m - 1;
+      }
+      uiState.reqSelectedDate = clickedKey;
+      uiState.reqPage = 1;
+      renderRequestsSection();
+    });
+  });
+}
+
+function buildPageNumberSequence(current, total) {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, idx) => idx + 1);
+  }
+  const pages = new Set([1, total, current - 1, current, current + 1]);
+  const sorted = Array.from(pages).filter((p) => p >= 1 && p <= total).sort((a, b) => a - b);
+  const seq = [];
+  for (let i = 0; i < sorted.length; i += 1) {
+    if (i > 0 && sorted[i] - sorted[i - 1] > 1) seq.push("ellipsis");
+    seq.push(sorted[i]);
+  }
+  return seq;
+}
+
+function renderRequestsPagination(paged) {
+  const bar = document.getElementById("req-pagination-bar");
+  if (!bar) return;
+
+  if (paged.totalItems === 0 || paged.totalPages <= 1) {
+    bar.hidden = paged.totalPages <= 1;
+    bar.innerHTML = "";
+    return;
+  }
+
+  const seq = buildPageNumberSequence(paged.page, paged.totalPages);
+  bar.hidden = false;
+  bar.innerHTML = `
+    <span class="admin-pagination-info">
+      Showing ${paged.startDisplay}–${paged.endDisplay} of ${paged.totalItems} Quote(s) &bull; Page ${paged.page} of ${paged.totalPages}
+    </span>
+    <div class="admin-pagination-buttons">
+      <button type="button" class="admin-page-btn" data-req-page="${paged.page - 1}" ${paged.page <= 1 ? "disabled" : ""}>
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        <span>Prev</span>
+      </button>
+      ${seq
+        .map((item) =>
+          item === "ellipsis"
+            ? `<span class="admin-pagination-info" style="padding:0 4px;">…</span>`
+            : `<button type="button" class="admin-page-btn ${item === paged.page ? "is-active" : ""}" data-req-page="${item}" ${item === paged.page ? 'aria-current="page"' : ""}>${item}</button>`
+        )
+        .join("")}
+      <button type="button" class="admin-page-btn" data-req-page="${paged.page + 1}" ${paged.page >= paged.totalPages ? "disabled" : ""}>
+        <span>Next</span>
+        <i class="fas fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  `;
+
+  bar.querySelectorAll("[data-req-page]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = Number(btn.dataset.reqPage);
+      if (!Number.isFinite(target) || target === uiState.reqPage) return;
+      uiState.reqPage = target;
+      renderRequestsSection();
+      document.getElementById("sec-requests")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   });
 }
 
@@ -2008,19 +2193,41 @@ function renderRequestsSection() {
   if (reqBadge) reqBadge.textContent = String(uiState.requests.length);
   renderRequestFilters();
   syncSortDropdownUi();
+  syncQuoteViewControlsUi();
 
   const all = uiState.requests;
+  const { baseMatched, items: sorted } = filterAndSortQuotes(all, {
+    status: uiState.reqStatusFilter,
+    category: uiState.reqCategoryFilter,
+    source: uiState.reqSourceFilter,
+    search: uiState.reqSearchQuery,
+    sortField: uiState.reqSortField,
+    sortDir: uiState.reqSortDir,
+    viewMode: uiState.reqViewMode,
+    dateScope: uiState.reqDateScope,
+    selectedDate: uiState.reqSelectedDate
+  });
+
+  if (uiState.reqViewMode === "calendar") {
+    renderCalendarPanel(baseMatched);
+  }
+
+  const paged = paginateQuotes(sorted, uiState.reqPage, QUOTES_PAGE_SIZE);
+  uiState.reqPage = paged.page;
+  syncQuoteSelectionUi(paged.items);
+
   const statsStrip = document.getElementById("requests-stats-strip");
   if (statsStrip) {
     const newCount = all.filter((r) => r.status === "New").length;
     const failedEmailCount = all.filter((r) => r.emailStatus === "failed").length;
     const quotedCount = all.filter((r) => r.status === "Quoted" || r.status === "Closed").length;
+    const { items: last3DaysAll } = filterAndSortQuotes(all, { viewMode: "list", dateScope: "3d" });
 
     statsStrip.innerHTML = `
       <article class="admin-stat-card">
-        <span class="admin-stat-label">Total Quotations</span>
-        <strong class="admin-stat-value tabular-nums">${all.length}</strong>
-        <span class="admin-stat-sub">All website inquiries</span>
+        <span class="admin-stat-label">Last 3 Days (Default)</span>
+        <strong class="admin-stat-value tabular-nums">${last3DaysAll.length}</strong>
+        <span class="admin-stat-sub">Recent 3-day inquiries (Total: ${all.length})</span>
       </article>
       <article class="admin-stat-card">
         <span class="admin-stat-label">New Inquiries</span>
@@ -2040,31 +2247,84 @@ function renderRequestsSection() {
     `;
   }
 
-  const sorted = getFilteredSortedRequests();
-  document.getElementById("req-visible-count").textContent =
-    `Showing ${sorted.length} of ${all.length} Quote Request(s)`;
+  const olderBanner = document.getElementById("req-older-search-hint");
+  const olderBannerText = document.getElementById("req-older-search-text");
+  if (olderBanner) {
+    const hasSearch = Boolean(uiState.reqSearchQuery.trim());
+    const hiddenOlderCount =
+      uiState.reqViewMode === "list" && uiState.reqDateScope === "3d" && hasSearch
+        ? Math.max(0, baseMatched.length - sorted.length)
+        : 0;
+    olderBanner.hidden = hiddenOlderCount === 0;
+    if (olderBannerText && hiddenOlderCount > 0) {
+      olderBannerText.textContent = `Found ${hiddenOlderCount} older match(es) outside the Last 3 Days default window.`;
+    }
+  }
+
+  const scopeLabel =
+    uiState.reqViewMode === "calendar"
+      ? `Date: ${formatReadableDateKey(uiState.reqSelectedDate)}`
+      : uiState.reqDateScope === "3d"
+        ? "Last 3 Days"
+        : "All Quotes";
+
+  const visibleCountEl = document.getElementById("req-visible-count");
+  if (visibleCountEl) {
+    visibleCountEl.textContent = paged.totalItems
+      ? `Showing ${paged.startDisplay}–${paged.endDisplay} of ${paged.totalItems} Quote(s) • ${scopeLabel}`
+      : `Showing 0 Quote(s) • ${scopeLabel}`;
+  }
 
   const listEl = document.getElementById("admin-requests-list");
   if (!listEl) return;
 
-  if (!sorted.length) {
-    listEl.innerHTML = `<div class="admin-empty-box">No customer quote requests matched your active filters.</div>`;
+  if (!paged.items.length) {
+    const emptyHtml =
+      uiState.reqViewMode === "list" && uiState.reqDateScope === "3d" && !uiState.reqSearchQuery.trim() && baseMatched.length > 0
+        ? `No quotation requests received in the last 3 days. <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-empty-show-all-btn" style="margin-left:8px;">View All Quotes (${baseMatched.length})</button>`
+        : uiState.reqViewMode === "calendar"
+          ? `No quotation requests found on ${escapeHtml(formatReadableDateKey(uiState.reqSelectedDate))}.`
+          : `No customer quote requests matched your active filters.`;
+    listEl.innerHTML = `<div class="admin-empty-box">${emptyHtml}</div>`;
+    listEl.querySelector("#req-empty-show-all-btn")?.addEventListener("click", () => {
+      uiState.reqDateScope = "all";
+      uiState.reqPage = 1;
+      renderRequestsSection();
+    });
+    renderRequestsPagination(paged);
     return;
   }
 
-  listEl.innerHTML = sorted
+  const showCheckboxes = Boolean(uiState.reqSelectMode);
+  listEl.innerHTML = paged.items
     .map((req) => {
       const statusCls = `status-${String(req.status || "New").toLowerCase().replace(/\s+/g, "-")}`;
       const msgCount = (req.messages || []).length || 1;
       const thumbSrc = resolveMediaUrl(req.productImage || "assets/favicon.png");
+      const isSelected = showCheckboxes && uiState.reqSelectedIds.has(req.id);
       const emailBadge =
         req.emailStatus === "sent"
           ? `<span class="admin-status-badge is-ok">Email Sent</span>`
           : req.emailStatus === "failed"
             ? `<span class="admin-status-badge is-err">Email Failed</span>`
             : `<span class="admin-status-badge is-warn">Email Pending</span>`;
+      const rowClasses = [
+        "admin-request-row",
+        showCheckboxes ? "has-checkbox" : "",
+        isSelected ? "is-selected" : ""
+      ]
+        .filter(Boolean)
+        .join(" ");
+
       return `
-        <article class="admin-request-row" data-req-id="${escapeHtml(req.id)}">
+        <article class="${rowClasses}" data-req-id="${escapeHtml(req.id)}">
+          ${
+            showCheckboxes
+              ? `<label class="admin-req-checkbox-label" title="Select quotation ${escapeHtml(req.id)}">
+                   <input type="checkbox" data-req-check="${escapeHtml(req.id)}" ${isSelected ? "checked" : ""} aria-label="Select quotation ${escapeHtml(req.id)}">
+                 </label>`
+              : ""
+          }
           <div class="admin-req-customer-col">
             <div class="admin-req-top-meta">
               <span class="admin-req-id">${escapeHtml(req.id)}</span>
@@ -2103,9 +2363,20 @@ function renderRequestsSection() {
     .join("");
 
   bindImageFallbacks(listEl);
+  listEl.querySelectorAll("[data-req-check]").forEach((cb) => {
+    cb.addEventListener("change", () => {
+      const id = cb.dataset.reqCheck;
+      if (!id) return;
+      if (cb.checked) uiState.reqSelectedIds.add(id);
+      else uiState.reqSelectedIds.delete(id);
+      cb.closest(".admin-request-row")?.classList.toggle("is-selected", cb.checked);
+      syncQuoteSelectionUi(paged.items);
+    });
+  });
   listEl.querySelectorAll("[data-open-req]").forEach((btn) => {
     btn.addEventListener("click", () => openRequestDetailModal(btn.dataset.openReq));
   });
+  renderRequestsPagination(paged);
 }
 
 const sortDropdownEl = document.getElementById("req-sort-dropdown");
@@ -2127,6 +2398,7 @@ document.querySelectorAll(".admin-sort-option").forEach((opt) => {
       uiState.reqSortField = field;
       uiState.reqSortDir = "asc";
     }
+    uiState.reqPage = 1;
     if (sortMenuEl) sortMenuEl.hidden = true;
     sortTriggerBtn?.setAttribute("aria-expanded", "false");
     renderRequestsSection();
@@ -2141,19 +2413,178 @@ document.addEventListener("click", (e) => {
 
 document.getElementById("req-search-input")?.addEventListener("input", (e) => {
   uiState.reqSearchQuery = e.target.value;
+  uiState.reqPage = 1;
   renderRequestsSection();
 });
 document.getElementById("req-filter-status")?.addEventListener("change", (e) => {
   uiState.reqStatusFilter = e.target.value;
+  uiState.reqPage = 1;
   renderRequestsSection();
 });
 document.getElementById("req-filter-category")?.addEventListener("change", (e) => {
   uiState.reqCategoryFilter = e.target.value;
+  uiState.reqPage = 1;
   renderRequestsSection();
 });
 document.getElementById("req-filter-source")?.addEventListener("change", (e) => {
   uiState.reqSourceFilter = e.target.value;
+  uiState.reqPage = 1;
   renderRequestsSection();
+});
+
+document.getElementById("req-scope-3d-btn")?.addEventListener("click", () => {
+  uiState.reqViewMode = "list";
+  uiState.reqDateScope = "3d";
+  uiState.reqPage = 1;
+  renderRequestsSection();
+});
+
+document.getElementById("req-scope-all-btn")?.addEventListener("click", () => {
+  uiState.reqViewMode = "list";
+  uiState.reqDateScope = "all";
+  uiState.reqPage = 1;
+  renderRequestsSection();
+});
+
+document.getElementById("req-switch-all-for-search-btn")?.addEventListener("click", () => {
+  uiState.reqViewMode = "list";
+  uiState.reqDateScope = "all";
+  uiState.reqPage = 1;
+  renderRequestsSection();
+});
+
+document.getElementById("req-calendar-toggle-btn")?.addEventListener("click", () => {
+  if (uiState.reqViewMode === "calendar") {
+    uiState.reqViewMode = "list";
+  } else {
+    uiState.reqViewMode = "calendar";
+    const { baseMatched } = filterAndSortQuotes(uiState.requests, {
+      status: uiState.reqStatusFilter,
+      category: uiState.reqCategoryFilter,
+      source: uiState.reqSourceFilter,
+      search: uiState.reqSearchQuery
+    });
+    const grouped = groupQuotesByDate(baseMatched);
+    const picked = pickDefaultCalendarTarget(grouped);
+    uiState.reqCalYear = picked.year;
+    uiState.reqCalMonth = picked.month;
+    uiState.reqSelectedDate = picked.dateKey;
+  }
+  uiState.reqPage = 1;
+  renderRequestsSection();
+});
+
+document.getElementById("req-cal-prev-btn")?.addEventListener("click", () => {
+  if (uiState.reqCalMonth === 0) {
+    uiState.reqCalMonth = 11;
+    uiState.reqCalYear -= 1;
+  } else {
+    uiState.reqCalMonth -= 1;
+  }
+  renderRequestsSection();
+});
+
+document.getElementById("req-cal-next-btn")?.addEventListener("click", () => {
+  if (uiState.reqCalMonth === 11) {
+    uiState.reqCalMonth = 0;
+    uiState.reqCalYear += 1;
+  } else {
+    uiState.reqCalMonth += 1;
+  }
+  renderRequestsSection();
+});
+
+document.getElementById("req-cal-today-btn")?.addEventListener("click", () => {
+  const now = new Date();
+  uiState.reqCalYear = now.getFullYear();
+  uiState.reqCalMonth = now.getMonth();
+  uiState.reqSelectedDate = toLocalDateKey(now);
+  uiState.reqPage = 1;
+  renderRequestsSection();
+});
+
+document.getElementById("req-cal-latest-btn")?.addEventListener("click", () => {
+  const { baseMatched } = filterAndSortQuotes(uiState.requests, {
+    status: uiState.reqStatusFilter,
+    category: uiState.reqCategoryFilter,
+    source: uiState.reqSourceFilter,
+    search: uiState.reqSearchQuery
+  });
+  const grouped = groupQuotesByDate(baseMatched);
+  const sortedKeys = Array.from(grouped.keys()).sort((a, b) => b.localeCompare(a));
+  if (sortedKeys.length) {
+    const latestKey = sortedKeys[0];
+    const [y, m] = latestKey.split("-").map(Number);
+    if (Number.isFinite(y) && Number.isFinite(m)) {
+      uiState.reqCalYear = y;
+      uiState.reqCalMonth = m - 1;
+    }
+    uiState.reqSelectedDate = latestKey;
+    uiState.reqPage = 1;
+    renderRequestsSection();
+  }
+});
+
+document.getElementById("req-select-mode-btn")?.addEventListener("click", () => {
+  uiState.reqSelectMode = true;
+  uiState.reqSelectedIds.clear();
+  renderRequestsSection();
+});
+
+document.getElementById("req-select-cancel-btn")?.addEventListener("click", () => {
+  uiState.reqSelectMode = false;
+  uiState.reqSelectedIds.clear();
+  renderRequestsSection();
+});
+
+document.getElementById("req-select-all-btn")?.addEventListener("click", () => {
+  const { items: sorted } = filterAndSortQuotes(uiState.requests, {
+    status: uiState.reqStatusFilter,
+    category: uiState.reqCategoryFilter,
+    source: uiState.reqSourceFilter,
+    search: uiState.reqSearchQuery,
+    sortField: uiState.reqSortField,
+    sortDir: uiState.reqSortDir,
+    viewMode: uiState.reqViewMode,
+    dateScope: uiState.reqDateScope,
+    selectedDate: uiState.reqSelectedDate
+  });
+  const paged = paginateQuotes(sorted, uiState.reqPage, QUOTES_PAGE_SIZE);
+  const pageIds = paged.items.map((r) => r.id);
+  const allSelected = pageIds.length > 0 && pageIds.every((id) => uiState.reqSelectedIds.has(id));
+  if (allSelected) {
+    for (const id of pageIds) uiState.reqSelectedIds.delete(id);
+  } else {
+    for (const id of pageIds) uiState.reqSelectedIds.add(id);
+  }
+  renderRequestsSection();
+});
+
+document.getElementById("req-bulk-delete-btn")?.addEventListener("click", async () => {
+  const ids = Array.from(uiState.reqSelectedIds);
+  if (!ids.length) return;
+
+  await openConfirmActionModal({
+    kicker: "DELETE SELECTED QUOTATIONS",
+    title: `Delete ${ids.length} Selected Quote(s)?`,
+    message: `Permanently delete ${ids.length} selected customer quotation request(s)? This cannot be undone.`,
+    confirmLabel: "Delete",
+    confirmDanger: true,
+    task: async (tracker) => {
+      tracker.start(`Deleting ${ids.length} quotation request(s)...`, 35);
+      const res = await apiFetch("/api/quotations/bulk-delete", {
+        method: "POST",
+        auth: true,
+        body: { ids }
+      });
+      uiState.reqSelectedIds.clear();
+      uiState.reqSelectMode = false;
+      tracker.update("Refreshing quotation requests...", 80);
+      await loadAllAdminData();
+      tracker.done("Deleted");
+      showToast(`Deleted ${res.deletedCount || ids.length} quotation request(s).`);
+    }
+  });
 });
 
 // Request Detail Modal
@@ -2302,6 +2733,7 @@ function openRequestDetailModal(reqId) {
           method: "DELETE",
           auth: true
         });
+        uiState.reqSelectedIds.delete(req.id);
         reqDetailModal.hidden = true;
         tracker.update("Refreshing quotation requests...", 80);
         await loadAllAdminData();

@@ -410,7 +410,7 @@
           <div class="admin-requests-filters">
             <div class="admin-search-box">
               <i class="fas fa-search" aria-hidden="true"></i>
-              <input type="search" id="req-search-input" placeholder="Search customer, email, phone, product, company, or notes...">
+              <input type="search" id="req-search-input" placeholder="Search by name, phone number, email, ID, product, or details...">
             </div>
 
             <select id="req-filter-status" class="admin-select" aria-label="Filter by request status">
@@ -471,12 +471,96 @@
             </div>
           </div>
 
+          <div class="admin-requests-mode-bar">
+            <div class="admin-req-view-controls">
+              <div class="admin-scope-pills" role="group" aria-label="Quotation Date Scope">
+                <button type="button" class="admin-scope-btn is-active" id="req-scope-3d-btn" aria-pressed="true">
+                  <i class="fas fa-clock" aria-hidden="true"></i>
+                  <span>Last 3 Days</span>
+                </button>
+                <button type="button" class="admin-scope-btn" id="req-scope-all-btn" aria-pressed="false">
+                  <i class="fas fa-layer-group" aria-hidden="true"></i>
+                  <span>All Quotes</span>
+                </button>
+              </div>
+
+              <button
+                type="button"
+                class="admin-cal-toggle-btn"
+                id="req-calendar-toggle-btn"
+                aria-pressed="false"
+                title="Toggle Calendar View"
+              >
+                <i class="fas fa-calendar-days" aria-hidden="true"></i>
+                <span>Calendar</span>
+              </button>
+            </div>
+
+            <div class="admin-req-select-controls">
+              <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-select-mode-btn" aria-pressed="false">
+                <i class="fas fa-square-check" aria-hidden="true"></i>
+                <span>Select</span>
+              </button>
+
+              <div class="admin-req-bulk-bar" id="req-bulk-bar" hidden>
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-select-all-btn">
+                  <i class="fas fa-check-double" aria-hidden="true"></i>
+                  <span>Select All</span>
+                </button>
+                <button type="button" class="admin-btn-danger admin-btn-sm" id="req-bulk-delete-btn" hidden>
+                  <i class="fas fa-trash-can" aria-hidden="true"></i>
+                  <span>Delete (<span id="req-bulk-del-count">0</span>)</span>
+                </button>
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-select-cancel-btn">
+                  <span>Cancel</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-calendar-panel" id="req-calendar-panel" hidden aria-label="Quotation Calendar">
+            <div class="admin-cal-header">
+              <div class="admin-cal-nav-group">
+                <button type="button" class="admin-cal-nav-btn" id="req-cal-prev-btn" aria-label="Previous Month">
+                  <i class="fas fa-chevron-left" aria-hidden="true"></i>
+                </button>
+                <h4 class="admin-cal-month-title tabular-nums" id="req-cal-month-label">December 2026</h4>
+                <button type="button" class="admin-cal-nav-btn" id="req-cal-next-btn" aria-label="Next Month">
+                  <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="admin-cal-quick-group">
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-cal-today-btn">Today</button>
+                <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-cal-latest-btn">Latest Date</button>
+                <span class="admin-cal-selected-badge tabular-nums" id="req-cal-selected-label">Selected: —</span>
+              </div>
+            </div>
+
+            <div class="admin-cal-weekdays" aria-hidden="true">
+              <span>Sun</span>
+              <span>Mon</span>
+              <span>Tue</span>
+              <span>Wed</span>
+              <span>Thu</span>
+              <span>Fri</span>
+              <span>Sat</span>
+            </div>
+            <div class="admin-cal-grid" id="req-cal-grid" role="grid"></div>
+          </div>
+
+          <div class="admin-older-match-banner" id="req-older-search-hint" hidden>
+            <span id="req-older-search-text">More matches exist in older dates.</span>
+            <button type="button" class="admin-btn-ghost admin-btn-sm" id="req-switch-all-for-search-btn">Search All Quotes</button>
+          </div>
+
           <div class="admin-requests-list-head">
-            <span id="req-visible-count">0 Requests</span>
+            <span id="req-visible-count" class="tabular-nums">0 Requests</span>
             <span id="req-sort-summary" class="tabular-nums">Sorted by Date Requested (Descending)</span>
           </div>
 
           <div class="admin-requests-list" id="admin-requests-list"></div>
+
+          <nav class="admin-pagination-bar" id="req-pagination-bar" aria-label="Quotations Pages" hidden></nav>
         </div>
       </section>
 

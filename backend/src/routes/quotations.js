@@ -304,34 +304,59 @@ router.post('/submit', quoteSubmitLimiter, async (req, res) => {
   });
 });
 
+function matchesSearchQuery(row, rawQuery) {
+  const q = String(rawQuery || '').trim().toLowerCase();
+  if (!q) return true;
+  const noteTexts = Array.isArray(row.messages)
+    ? row.messages.map((m) => m?.text || '').join(' ')
+    : '';
+  const hay = `${row.requestCode} ${row.customerName} ${row.companyName} ${row.email} ${row.phone} ${row.location} ${row.productName} ${row.productCategory} ${row.source} ${row.status} ${row.message} ${noteTexts}`.toLowerCase();
+  if (hay.includes(q)) return true;
+
+  const qDigits = q.replace(/\D+/g, '');
+  if (qDigits.length >= 3) {
+    const phoneDigits = String(row.phone || '').replace(/\D+/g, '');
+    if (phoneDigits.includes(qDigits)) return true;
+  }
+  return false;
+}
+
 router.get('/', requireAdmin, async (req, res) => {
+  res.setHeader('Cache-Control', 'no-store, max-age=0');
   const sb = getSupabaseAdmin();
   if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
 
   const { status, categorySlug, source, search } = req.query;
-  let query = sb
-    .from('quotation_requests')
-    .select('*')
-    .order('created_at', { ascending: false });
+  const pageSize = 1000;
+  let offset = 0;
+  const allRows = [];
 
-  if (status && status !== 'all') query = query.eq('status', String(status));
-  if (categorySlug && categorySlug !== 'all') query = query.eq('category_slug', String(categorySlug));
-  if (source && source !== 'all') query = query.eq('source', String(source));
+  while (true) {
+    let query = sb
+      .from('quotation_requests')
+      .select('*')
+      .order('created_at', { ascending: false })
+      .order('id', { ascending: false })
+      .range(offset, offset + pageSize - 1);
 
-  const { data, error } = await query;
-  if (error) {
-    logger.error('quotations_list_failed', { message: error.message });
-    return res.status(500).json({ ok: false, error: 'Failed to load quotation requests.' });
+    if (status && status !== 'all') query = query.eq('status', String(status));
+    if (categorySlug && categorySlug !== 'all') query = query.eq('category_slug', String(categorySlug));
+    if (source && source !== 'all') query = query.eq('source', String(source));
+
+    const { data, error } = await query;
+    if (error) {
+      logger.error('quotations_list_failed', { message: error.message });
+      return res.status(500).json({ ok: false, error: 'Failed to load quotation requests.' });
+    }
+    if (!Array.isArray(data) || !data.length) break;
+    allRows.push(...data);
+    if (data.length < pageSize) break;
+    offset += pageSize;
   }
 
-  let rows = (data || []).map(formatQuoteRow);
-  const q = String(search || '').trim().toLowerCase();
-  if (q) {
-    rows = rows.filter((r) =>
-      `${r.requestCode} ${r.customerName} ${r.companyName} ${r.email} ${r.phone} ${r.productName} ${r.productCategory} ${r.message}`
-        .toLowerCase()
-        .includes(q)
-    );
+  let rows = allRows.map(formatQuoteRow);
+  if (search && String(search).trim()) {
+    rows = rows.filter((r) => matchesSearchQuery(r, search));
   }
 
   res.json({ ok: true, requests: rows });
@@ -431,6 +456,98 @@ router.post('/:id/retry-email', requireAdmin, async (req, res) => {
     request: formatQuoteRow(updated || existing)
   });
 });
+
+const bulkDeleteQuotesSchema = z.object({
+  ids: z.array(z.union([z.number().int().positive(), z.string().trim().min(1).max(80)])).min(1).max(500)
+});
+
+async function handleBulkDeleteQuotations(req, res) {
+  const sb = getSupabaseAdmin();
+  if (!sb) return res.status(503).json({ ok: false, error: 'Catalog database service is temporarily unavailable.' });
+
+  const parsed = bulkDeleteQuotesSchema.safeParse(req.body || {});
+  if (!parsed.success) {
+    return res.status(400).json({
+      ok: false,
+      error: parsed.error.issues[0]?.message || 'Select at least one quotation request to delete.'
+    });
+  }
+
+  const numericIds = [];
+  const requestCodes = [];
+  for (const rawKey of parsed.data.ids) {
+    if (typeof rawKey === 'number' || /^\d+$/.test(String(rawKey))) {
+      numericIds.push(Number(rawKey));
+    } else {
+      requestCodes.push(String(rawKey).trim());
+    }
+  }
+
+  const targetIds = new Set();
+  const deletedCodes = [];
+
+  if (numericIds.length) {
+    const { data: rowsById, error } = await sb
+      .from('quotation_requests')
+      .select('id, request_code')
+      .in('id', numericIds);
+    if (error) {
+      logger.error('quotations_bulk_lookup_failed', { message: error.message });
+      return res.status(500).json({ ok: false, error: 'Failed to look up quotation requests.' });
+    }
+    for (const r of rowsById || []) {
+      if (!targetIds.has(r.id)) {
+        targetIds.add(r.id);
+        deletedCodes.push(r.request_code);
+      }
+    }
+  }
+
+  if (requestCodes.length) {
+    const { data: rowsByCode, error } = await sb
+      .from('quotation_requests')
+      .select('id, request_code')
+      .in('request_code', requestCodes);
+    if (error) {
+      logger.error('quotations_bulk_code_lookup_failed', { message: error.message });
+      return res.status(500).json({ ok: false, error: 'Failed to look up quotation requests.' });
+    }
+    for (const r of rowsByCode || []) {
+      if (!targetIds.has(r.id)) {
+        targetIds.add(r.id);
+        deletedCodes.push(r.request_code);
+      }
+    }
+  }
+
+  const idsToDelete = Array.from(targetIds);
+  if (!idsToDelete.length) {
+    return res.status(404).json({ ok: false, error: 'No matching quotation requests found.' });
+  }
+
+  const CHUNK_SIZE = 100;
+  for (let i = 0; i < idsToDelete.length; i += CHUNK_SIZE) {
+    const slice = idsToDelete.slice(i, i + CHUNK_SIZE);
+    const { error: delErr } = await sb
+      .from('quotation_requests')
+      .delete()
+      .in('id', slice);
+    if (delErr) {
+      logger.error('quotations_bulk_delete_failed', { message: delErr.message });
+      return res.status(500).json({ ok: false, error: 'Failed to delete selected quotation requests.' });
+    }
+  }
+
+  logger.info('quotations_bulk_deleted', { count: idsToDelete.length, admin: req.admin?.email || 'admin' });
+  return res.json({
+    ok: true,
+    deletedCount: idsToDelete.length,
+    deletedIds: deletedCodes
+  });
+}
+
+router.post('/bulk-delete', requireAdmin, handleBulkDeleteQuotations);
+router.delete('/', requireAdmin, handleBulkDeleteQuotations);
 
 router.delete('/:id', requireAdmin, async (req, res) => {
   const sb = getSupabaseAdmin();
